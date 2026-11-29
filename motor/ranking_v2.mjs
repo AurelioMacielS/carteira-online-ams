@@ -41,6 +41,11 @@ const MACRO = {1:"Consumo não cíclico",3:"Consumo não cíclico",6:"Consumo n�
   30:"Petróleo e gás",33:"Tecnologia e telecom",40:"Tecnologia e telecom",
   20:"Financeiro",31:"Financeiro",37:"Financeiro",12:"Outros",18:"Outros",28:"Outros",29:"Outros",35:"Financeiro"};
 const FIN = new Set([20, 31, 37, 35]);
+// pesos: config/pesos.json (ou o arquivo indicado em PESOS=...), para o backtest poder testar variações
+import { fileURLToPath } from "node:url";
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const PESOS = JSON.parse(fs.readFileSync(process.env.PESOS || path.join(RAIZ, "config", "pesos.json"), "utf8"));
+const COMPLETA = process.env.SAIDA_COMPLETA === "1";      // lista todos os ativos com subnotas (para a calibração)
 const optCsv = (arq) => (fs.existsSync(path.join(dir, arq)) ? readCsv(arq) : []);
 const NEG = Object.fromEntries(optCsv("negociacao.csv").map((r) => [r.ticker, r]));      // COTAHIST B3, 3 meses
 const FUND = Object.fromEntries(optCsv("fundamentos.csv").map((r) => [r.ticker, r]));    // DFP CVM
@@ -97,19 +102,19 @@ function notaAcoes(d, small = false) {
     const P = (k, hi = true) => pct(g, k, hi);
     const ey = P("ey"), pvp = P("pvp", false), eby = P("ebit_yield"), roe = P("roe_c"), roic = P("roic"),
       ml = P("mliq_c"), dy = P("dy_c"), dl = P("divliq_pl", false), lc = P("lcorr"), cr = P("cresc5a"), roePvp = P("roe_pvp"),
-      alt = P("altman"), dle = P("dle", false), lq = P("lliq");
+      alt = P("altman"), dle = P("dle", false), lq = P("lliq"), mom = P("mom"), bv = P("vol12", false);
     g.forEach((r, i) => {
       if (r.fin) { // bancos/seguradoras (Damodaran): ROE/(P/VP) 40, ROE 25, DY 20, P/L 15 -> valuation = (40*roe_pvp + 15*ey)/55
-        r.sub = { valuation: (40 * roePvp[i] + 15 * ey[i]) / 55, rentabilidade: roe[i], dividendos: dy[i], saude: 50, crescimento: cr[i], qualidade: 50, liquidez: lq[i] };
+        r.sub = { valuation: (40 * roePvp[i] + 15 * ey[i]) / 55, rentabilidade: roe[i], dividendos: dy[i], saude: 50, crescimento: cr[i], qualidade: 50, liquidez: lq[i], momento: mom[i], baixa_vol: bv[i] };
       } else {
         r.sub = { valuation: avg(ey[i], pvp[i], eby[i]), rentabilidade: avg(roe[i], roic[i], ml[i]), dividendos: dy[i],
-          saude: avg(dl[i], lc[i], alt[i], dle[i]), crescimento: cr[i], qualidade: ok(r.qual) ? r.qual : 50, liquidez: lq[i] };
+          saude: avg(dl[i], lc[i], alt[i], dle[i]), crescimento: cr[i], qualidade: ok(r.qual) ? r.qual : 50, liquidez: lq[i],
+          momento: mom[i], baixa_vol: bv[i] };
       }
       // pesos: financeiras (Damodaran) · demais (fatores valor/qualidade + Piotroski) · small caps (liquidez com peso próprio)
-      const W = r.fin ? { valuation: .55, rentabilidade: .25, dividendos: .20 }
-        : small ? { valuation: .20, rentabilidade: .25, qualidade: .10, dividendos: .15, saude: .15, crescimento: .05, liquidez: .10 }
-        : { valuation: .25, rentabilidade: .25, qualidade: .10, dividendos: .15, saude: .15, crescimento: .10 };
-      let n = 0; for (const k in W) n += W[k] * r.sub[k];
+      const W = r.fin ? PESOS.financeiras : small ? PESOS.small : PESOS.acoes;
+      let n = 0, tw = 0; for (const k in W) if (W[k]) { n += W[k] * (r.sub[k] ?? 50); tw += W[k]; }
+      n = tw ? n / tw : 50;
       // sinais de alerta (cada um tira 5 pontos; transparente e auditável)
       r.alertas = [];
       if (r.pl < 3) r.alertas.push("P/L < 3: lucro possivelmente não recorrente");
@@ -133,8 +138,8 @@ const linhaAcao = (r) => ({ papel: r.papel, setor: r.grupo, base: r.base, nota: 
 const acoesRaw = readCsv("acoes.csv");
 const { d: acoes, excl } = prepAcoes(acoesRaw, 5e6); // liquidez mínima R$ 5 mi/dia para o top geral
 notaAcoes(acoes);
-const listaFin = acoes.filter((r) => r.fin).sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaAcao);
-const listaAcoes = acoes.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaAcao);
+const listaFin = acoes.filter((r) => r.fin).sort((a, b) => b.nota - a.nota).map(linhaAcao);
+const listaAcoes = acoes.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).map(linhaAcao);
 const topFin = listaFin.slice(0, 10), topAcoes = listaAcoes.slice(0, 10);
 
 // SMALL CAPS: carteira SMLL (B3) se fornecida; senão, valor de mercado < R$ 10 bi
@@ -143,7 +148,7 @@ if (smllFile && fs.existsSync(smllFile)) smll = new Set(fs.readFileSync(smllFile
 const { d: scBase } = prepAcoes(acoesRaw, 1e6);    // small caps: liquidez mínima R$ 1 mi/dia
 const sc = scBase.filter((r) => smll ? smll.has(r.papel) : r.mcap_bi < 10);
 notaAcoes(sc, true);
-const listaSmall = sc.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaAcao);
+const listaSmall = sc.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).map(linhaAcao);
 const topSmall = listaSmall.slice(0, 10);
 
 // ------------------------------------------------------------------ FIIs
@@ -181,15 +186,16 @@ f.forEach((r) => (fg[r.segmento] ||= []).push(r));
 for (const g of Object.values(fg)) {
   const dy = pct(g, "dy_c"), pvp = pct(g, "pvp", false), lq = pct(g, "lliq"), vol = pct(g, "vol", false), pl = pct(g, "lpl"),
     at = pct(g, "ativos"), tx = pct(g, "taxa", false), ct = pct(g, "lcot"),
-    vac = pct(g, "vac", false), inad = pct(g, "inad", false), conc = pct(g, "conc", false);
+    vac = pct(g, "vac", false), inad = pct(g, "inad", false), conc = pct(g, "conc", false), mom = pct(g, "mom");
   g.forEach((r, i) => {
     const papel = PAPEL.has(r.segmento);
     // papel: DY 25 · P/VP 20 · liquidez 15 · taxa 15 · volatilidade 15 · patrimônio 10
     // tijolo: DY 20 · P/VP 15 · vacância 15 · inadimplência 10 · concentração 10 · liquidez 15 · taxa 10 · patrimônio 5 (informe trimestral CVM)
-    const W = papel ? { dy: .25, pvp: .20, liq: .15, taxa: .15, vol: .15, pl: .10 }
-      : { dy: .20, pvp: .15, vac: .15, inad: .10, conc: .10, liq: .15, taxa: .10, pl: .05 };
-    const s = { dy: dy[i], pvp: pvp[i], liq: lq[i], vol: vol[i], pl: pl[i], ativos: at[i], taxa: tx[i], cot: ct[i], vac: vac[i], inad: inad[i], conc: conc[i] };
-    let n = 0; for (const k in W) n += W[k] * s[k];
+    const W = papel ? PESOS.fii_papel : PESOS.fii_tijolo;
+    const s = { dy: dy[i], pvp: pvp[i], liq: lq[i], vol: vol[i], pl: pl[i], ativos: at[i], taxa: tx[i], cot: ct[i], vac: vac[i], inad: inad[i], conc: conc[i], momento: mom[i] };
+    let n = 0, tw = 0; for (const k in W) if (W[k]) { n += W[k] * (s[k] ?? 50); tw += W[k]; }
+    n = tw ? n / tw : 50;
+    r.sub = s;
     r.alertas = [];
     if (r.dy12 > 15) r.alertas.push("DY 12m > 15%: checar recorrência");
     if (!papel && (ok(r.conc) ? r.conc > 0.5 : r.ativos <= 2)) r.alertas.push("um imóvel responde por mais da metade da receita");
@@ -226,8 +232,13 @@ fs.writeFileSync(outFile, JSON.stringify({
   gerado_em: process.env.DATA_REF || new Date().toISOString().slice(0, 10), cotas_fundos: fj.data,
   cdi12: fj.cdi12, acoes: { universo: acoes.length, excluidas: excl, top: topAcoes, financeiras: topFin, lista: listaAcoes, lista_fin: listaFin },
   small: { criterio: smll ? `carteira SMLL B3 (${smll.size} tickers)` : "valor de mercado < R$ 10 bi (proxy)", universo: sc.length, top: topSmall, lista: listaSmall },
-  fiis: { universo: f.length, excluidos: fExcl, top: topFiis, lista: [...f].sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaFii), segmentos: fiisPorSeg }, fundos,
-}, null, 1));
+  fiis: { universo: f.length, excluidos: fExcl, top: topFiis, lista: [...f].sort((a, b) => b.nota - a.nota).map(linhaFii), segmentos: fiisPorSeg }, fundos,
+  ...(COMPLETA ? { todas: {
+    acoes: acoes.map((r) => ({ papel: r.papel, fin: r.fin, base: r.base, nota: r2(r.nota), alertas: r.alertas.length, sub: r.sub })),
+    small: sc.filter((r) => !r.fin).map((r) => ({ papel: r.papel, base: r.base, nota: r2(r.nota), alertas: r.alertas.length, sub: r.sub })),
+    fiis: f.map((r) => ({ papel: r.papel, segmento: r.segmento, papelOuFof: PAPEL.has(r.segmento), nota: r2(r.nota), alertas: r.alertas.length, sub: r.sub })),
+  } } : {}),
+}, null, COMPLETA ? 0 : 1));
 console.log("acoes", acoes.length, "small", sc.length, "fiis", f.length);
 console.log("TOP ações:", topAcoes.map((r) => `${r.papel} ${r.nota}`).join(", "));
 console.log("TOP small:", topSmall.map((r) => `${r.papel} ${r.nota} (${r.mcap_bi}bi)`).join(", "));

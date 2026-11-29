@@ -14,6 +14,8 @@ async function lerCsv(f, filtro) {
   return out;
 }
 const addMeses = (D, m) => { const d = new Date(D + "T00:00:00Z"); d.setUTCMonth(d.getUTCMonth() + m); return d.toISOString().slice(0, 10); };
+// momento 12-1: retorno de D−12 meses até D−1 mês (ignora o último mês, padrão da literatura de fatores)
+export const momento = (s, D) => { const a = precoEm(s, addMeses(D, -12)), b = precoEm(s, addMeses(D, -1)); return a > 0 && b > 0 ? (b / a - 1) * 100 : NaN; };
 const r2 = (x, n = 2) => (ok(x) ? +x.toFixed(n) : "");
 const anos = () => fs.readdirSync(CACHE).filter((f) => /^fii_mensal_\d{4}$/.test(f)).map((f) => f.slice(-4)).sort();
 
@@ -73,7 +75,8 @@ export function acoesEm(ctx, D) {
     linhas.push({ papel: t, setor, cot, pl: mcap / ttm.LLc, pvp: mcap / pl, dy: dy12, dy_idiv: dyIdiv, evebit: ev / ttm["3.05"],
       evebitda: ev / (ttm["3.05"] + Math.abs(ttm["7.04.01"] || 0)), mebit: ttm["3.05"] / ttm["3.01"] * 100, mliq: ttm.LLc / ttm["3.01"] * 100,
       lcorr: b["1.01"] / b["2.01"], roic: ttm["3.05"] * 0.66 / (pl + divida) * 100, roe: ttm.LLc / pl * 100,
-      liq2m_mil: neg2[t].vol_dia / 1e3, pl_mil: pl, divliq_pl: (divida - caixa) / pl, cresc5a: ie.cresc });
+      liq2m_mil: neg2[t].vol_dia / 1e3, pl_mil: pl, divliq_pl: (divida - caixa) / pl, cresc5a: ie.cresc,
+      mom: momento(painel[t], D), vol12: volatilidade(painel[t], D) });
     if (ie.anual) fund.push({ ticker: t, cnpj, exercicio: ie.dfp.ref.slice(0, 4), ...ie.anual });
     empresas[t.slice(0, 4)] = Math.max(empresas[t.slice(0, 4)] || 0, mcap);
   }
@@ -150,7 +153,7 @@ export function fiisEm(ctx, D) {
     const vac = triD ? (triD.w > 0 ? triD.vac / triD.w : triD.sv / triD.n) : NaN, inad = triD ? (triD.w > 0 ? triD.inad / triD.w : triD.si / triD.n) : NaN;
     const conc = triD ? (triD.w > 0 ? triD.max / triD.w : 1 / triD.n) : NaN;
     fiis.push({ papel: t, setor: setor[t] || "Indefinido", cot, liq_mil: neg2[t].vol_dia / 1e3, pvp: cot / u.vp, dy12, dy12med: dy12 / 12,
-      pl_mi: u.pl / 1e6, ativos: triD ? triD.n : "", vol: volatilidade(painel[t], D), cotistas: u.cot, tx_gestao: "", tx_adm: tx12 });
+      pl_mi: u.pl / 1e6, ativos: triD ? triD.n : "", vol: volatilidade(painel[t], D), cotistas: u.cot, tx_gestao: "", tx_adm: tx12, mom: momento(painel[t], D) });
     cvm.push({ ticker: t, cotistas: u.cot, tx_adm_12m: tx12, meses: ult12.length, pct_imoveis: u.imov, pct_recebiveis: u.rec, pct_fii: u.fii,
       dy_mes: u.dy, vacancia: vac, inadimplencia: inad, concentracao: conc, n_imoveis_cvm: triD?.n ?? "" });
   }
@@ -261,12 +264,12 @@ const csvTxt = (cols, rows) => [cols.join(";"), ...rows.map((r) => cols.map((c) 
 export function gravarDados(ctx, D, dir) {
   fs.mkdirSync(dir, { recursive: true });
   const a = acoesEm(ctx, D);
-  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a"], a.linhas));
+  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a", "mom", "vol12"], a.linhas));
   fs.writeFileSync(path.join(dir, "fundamentos.csv"), csvTxt(["ticker", "cnpj", "exercicio", "fscore", "fscore_max", "altman_z", "divliq_ebitda", "roa"], a.fund));
   fs.writeFileSync(path.join(dir, "negociacao.csv"), csvTxt(["ticker", "presenca", "vol_medio_mi", "preco_medio", "fech_ultimo"], a.negs));
   fs.writeFileSync(path.join(dir, "smll.txt"), a.smll.join("\n") + "\n");
   const f = fiisEm(ctx, D);
-  fs.writeFileSync(path.join(dir, "fiis.csv"), csvTxt(["papel", "setor", "cot", "liq_mil", "pvp", "dy12", "dy12med", "pl_mi", "ativos", "vol", "cotistas", "tx_gestao", "tx_adm"], f.fiis));
+  fs.writeFileSync(path.join(dir, "fiis.csv"), csvTxt(["papel", "setor", "cot", "liq_mil", "pvp", "dy12", "dy12med", "pl_mi", "ativos", "vol", "cotistas", "tx_gestao", "tx_adm", "mom"], f.fiis));
   fs.writeFileSync(path.join(dir, "fii_cvm.csv"), csvTxt(["ticker", "cotistas", "tx_adm_12m", "meses", "pct_imoveis", "pct_recebiveis", "pct_fii", "dy_mes", "vacancia", "inadimplencia", "concentracao", "n_imoveis_cvm"], f.cvm));
   if (fs.existsSync("dados/fii_segmentos.csv")) fs.copyFileSync("dados/fii_segmentos.csv", path.join(dir, "fii_segmentos.csv"));
   fs.writeFileSync(path.join(dir, "fundos_top.json"), JSON.stringify(fundosEm(ctx, D)));

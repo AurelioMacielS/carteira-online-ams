@@ -67,6 +67,7 @@ jobs:
           node motor/etf_v2.mjs dados/etfs.csv saida/etf.json
           node motor/carteira.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json" $ANT
           cp saida/resultado.json "historico/ranking_${MES}.json"
+          node --max-old-space-size=8192 motor/risco.mjs "historico/carteira_${MES}.json"
           node motor/desempenho.mjs
           node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
           node motor/resumo_issue.mjs "historico/carteira_${MES}.json" "$PAINEL"

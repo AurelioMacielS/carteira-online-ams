@@ -45,9 +45,20 @@ csv("ranking_acoes.csv", semSub([...(R.acoes.lista || R.acoes.top), ...(R.acoes.
 csv("ranking_small.csv", semSub(R.small.lista || R.small.top));
 csv("ranking_fiis.csv", R.fiis.lista || R.fiis.top);
 
+// Fase 2: perfis, risco, evidência dos critérios, simulações de custo/IR
+const lerOpc = (f) => (fs.existsSync(f) ? JSON.parse(ler(f)) : null);
+const PERF = lerOpc("config/perfis.json"), RISCO = lerOpc("historico/risco.json"), SIMS = lerOpc("historico/simulacoes.json");
+const FAT = lerOpc("historico/fatores.json");
+const FATR = FAT ? { datas: FAT.datas, universos: Object.fromEntries(Object.entries(FAT.universos).map(([u, ks]) => [u,
+  Object.fromEntries(Object.entries(ks).map(([k, r]) => [k, { total: r.total, c25: r.calibracao_2025.media, v26: r.validacao_2026.media }]))])) } : null;
+const PESOS = lerOpc("config/pesos.json"), PESOS_V1 = lerOpc("config/pesos_v1_fase1.json");
+const SIMR = SIMS ? { capital: SIMS.capital, cenarios: SIMS.cenarios.map(({ serie, ...c }) => c) } : null;
+
 let t = ler("motor/template.html")
   .replace("__DATA__", seguro(ler(resF))).replace("__ETF__", seguro(ler(etfF))).replace("__CARTEIRA__", seguro(ler(cartF)))
-  .replace("__DESEMP__", seguro(JSON.stringify(DES))).replace("__HIST__", seguro(JSON.stringify(HIST)))
+  .replace("__DESEMP__", seguro(JSON.stringify(DES))).replace("__PERFIS__", seguro(JSON.stringify(PERF)))
+  .replace("__RISCO__", seguro(JSON.stringify(RISCO))).replace("__SIMS__", seguro(JSON.stringify(SIMR)))
+  .replace("__FATORES__", seguro(JSON.stringify(FATR))).replace("__PESOS__", seguro(JSON.stringify({ atual: PESOS, v1: PESOS_V1 }))).replace("__HIST__", seguro(JSON.stringify(HIST)))
   .replaceAll("{{DATA}}", br(R.gerado_em)).replaceAll("{{STATUS}}", statusTxt)
   .replaceAll("{{SMLL_DATA}}", st.smll?.carteira || br(st.smll?.data) || "–")
   .replaceAll("{{ETF_LIQ}}", st.etf_liquidez?.mes ? "média de " + st.etf_liquidez.mes : "base manual")

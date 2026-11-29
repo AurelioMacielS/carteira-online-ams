@@ -30,8 +30,14 @@ jobs:
         run: node backtest/baixar.mjs "${{ inputs.inicio }}"
       - name: Proventos (B3)
         run: node --max-old-space-size=8192 coleta/proventos.mjs
+      - name: Perfis de referência (paridade de risco, dados desde 2019)
+        run: node --max-old-space-size=8192 backtest/perfis.mjs
       - name: Simulação mês a mês
         run: node --max-old-space-size=12288 backtest/rodar.mjs "${{ inputs.inicio }}"
+      - name: Evidência de cada critério (IC 2025 x 2026)
+        run: node --max-old-space-size=12288 backtest/fatores.mjs "${{ inputs.inicio }}"
+      - name: Custos, IR e frequência de troca
+        run: node --max-old-space-size=12288 backtest/simular.mjs
       - name: Atualizar página
         run: |
           ULT=$(ls historico/carteira_*.json | sort | tail -1)
@@ -43,6 +49,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add historico docs dados/proventos.csv
+          git add historico docs dados/proventos.csv config
           git commit -m "Backtest desde ${{ inputs.inicio }}" || echo "Nada mudou"
           git push

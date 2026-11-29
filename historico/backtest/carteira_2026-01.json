@@ -1,96 +1,94 @@
 {
  "data_ranking": "2026-11-29",
+ "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
   "zona_permanencia": 10,
   "margem_troca": 10,
   "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
   "pesos_segmento": {
-   "acoes": 1,
-   "bancos": 1,
-   "small": 1,
-   "fiis": 1,
-   "fundos": 1,
-   "intl": 1
+   "acoes": 0.07304364053430196,
+   "bancos": 0.07304364053430196,
+   "small": 0.10826547859537636,
+   "fiis": 0.1907645697479852,
+   "intl": 0.1907645697479852,
+   "fundos": 0.36411810084004936
   }
  },
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 16.7,
+   "peso": 7.3,
    "ativos": [
     {
      "id": "BMOB3",
      "nome": "BMOB3",
      "grupo": "Tecnologia",
-     "nota": 71.19,
+     "nota": 70.13,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 1.5,
      "alertas": [],
      "preco": 22.71
-    },
-    {
-     "id": "ISAE4",
-     "nome": "ISAE4",
-     "grupo": "Energia Elétrica",
-     "nota": 80.28,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 27.54
     },
     {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
-     "nota": 75.03,
-     "posicao": 3,
+     "nota": 74.18,
+     "posicao": 2,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 1.5,
      "alertas": [],
      "preco": 15.98
     },
     {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 67.94,
-     "posicao": 7,
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 79.42,
+     "posicao": 1,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 1.5,
      "alertas": [],
-     "preco": 11.32
+     "preco": 27.54
     },
     {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 69.46,
+     "id": "SBSP3",
+     "nome": "SBSP3",
+     "grupo": "Água e Saneamento",
+     "nota": 69.83,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 1.5,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 26.678
+    },
+    {
+     "id": "RDOR3",
+     "nome": "RDOR3",
+     "grupo": "Saúde",
+     "nota": 73.6,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 1.5,
      "alertas": [],
-     "preco": 8.68
+     "preco": 40.61
     }
    ]
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 16.7,
+   "peso": 7.3,
    "ativos": [
-    {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 80,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 36.15
-    },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
@@ -98,9 +96,20 @@
      "nota": 60,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 1.5,
      "alertas": [],
      "preco": 48.36
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 80,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.5,
+     "alertas": [],
+     "preco": 36.15
     },
     {
      "id": "ABCB4",
@@ -109,7 +118,7 @@
      "nota": 94.29,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 1.5,
      "alertas": [],
      "preco": 23.7
     },
@@ -120,7 +129,7 @@
      "nota": 80,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 1.5,
      "alertas": [],
      "preco": 11.68
     },
@@ -130,8 +139,8 @@
      "grupo": "Bancos",
      "nota": 67.86,
      "posicao": 4,
-     "situacao": "destaque",
-     "peso": 3.3,
+     "situacao": "vaga",
+     "peso": 1.5,
      "alertas": [],
      "preco": 39.23
     }
@@ -139,16 +148,16 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "FLRY3",
      "nome": "FLRY3",
      "grupo": "Saúde",
-     "nota": 79.31,
+     "nota": 78.65,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 15
     },
@@ -156,114 +165,114 @@
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
-     "nota": 79.44,
+     "nota": 79.58,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 36.99
     },
     {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 71.25,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 5.97
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 85.51,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 11.32
     },
     {
      "id": "SHUL4",
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
-     "nota": 77.08,
+     "nota": 75.25,
      "posicao": 4,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 5.05
     },
     {
-     "id": "BLAU3",
-     "nome": "BLAU3",
-     "grupo": "Comércio e Distribuição",
-     "nota": 68.19,
-     "posicao": 7,
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 72.89,
+     "posicao": 5,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.2,
      "alertas": [],
-     "preco": 14.05
+     "preco": 4.96
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 16.7,
+   "peso": 19.1,
    "ativos": [
-    {
-     "id": "BTLG11",
-     "nome": "BTLG11",
-     "grupo": "Logística",
-     "nota": 68.75,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 102.65
-    },
-    {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 64.74,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 81.99
-    },
     {
      "id": "MXRF11",
      "nome": "MXRF11",
      "grupo": "Papel (CRI)",
-     "nota": 65,
+     "nota": 63.27,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 3.8,
      "alertas": [],
      "preco": 9.54
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.61,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.8,
+     "alertas": [],
+     "preco": 7.75
+    },
+    {
+     "id": "HSLG11",
+     "nome": "HSLG11",
+     "grupo": "Logística",
+     "nota": 69.63,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 3.8,
+     "alertas": [],
+     "preco": 92.25
+    },
+    {
+     "id": "KORE11",
+     "nome": "KORE11",
+     "grupo": "Lajes corporativas",
+     "nota": 67.42,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 3.8,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 74.45
     },
     {
      "id": "TRXF11",
      "nome": "TRXF11",
      "grupo": "Híbrido/renda urbana",
-     "nota": 78.84,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 3.3,
+     "nota": 66.08,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 3.8,
      "alertas": [],
      "preco": 97.97
-    },
-    {
-     "id": "VISC11",
-     "nome": "VISC11",
-     "grupo": "Shoppings",
-     "nota": 67.5,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 109.04
     }
    ]
   },
   "fundos": {
    "nome": "Fundos",
-   "peso": 16.7,
+   "peso": 36.4,
    "ativos": [
     {
      "id": "18.719.154/0001-01",
@@ -272,7 +281,7 @@
      "nota": 79.9,
      "posicao": 10,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 7.3,
      "alertas": [],
      "preco": null
     },
@@ -283,7 +292,7 @@
      "nota": 77.8,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 7.3,
      "alertas": [],
      "preco": null
     },
@@ -294,7 +303,7 @@
      "nota": 89.1,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 7.3,
      "alertas": [],
      "preco": null
     },
@@ -305,7 +314,7 @@
      "nota": 85.9,
      "posicao": 1,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 7.3,
      "alertas": [],
      "preco": null
     },
@@ -316,7 +325,7 @@
      "nota": 81.9,
      "posicao": 1,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 7.3,
      "alertas": [],
      "preco": null
     }
@@ -324,7 +333,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 16.7,
+   "peso": 19.1,
    "ativos": [
     {
      "id": "IVVB11",
@@ -333,7 +342,7 @@
      "nota": 91.1,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 3.8,
      "alertas": [],
      "preco": 424.2
     },
@@ -344,7 +353,7 @@
      "nota": 71.1,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 3.8,
      "alertas": [],
      "preco": 113.67
     },
@@ -355,7 +364,7 @@
      "nota": 50.4,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 3.8,
      "alertas": [],
      "preco": 140.23
     },
@@ -366,7 +375,7 @@
      "nota": 46.6,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 3.8,
      "alertas": [],
      "preco": 19.44
     },
@@ -377,7 +386,7 @@
      "nota": 23.7,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 3.8,
      "alertas": [],
      "preco": 24.71
     }
@@ -386,16 +395,34 @@
  },
  "mudancas": [
   {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "GRND3",
+   "motivo": "caiu para #15 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "RDOR3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
-   "ativo": "BBDC4",
-   "motivo": "substituído por ITUB4 (nota 67.86 vs 55.71)"
+   "ativo": "BRSR6",
+   "motivo": "caiu para #12 (fora do top 10)"
   },
   {
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "ITUB4",
-   "motivo": "destaque: nota 10+ pontos acima"
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "DIRR3",
+   "motivo": "caiu para #37 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -406,8 +433,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "SYNE3",
-   "motivo": "caiu para #21 (fora do top 10)"
+   "ativo": "VULC3",
+   "motivo": "caiu para #19 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "RECV3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
@@ -418,7 +451,43 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "BLAU3",
+   "ativo": "FIQE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "BRCO11",
+   "motivo": "caiu para #29 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "RBVA11",
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "JSAF11",
+   "motivo": "caiu para #35 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "HSLG11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "KORE11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "TRXF11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

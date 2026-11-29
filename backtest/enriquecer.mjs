@@ -7,12 +7,12 @@ import { painelPrecos, precoEm } from "../motor/pit.mjs";
 import { metricas, acumulado } from "../motor/metricas.mjs";
 
 export const REF_SEGMENTO = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "XFIX11", fundos: "CDI", intl: "IVVB11" };
-export async function enriquecer(arq = "historico/backtest.json", painel) {
+export async function enriquecer(arq = "historico/backtest.json", painel, dir = "historico/backtest") {
   painel ||= await painelPrecos();
   const bt = JSON.parse(fs.readFileSync(arq, "utf8"));
   const resumo = {};
   for (const m of bt.meses) {
-    const cart = JSON.parse(fs.readFileSync(`historico/backtest/carteira_${m.mes}.json`, "utf8"));
+    const cart = JSON.parse(fs.readFileSync(`${dir}/carteira_${m.mes}.json`, "utf8"));
     let soma = 0, peso = 0;
     for (const [k, s] of Object.entries(cart.segmentos)) {
       const t = REF_SEGMENTO[k];

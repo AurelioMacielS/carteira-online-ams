@@ -1,0 +1,51 @@
+{
+  "_nota": "Fase 2 (29/11/2026): calibrado com o IC de cada critério em 2025 (peso × (1 + IC/0,05), limitado a 0,5–2x) e validado em 2026 (+5,1% contra +1,4% dos pesos da Fase 1, guardados em pesos_v1_fase1.json).",
+  "acoes": {
+    "valuation": 0.452,
+    "rentabilidade": 0.377,
+    "qualidade": 0.2,
+    "dividendos": 0.203,
+    "saude": 0.203,
+    "crescimento": 0.16,
+    "momento": 0,
+    "baixa_vol": 0
+  },
+  "small": {
+    "valuation": 0.349,
+    "rentabilidade": 0.448,
+    "qualidade": 0.2,
+    "dividendos": 0.17,
+    "saude": 0.134,
+    "crescimento": 0.092,
+    "liquidez": 0.123,
+    "momento": 0,
+    "baixa_vol": 0.05
+  },
+  "financeiras": {
+    "valuation": 0.275,
+    "rentabilidade": 0.125,
+    "dividendos": 0.1,
+    "momento": 0,
+    "baixa_vol": 0
+  },
+  "fii_papel": {
+    "dy": 0.5,
+    "pvp": 0.4,
+    "liq": 0.261,
+    "taxa": 0.094,
+    "vol": 0.297,
+    "pl": 0.2,
+    "momento": 0
+  },
+  "fii_tijolo": {
+    "dy": 0.1,
+    "pvp": 0.3,
+    "vac": 0.197,
+    "inad": 0.05,
+    "conc": 0.05,
+    "liq": 0.075,
+    "taxa": 0.2,
+    "pl": 0.025,
+    "momento": 0
+  }
+}

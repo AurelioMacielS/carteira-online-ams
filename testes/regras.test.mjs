@@ -66,7 +66,7 @@ function carteira(res, anterior) {
   const d = tmp(), r = path.join(d, "r.json"), e = path.join(d, "e.json"), o = path.join(d, "c.json");
   fs.writeFileSync(r, JSON.stringify(res)); fs.writeFileSync(e, JSON.stringify(etf));
   const args = [r, e, o]; if (anterior) { const a = path.join(d, "a.json"); fs.writeFileSync(a, JSON.stringify(anterior)); args.push(a); }
-  rodar("motor/carteira.mjs", args);
+  execFileSync(process.execPath, [path.join(raiz, "motor/carteira.mjs"), ...args], { cwd: raiz, env: { ...process.env, PERFIL: "nenhum" }, stdio: ["ignore", "pipe", "pipe"] });
   return JSON.parse(fs.readFileSync(o, "utf8"));
 }
 const nomes = (c, k) => c.segmentos[k].ativos.map((a) => a.nome);
@@ -115,4 +115,17 @@ test("carteira: um ativo não aparece em dois segmentos e fica reservado ao segm
   // mês seguinte: SM1 também aparece no topo de Ações; continua em Small caps, sem ser "roubado"
   const c2 = carteira(resultado({ acoes: [ativo("SM1", 99, "S99"), ...base()], small }), c1);
   assert.ok(nomes(c2, "small").includes("SM1") && !nomes(c2, "acoes").includes("SM1"));
+});
+test("carteira: fora dos meses de revisão, queda no ranking não tira ninguém; 2 alertas tiram", () => {
+  const d = tmp(), r = path.join(d, "r.json"), e = path.join(d, "e.json"), a = path.join(d, "a.json"), o = path.join(d, "carteira_2026-02.json");
+  fs.writeFileSync(e, JSON.stringify(etf));
+  fs.writeFileSync(a, JSON.stringify(carteira(resultado({ acoes: base() }))));
+  const l = base().filter((x) => x.papel !== "C1"); l.push(ativo("C1", 1, "S3"));        // C1 cai para a 12ª posição
+  l[l.findIndex((x) => x.papel === "B1")] = ativo("B1", 80, "S2", ["x", "y"]);            // B1 com 2 alertas
+  fs.writeFileSync(r, JSON.stringify(resultado({ acoes: l })));
+  execFileSync(process.execPath, [path.join(raiz, "motor/carteira.mjs"), r, e, o, a], { cwd: raiz, env: { ...process.env, PERFIL: "nenhum" } });
+  const c = JSON.parse(fs.readFileSync(o, "utf8"));
+  assert.equal(c.revisao_completa, false);
+  assert.ok(nomes(c, "acoes").includes("C1"), "fevereiro não é mês de revisão: C1 fica");
+  assert.ok(!nomes(c, "acoes").includes("B1"), "2 alertas: sai em qualquer mês");
 });

@@ -9,7 +9,9 @@ const mes = cartF.match(/(\d{4}-\d{2})/)[1];
 const pct = (x) => (x == null ? "–" : (x >= 0 ? "+" : "") + (x * 100).toFixed(2).replace(".", ",") + "%");
 
 const falhas = Object.entries(st).filter(([, v]) => !v.ok);
-const L = [`Revisão mensal da carteira modelo · ${mes}`, "", `Painel: ${url}`, ""];
+const L = [`Revisão mensal da carteira modelo · ${mes}`, "", C.revisao_completa === false
+  ? "Mês de acompanhamento: a revisão completa é trimestral (jan, abr, jul, out). Só saem ativos com 2+ alertas ou que deixaram de ser negociados." : "**Revisão completa (trimestral).**",
+  "", `Painel: ${url}`, ""];
 if (C.mudancas.length) {
   L.push(`## Trocas (${C.mudancas.length})`, "", "| Segmento | Movimento | Ativo | Motivo |", "|---|---|---|---|");
   for (const m of C.mudancas) L.push(`| ${m.segmento} | ${m.tipo} | ${m.ativo} | ${m.motivo} |`);

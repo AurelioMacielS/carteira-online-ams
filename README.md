@@ -30,6 +30,15 @@ Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no top
 - **Testes** (`testes/`, `node --test "testes/*.test.mjs"`) e **verificação de dados** (`motor/validar.mjs`): rodam em toda
   atualização; erro crítico impede a publicação e abre uma issue.
 
+## Fase 2 (calibração, perfis, risco e custos)
+
+- `backtest/fatores.mjs`: poder de previsão (IC) de cada critério, calibração em 2025 e validação em 2026 → `historico/fatores.json`.
+- `config/pesos.json`: pesos calibrados (os da Fase 1 ficam em `config/pesos_v1_fase1.json`).
+- `backtest/perfis.mjs`: perfis por paridade de risco + volatilidade-alvo (dados desde 2019) → `config/perfis.json`; padrão: Moderado.
+- `motor/carteira.mjs`: revisão completa trimestral (jan/abr/jul/out); nos outros meses só saem ativos com 2+ alertas.
+- `backtest/simular.mjs`: custos, IR e frequência de troca → `historico/simulacoes.json`.
+- `motor/risco.mjs`: risco da carteira atual (volatilidade, perda num mês ruim, contribuição por segmento, crises) → `historico/risco.json`.
+
 ## Pastas
 
 | Pasta | Conteúdo |

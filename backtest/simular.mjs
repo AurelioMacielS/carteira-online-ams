@@ -1,0 +1,112 @@
+// Simulação "realista" das carteiras do backtest: custos de negociação, IR sobre ganho de capital e frequência de rebalanceamento.
+// uso (módulo): simular(ctx, { pesosSeg, freq, custos, ir, capital })  ·  CLI: node backtest/simular.mjs  (roda os cenários padrão)
+//
+// Premissas (estimativas, para comparação entre cenários; não são orientação tributária):
+//  - custos: emolumentos + liquidação B3 ~0,03% por operação + metade do spread estimado por classe; fundos sem custo de negociação
+//  - IR: ações/units 15% sobre ganho líquido do mês, ISENTO se as vendas de ações no mês somarem até R$ 20 mil;
+//    ETFs 15% (sem isenção); FIIs 20% sobre ganho na venda (rendimentos isentos); fundos 15% sobre ganho no resgate
+//    (alíquota de longo prazo; come-cotas não modelado); prejuízos compensados dentro da mesma categoria
+//  - proventos reinvestidos no próprio ativo; JCP tratado como dividendo (IR de 15% retido na fonte não descontado)
+import fs from "node:fs";
+import { precoEm, retornoTotal } from "../motor/pit.mjs";
+import { metricas } from "../motor/metricas.mjs";
+
+const CUSTO = { acoes: 0.0003 + 0.0005, bancos: 0.0003 + 0.0005, small: 0.0003 + 0.0015, fiis: 0.0003 + 0.0010, intl: 0.0003 + 0.0005, fundos: 0 };
+const CATEGORIA_IR = { acoes: "acoes", bancos: "acoes", small: "acoes", intl: "etf", fiis: "fii", fundos: "fundo" };
+const ALIQ = { acoes: 0.15, etf: 0.15, fii: 0.20, fundo: 0.15 };
+
+export function carregarCarteiras(dir = "historico/backtest") {
+  const bt = JSON.parse(fs.readFileSync("historico/backtest.json", "utf8"));
+  return bt.meses.map((m) => ({ ...m, cart: JSON.parse(fs.readFileSync(`${dir}/carteira_${m.mes}.json`, "utf8")) }));
+}
+
+export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, ir = true, capital = 100000, deps } = {}) {
+  const { dyFiiNoMes, cotaFundoEm } = deps;
+  const ret = (k, id, D, F) => {
+    if (k === "fundos") { const a = cotaFundoEm(ctx, id, D), b = cotaFundoEm(ctx, id, F); return a > 0 && b > 0 ? b / a - 1 : NaN; }
+    const p0 = precoEm(ctx.painel[id], D), p1 = precoEm(ctx.painel[id], F);
+    if (k === "fiis") return p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, id, F.slice(0, 7)) : NaN;
+    return retornoTotal(p0, p1, ctx.prov[id], D, F);
+  };
+  let pos = {};                      // id -> {k, valor, base}
+  let caixa = capital;
+  const prejuizo = { acoes: 0, etf: 0, fii: 0, fundo: 0 };
+  const serie = []; let custoTot = 0, irTot = 0, giroTot = 0;
+  for (let i = 0; i < meses.length; i++) {
+    const m = meses[i];
+    const vAntes = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0) || capital;   // valor antes de operar (custos e IR entram no mês)
+    // 1) rebalanceia no início do período (D) se for mês de revisão
+    if (i % freq === 0) {
+      const total = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+      const seg = m.cart.segmentos;
+      const somaPesos = Object.keys(seg).reduce((s, k) => s + (seg[k].ativos.length ? (pesosSeg ? pesosSeg[k] ?? 0 : 1) : 0), 0) || 1;
+      const alvo = {};
+      for (const [k, s] of Object.entries(seg)) { const ws = (pesosSeg ? pesosSeg[k] ?? 0 : 1) / somaPesos;
+        for (const a of s.ativos) alvo[a.id] = { k, valor: total * ws / s.ativos.length }; }
+      const vendasAcoes = Object.entries(pos).filter(([id, p]) => CATEGORIA_IR[p.k] === "acoes" && (alvo[id]?.valor ?? 0) < p.valor)
+        .reduce((s, [id, p]) => s + p.valor - (alvo[id]?.valor ?? 0), 0);
+      const ganhoMes = { acoes: 0, etf: 0, fii: 0, fundo: 0 };
+      // vendas (inclusive zerar o que saiu)
+      for (const [id, p] of Object.entries(pos)) {
+        const v = p.valor - (alvo[id]?.valor ?? 0); if (v <= 1e-9) continue;
+        const frac = v / p.valor, baseVend = p.base * frac;
+        ganhoMes[CATEGORIA_IR[p.k]] += v - baseVend;
+        const c = custos ? v * CUSTO[p.k] : 0;
+        caixa += v - c; custoTot += c; giroTot += v;
+        p.valor -= v; p.base -= baseVend;
+        if (p.valor < 1e-6) delete pos[id];
+      }
+      // IR do mês por categoria, com compensação de prejuízos e isenção de R$ 20 mil em vendas de ações
+      if (ir) for (const cat of Object.keys(ganhoMes)) {
+        let g = ganhoMes[cat];
+        if (cat === "acoes" && vendasAcoes <= 20000) { if (g < 0) prejuizo[cat] += -g; continue; }   // isenção: vendas de ações até R$ 20 mil no mês
+        g -= prejuizo[cat]; prejuizo[cat] = Math.max(0, -g);
+        if (g > 0) { const t = g * ALIQ[cat]; caixa -= t; irTot += t; }
+      }
+      // compras
+      for (const [id, a] of Object.entries(alvo)) {
+        const atual = pos[id]?.valor ?? 0, v = a.valor - atual; if (v <= 1e-9) continue;
+        const c = custos ? v * CUSTO[a.k] : 0, liq = Math.min(v, caixa) - c;
+        if (liq <= 0) continue;
+        (pos[id] ||= { k: a.k, valor: 0, base: 0 }); pos[id].valor += liq; pos[id].base += liq + c;
+        caixa -= liq + c; custoTot += c; giroTot += v;
+      }
+    }
+    // 2) rende até F
+    const v0 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+    for (const [id, p] of Object.entries(pos)) { const r = ret(p.k, id, m.de, m.ate); if (Number.isFinite(r)) p.valor *= 1 + r; }
+    caixa *= 1 + (m.cdi || 0);                         // sobra de caixa rende CDI
+    const v1 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+    serie.push({ mes: m.mes, carteira: v1 / vAntes - 1, cdi: m.cdi, ibov_bova11: m.ibov_bova11, ifix_xfix11: m.ifix_xfix11, referencia: m.referencia });
+  }
+  const final = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+  // valor líquido se resgatasse tudo no fim (IR sobre ganhos não realizados, sem isenção)
+  let irLatente = 0;
+  if (ir) for (const p of Object.values(pos)) { const g = p.valor - p.base; if (g > 0) irLatente += g * ALIQ[CATEGORIA_IR[p.k]]; }
+  return { serie, metricas: metricas(serie), final, final_liquido: final - irLatente, custos: custoTot, ir_pago: irTot, ir_latente: irLatente,
+    giro_anual: giroTot / capital / (meses.length / 12) };
+}
+
+if (process.argv[1]?.endsWith("simular.mjs")) {
+  const de = await import("./dados_em.mjs");
+  const ctx = await de.contexto();
+  const meses = carregarCarteiras();
+  const deps = { dyFiiNoMes: de.dyFiiNoMes, cotaFundoEm: de.cotaFundoEm };
+  const perfis = fs.existsSync("config/perfis.json") ? JSON.parse(fs.readFileSync("config/perfis.json", "utf8")).perfis : {};
+  const cenarios = [
+    ["Sem custos e sem IR · mensal (como o backtest)", { custos: false, ir: false, freq: 1 }],
+    ["Com custos e IR · rebalanceamento mensal", { freq: 1 }],
+    ["Com custos e IR · trimestral", { freq: 3 }],
+    ["Com custos e IR · semestral", { freq: 6 }],
+    ...Object.entries(perfis).map(([k, p]) => [`Perfil ${p.nome} · trimestral, com custos e IR`, { freq: 3, pesosSeg: p.pesos_segmento }]),
+  ];
+  const out = [];
+  for (const [nome, op] of cenarios) {
+    const r = simular(ctx, meses, { ...op, deps });
+    out.push({ nome, ...op, acumulado: r.metricas.carteira.acumulado, volatilidade: r.metricas.carteira.volatilidade, maior_queda: r.metricas.carteira.maior_queda,
+      sharpe: r.metricas.carteira.sharpe, custos: r.custos, ir_pago: r.ir_pago, ir_latente: r.ir_latente, giro_anual: r.giro_anual, final: r.final, final_liquido: r.final_liquido, serie: r.serie });
+    const p = (x) => ((x * 100).toFixed(1) + "%").padStart(7);
+    console.log(`${nome.padEnd(52)} acum ${p(r.metricas.carteira.acumulado)} | líquido de IR latente ${p(r.final_liquido / 100000 - 1)} | custos R$ ${r.custos.toFixed(0).padStart(5)} | IR pago R$ ${r.ir_pago.toFixed(0).padStart(5)} | giro ${(r.giro_anual * 100).toFixed(0)}%/ano`);
+  }
+  fs.writeFileSync("historico/simulacoes.json", JSON.stringify({ gerado_em: new Date().toISOString().slice(0, 10), capital: 100000, cenarios: out }, null, 1));
+}

@@ -1,0 +1,8 @@
+{
+  "_nota": "Pesos de cada critério na nota (0–100). Somas não precisam dar 1: a nota é a média ponderada. Momento e baixa volatilidade entram com peso 0 até a calibração (Fase 2).",
+  "acoes":  { "valuation": 0.25, "rentabilidade": 0.25, "qualidade": 0.10, "dividendos": 0.15, "saude": 0.15, "crescimento": 0.10, "momento": 0, "baixa_vol": 0 },
+  "small":  { "valuation": 0.20, "rentabilidade": 0.25, "qualidade": 0.10, "dividendos": 0.15, "saude": 0.15, "crescimento": 0.05, "liquidez": 0.10, "momento": 0, "baixa_vol": 0 },
+  "financeiras": { "valuation": 0.55, "rentabilidade": 0.25, "dividendos": 0.20, "momento": 0, "baixa_vol": 0 },
+  "fii_papel":  { "dy": 0.25, "pvp": 0.20, "liq": 0.15, "taxa": 0.15, "vol": 0.15, "pl": 0.10, "momento": 0 },
+  "fii_tijolo": { "dy": 0.20, "pvp": 0.15, "vac": 0.15, "inad": 0.10, "conc": 0.10, "liq": 0.15, "taxa": 0.10, "pl": 0.05, "momento": 0 }
+}

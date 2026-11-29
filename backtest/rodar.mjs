@@ -26,7 +26,9 @@ for (let a = +inicio.slice(0, 4), m = +inicio.slice(5) - 1; ; m++) {
 }
 console.log(`formações: ${datas[0]} … ${datas.at(-1)} · último pregão ${ultPregao}`);
 
-const OUT = "historico/backtest"; fs.mkdirSync(OUT, { recursive: true });
+// variações (calibração): BT_DIR/BT_JSON mudam a saída; PESOS muda os pesos; REUSAR=1 reaproveita os dados já montados de cada mês
+const OUT = process.env.BT_DIR || "historico/backtest"; fs.mkdirSync(OUT, { recursive: true });
+const JSON_OUT = process.env.BT_JSON || "historico/backtest.json";
 const TMP = "saida/backtest"; fs.mkdirSync(TMP, { recursive: true });
 const node = (args) => execFileSync(process.execPath, args, { stdio: ["ignore", "pipe", "inherit"] }).toString();
 let anterior = null;
@@ -34,7 +36,8 @@ const meses = [];
 for (let i = 0; i < datas.length; i++) {
   const D = datas[i], mesCart = (i + 1 < datas.length ? datas[i + 1] : ultPregao).slice(0, 7);
   const dir = path.join(TMP, D);
-  const info = gravarDados(ctx, D, dir);
+  const info = process.env.REUSAR === "1" && fs.existsSync(path.join(dir, "acoes.csv"))
+    ? { acoes: 0, fiis: 0, smll: 0, reutilizado: true } : gravarDados(ctx, D, dir);
   node(["motor/ranking_v2.mjs", dir, path.join(dir, "resultado.json"), path.join(dir, "smll.txt")]);
   node(["motor/etf_v2.mjs", path.join(dir, "etfs.csv"), path.join(dir, "etf.json")]);
   const cart = path.join(OUT, `carteira_${mesCart}.json`);
@@ -76,7 +79,7 @@ const out = { gerado_em: new Date().toISOString().slice(0, 10), inicio: meses[0]
     "Retorno total: ações com dividendos/JCP (data com no mês), FIIs com rendimento informado à CVM, fundos pela cota, ETFs pelo preço.",
     "Pesos iguais por segmento; sem custos de corretagem, emolumentos e impostos.", "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.",
     "Setores das ações e taxas/patrimônio dos ETFs usam a classificação atual (pequeno viés)."] };
-fs.writeFileSync("historico/backtest.json", JSON.stringify(out, null, 1));
+fs.writeFileSync(JSON_OUT, JSON.stringify(out, null, 1));
 const { enriquecer } = await import("./enriquecer.mjs");
-out.metricas = (await enriquecer("historico/backtest.json", ctx.painel)).metricas;     // referência equivalente por segmento
+out.metricas = (await enriquecer(JSON_OUT, ctx.painel, OUT)).metricas;     // referência equivalente por segmento
 console.log("métricas:", JSON.stringify(out.metricas, null, 1));

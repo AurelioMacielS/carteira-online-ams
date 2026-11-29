@@ -93,7 +93,8 @@ td input[type=number]{width:6em;font-size:13px;padding:3px 6px}
   <section id="carteira">
     <h2>Carteira modelo</h2>
     <p class="lead">Resultado mecânico do ranking: até 5 ativos por segmento, escolhidos pela ordem da nota e por regras fixas de diversificação. Não leva em conta objetivo, prazo, perfil de risco nem situação fiscal de ninguém.</p>
-    <p class="note">A divisão entre segmentos começa igual para todos (neutra). Quanto colocar em cada classe depende do perfil de cada investidor (análise de suitability, Resolução CVM 30), e isso esta página não faz. Mexa nos controles para ver o efeito nos percentuais.</p>
+    <p class="note">A divisão entre segmentos começa pelo perfil Moderado, calculado com dados de 2019 a 2026 (paridade de risco com volatilidade-alvo de 8% a.a.). Os perfis são referências por nível de risco: quanto colocar em cada classe depende do objetivo, do prazo e da tolerância a perdas de cada investidor (análise de suitability, Resolução CVM 30), e isso esta página não faz.</p>
+    <div class="tabs" id="perfbtn" role="group" aria-label="Perfil de referência"></div>
     <div class="sliders" id="sliders"></div>
     <div class="tbl"><table id="ctb"></table></div>
     <p class="meta" id="csum"></p>
@@ -104,7 +105,8 @@ td input[type=number]{width:6em;font-size:13px;padding:3px 6px}
         <li>Diversificação: 1 ação por setor; até 3 bancos ou 3 seguradoras; 2 FIIs por segmento; 1 fundo por categoria; 1 ETF por índice de referência (S&amp;P 500, Nasdaq-100, global etc.).</li>
         <li>Um ativo aparece em um só segmento. Se já está em Ações, a lista de small caps passa para o próximo.</li>
       </ul></div>
-      <div><h3>Regras da revisão mensal</h3><ul>
+      <div><h3>Regras da revisão</h3><ul>
+        <li><strong>Revisão completa a cada trimestre</strong> (janeiro, abril, julho e outubro). Com custos e IR, trocar a cada 3 meses rendeu mais do que todo mês na simulação de 2025–2026. Nos outros meses, só sai quem passa a ter 2+ alertas ou deixa de ser negociado.</li>
         <li><strong>Fica</strong> enquanto continuar no top 10 do segmento e sem alertas excessivos.</li>
         <li><strong>Sai</strong> quando cai para fora do top 10, some do ranking ou passa a ter 2+ alertas.</li>
         <li><strong>Troca por destaque</strong> só quando um novo ativo tem nota pelo menos 10 pontos acima do mais fraco da carteira. A margem evita trocas por oscilação pequena.</li>
@@ -113,6 +115,26 @@ td input[type=number]{width:6em;font-size:13px;padding:3px 6px}
     </div>
     <h3>Mudanças desta revisão</h3>
     <div id="cmud"></div>
+  </section>
+
+  <section id="perfis">
+    <h2>Perfis de referência</h2>
+    <p class="lead">Divisão entre classes calculada com dados de 2019 a 2026: paridade de risco entre ações, small caps, FIIs e exterior (cada classe contribui com o mesmo risco, até 30% cada), misturada com renda fixa até a volatilidade-alvo. Os números mostram o que teria acontecido com essa divisão usando os índices de cada classe.</p>
+    <div class="tbl"><table id="ptab"></table></div>
+    <p class="meta" id="pnota"></p>
+  </section>
+
+  <section id="risco">
+    <h2>Risco da carteira atual</h2>
+    <p class="lead">Calculado com os retornos diários dos últimos 12 meses dos ativos da carteira, nos pesos do perfil escolhido como padrão.</p>
+    <div class="tiles" id="rtiles"></div>
+    <div class="grid2">
+      <div><h3>De onde vem o risco</h3><div class="tbl"><table id="rcontrib"></table></div></div>
+      <div><h3>Carteira atual em crises passadas</h3><div class="tbl"><table id="rcrises"></table></div>
+        <p class="crit">Aplica a queda de cada classe no episódio aos pesos de hoje. FIIs antes de nov/2020: cesta de FIIs grandes (o XFIX11 ainda não existia).</p></div>
+    </div>
+    <h3>Concentração por setor ou segmento</h3>
+    <div class="tbl"><table id="rconc"></table></div>
   </section>
 
   <section id="rentabilidade">
@@ -128,6 +150,21 @@ td input[type=number]{width:6em;font-size:13px;padding:3px 6px}
     <h3>Mês a mês</h3>
     <div class="tbl"><table id="dtab"></table></div>
     <p class="meta" id="dnotas"></p>
+  </section>
+
+  <section id="custos">
+    <h2>Custos, impostos e frequência de troca</h2>
+    <p class="lead">Simulação com R$ 100 mil seguindo as carteiras de 2025–2026, com custos de negociação estimados e IR sobre ganho de capital (isenção de vendas de ações até R$ 20 mil/mês; FIIs 20%; ETFs e fundos 15%). Estimativa para comparar cenários, não orientação tributária.</p>
+    <div class="tbl"><table id="stab2"></table></div>
+    <p class="meta">Para comparar: o CDI acumulou cerca de +28,8% no período antes do IR; com IR de 15%, cerca de +24,5%.</p>
+  </section>
+
+  <section id="evidencia">
+    <h2>Evidência de cada critério</h2>
+    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados só com 2025 e testados em 2026.</p>
+    <div class="tabs" id="evbtn" role="group" aria-label="Grupo de ativos"></div>
+    <div class="tbl"><table id="evtab"></table></div>
+    <p class="meta" id="evnota"></p>
   </section>
 
   <section id="historico">
@@ -274,11 +311,19 @@ render();
 // ---------------- carteira modelo
 const C = __CARTEIRA__;
 const segs = Object.keys(C.segmentos);
-let pesos = Object.fromEntries(segs.map((k) => [k, 1]));
-try { const s = JSON.parse(localStorage.getItem("pesos") || "null"); if (s) segs.forEach((k) => { if (typeof s[k] === "number") pesos[k] = s[k]; }); } catch (e) {}
+// divisão entre segmentos em % (padrão: o perfil usado na carteira); atalhos para os perfis de referência
+const PF = __PERFIS__;
+let pesos = Object.fromEntries(segs.map((k) => [k, Math.round(C.segmentos[k].peso * 10) / 10]));
+try { const s = JSON.parse(localStorage.getItem("pesos_pct") || "null"); if (s) segs.forEach((k) => { if (typeof s[k] === "number") pesos[k] = s[k]; }); } catch (e) {}
+function aplicarPesos(novo) { pesos = novo; segs.forEach((k) => { document.getElementById("w-" + k).value = pesos[k]; });
+  try { localStorage.setItem("pesos_pct", JSON.stringify(pesos)); } catch (e) {} renderC(); }
 document.getElementById("sliders").innerHTML = segs.map((k) =>
-  `<label for="w-${k}">${C.segmentos[k].nome} <span id="wv-${k}"></span><input type="range" id="w-${k}" min="0" max="4" step="0.5" value="${pesos[k]}"></label>`).join("");
-segs.forEach((k) => document.getElementById("w-" + k).oninput = (e) => { pesos[k] = +e.target.value; try { localStorage.setItem("pesos", JSON.stringify(pesos)); } catch (err) {} renderC(); });
+  `<label for="w-${k}">${C.segmentos[k].nome} <span id="wv-${k}"></span><input type="range" id="w-${k}" min="0" max="60" step="0.5" value="${pesos[k]}"></label>`).join("");
+segs.forEach((k) => document.getElementById("w-" + k).oninput = (e) => { pesos[k] = +e.target.value; try { localStorage.setItem("pesos_pct", JSON.stringify(pesos)); } catch (err) {} renderC(); });
+if (PF) document.getElementById("perfbtn").innerHTML = Object.entries(PF.perfis).map(([id, p]) => `<button type="button" data-p="${id}">${p.nome.replace(" (padrão anterior)", "")}</button>`).join("");
+document.querySelectorAll("#perfbtn button").forEach((b) => b.onclick = () => {
+  const ps = PF.perfis[b.dataset.p].pesos_segmento; aplicarPesos(Object.fromEntries(segs.map((k) => [k, Math.round((ps[k] || 0) * 1000) / 10])));
+  document.querySelectorAll("#perfbtn button").forEach((x) => x.setAttribute("aria-selected", x === b)); });
 function renderC() {
   const tot = segs.reduce((s, k) => s + pesos[k], 0) || 1;
   let h = `<tr><th class="l">Ativo</th><th class="l">Grupo</th><th>Nota</th><th>Posição no ranking</th><th>Peso %</th><th class="l">Situação</th><th class="l">Alertas</th></tr>`, n = 0;
@@ -336,6 +381,53 @@ const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["referenc
     Object.values(DS.segmentos).map((s) => `<tr><td class="l">${s.nome}</td><td class="${cls(s.selecao)}">${pctf(s.selecao)}</td><td class="l">${s.referencia}</td><td class="${cls(s.indice)}">${pctf(s.indice)}</td><td class="${cls(s.selecao - s.indice)}">${pctf(s.selecao - s.indice)}</td><td>${s.meses_acima}/${s.meses}</td></tr>`).join("");
   if (DS.simulacao) document.getElementById("dsim").textContent = `De ${DS.simulacao.inicio.slice(5)}/${DS.simulacao.inicio.slice(0, 4)} a ${DS.simulacao.fim.slice(5)}/${DS.simulacao.fim.slice(0, 4)}: simulação com as regras atuais e só os dados publicados em cada data; depois disso, a carteira real do sistema.`;
 })();
+
+// ---------------- perfis de referência
+if (PF) {
+  const CL = [["rf", "Renda fixa"], ["acoes", "Ações"], ["small", "Small caps"], ["fiis", "FIIs"], ["intl", "Exterior"]];
+  const crisesN = Object.keys(PF.crises_classes || {});
+  document.getElementById("ptab").innerHTML = `<tr><th class="l">Perfil</th>${CL.map(([, n]) => `<th>${n}</th>`).join("")}<th>Retorno a.a.</th><th>Volatilidade</th><th>Maior queda</th>${crisesN.map((n) => `<th>${n}</th>`).join("")}</tr>` +
+    Object.values(PF.perfis).map((p) => `<tr><td class="l">${p.nome}${p.nome.startsWith("Moderado") ? ' <span class="chip">padrão</span>' : ""}</td>${CL.map(([k]) => `<td>${fmt((p.pesos_classe[k] || 0) * 100, 1)}%</td>`).join("")}
+      <td>${pctf(p.retorno_aa, 1)}</td><td>${pctf(p.volatilidade_hist, 1).replace("+", "")}</td><td class="neg">${pctf(p.maior_queda, 1)}</td>${crisesN.map((n) => `<td class="${cls(p.crises[n])}">${pctf(p.crises[n], 1)}</td>`).join("")}</tr>`).join("");
+  document.getElementById("pnota").textContent = `Período ${PF.periodo[0].replace("-", "/")} a ${PF.periodo[1].replace("-", "/")}. Classes medidas por ${Object.entries(PF.proxies).map(([k, v]) => `${k}: ${v}`).join(" · ")}. ${PF.aviso}`;
+}
+// ---------------- risco da carteira atual
+const RK = __RISCO__;
+if (RK) {
+  document.getElementById("rtiles").innerHTML = [["Volatilidade anual", RK.volatilidade_anual, ""], ["Perda num mês ruim (1 em 20)", RK.perda_mes_ruim_95, "neg"],
+    ["Maior queda em 12 meses", RK.maior_queda_12m, "neg"], ["Maior posição", RK.maior_posicao, ""]]
+    .map(([n, v, c]) => `<div class="tile"><span>${n}</span><b class="${c}">${pctf(v, 1).replace(c ? "" : "+", "")}</b></div>`).join("");
+  document.getElementById("rcontrib").innerHTML = `<tr><th class="l">Segmento</th><th>Peso</th><th>Parcela do risco</th></tr>` +
+    Object.values(RK.contribuicao).sort((a, b) => b.risco - a.risco).map((c) => `<tr><td class="l">${c.nome}</td><td>${fmt(c.peso * 100, 1)}%</td><td><span class="bar" style="width:${Math.max(2, c.risco * 120)}px"></span>${fmt(c.risco * 100, 1)}%</td></tr>`).join("");
+  document.getElementById("rcrises").innerHTML = `<tr><th class="l">Episódio</th><th>Carteira atual</th></tr>` +
+    Object.entries(RK.crises).map(([n, v]) => `<tr><td class="l">${n}</td><td class="${cls(v)}">${pctf(v, 1)}</td></tr>`).join("");
+  document.getElementById("rconc").innerHTML = `<tr><th class="l">Setor / segmento</th><th>Peso na carteira</th></tr>` +
+    RK.concentracao.map((g) => `<tr><td class="l">${g.grupo}</td><td>${fmt(g.peso * 100, 1)}%</td></tr>`).join("");
+}
+// ---------------- custos, impostos e frequência
+const SM = __SIMS__;
+if (SM) document.getElementById("stab2").innerHTML = `<tr><th class="l">Cenário</th><th>Acumulado</th><th>Após IR do que ainda não foi vendido</th><th>Volatilidade</th><th>Maior queda</th><th>Custos (R$)</th><th>IR pago (R$)</th><th>Giro ao ano</th></tr>` +
+  SM.cenarios.map((c) => `<tr><td class="l">${c.nome}</td><td class="${cls(c.acumulado)}">${pctf(c.acumulado, 1)}</td><td class="${cls(c.final_liquido / SM.capital - 1)}">${pctf(c.final_liquido / SM.capital - 1, 1)}</td>
+    <td>${pctf(c.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(c.maior_queda, 1)}</td><td>${fmt(c.custos, 0)}</td><td>${fmt(c.ir_pago, 0)}</td><td>${fmt(c.giro_anual * 100, 0)}%</td></tr>`).join("");
+// ---------------- evidência dos critérios
+const FT = __FATORES__, PS = __PESOS__;
+const UNIV = { acoes: ["Ações", "acoes"], small: ["Small caps", "small"], fin: ["Bancos e seguros", "financeiras"], fii_papel: ["FIIs de papel", "fii_papel"], fii_tijolo: ["FIIs de tijolo", "fii_tijolo"] };
+let uAtual = "acoes";
+function renderEv() {
+  if (!FT) return;
+  document.querySelectorAll("#evbtn button").forEach((b) => b.setAttribute("aria-selected", b.dataset.u === uAtual));
+  const ks = FT.universos[uAtual] || {}, cfg = UNIV[uAtual][1], pa = PS?.atual?.[cfg] || {}, pv = PS?.v1?.[cfg] || {};
+  const f3 = (x) => (x == null ? "–" : (x >= 0 ? "+" : "") + x.toFixed(3).replace(".", ","));
+  document.getElementById("evtab").innerHTML = `<tr><th class="l">Critério</th><th>IC médio (todo o período)</th><th>t</th><th>Meses positivos</th><th>2025 (calibração)</th><th>2026 (validação)</th><th>Peso antes</th><th>Peso agora</th></tr>` +
+    Object.entries(ks).filter(([, r]) => r.total.meses).sort((a, b) => (b[1].total.media ?? -9) - (a[1].total.media ?? -9)).map(([k, r]) => {
+      const tw = (o) => Object.values(o).filter((x) => typeof x === "number").reduce((s, x) => s + x, 0) || 1;
+      const peso = (o) => (typeof o[k] === "number" && o[k] ? fmt(o[k] / tw(o) * 100, 0) + "%" : "–");
+      return `<tr><td class="l">${k}</td><td class="${cls(r.total.media)}">${f3(r.total.media)}</td><td>${r.total.t == null ? "–" : fmt(r.total.t, 1)}</td><td>${r.total.positivos}/${r.total.meses}</td>
+        <td class="${cls(r.c25)}">${f3(r.c25)}</td><td class="${cls(r.v26)}">${f3(r.v26)}</td><td>${peso(pv)}</td><td>${peso(pa)}</td></tr>`; }).join("");
+  document.getElementById("evnota").textContent = "IC acima de +0,03 com t acima de 2 é considerado sinal relevante na literatura de fatores; com 23 meses, a incerteza ainda é grande. 'nota' é a nota final do sistema; 'alertas(−)' mede se ter menos alertas ajudou.";
+}
+if (FT) { document.getElementById("evbtn").innerHTML = Object.entries(UNIV).map(([u, [n]]) => `<button type="button" data-u="${u}">${n}</button>`).join("");
+  document.querySelectorAll("#evbtn button").forEach((b) => b.onclick = () => { uAtual = b.dataset.u; renderEv(); }); renderEv(); }
 
 // ---------------- histórico de revisões
 const HIST = __HIST__;

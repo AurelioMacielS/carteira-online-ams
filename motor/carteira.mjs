@@ -13,7 +13,14 @@ export const REGRAS = {
   zona_permanencia: 10,        // ativo da carteira fica enquanto estiver no top 10 do segmento
   margem_troca: 10,            // novo destaque substitui o mais fraco só se a nota for 10+ pontos maior
   max_alertas: 1,              // 2 ou mais alertas = não entra / sai
-  pesos_segmento: { acoes: 1, bancos: 1, small: 1, fiis: 1, fundos: 1, intl: 1 }, // iguais por padrão (neutro)
+  // revisão trimestral (Fase 2: com custos e IR, trocar a cada 3 meses rendeu mais que todo mês). Fora desses meses só sai
+  // quem tem 2+ alertas ou deixa de aparecer no ranking; vagas abertas são preenchidas. REVISAO=1 força revisão completa.
+  meses_revisao: [1, 4, 7, 10],
+  // divisão entre segmentos: perfil padrão de config/perfis.json (paridade de risco + volatilidade-alvo); sem o arquivo, pesos iguais.
+  // PERFIL=conservador|moderado|arrojado|iguais escolhe outro perfil; PERFIL=nenhum força pesos iguais (usado nos testes)
+  pesos_segmento: (() => { try { if (process.env.PERFIL === "nenhum") throw 0;
+    const p = JSON.parse(fs.readFileSync(new URL("../config/perfis.json", import.meta.url), "utf8"));
+    return p.perfis[process.env.PERFIL || p.padrao].pesos_segmento; } catch { return { acoes: 1, bancos: 1, small: 1, fiis: 1, fundos: 1, intl: 1 }; } })(),
 };
 const ALERTA_FUNDO_BLOQUEIA = /público restrito|poucos cotistas|comportamento de renda fixa/;
 const familiaEtf = (i) => /S&P ?500/i.test(i) ? "S&P 500" : /Nasdaq-100/i.test(i) ? "Nasdaq-100"
@@ -40,6 +47,8 @@ const elegivel = (seg, r) => {
 };
 const nomeAtivo = (r) => r.papel || r.ticker || r.nome;
 
+const mesCart = (outF.match(/(\d{4})-(\d{2})/) || [])[2];
+const revisao = !anterior || !mesCart || REGRAS.meses_revisao.includes(Number(mesCart)) || process.env.REVISAO === "1";
 const usados = new Set();               // um ativo só aparece em um segmento
 const reservado = new Map();            // ativos já na carteira ficam reservados ao segmento de origem
 if (anterior) for (const [k, s] of Object.entries(anterior.segmentos)) s.ativos.forEach((a) => reservado.set(a.id, k));
@@ -61,7 +70,7 @@ for (const [k, S] of Object.entries(SEG)) {
     const c0 = {}; let fundo = 0, n0 = 0;
     for (const c of atual) { if (n0 >= REGRAS.max_por_segmento) break;
       if ((c0[S.grupo(c)] || 0) < S.maxGrupo) { c0[S.grupo(c)] = (c0[S.grupo(c)] || 0) + 1; n0++; fundo = Math.max(fundo, pos.get(S.id(c))); } }
-    const zona = Math.max(REGRAS.zona_permanencia, fundo);
+    const zona = revisao ? Math.max(REGRAS.zona_permanencia, fundo) : Infinity;   // fora da revisão, a posição no ranking não tira ninguém
     // 1) mantém quem continua na zona e sem alertas excessivos; registra saídas
     for (const h of anterior.segmentos[k].ativos) {
       const novo = lista.find((r) => S.id(r) === h.id);
@@ -71,8 +80,8 @@ for (const [k, S] of Object.entries(SEG)) {
         motivo: !novo || !p ? "saiu do ranking" : p > zona ? `caiu para #${p} (fora do top ${zona})`
           : !elegivel(k, novo) ? "alertas: " + novo.alertas.join("; ") : usados.has(h.id) ? "já está em outro segmento" : "limite de diversificação" });
     }
-    // 2) troca por destaque: candidato com nota ≥ mais fraco + margem
-    for (const c of atual) {
+    // 2) troca por destaque: candidato com nota ≥ mais fraco + margem (só nos meses de revisão)
+    for (const c of revisao ? atual : []) {
       if (escolhidos.some((e) => e._id === S.id(c)) || usados.has(S.id(c))) continue;
       if (escolhidos.length < REGRAS.max_por_segmento) continue; // vagas abertas são preenchidas no passo 3
       const fraco = [...escolhidos].filter((e) => S.grupo(e) === S.grupo(c) || cabe(c)).sort((a, b) => a.nota - b.nota)[0];
@@ -95,7 +104,7 @@ for (const [k, S] of Object.entries(SEG)) {
 
 // pesos: segmento × (1/n dentro do segmento)
 const somaSeg = Object.entries(REGRAS.pesos_segmento).filter(([k]) => carteira[k]?.length).reduce((s, [, w]) => s + w, 0);
-const out = { data_ranking: R.gerado_em, regras: REGRAS, segmentos: {}, mudancas };
+const out = { data_ranking: R.gerado_em, revisao_completa: revisao, regras: REGRAS, segmentos: {}, mudancas };
 for (const [k, lst] of Object.entries(carteira)) {
   const ws = REGRAS.pesos_segmento[k] / somaSeg;
   out.segmentos[k] = { nome: SEG[k].nome, peso: Math.round(ws * 1000) / 10, ativos: lst.map((r) => ({
