@@ -110,8 +110,9 @@ const linhaAcao = (r) => ({ papel: r.papel, setor: r.grupo, base: r.base, nota: 
 const acoesRaw = readCsv("acoes.csv");
 const { d: acoes, excl } = prepAcoes(acoesRaw, 5e6); // liquidez mínima R$ 5 mi/dia para o top geral
 notaAcoes(acoes);
-const topFin = acoes.filter((r) => r.fin).sort((a, b) => b.nota - a.nota).slice(0, 10).map(linhaAcao);
-const topAcoes = acoes.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).slice(0, 10).map(linhaAcao);
+const listaFin = acoes.filter((r) => r.fin).sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaAcao);
+const listaAcoes = acoes.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaAcao);
+const topFin = listaFin.slice(0, 10), topAcoes = listaAcoes.slice(0, 10);
 
 // SMALL CAPS: carteira SMLL (B3) se fornecida; senão, valor de mercado < R$ 10 bi
 let smll = null;
@@ -119,7 +120,8 @@ if (smllFile && fs.existsSync(smllFile)) smll = new Set(fs.readFileSync(smllFile
 const { d: scBase } = prepAcoes(acoesRaw, 1e6);    // small caps: liquidez mínima R$ 1 mi/dia
 const sc = scBase.filter((r) => smll ? smll.has(r.papel) : r.mcap_bi < 10);
 notaAcoes(sc);
-const topSmall = sc.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).slice(0, 10).map(linhaAcao);
+const listaSmall = sc.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaAcao);
+const topSmall = listaSmall.slice(0, 10);
 
 // ------------------------------------------------------------------ FIIs
 const SEG = { "Papéis": "Papel (CRI)", "Imóveis Industriais e Logísticos": "Logística", "Lajes Corporativas": "Lajes corporativas",
@@ -127,7 +129,17 @@ const SEG = { "Papéis": "Papel (CRI)", "Imóveis Industriais e Logísticos": "L
   "Agências de Bancos": "Híbrido/renda urbana", "Fundo de Fundos": "Fundo de fundos" };
 const PAPEL = new Set(["Papel (CRI)", "Fundo de fundos"]);
 const fRaw = readCsv("fiis.csv");
-let f = fRaw.map((r) => ({ ...r, segmento: SEG[r.setor] || null }));
+const opt = (arq) => (fs.existsSync(path.join(dir, arq)) ? readCsv(arq) : []);
+const segFixo = Object.fromEntries(opt("fii_segmentos.csv").map((r) => [r.ticker, r.setor]));   // classificação Funds Explorer (base)
+const cvm = Object.fromEntries(opt("fii_cvm.csv").map((r) => [r.ticker, r]));                     // informe mensal CVM
+let f = fRaw.map((r) => {
+  const c = cvm[r.papel] || {};
+  let setor = segFixo[r.papel];
+  if (!setor) setor = c.pct_recebiveis >= 0.6 ? "Papéis" : c.pct_fii >= 0.6 ? "Fundo de Fundos" : r.setor;
+  const cotistas = ok(r.cotistas) ? r.cotistas : (c.cotistas > 0 ? c.cotistas : NaN);
+  const semTaxa = !ok(r.tx_gestao) && !ok(r.tx_adm);
+  return { ...r, setor, cotistas, tx_adm: semTaxa && ok(c.tx_adm_12m) ? c.tx_adm_12m : r.tx_adm, segmento: SEG[setor] || null };
+});
 const fExcl = { "segmento não classificado/desenvolvimento": f.filter((r) => !r.segmento).length };
 f = f.filter((r) => r.segmento && r.liq_mil >= 1000 && r.pvp >= 0.6 && r.pvp <= 1.3 && r.dy12 > 0 && r.dy12 <= 18 &&
   r.pl_mi >= 500 && (r.cotistas >= 5000 || !ok(r.cotistas)));
@@ -179,9 +191,9 @@ for (const [cat, v] of Object.entries(fj.cats)) {
 
 fs.writeFileSync(outFile, JSON.stringify({
   gerado_em: process.env.DATA_REF || new Date().toISOString().slice(0, 10), cotas_fundos: fj.data,
-  cdi12: fj.cdi12, acoes: { universo: acoes.length, excluidas: excl, top: topAcoes, financeiras: topFin },
-  small: { criterio: smll ? `carteira SMLL B3 (${smll.size} tickers)` : "valor de mercado < R$ 10 bi (proxy)", universo: sc.length, top: topSmall },
-  fiis: { universo: f.length, excluidos: fExcl, top: topFiis, segmentos: fiisPorSeg }, fundos,
+  cdi12: fj.cdi12, acoes: { universo: acoes.length, excluidas: excl, top: topAcoes, financeiras: topFin, lista: listaAcoes, lista_fin: listaFin },
+  small: { criterio: smll ? `carteira SMLL B3 (${smll.size} tickers)` : "valor de mercado < R$ 10 bi (proxy)", universo: sc.length, top: topSmall, lista: listaSmall },
+  fiis: { universo: f.length, excluidos: fExcl, top: topFiis, lista: [...f].sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaFii), segmentos: fiisPorSeg }, fundos,
 }, null, 1));
 console.log("acoes", acoes.length, "small", sc.length, "fiis", f.length);
 console.log("TOP ações:", topAcoes.map((r) => `${r.papel} ${r.nota}`).join(", "));

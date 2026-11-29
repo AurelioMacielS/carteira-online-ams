@@ -18,10 +18,17 @@
  },
  "fiis": {
   "ok": true,
-  "data": "2026-11-29"
+  "data": "2026-11-29",
+  "fonte": "Fundamentus (plano B)"
  },
  "fundos": {
   "ok": true,
   "data": "2026-11-29"
+ },
+ "fii_cvm": {
+  "ok": true,
+  "data": "2026-11-29",
+  "referencia": "2026-10-01",
+  "fundos": 670
  }
 }

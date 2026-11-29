@@ -35,6 +35,9 @@ jobs:
       - name: Coletar dados oficiais da B3 (SMLL e liquidez dos ETFs)
         run: node coleta/b3.mjs
 
+      - name: Informe mensal dos FIIs (CVM)
+        run: node coleta/cvm_fii.mjs
+
       - name: Ranking, carteira e página
         run: |
           MES=$(date +%Y-%m)

@@ -7,9 +7,10 @@ const seguro = (s) => s.replace(/<\//g, "<\\/");
 const R = JSON.parse(ler(resF));
 const st = fs.existsSync("dados/status.json") ? JSON.parse(ler("dados/status.json")) : {};
 const br = (iso) => (iso && /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso.split("-").reverse().join("/") : iso || "–");
-const NOMES = { acoes: "ações", fiis: "FIIs", fundos: "fundos", smll: "SMLL", etf_liquidez: "liquidez ETFs" };
+const NOMES = { acoes: "ações", fiis: "FIIs", fundos: "fundos", smll: "SMLL", etf_liquidez: "liquidez ETFs", fii_cvm: "informe CVM dos FIIs" };
 const falhas = Object.entries(st).filter(([, v]) => !v.ok).map(([k, v]) => `${NOMES[k] || k} (mantido de ${br(v.data)})`);
-const statusTxt = falhas.length ? "Atenção: não atualizados nesta rodada: " + falhas.join(", ") : "todas as fontes atualizadas";
+const notas = st.fiis?.fonte?.includes("plano B") ? " · FIIs: Fundamentus (plano B), cotistas e taxa pela CVM" : "";
+const statusTxt = (falhas.length ? "Atenção: não atualizados nesta rodada: " + falhas.join(", ") : "todas as fontes atualizadas") + notas;
 
 let t = ler("motor/template.html")
   .replace("__DATA__", seguro(ler(resF))).replace("__ETF__", seguro(ler(etfF))).replace("__CARTEIRA__", seguro(ler(cartF)))

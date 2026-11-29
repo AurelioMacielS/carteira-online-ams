@@ -22,10 +22,10 @@ const familiaEtf = (i) => /S&P ?500/i.test(i) ? "S&P 500" : /Nasdaq-100/i.test(i
 // cada segmento: lista ordenada pela nota + chave de diversificação + limite por chave
 const fundosCats = ["RF baixa duração (pós/DI)", "RF soberano / grau de inv. / inflação", "RF crédito privado", "Multimercado"];
 const SEG = {
-  acoes:  { nome: "Ações", lista: R.acoes.top, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 1 },
-  bancos: { nome: "Bancos e seguros", lista: R.acoes.financeiras, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 3 },
-  small:  { nome: "Small caps", lista: R.small.top, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 1 },
-  fiis:   { nome: "FIIs", lista: R.fiis.top, id: (r) => r.papel, grupo: (r) => r.segmento, maxGrupo: 2 },
+  acoes:  { nome: "Ações", lista: R.acoes.lista || R.acoes.top, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 1 },
+  bancos: { nome: "Bancos e seguros", lista: R.acoes.lista_fin || R.acoes.financeiras, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 3 },
+  small:  { nome: "Small caps", lista: R.small.lista || R.small.top, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 1 },
+  fiis:   { nome: "FIIs", lista: R.fiis.lista || R.fiis.top, id: (r) => r.papel, grupo: (r) => r.segmento, maxGrupo: 2 },
   fundos: { nome: "Fundos", lista: fundosCats.flatMap((c) => (R.fundos[c]?.top || []).map((r) => ({ ...r, categoria: c }))),
             id: (r) => r.cnpj, grupo: (r) => r.categoria, maxGrupo: 1, ordenar: false },
   intl:   { nome: "Internacionais (ETFs)", lista: E["ações exterior"].top, id: (r) => r.ticker, grupo: (r) => familiaEtf(r.indice), maxGrupo: 1 },

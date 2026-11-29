@@ -21,8 +21,8 @@ hoje = dt.date.today().isoformat()
 
 def tentar(nome, fn):
     try:
-        fn()
-        status[nome] = {"ok": True, "data": hoje}
+        info = fn() or {}
+        status[nome] = {"ok": True, "data": hoje, **info}
         print(f"[ok] {nome}")
     except Exception as e:  # mantém o arquivo anterior
         traceback.print_exc()
@@ -43,6 +43,8 @@ def fiis():
     if len(df) < 80:
         raise RuntimeError(f"tabela de FIIs incompleta ({len(df)} linhas)")
     df.to_csv(DADOS / "fiis.csv", sep=";", index=False)
+    # sem cotistas = veio do plano B (Fundamentus); cotistas e taxa são completados pela CVM no ranking
+    return {"fonte": "Fundamentus (plano B)" if df["cotistas"].isna().all() else "Funds Explorer"}
 
 
 def fundos():

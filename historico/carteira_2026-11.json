@@ -142,7 +142,7 @@
      "nota": 67.5,
      "posicao": 5,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
      "alertas": [
       "Dív.líq/PL > 2"
      ]
@@ -154,7 +154,7 @@
      "nota": 66.88,
      "posicao": 6,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
      "alertas": [
       "Dív.líq/PL > 2"
      ]
@@ -166,7 +166,7 @@
      "nota": 66.82,
      "posicao": 7,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
      "alertas": [
       "Dív.líq/PL > 2"
      ]
@@ -178,7 +178,19 @@
      "nota": 60.63,
      "posicao": 10,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ]
+    },
+    {
+     "id": "CSMG3",
+     "nome": "CSMG3",
+     "grupo": "Água e Saneamento",
+     "nota": 60,
+     "posicao": 11,
+     "situacao": "inicial",
+     "peso": 3.3,
      "alertas": [
       "Dív.líq/PL > 2"
      ]
@@ -190,51 +202,55 @@
    "peso": 16.7,
    "ativos": [
     {
-     "id": "XPML11",
-     "nome": "XPML11",
-     "grupo": "Shoppings",
-     "nota": 73.13,
+     "id": "GGRC11",
+     "nome": "GGRC11",
+     "grupo": "Logística",
+     "nota": 79,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
     },
     {
-     "id": "GGRC11",
-     "nome": "GGRC11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 71,
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 68.68,
      "posicao": 2,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ]
     },
     {
-     "id": "MXRF11",
-     "nome": "MXRF11",
-     "grupo": "Logística",
-     "nota": 66.88,
+     "id": "XPML11",
+     "nome": "XPML11",
+     "grupo": "Shoppings",
+     "nota": 68.39,
      "posicao": 3,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
     },
     {
-     "id": "PMLL11",
-     "nome": "PMLL11",
-     "grupo": "Shoppings",
-     "nota": 61.88,
-     "posicao": 4,
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 62.57,
+     "posicao": 5,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ]
     },
     {
-     "id": "XPLG11",
-     "nome": "XPLG11",
-     "grupo": "Logística",
-     "nota": 61.25,
-     "posicao": 6,
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 59.25,
+     "posicao": 8,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
