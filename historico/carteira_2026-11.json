@@ -23,38 +23,20 @@
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
-     "nota": 80,
+     "nota": 75,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 75,
-     "posicao": 2,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": []
-    },
-    {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 73.91,
-     "posicao": 3,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": []
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ]
     },
     {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 72.81,
-     "posicao": 4,
+     "posicao": 2,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
@@ -64,6 +46,28 @@
      "nome": "TGMA3",
      "grupo": "Transporte",
      "nota": 72.34,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 70,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ]
+    },
+    {
+     "id": "INTB3",
+     "nome": "INTB3",
+     "grupo": "Computadores e Equipamentos",
+     "nota": 69.3,
      "posicao": 5,
      "situacao": "inicial",
      "peso": 3.3,
@@ -132,58 +136,52 @@
    "peso": 16.7,
    "ativos": [
     {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 85,
-     "posicao": 1,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ]
-    },
-    {
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 72.5,
-     "posicao": 3,
+     "nota": 67.5,
+     "posicao": 5,
      "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": []
+     "peso": 4.2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ]
     },
     {
      "id": "PGMN3",
      "nome": "PGMN3",
      "grupo": "Comércio e Distribuição",
-     "nota": 71.88,
-     "posicao": 4,
+     "nota": 66.88,
+     "posicao": 6,
      "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": []
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 69.32,
-     "posicao": 8,
-     "situacao": "inicial",
-     "peso": 3.3,
+     "peso": 4.2,
      "alertas": [
-      "receita caiu em 5 anos"
+      "Dív.líq/PL > 2"
      ]
     },
     {
-     "id": "INTB3",
-     "nome": "INTB3",
-     "grupo": "Computadores e Equipamentos",
-     "nota": 66.59,
-     "posicao": 9,
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 66.82,
+     "posicao": 7,
      "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": []
+     "peso": 4.2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ]
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 60.63,
+     "posicao": 10,
+     "situacao": "inicial",
+     "peso": 4.2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ]
     }
    ]
   },
@@ -192,53 +190,51 @@
    "peso": 16.7,
    "ativos": [
     {
-     "id": "GGRC11",
-     "nome": "GGRC11",
-     "grupo": "Logística",
-     "nota": 84.56,
+     "id": "XPML11",
+     "nome": "XPML11",
+     "grupo": "Shoppings",
+     "nota": 73.13,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 74.35,
+     "id": "GGRC11",
+     "nome": "GGRC11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 71,
      "posicao": 2,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ]
+     "alertas": []
     },
     {
-     "id": "PMLL11",
-     "nome": "PMLL11",
-     "grupo": "Shoppings",
-     "nota": 69,
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Logística",
+     "nota": 66.88,
      "posicao": 3,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
     },
     {
-     "id": "XPML11",
-     "nome": "XPML11",
+     "id": "PMLL11",
+     "nome": "PMLL11",
      "grupo": "Shoppings",
-     "nota": 67,
+     "nota": 61.88,
      "posicao": 4,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
     },
     {
-     "id": "JSAF11",
-     "nome": "JSAF11",
-     "grupo": "Fundo de fundos",
-     "nota": 66.67,
-     "posicao": 5,
+     "id": "XPLG11",
+     "nome": "XPLG11",
+     "grupo": "Logística",
+     "nota": 61.25,
+     "posicao": 6,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": []
@@ -251,7 +247,7 @@
    "ativos": [
     {
      "id": "51.253.495/0001-00",
-     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
      "grupo": "RF baixa duração (pós/DI)",
      "nota": 90.4,
      "posicao": 1,
@@ -263,7 +259,7 @@
      "id": "24.773.832/0001-09",
      "nome": "ARTESANAL FUNDO DE INVESTIMENTO DE RENDA FIXA",
      "grupo": "RF soberano / grau de inv. / inflação",
-     "nota": 91.4,
+     "nota": 91.2,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 4.2,
@@ -271,9 +267,9 @@
     },
     {
      "id": "32.387.924/0001-89",
-     "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS",
+     "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA",
      "grupo": "RF crédito privado",
-     "nota": 95,
+     "nota": 95.1,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 4.2,
@@ -281,9 +277,9 @@
     },
     {
      "id": "06.015.368/0001-00",
-     "nome": "BB MULTIMERCADO LP JUROS E MOEDAS FIC FIF",
+     "nome": "BB MULTIMERCADO LONGO PRAZO JUROS E MOEDAS FUNDO DE INVESTIMENTO EM CO",
      "grupo": "Multimercado",
-     "nota": 92.7,
+     "nota": 92.9,
      "posicao": 3,
      "situacao": "inicial",
      "peso": 4.2,

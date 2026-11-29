@@ -11,5 +11,17 @@
   "mes": "10/2026",
   "pregoes": 21,
   "etfs_com_negocios": 62
+ },
+ "acoes": {
+  "ok": true,
+  "data": "2026-11-29"
+ },
+ "fiis": {
+  "ok": true,
+  "data": "2026-11-29"
+ },
+ "fundos": {
+  "ok": true,
+  "data": "2026-11-29"
  }
 }
