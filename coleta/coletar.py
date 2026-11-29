@@ -35,14 +35,16 @@ def acoes():
     df = R.baixar_acoes()
     if len(df) < 150:
         raise RuntimeError(f"tabela de ações incompleta ({len(df)} linhas)")
-    df.to_csv(DADOS / "acoes.csv", sep=";", index=False)
+    (DADOS / "externo").mkdir(exist_ok=True)
+    df.to_csv(DADOS / "externo" / "acoes_fundamentus.csv", sep=";", index=False)
 
 
 def fiis():
     df = R.baixar_fiis()
     if len(df) < 80:
         raise RuntimeError(f"tabela de FIIs incompleta ({len(df)} linhas)")
-    df.to_csv(DADOS / "fiis.csv", sep=";", index=False)
+    (DADOS / "externo").mkdir(exist_ok=True)
+    df.to_csv(DADOS / "externo" / "fiis_fonte.csv", sep=";", index=False)
     # sem cotistas = veio do plano B (Fundamentus); cotistas e taxa são completados pela CVM no ranking
     return {"fonte": "Fundamentus (plano B)" if df["cotistas"].isna().all() else "Funds Explorer"}
 
@@ -54,5 +56,5 @@ def fundos():
 
 tentar("acoes", acoes)
 tentar("fiis", fiis)
-tentar("fundos", fundos)
+# fundos: calculados em Node pelo motor ponto no tempo (coleta/montar_mes.mjs), o mesmo do backtest
 status_path.write_text(json.dumps(status, ensure_ascii=False, indent=1), "utf-8")

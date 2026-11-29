@@ -19,7 +19,7 @@ env:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -30,20 +30,32 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Testes automatizados
+        run: node --test "testes/*.test.mjs"
+
       - name: Instalar dependências Python
         run: pip install requests pandas lxml openpyxl
 
-      - name: Coletar ações, FIIs e fundos (Fundamentus, Funds Explorer, CVM, BCB)
+      - name: Fontes externas (Fundamentus, Funds Explorer) para setor e conferência
         run: python coleta/coletar.py
 
-      - name: Dados oficiais da B3 (SMLL, negociação, preços, liquidez dos ETFs)
+      - name: Bases oficiais (B3 COTAHIST, CVM DFP/ITR/FII/fundos)
+        run: node backtest/baixar.mjs "$(date +%Y-%m)"
+
+      - name: B3 (SMLL oficial, negociação, preços mensais, liquidez dos ETFs)
         run: node coleta/b3.mjs
 
-      - name: Informes mensal e trimestral dos FIIs (CVM)
-        run: node coleta/cvm_fii.mjs
+      - name: Proventos (dividendos/JCP, API da B3)
+        run: node --max-old-space-size=8192 coleta/proventos.mjs
 
-      - name: Demonstrações das companhias (CVM DFP) e cadastro de tickers
+      - name: Cadastro de tickers e fundamentos anuais (CVM)
         run: node coleta/cvm_cia.mjs
+
+      - name: Indicadores ponto no tempo (mesmo motor do backtest)
+        run: node --max-old-space-size=12288 coleta/montar_mes.mjs
+
+      - name: Verificação de qualidade dos dados (para se houver erro crítico)
+        run: node motor/validar.mjs dados
 
       - name: Ranking, carteira, rentabilidade e página
         run: |
@@ -52,8 +64,7 @@ jobs:
           echo "Carteira anterior: ${ANT:-nenhuma}"
           mkdir -p saida
           node motor/ranking_v2.mjs dados saida/resultado.json dados/smll.txt
-          ETFS=dados/etfs.csv; [ -f "$ETFS" ] || ETFS=dados/etfs_base.csv
-          node motor/etf_v2.mjs "$ETFS" saida/etf.json
+          node motor/etf_v2.mjs dados/etfs.csv saida/etf.json
           node motor/carteira.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json" $ANT
           cp saida/resultado.json "historico/ranking_${MES}.json"
           node motor/desempenho.mjs
@@ -78,5 +89,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          DET=$( [ -f dados/qualidade.json ] && node -e "const q=require('./dados/qualidade.json');console.log(q.criticos.map(c=>'- '+c).join('\n'))" || true )
           gh issue create --title "Falha na atualização mensal $(date +%Y-%m)" \
-            --body "A atualização automática parou com erro. Detalhes: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            --body "A atualização automática parou e nada foi publicado. ${DET:+Problemas de dados encontrados:
+          $DET
+          }Detalhes: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

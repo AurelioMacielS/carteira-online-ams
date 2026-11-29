@@ -1,0 +1,401 @@
+{
+ "data_ranking": "2026-11-29",
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "max_alertas": 1,
+  "pesos_segmento": {
+   "acoes": 1,
+   "bancos": 1,
+   "small": 1,
+   "fiis": 1,
+   "fundos": 1,
+   "intl": 1
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 68.47,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.67
+    },
+    {
+     "id": "GMAT3",
+     "nome": "GMAT3",
+     "grupo": "Comércio e Distribuição",
+     "nota": 68.53,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5.08
+    },
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 75.53,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 28.15
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 73.16,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 34.14
+    },
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 73.11,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 27.59
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 76.25,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 39.18
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 85,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 15.9
+    },
+    {
+     "id": "PINE4",
+     "nome": "PINE4",
+     "grupo": "Bancos",
+     "nota": 80.63,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 12.53
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 71.25,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 47.29
+    },
+    {
+     "id": "ABCB4",
+     "nome": "ABCB4",
+     "grupo": "Bancos",
+     "nota": 71.88,
+     "posicao": 4,
+     "situacao": "destaque",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 25.88
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 74.83,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 4.18
+    },
+    {
+     "id": "CSED3",
+     "nome": "CSED3",
+     "grupo": "Diversos",
+     "nota": 67.9,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5.27
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 67.3,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.73
+    },
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 78.47,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 22.79
+    },
+    {
+     "id": "VIVA3",
+     "nome": "VIVA3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 70.24,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 23.6
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.94,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 9.17
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 75.63,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 7.53
+    },
+    {
+     "id": "JSAF11",
+     "nome": "JSAF11",
+     "grupo": "Fundo de fundos",
+     "nota": 60,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 7.08
+    },
+    {
+     "id": "HGBS11",
+     "nome": "HGBS11",
+     "grupo": "Shoppings",
+     "nota": 66.67,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 18.57
+    },
+    {
+     "id": "HGLG11",
+     "nome": "HGLG11",
+     "grupo": "Logística",
+     "nota": 60,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 147.95
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Fundos",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "51.253.495/0001-00",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 90,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "42.774.627/0001-40",
+     "nome": "V8 CASH PLATINUM CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
+     "grupo": "RF soberano / grau de inv.",
+     "nota": 87.3,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "09.814.233/0001-00",
+     "nome": "BTG PACTUAL TESOURO IPCA GERAL FUNDO DE INVESTIMENTO RENDA FIXA",
+     "grupo": "RF inflação (IPCA)",
+     "nota": 57.7,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "42.698.615/0001-83",
+     "nome": "ITAÚ ARTAX MULTIMERCADO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC RESP L",
+     "grupo": "Multimercado",
+     "nota": 90.3,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "57.832.914/0001-36",
+     "nome": "A1 HIGH GRADE PÓS FIXADO FEEDER 2 FIF DA CIC RENDA FIXA CRÉDITO PRIVAD",
+     "grupo": "RF crédito privado",
+     "nota": 89.2,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 84.6,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 447.37
+    },
+    {
+     "id": "TECK11",
+     "nome": "TECK11",
+     "grupo": "NYSE FANG+ Index",
+     "nota": 68.7,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 128.75
+    },
+    {
+     "id": "WRLD11",
+     "nome": "WRLD11",
+     "grupo": "Global",
+     "nota": 54.4,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 147.81
+    },
+    {
+     "id": "NASD11",
+     "nome": "NASD11",
+     "grupo": "Nasdaq-100",
+     "nota": 48.6,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 21.88
+    },
+    {
+     "id": "UTEC11",
+     "nome": "UTEC11",
+     "grupo": "Bloomberg US 3000 Technology Index",
+     "nota": 24.1,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 30.86
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BMGB4",
+   "motivo": "substituído por ABCB4 (nota 71.88 vs 60.63)"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ABCB4",
+   "motivo": "destaque: nota 10+ pontos acima"
+  }
+ ]
+}

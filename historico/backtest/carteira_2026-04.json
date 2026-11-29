@@ -1,0 +1,449 @@
+{
+ "data_ranking": "2026-11-29",
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "max_alertas": 1,
+  "pesos_segmento": {
+   "acoes": 1,
+   "bancos": 1,
+   "small": 1,
+   "fiis": 1,
+   "fundos": 1,
+   "intl": 1
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 74.67,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 14.03
+    },
+    {
+     "id": "CEAB3",
+     "nome": "CEAB3",
+     "grupo": "Comércio (varejo)",
+     "nota": 70.5,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 12.1
+    },
+    {
+     "id": "GMAT3",
+     "nome": "GMAT3",
+     "grupo": "Comércio e Distribuição",
+     "nota": 85.11,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 4.7
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 74.23,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 9.77
+    },
+    {
+     "id": "RDOR3",
+     "nome": "RDOR3",
+     "grupo": "Saúde",
+     "nota": 72.5,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 38.97
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 56.25,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 34.81
+    },
+    {
+     "id": "ABCB4",
+     "nome": "ABCB4",
+     "grupo": "Bancos",
+     "nota": 60.56,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 25.4
+    },
+    {
+     "id": "BMGB4",
+     "nome": "BMGB4",
+     "grupo": "Bancos",
+     "nota": 74.44,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 86.67,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 17.25
+    },
+    {
+     "id": "WIZC3",
+     "nome": "WIZC3",
+     "grupo": "Previdência e Seguros",
+     "nota": 77.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 8.93
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 82.22,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 15.93
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 73.39,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 6.2
+    },
+    {
+     "id": "CSED3",
+     "nome": "CSED3",
+     "grupo": "Diversos",
+     "nota": 72.95,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5.35
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 71.49,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 9.27
+    },
+    {
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 70.02,
+     "posicao": 9,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 14.96
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "BTLG11",
+     "nome": "BTLG11",
+     "grupo": "Logística",
+     "nota": 62.5,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 103.35
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 61.58,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 80.76
+    },
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 67.11,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 9.92
+    },
+    {
+     "id": "VISC11",
+     "nome": "VISC11",
+     "grupo": "Shoppings",
+     "nota": 65.5,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 109.4
+    },
+    {
+     "id": "GARE11",
+     "nome": "GARE11",
+     "grupo": "Logística",
+     "nota": 60,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 8.56
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Fundos",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "13.823.084/0001-05",
+     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "grupo": "RF crédito privado",
+     "nota": 88.1,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "51.253.495/0001-00",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 89.9,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "42.774.627/0001-40",
+     "nome": "V8 CASH PLATINUM CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
+     "grupo": "RF soberano / grau de inv.",
+     "nota": 88.4,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "09.814.233/0001-00",
+     "nome": "BTG PACTUAL TESOURO IPCA GERAL FUNDO DE INVESTIMENTO RENDA FIXA",
+     "grupo": "RF inflação (IPCA)",
+     "nota": 81.9,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "42.698.615/0001-83",
+     "nome": "ITAÚ ARTAX MULTIMERCADO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC RESP L",
+     "grupo": "Multimercado",
+     "nota": 87.3,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 91.1,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 380.15
+    },
+    {
+     "id": "TECK11",
+     "nome": "TECK11",
+     "grupo": "NYSE FANG+ Index",
+     "nota": 74.8,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 93.58
+    },
+    {
+     "id": "WRLD11",
+     "nome": "WRLD11",
+     "grupo": "Global",
+     "nota": 50.4,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 129.6
+    },
+    {
+     "id": "NASD11",
+     "nome": "NASD11",
+     "grupo": "Nasdaq-100",
+     "nota": 46.6,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 17.12
+    },
+    {
+     "id": "UTEC11",
+     "nome": "UTEC11",
+     "grupo": "Bloomberg US 3000 Technology Index",
+     "nota": 20,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 21.42
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ISAE4",
+   "motivo": "caiu para #17 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "LAVV3",
+   "motivo": "caiu para #30 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "RANI3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "RDOR3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "TGMA3",
+   "motivo": "caiu para #16 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "SYNE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "KEPL3",
+   "motivo": "caiu para #17 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "CSED3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "JHSF3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "LREN3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

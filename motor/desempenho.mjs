@@ -3,7 +3,7 @@
 //
 // Convenção: a carteira_AAAA-MM é montada com os fechamentos do mês anterior (COTAHIST) e vale para o mês AAAA-MM.
 // Retorno do mês M = preço no fechamento de M ÷ preço no fechamento de M-1 − 1, ponderado pelos pesos da carteira_M.
-//  - ações e ETFs: só variação de preço (o COTAHIST não traz proventos de ações)
+//  - ações: preço + dividendos/JCP com data com no mês (dados/proventos.csv, API de proventos da B3); ETFs: preço
 //  - FIIs: variação de preço + rendimento do mês informado à CVM (último informe disponível)
 //  - fundos: variação da cota (informe diário CVM), que já é líquida de taxas
 //  - Ibovespa ≈ BOVA11 e IFIX ≈ XFIX11 (ETFs que reinvestem os proventos); CDI do Banco Central (série 4391)
@@ -11,6 +11,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { lerProventos, retornoTotal, eventosSocietarios, ajustarProventos } from "./pit.mjs";
 
 const status = JSON.parse(fs.readFileSync("dados/status.json", "utf8"));
 const mesUlt = status.negociacao?.mes_fechamento;              // último mês com fechamento (ex.: 2026-10)
@@ -20,6 +21,11 @@ const lerPrecos = (mes) => {
   if (!fs.existsSync(f)) return null;
   return Object.fromEntries(fs.readFileSync(f, "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(";")).map(([k, v]) => [k, Number(v)]));
 };
+const fimDoMes = (m) => { const [a, b] = m.split("-").map(Number); return new Date(Date.UTC(a, b, 0)).toISOString().slice(0, 10); };
+const EVENTOS = eventosSocietarios();
+const PROV = ajustarProventos(lerProventos(), EVENTOS);
+// desdobramento/grupamento dentro do mês: converte o preço inicial para a base nova
+const fatorEventos = (t, mes) => (EVENTOS[t] || []).reduce((f, [d, x]) => (d.slice(0, 6) === mes.replace("-", "") ? f * x : f), 1);
 const mesAnterior = (m) => { const [a, b] = m.split("-").map(Number); const d = new Date(Date.UTC(a, b - 2, 1)); return d.toISOString().slice(0, 7); };
 const carteiras = Object.fromEntries(fs.readdirSync("historico").filter((f) => /^carteira_\d{4}-\d{2}\.json$/.test(f))
   .map((f) => [f.slice(9, 16), JSON.parse(fs.readFileSync(path.join("historico", f), "utf8"))]));
@@ -75,9 +81,11 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
     let sr = 0, sw = 0;
     for (const a of s.ativos) {
       pesoTot += a.peso;
-      const x0 = p0[a.id], x1 = p1[a.id];
+      const x0 = p0[a.id] * (a.id in p0 ? fatorEventos(a.id, mes) : 1), x1 = p1[a.id];
       if (!(x0 > 0 && x1 > 0)) continue;
-      const r = x1 / x0 - 1 + (k === "fiis" ? dyFii[a.id] || 0 : 0);
+      const r = k === "fiis" ? x1 / x0 - 1 + (dyFii[a.id] || 0)
+        : ["acoes", "bancos", "small"].includes(k) ? retornoTotal(x0, x1, PROV[a.id], fimDoMes(mesAnterior(mes)), fimDoMes(mes))
+        : x1 / x0 - 1;
       sr += a.peso * r; sw += a.peso;
     }
     if (sw) segs[k] = { nome: s.nome, retorno: sr / sw };
@@ -85,14 +93,20 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
   }
   if (!pesoOk) continue;
   const bench = (t) => (p0[t] > 0 && p1[t] > 0 ? p1[t] / p0[t] - 1 : null);
-  feitos.set(mes, { mes, carteira: soma / pesoOk, cobertura: pesoOk / pesoTot, ibov_bova11: bench("BOVA11"), ifix_xfix11: bench("XFIX11"),
+  // referência equivalente: mesmos pesos da carteira nos índices de cada segmento
+  const REF = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "XFIX11", fundos: "CDI", intl: "IVVB11" };
+  let rs = 0, rw = 0;
+  for (const [k, s] of Object.entries(cart.segmentos)) { const w = s.ativos.reduce((t, a) => t + a.peso, 0);
+    const r = REF[k] === "CDI" ? cdi[mes] : bench(REF[k]); if (r == null || !Number.isFinite(r)) continue;
+    if (segs[k]) segs[k].referencia = r; rs += w * r; rw += w; }
+  feitos.set(mes, { mes, carteira: soma / pesoOk, referencia: rw ? rs / rw : null, cobertura: pesoOk / pesoTot, ibov_bova11: bench("BOVA11"), ifix_xfix11: bench("XFIX11"),
     cdi: cdi[mes] ?? null, segmentos: segs });
 }
 const meses = [...feitos.values()].sort((a, b) => a.mes.localeCompare(b.mes));
 const acum = (k) => meses.reduce((s, m) => (m[k] == null ? s : s * (1 + m[k])), 1) - 1;
 const out = { atualizado: new Date().toISOString().slice(0, 10), meses,
   acumulado: { carteira: acum("carteira"), ibov_bova11: acum("ibov_bova11"), ifix_xfix11: acum("ifix_xfix11"), cdi: acum("cdi") },
-  notas: ["Ações e ETFs: só variação de preço (sem dividendos).", "FIIs: preço + rendimento do último informe mensal da CVM.",
+  notas: ["Ações: preço + dividendos/JCP; ETFs: preço.", "FIIs: preço + rendimento do último informe mensal da CVM.",
     "Fundos: variação da cota (líquida de taxas).", "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.", "Não considera custos de corretagem nem impostos."] };
 fs.writeFileSync(arq, JSON.stringify(out, null, 1));
 console.log(`desempenho: ${meses.length} mês(es) calculado(s)`, meses.length ? out.acumulado : "(o primeiro sai depois do fechamento do mês da primeira carteira)");

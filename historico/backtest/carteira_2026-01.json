@@ -1,0 +1,449 @@
+{
+ "data_ranking": "2026-11-29",
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "max_alertas": 1,
+  "pesos_segmento": {
+   "acoes": 1,
+   "bancos": 1,
+   "small": 1,
+   "fiis": 1,
+   "fundos": 1,
+   "intl": 1
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 71.19,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 22.71
+    },
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 80.28,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 27.54
+    },
+    {
+     "id": "LAVV3",
+     "nome": "LAVV3",
+     "grupo": "Construção Civil",
+     "nota": 75.03,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 15.98
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 67.94,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.32
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 69.46,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 8.68
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 80,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 36.15
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 60,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 48.36
+    },
+    {
+     "id": "ABCB4",
+     "nome": "ABCB4",
+     "grupo": "Bancos",
+     "nota": 94.29,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 23.7
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 80,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.68
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 67.86,
+     "posicao": 4,
+     "situacao": "destaque",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 39.23
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 79.31,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 15
+    },
+    {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 79.44,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 36.99
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 71.25,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 5.97
+    },
+    {
+     "id": "SHUL4",
+     "nome": "SHUL4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 77.08,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5.05
+    },
+    {
+     "id": "BLAU3",
+     "nome": "BLAU3",
+     "grupo": "Comércio e Distribuição",
+     "nota": 68.19,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 14.05
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "BTLG11",
+     "nome": "BTLG11",
+     "grupo": "Logística",
+     "nota": 68.75,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 102.65
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 64.74,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 81.99
+    },
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 65,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 9.54
+    },
+    {
+     "id": "TRXF11",
+     "nome": "TRXF11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 78.84,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 97.97
+    },
+    {
+     "id": "VISC11",
+     "nome": "VISC11",
+     "grupo": "Shoppings",
+     "nota": 67.5,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 109.04
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Fundos",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "18.719.154/0001-01",
+     "nome": "PORTO SEGURO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADO ",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 79.9,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "36.249.245/0001-02",
+     "nome": "VINLAND MACRO SELEÇÃO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC MULTIMER",
+     "grupo": "Multimercado",
+     "nota": 77.8,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.823.084/0001-05",
+     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "grupo": "RF crédito privado",
+     "nota": 89.1,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "20.335.522/0001-51",
+     "nome": "ITAÚ RENDA FIXA DIFERENCIADO CRÉDITO PRIVADO FUNDO DE INVESTIMENTO FIN",
+     "grupo": "RF soberano / grau de inv.",
+     "nota": 85.9,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "19.719.727/0001-51",
+     "nome": "ICATU VANGUARDA INFLAÇÃO FIF - CI RENDA FIXA CRÉD PRIV LONGO PRAZO - R",
+     "grupo": "RF inflação (IPCA)",
+     "nota": 81.9,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 91.1,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 424.2
+    },
+    {
+     "id": "TECK11",
+     "nome": "TECK11",
+     "grupo": "NYSE FANG+ Index",
+     "nota": 71.1,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 113.67
+    },
+    {
+     "id": "WRLD11",
+     "nome": "WRLD11",
+     "grupo": "Global",
+     "nota": 50.4,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 140.23
+    },
+    {
+     "id": "NASD11",
+     "nome": "NASD11",
+     "grupo": "Nasdaq-100",
+     "nota": 46.6,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 19.44
+    },
+    {
+     "id": "UTEC11",
+     "nome": "UTEC11",
+     "grupo": "Bloomberg US 3000 Technology Index",
+     "nota": 23.7,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 24.71
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BBDC4",
+   "motivo": "substituído por ITUB4 (nota 67.86 vs 55.71)"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ITUB4",
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "SAPR11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "SYNE3",
+   "motivo": "caiu para #21 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "SHUL4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "BLAU3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Fundos",
+   "tipo": "sai",
+   "ativo": "ABSOLUTE HIDRA IPCA FI EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Fundos",
+   "tipo": "sai",
+   "ativo": "ITAÚ HIGH GRADE RENDA FIXA CRÉD PRIV FIF CIC RESPONSABILIDADE LIMITADA",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Fundos",
+   "tipo": "entra",
+   "ativo": "ITAÚ RENDA FIXA DIFERENCIADO CRÉDITO PRIVADO FUNDO DE INVESTIMENTO FIN",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Fundos",
+   "tipo": "entra",
+   "ativo": "ICATU VANGUARDA INFLAÇÃO FIF - CI RENDA FIXA CRÉD PRIV LONGO PRAZO - R",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

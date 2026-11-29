@@ -1,6 +1,7 @@
 // Monta docs/index.html (GitHub Pages) a partir do template e dos resultados do mês.
 // uso: node motor/montar_pagina.mjs saida/resultado.json saida/etf.json historico/carteira_AAAA-MM.json
 import fs from "node:fs";
+import { metricas } from "./metricas.mjs";
 const [resF, etfF, cartF] = process.argv.slice(2);
 const ler = (f) => fs.readFileSync(f, "utf8");
 const seguro = (s) => s.replace(/<\//g, "<\\/");
@@ -9,7 +10,8 @@ const st = fs.existsSync("dados/status.json") ? JSON.parse(ler("dados/status.jso
 const br = (iso) => (iso && /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso.split("-").reverse().join("/") : iso || "–");
 const NOMES = { acoes: "ações", fiis: "FIIs", fundos: "fundos", smll: "SMLL", etf_liquidez: "liquidez ETFs", fii_cvm: "informe CVM dos FIIs" };
 const falhas = Object.entries(st).filter(([, v]) => !v.ok).map(([k, v]) => `${NOMES[k] || k} (mantido de ${br(v.data)})`);
-const notas = st.fiis?.fonte?.includes("plano B") ? " · FIIs: Fundamentus (plano B), cotistas e taxa pela CVM" : "";
+const notas = st.motor_pit?.ok ? ` · indicadores calculados com dados oficiais da CVM e da B3 (base ${br(st.motor_pit.data_base)})`
+  : st.fiis?.fonte?.includes("plano B") ? " · FIIs: Fundamentus (plano B), cotistas e taxa pela CVM" : "";
 const statusTxt = (falhas.length ? "Atenção: não atualizados nesta rodada: " + falhas.join(", ") : "todas as fontes atualizadas") + notas;
 
 // histórico de revisões e rentabilidade
@@ -17,7 +19,14 @@ const arqs = fs.readdirSync("historico").filter((f) => /^carteira_\d{4}-\d{2}\.j
 const HIST = arqs.map((f, i) => { const c = JSON.parse(ler("historico/" + f));
   const ent = c.mudancas.filter((x) => x.tipo === "entra").map((x) => x.ativo), sai = c.mudancas.filter((x) => x.tipo === "sai").map((x) => ({ ativo: x.ativo, motivo: x.motivo }));
   return { mes: f.slice(9, 16), ativos: Object.values(c.segmentos).reduce((s, g) => s + g.ativos.length, 0), entraram: i === 0 && !ent.length ? ["montagem inicial"] : ent, sairam: sai, mudancas: c.mudancas }; });
-const DES = fs.existsSync("historico/desempenho.json") ? JSON.parse(ler("historico/desempenho.json")) : { meses: [], acumulado: {}, notas: [] };
+// rentabilidade: simulação (backtest) até o último mês simulado + meses reais do sistema depois disso
+const REAL = fs.existsSync("historico/desempenho.json") ? JSON.parse(ler("historico/desempenho.json")) : { meses: [], notas: [] };
+const BT = fs.existsSync("historico/backtest.json") ? JSON.parse(ler("historico/backtest.json")) : null;
+const mesesDes = [...(BT ? BT.meses.map((x) => ({ ...x, simulado: true })) : []), ...REAL.meses.filter((x) => !BT || x.mes > BT.fim)];
+const MET = metricas(mesesDes);
+const DES = { meses: mesesDes, metricas: MET, acumulado: Object.fromEntries(["carteira", "referencia", "ibov_bova11", "ifix_xfix11", "cdi"].map((k) => [k, MET[k].acumulado])),
+  simulacao: BT ? { inicio: BT.inicio, fim: BT.fim, ultimo_pregao: BT.ultimo_pregao } : null, segmentos: BT?.segmentos_resumo || null,
+  notas: [...(BT ? BT.notas : []), ...(REAL.notas || [])].filter((n, i, a) => a.indexOf(n) === i) };
 
 // CSVs para Excel (BOM UTF-8, ponto e vírgula, decimal com vírgula)
 const cel = (v) => v == null ? "" : typeof v === "number" ? String(v).replace(".", ",") : Array.isArray(v) ? v.join(" | ") : String(v).replace(/[;\r\n]/g, " ");
@@ -29,7 +38,7 @@ const CART = JSON.parse(ler(cartF));
 csv("carteira.csv", Object.values(CART.segmentos).flatMap((s) => s.ativos.map((a) => ({ segmento: s.nome, ativo: a.nome, id: a.id, grupo: a.grupo,
   nota: a.nota, posicao_ranking: a.posicao, peso_pct: a.peso, preco: a.preco, situacao: a.situacao, alertas: a.alertas }))));
 csv("historico_trocas.csv", HIST.flatMap((h) => h.mudancas.map((x) => ({ revisao: h.mes, segmento: x.segmento, movimento: x.tipo, ativo: x.ativo, motivo: x.motivo }))));
-csv("rentabilidade.csv", DES.meses.map((x) => ({ mes: x.mes, carteira_pct: +(x.carteira * 100).toFixed(2), ibovespa_bova11_pct: x.ibov_bova11 == null ? null : +(x.ibov_bova11 * 100).toFixed(2),
+csv("rentabilidade.csv", DES.meses.map((x) => ({ mes: x.mes, tipo: x.simulado ? "simulação" : "real", carteira_pct: +(x.carteira * 100).toFixed(2), referencia_equivalente_pct: x.referencia == null ? null : +(x.referencia * 100).toFixed(2), ibovespa_bova11_pct: x.ibov_bova11 == null ? null : +(x.ibov_bova11 * 100).toFixed(2),
   ifix_xfix11_pct: x.ifix_xfix11 == null ? null : +(x.ifix_xfix11 * 100).toFixed(2), cdi_pct: x.cdi == null ? null : +(x.cdi * 100).toFixed(2), cobertura_pct: Math.round(x.cobertura * 100) })));
 const semSub = (l) => l.map(({ sub, ...r }) => r);
 csv("ranking_acoes.csv", semSub([...(R.acoes.lista || R.acoes.top), ...(R.acoes.lista_fin || R.acoes.financeiras)]));

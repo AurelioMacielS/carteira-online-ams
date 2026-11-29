@@ -44,5 +44,20 @@
   "data": "2026-11-29",
   "exercicio": 2025,
   "tickers": 424
+ },
+ "proventos": {
+  "ok": true,
+  "data": "2026-11-29",
+  "registros": 11613,
+  "empresas": 203,
+  "sem_resposta": 21
+ },
+ "motor_pit": {
+  "ok": true,
+  "data": "2026-11-29",
+  "data_base": "2026-11-27",
+  "acoes": 339,
+  "fiis": 344,
+  "smll": 283
  }
 }

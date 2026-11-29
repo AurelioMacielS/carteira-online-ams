@@ -1,0 +1,99 @@
+{
+ "data": "2026-11-29",
+ "ok": true,
+ "criticos": [],
+ "avisos": [
+  "acoes: 1 valor(es) de pvp fora de [0.02, 60] (ex.: AZUL3=-0.767107)",
+  "acoes: 1 valor(es) de dy fora de [0, 60] (ex.: HBRE3=91.049112)",
+  "acoes: 1 valor(es) de lcorr fora de [0, 50] (ex.: BRSR6=4130.037795)",
+  "fiis: 1 valor(es) de dy12 fora de [0, 40] (ex.: CRAA11=-4.8332)",
+  "conferência pl: 11 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: LWSA3 (112%), SEER3 (270%), TAEE3 (352%), TAEE11 (352%), TAEE4 (352%), TGMA3 (503%), TFCO4 (515%), AZUL3 (1698%))",
+  "conferência pvp: 3 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: HBRE3 (86%), VVEO3 (306%), TFCO4 (514%))"
+ ],
+ "checks": {
+  "acoes.linhas": 339,
+  "fiis.linhas": 344,
+  "negociacao.linhas": 1040,
+  "fundamentos.linhas": 326,
+  "acoes.pvp": {
+   "avaliados": 161,
+   "fora": 1,
+   "exemplos": [
+    "AZUL3=-0.767107"
+   ]
+  },
+  "acoes.pl": {
+   "avaliados": 161,
+   "fora": 0,
+   "exemplos": []
+  },
+  "acoes.roe": {
+   "avaliados": 161,
+   "fora": 0,
+   "exemplos": []
+  },
+  "acoes.dy": {
+   "avaliados": 161,
+   "fora": 1,
+   "exemplos": [
+    "HBRE3=91.049112"
+   ]
+  },
+  "acoes.lcorr": {
+   "avaliados": 160,
+   "fora": 1,
+   "exemplos": [
+    "BRSR6=4130.037795"
+   ]
+  },
+  "fiis.pvp": {
+   "avaliados": 107,
+   "fora": 0,
+   "exemplos": []
+  },
+  "fiis.dy12": {
+   "avaliados": 107,
+   "fora": 1,
+   "exemplos": [
+    "CRAA11=-4.8332"
+   ]
+  },
+  "fundamentos.fscore": {
+   "avaliados": 326,
+   "fora": 0,
+   "exemplos": []
+  },
+  "fii_cvm.vacancia": {
+   "avaliados": 179,
+   "fora": 0,
+   "exemplos": []
+  },
+  "fundos_categorias": 8,
+  "proventos_cobertura": 0.956,
+  "cruzada_pl": {
+   "comparados": 158,
+   "mediana_dif_pct": 0.8,
+   "divergentes_50pct": 11,
+   "exemplos": [
+    "LWSA3 (112%)",
+    "SEER3 (270%)",
+    "TAEE3 (352%)",
+    "TAEE11 (352%)",
+    "TAEE4 (352%)",
+    "TGMA3 (503%)",
+    "TFCO4 (515%)",
+    "AZUL3 (1698%)"
+   ]
+  },
+  "cruzada_pvp": {
+   "comparados": 160,
+   "mediana_dif_pct": 0.6,
+   "divergentes_50pct": 3,
+   "exemplos": [
+    "HBRE3 (86%)",
+    "VVEO3 (306%)",
+    "TFCO4 (514%)"
+   ]
+  }
+ }
+}

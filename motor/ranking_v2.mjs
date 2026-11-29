@@ -71,7 +71,8 @@ function prepAcoes(raw, liqMin) {
     if (r.cresc5a === 0) r.cresc5a = NaN;            // 0,0 = dado ausente na fonte
     r.ey = 1 / r.pl;
     r.ebit_yield = r.evebit > 0 ? 1 / r.evebit : (ok(r.evebit) ? -1 : NaN); // EV/EBIT negativo = pior
-    r.dy_c = Math.min(r.dy, 12);                     // DY acima de 12% não ganha pontos extras
+    // DY da nota: mediana de 3 janelas de 12 meses (IDIV) quando houver histórico; teto de 12%
+    r.dy_c = Math.min(ok(r.dy_idiv) ? r.dy_idiv : r.dy, 12);
     r.roe_c = Math.min(r.roe, 50);
     r.roe_pvp = r.roe_c / r.pvp;                     // retorno "comprado" por real de patrimônio pago
     r.mliq_c = ok(r.mliq) ? Math.max(-50, Math.min(r.mliq, 60)) : NaN;

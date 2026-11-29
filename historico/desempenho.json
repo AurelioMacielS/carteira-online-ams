@@ -8,7 +8,7 @@
   "cdi": 0
  },
  "notas": [
-  "Ações e ETFs: só variação de preço (sem dividendos).",
+  "Ações: preço + dividendos/JCP; ETFs: preço.",
   "FIIs: preço + rendimento do último informe mensal da CVM.",
   "Fundos: variação da cota (líquida de taxas).",
   "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.",

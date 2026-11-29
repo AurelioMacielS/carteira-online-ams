@@ -116,10 +116,16 @@ td input[type=number]{width:6em;font-size:13px;padding:3px 6px}
   </section>
 
   <section id="rentabilidade">
-    <h2>Rentabilidade da carteira modelo</h2>
-    <p class="lead">Retorno mês a mês da carteira (pesos iguais por segmento), comparado com Ibovespa, IFIX e CDI. Serve para avaliar se as regras funcionam; resultado passado não garante resultado futuro.</p>
+    <h2>Carteira modelo x Ibovespa</h2>
+    <p class="lead">Retorno total mês a mês da carteira (pesos iguais por segmento), comparado com Ibovespa, IFIX e CDI. <span id="dsim"></span> Resultado passado não garante resultado futuro.</p>
     <div class="tiles" id="dtiles"></div>
     <div id="dchart"></div>
+    <h3>Risco e retorno no período</h3>
+    <div class="tbl"><table id="dmet"></table></div>
+    <h3>Seleção de cada segmento x índice do segmento</h3>
+    <p class="crit">Mostra se a escolha dos ativos agregou dentro de cada classe. A referência equivalente aplica os mesmos pesos da carteira a esses índices.</p>
+    <div class="tbl"><table id="dseg"></table></div>
+    <h3>Mês a mês</h3>
     <div class="tbl"><table id="dtab"></table></div>
     <p class="meta" id="dnotas"></p>
   </section>
@@ -297,7 +303,7 @@ document.getElementById("cmud").innerHTML = C.mudancas.length
 const DS = __DESEMP__;
 const pctf = (x, d = 2) => x == null ? "–" : (x >= 0 ? "+" : "") + (x * 100).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }) + "%";
 const cls = (x) => x == null ? "" : x >= 0 ? "pos" : "neg";
-const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["ibov_bova11", "Ibovespa (BOVA11)", "var(--fg)", "5 4"],
+const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["referencia", "Referência equivalente", "var(--accent)", "2 2"], ["ibov_bova11", "Ibovespa (BOVA11)", "var(--fg)", "5 4"],
   ["ifix_xfix11", "IFIX (XFIX11)", "var(--warn)", "2 3"], ["cdi", "CDI", "var(--muted)", "8 3 2 3"]];
 (function renderDesemp() {
   const M = DS.meses || [];
@@ -319,8 +325,16 @@ const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["ibov_bov
   const linhas = SERIES.map(([k, , cor, dash]) => `<polyline fill="none" stroke="${cor}" stroke-width="${k === "carteira" ? 2.5 : 1.5}" ${dash ? `stroke-dasharray="${dash}"` : ""} points="${pts[k].map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/><circle cx="${x(n)}" cy="${y(pts[k][n])}" r="3" fill="${cor}"/>`).join("");
   const leg = SERIES.map(([, nome, cor, dash]) => `<span style="display:inline-flex;gap:6px;align-items:center;margin-right:14px;font-size:12px"><svg width="22" height="6"><line x1="0" x2="22" y1="3" y2="3" stroke="${cor}" stroke-width="2" ${dash ? `stroke-dasharray="${dash}"` : ""}/></svg>${nome}</span>`).join("");
   document.getElementById("dchart").innerHTML = `<div>${leg}</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Rentabilidade acumulada, base 100">${ticks}${rot}${linhas}</svg>`;
-  document.getElementById("dtab").innerHTML = `<tr><th class="l">Mês</th><th>Carteira</th><th>Ibovespa</th><th>IFIX</th><th>CDI</th><th>Cobertura</th></tr>` +
-    [...M].reverse().map((m) => `<tr><td class="l">${m.mes.slice(5)}/${m.mes.slice(0, 4)}</td>${SERIES.map(([k]) => `<td class="${cls(m[k])}">${pctf(m[k])}</td>`).join("")}<td>${fmt(m.cobertura * 100, 0)}%</td></tr>`).join("");
+  document.getElementById("dtab").innerHTML = `<tr><th class="l">Mês</th><th>Carteira</th><th>Ibovespa</th><th>IFIX</th><th>CDI</th><th>Trocas</th><th class="l">Tipo</th></tr>` +
+    [...M].reverse().map((m) => `<tr><td class="l">${m.mes.slice(5)}/${m.mes.slice(0, 4)}${m.parcial ? "*" : ""}</td>${SERIES.map(([k]) => `<td class="${cls(m[k])}">${pctf(m[k])}</td>`).join("")}<td>${m.trocas ?? "–"}</td><td class="l"><span class="chip">${m.simulado ? "simulação" : "real"}</span></td></tr>`).join("");
+  const MT = DS.metricas || {};
+  const linha = (k, nome) => { const x = MT[k] || {}; return `<tr><td class="l">${nome}</td><td class="${cls(x.acumulado)}">${pctf(x.acumulado)}</td><td class="${cls(x.anualizado)}">${pctf(x.anualizado)}</td><td>${pctf(x.volatilidade).replace("+", "")}</td><td class="neg">${pctf(x.maior_queda)}</td><td>${x.sharpe == null ? "–" : fmt(x.sharpe, 2)}</td></tr>`; };
+  document.getElementById("dmet").innerHTML = `<tr><th class="l"></th><th>Acumulado</th><th>Ao ano</th><th>Volatilidade a.a.</th><th>Maior queda</th><th>Sharpe</th></tr>` +
+    SERIES.map(([k, nome]) => linha(k, nome)).join("") +
+    `<tr><td class="l" colspan="6">Carteira acima da referência equivalente em ${MT.meses_acima_referencia ?? "–"} de ${MT.meses ?? "–"} meses · acima do Ibovespa em ${MT.meses_acima_ibov ?? "–"} · acima do CDI em ${MT.meses_acima_cdi ?? "–"} meses · * mês parcial${DS.simulacao ? ` (até ${DS.simulacao.ultimo_pregao.split("-").reverse().join("/")})` : ""}</td></tr>`;
+  if (DS.segmentos) document.getElementById("dseg").innerHTML = `<tr><th class="l">Segmento</th><th>Seleção</th><th class="l">Índice</th><th>Índice</th><th>Diferença</th><th>Meses acima</th></tr>` +
+    Object.values(DS.segmentos).map((s) => `<tr><td class="l">${s.nome}</td><td class="${cls(s.selecao)}">${pctf(s.selecao)}</td><td class="l">${s.referencia}</td><td class="${cls(s.indice)}">${pctf(s.indice)}</td><td class="${cls(s.selecao - s.indice)}">${pctf(s.selecao - s.indice)}</td><td>${s.meses_acima}/${s.meses}</td></tr>`).join("");
+  if (DS.simulacao) document.getElementById("dsim").textContent = `De ${DS.simulacao.inicio.slice(5)}/${DS.simulacao.inicio.slice(0, 4)} a ${DS.simulacao.fim.slice(5)}/${DS.simulacao.fim.slice(0, 4)}: simulação com as regras atuais e só os dados publicados em cada data; depois disso, a carteira real do sistema.`;
 })();
 
 // ---------------- histórico de revisões

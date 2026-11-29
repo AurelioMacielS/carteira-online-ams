@@ -1,0 +1,48 @@
+name: Backtest (simulação histórica)
+
+# Refaz a simulação das regras atuais no passado (use depois de mudar pesos, filtros ou regras da carteira).
+on:
+  workflow_dispatch:
+    inputs:
+      inicio:
+        description: "Mês inicial (AAAA-MM)"
+        default: "2025-01"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizacao
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Testes automatizados
+        run: node --test "testes/*.test.mjs"
+      - name: Bases oficiais históricas (B3, CVM)
+        run: node backtest/baixar.mjs "${{ inputs.inicio }}"
+      - name: Proventos (B3)
+        run: node --max-old-space-size=8192 coleta/proventos.mjs
+      - name: Simulação mês a mês
+        run: node --max-old-space-size=12288 backtest/rodar.mjs "${{ inputs.inicio }}"
+      - name: Atualizar página
+        run: |
+          ULT=$(ls historico/carteira_*.json | sort | tail -1)
+          mkdir -p saida
+          node motor/ranking_v2.mjs dados saida/resultado.json dados/smll.txt
+          node motor/etf_v2.mjs dados/etfs.csv saida/etf.json
+          node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "$ULT"
+      - name: Salvar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add historico docs dados/proventos.csv
+          git commit -m "Backtest desde ${{ inputs.inicio }}" || echo "Nada mudou"
+          git push

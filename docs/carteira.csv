@@ -1,31 +1,31 @@
 ﻿segmento;ativo;id;grupo;nota;posicao_ranking;peso_pct;preco;situacao;alertas
-Ações;MDIA3;MDIA3;Alimentos Processados;72,95;1;3,3;16,11;inicial;
-Ações;FIQE3;FIQE3;Telecomunicações;72,86;2;3,3;6,9;inicial;Dív.líq/PL > 2
-Ações;TGMA3;TGMA3;Transporte;70,98;3;3,3;34,09;inicial;
-Ações;SEER3;SEER3;Diversos;70,88;4;3,3;12,09;inicial;Dív.líq/PL > 2
-Ações;INTB3;INTB3;Computadores e Equipamentos;69,55;5;3,3;16,5;inicial;
-Bancos e seguros;PINE4;PINE4;Bancos;80,5;1;3,3;11,76;inicial;
-Bancos e seguros;BRSR6;BRSR6;Bancos;77,5;2;3,3;13,66;inicial;
-Bancos e seguros;WIZC3;WIZC3;Previdência e Seguros;76,25;3;3,3;6,36;inicial;
-Bancos e seguros;BBSE3;BBSE3;Previdência e Seguros;72,5;4;3,3;37,34;inicial;
-Bancos e seguros;BMGB4;BMGB4;Bancos;72,5;5;3,3;5,22;inicial;
-Small caps;LREN3;LREN3;Comércio (varejo);68,12;5;3,3;10,4;inicial;
-Small caps;CSMG3;CSMG3;Água e Saneamento;67,57;6;3,3;62,9;inicial;Dív.líq/PL > 2
-Small caps;POMO4;POMO4;Material de Transporte;67,08;7;3,3;3,78;inicial;Dív.líq/PL > 2
-Small caps;TOTS3;TOTS3;Tecnologia;64,51;8;3,3;37,44;inicial;Dív.líq/PL > 2
-Small caps;CURY3;CURY3;Construção Civil;64,17;10;3,3;29,54;inicial;
-FIIs;GGRC11;GGRC11;Logística;80,5;1;3,3;8,58;inicial;
-FIIs;XPML11;XPML11;Shoppings;79,64;2;3,3;90,25;inicial;
-FIIs;CPTS11;CPTS11;Papel (CRI);68,9;3;3,3;6,93;inicial;DY 12m > 15%: checar recorrência
-FIIs;RECR11;RECR11;Papel (CRI);65,79;5;3,3;69,99;inicial;DY 12m > 15%: checar recorrência
-FIIs;GTWR11;GTWR11;Lajes corporativas;64,38;6;3,3;77,28;inicial;
-Fundos;MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP;51.253.495/0001-00;RF baixa duração (pós/DI);90,4;1;3,3;;inicial;
-Fundos;ARTESANAL FUNDO DE INVESTIMENTO DE RENDA FIXA;24.773.832/0001-09;RF soberano / grau de inv.;90,3;1;3,3;;inicial;
-Fundos;BTG PACTUAL TESOURO IPCA CURTO FUNDO DE INVESTIMENTO RENDA FIXA;07.539.298/0001-51;RF inflação (IPCA);92,9;1;3,3;;inicial;
-Fundos;BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA;32.387.924/0001-89;RF crédito privado;95,1;1;3,3;;inicial;
-Fundos;BB MULTIMERCADO LONGO PRAZO JUROS E MOEDAS FUNDO DE INVESTIMENTO EM CO;06.015.368/0001-00;Multimercado;95,6;1;3,3;;inicial;
-Internacionais (ETFs);IVVB11;IVVB11;S&P 500;85,7;1;3,3;466,5;inicial;
-Internacionais (ETFs);TECK11;TECK11;NYSE FANG+ Index;70,9;4;3,3;123,71;inicial;
-Internacionais (ETFs);WRLD11;WRLD11;Global;57,6;7;3,3;153,29;inicial;
-Internacionais (ETFs);NASD11;NASD11;Nasdaq-100;52,3;9;3,3;21,48;inicial;
-Internacionais (ETFs);UTEC11;UTEC11;Bloomberg US 3000 Technology Index;29,5;11;3,3;30,15;inicial;
+Ações;RECV3;RECV3;Petróleo e Gás;71,33;5;3,3;10,54;mantido;
+Ações;GMAT3;GMAT3;Comércio e Distribuição;73,78;3;3,3;4,54;mantido;
+Ações;BMOB3;BMOB3;Tecnologia;69,94;7;3,3;27,77;mantido;
+Ações;LEVE3;LEVE3;Automóveis e Motocicletas;70,75;6;3,3;32,31;mantido;
+Ações;ISAE4;ISAE4;Energia Elétrica;79,44;1;3,3;26,77;mantido;
+Bancos e seguros;BBSE3;BBSE3;Previdência e Seguros;72,5;3;3,3;37,34;mantido;
+Bancos e seguros;BRSR6;BRSR6;Bancos;76,11;2;3,3;13,66;mantido;
+Bancos e seguros;PINE4;PINE4;Bancos;78,33;1;3,3;11,76;mantido;
+Bancos e seguros;WIZC3;WIZC3;Previdência e Seguros;66,25;5;3,3;6,36;mantido;
+Bancos e seguros;BMGB4;BMGB4;Bancos;71,11;4;3,3;5,22;mantido;
+Small caps;POMO4;POMO4;Material de Transporte;75,57;2;3,3;3,78;mantido;
+Small caps;LREN3;LREN3;Comércio (varejo);74,83;3;3,3;10,4;mantido;
+Small caps;PGMN3;PGMN3;Comércio e Distribuição;66,46;6;3,3;2,93;mantido;
+Small caps;MILS3;MILS3;Diversos;66,32;7;3,3;16,4;vaga;
+Small caps;CSMG3;CSMG3;Água e Saneamento;65,07;10;3,3;62,9;vaga;
+FIIs;MXRF11;MXRF11;Papel (CRI);65;5;3,3;8,96;mantido;
+FIIs;CPTS11;CPTS11;Papel (CRI);70;1;3,3;6,93;mantido;
+FIIs;HGBS11;HGBS11;Shoppings;67,08;4;3,3;17,81;mantido;
+FIIs;RZTR11;RZTR11;Híbrido/renda urbana;60,63;7;3,3;69;mantido;desconto > 30%: investigar motivo
+FIIs;GGRC11;GGRC11;Logística;68;3;3,3;8,58;vaga;
+Fundos;MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP;51.253.495/0001-00;RF baixa duração (pós/DI);90,4;1;3,3;;mantido;
+Fundos;V8 CASH PLATINUM CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV;42.774.627/0001-40;RF soberano / grau de inv.;88,2;5;3,3;;mantido;
+Fundos;CAIXA BRASIL IMA-B 5 TÍTULOS PÚBLICOS FUNDO DE INVESTIMENTO FINANCEIRO;11.060.913/0001-10;RF inflação (IPCA);90,8;1;3,3;;mantido;
+Fundos;BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA;32.387.924/0001-89;RF crédito privado;94,6;1;3,3;;mantido;
+Fundos;BB MULTIMERCADO LONGO PRAZO JUROS E MOEDAS FUNDO DE INVESTIMENTO EM CO;06.015.368/0001-00;Multimercado;91,9;1;3,3;;mantido;
+Internacionais (ETFs);IVVB11;IVVB11;S&P 500;86,3;2;3,3;458,01;mantido;
+Internacionais (ETFs);TECK11;TECK11;NYSE FANG+ Index;74,6;4;3,3;118,2;mantido;
+Internacionais (ETFs);WRLD11;WRLD11;Global;57,9;8;3,3;150,96;mantido;
+Internacionais (ETFs);NASD11;NASD11;Nasdaq-100;53,3;9;3,3;20,64;mantido;
+Internacionais (ETFs);UTEC11;UTEC11;Bloomberg US 3000 Technology Index;31,6;12;3,3;27,62;mantido;

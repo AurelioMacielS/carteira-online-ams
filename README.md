@@ -19,6 +19,17 @@ e abre uma issue se encontrar algo.
 
 Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no topo.
 
+## Metodologia (desde a Fase 1)
+
+- **Indicadores ponto no tempo** (`motor/pit.mjs`, `backtest/dados_em.mjs`): P/L, P/VP, EV/EBIT, ROE, ROIC, margens, dívida,
+  F-Score, Altman Z'' e Dív.líq/EBITDA calculados a partir dos balanços da CVM (ITR/DFP, só documentos entregues até a data),
+  preços do COTAHIST da B3 ajustados por desdobramentos/grupamentos e proventos da B3. Patrimônio e lucro dos controladores;
+  units convertidas pela composição do cadastro da CVM. Fundamentus/Funds Explorer viram conferência (`dados/externo/`).
+- **Backtest** (`backtest/rodar.mjs`): as mesmas regras aplicadas mês a mês desde jan/2025, com retorno total e
+  comparação com uma referência equivalente (mesmos pesos nos índices de cada segmento). Refazer: Actions → Backtest.
+- **Testes** (`testes/`, `node --test "testes/*.test.mjs"`) e **verificação de dados** (`motor/validar.mjs`): rodam em toda
+  atualização; erro crítico impede a publicação e abre uma issue.
+
 ## Pastas
 
 | Pasta | Conteúdo |

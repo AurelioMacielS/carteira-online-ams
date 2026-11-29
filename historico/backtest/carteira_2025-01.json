@@ -1,0 +1,386 @@
+{
+ "data_ranking": "2026-11-29",
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "max_alertas": 1,
+  "pesos_segmento": {
+   "acoes": 1,
+   "bancos": 1,
+   "small": 1,
+   "fiis": 1,
+   "fundos": 1,
+   "intl": 1
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 86.67,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 8.57
+    },
+    {
+     "id": "SOJA3",
+     "nome": "SOJA3",
+     "grupo": "Agropecuária",
+     "nota": 81.25,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.4
+    },
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 78.84,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.11
+    },
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 72.56,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 16.58
+    },
+    {
+     "id": "LAVV3",
+     "nome": "LAVV3",
+     "grupo": "Construção Civil",
+     "nota": 71.3,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 7.49
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 90,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 24.17
+    },
+    {
+     "id": "ABCB4",
+     "nome": "ABCB4",
+     "grupo": "Bancos",
+     "nota": 70,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 19.31
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 68.33,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 36.18
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 57.14,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.2
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 53.33,
+     "posicao": 6,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 36.55
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 72.36,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 12.07
+    },
+    {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 70.9,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 28.63
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 70.62,
+     "posicao": 6,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 24.3
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 70.57,
+     "posicao": 7,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 27.46
+    },
+    {
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 69.03,
+     "posicao": 8,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 3.5
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 68.25,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 9.37
+    },
+    {
+     "id": "GTWR11",
+     "nome": "GTWR11",
+     "grupo": "Lajes corporativas",
+     "nota": 67.5,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 71.47
+    },
+    {
+     "id": "BTLG11",
+     "nome": "BTLG11",
+     "grupo": "Logística",
+     "nota": 65,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 93.86
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 64.5,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 62.81
+    },
+    {
+     "id": "RBRF11",
+     "nome": "RBRF11",
+     "grupo": "Fundo de fundos",
+     "nota": 60,
+     "posicao": 7,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 6.4
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Fundos",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "18.719.154/0001-01",
+     "nome": "PORTO SEGURO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADO ",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 84.5,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "04.899.128/0001-90",
+     "nome": "SULAMÉRICA EXCELLENCE FIF RENDA FIXA CRÉDITO PRIVADO DE RESPONSABILIDA",
+     "grupo": "RF soberano / grau de inv.",
+     "nota": 93.8,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "51.112.363/0001-50",
+     "nome": "ABSOLUTE HIDRA IPCA FI EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO",
+     "grupo": "RF inflação (IPCA)",
+     "nota": 86,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "35.505.971/0001-78",
+     "nome": "SPX SEAHAWK FIF CIC RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO RESP LIMITA",
+     "grupo": "RF crédito privado",
+     "nota": 84.5,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "22.428.807/0001-62",
+     "nome": "ITAÚ AURORA YIELD PLUS FIF CIC MULT RESP LIMITADA",
+     "grupo": "Multimercado",
+     "nota": 87.9,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 91.1,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 407.7
+    },
+    {
+     "id": "TECK11",
+     "nome": "TECK11",
+     "grupo": "NYSE FANG+ Index",
+     "nota": 71.1,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 106.95
+    },
+    {
+     "id": "WRLD11",
+     "nome": "WRLD11",
+     "grupo": "Global",
+     "nota": 51.2,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 130.19
+    },
+    {
+     "id": "NASD11",
+     "nome": "NASD11",
+     "grupo": "Nasdaq-100",
+     "nota": 50.2,
+     "posicao": 6,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 18.27
+    },
+    {
+     "id": "UTEC11",
+     "nome": "UTEC11",
+     "grupo": "Bloomberg US 3000 Technology Index",
+     "nota": 38.4,
+     "posicao": 7,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 22.99
+    }
+   ]
+  }
+ },
+ "mudancas": []
+}
