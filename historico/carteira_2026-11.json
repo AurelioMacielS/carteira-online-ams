@@ -284,18 +284,29 @@
      "nota": 90.4,
      "posicao": 1,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
      "alertas": [],
      "preco": null
     },
     {
      "id": "24.773.832/0001-09",
      "nome": "ARTESANAL FUNDO DE INVESTIMENTO DE RENDA FIXA",
-     "grupo": "RF soberano / grau de inv. / inflação",
-     "nota": 91.2,
+     "grupo": "RF soberano / grau de inv.",
+     "nota": 90.3,
      "posicao": 1,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "07.539.298/0001-51",
+     "nome": "BTG PACTUAL TESOURO IPCA CURTO FUNDO DE INVESTIMENTO RENDA FIXA",
+     "grupo": "RF inflação (IPCA)",
+     "nota": 92.9,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
      "alertas": [],
      "preco": null
     },
@@ -306,7 +317,7 @@
      "nota": 95.1,
      "posicao": 1,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
      "alertas": [],
      "preco": null
     },
@@ -314,10 +325,10 @@
      "id": "06.015.368/0001-00",
      "nome": "BB MULTIMERCADO LONGO PRAZO JUROS E MOEDAS FUNDO DE INVESTIMENTO EM CO",
      "grupo": "Multimercado",
-     "nota": 92.9,
-     "posicao": 3,
+     "nota": 95.6,
+     "posicao": 1,
      "situacao": "inicial",
-     "peso": 4.2,
+     "peso": 3.3,
      "alertas": [],
      "preco": null
     }
