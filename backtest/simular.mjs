@@ -15,12 +15,14 @@ const CUSTO = { acoes: 0.0003 + 0.0005, bancos: 0.0003 + 0.0005, small: 0.0003 +
 const CATEGORIA_IR = { acoes: "acoes", bancos: "acoes", small: "acoes", intl: "etf", fiis: "fii", fundos: "fundo" };
 const ALIQ = { acoes: 0.15, etf: 0.15, fii: 0.20, fundo: 0.15 };
 
-export function carregarCarteiras(dir = "historico/backtest") {
-  const bt = JSON.parse(fs.readFileSync("historico/backtest.json", "utf8"));
+export function carregarCarteiras(dir = "historico/backtest", arq = "historico/backtest.json") {
+  const bt = JSON.parse(fs.readFileSync(arq, "utf8"));
   return bt.meses.map((m) => ({ ...m, cart: JSON.parse(fs.readFileSync(`${dir}/carteira_${m.mes}.json`, "utf8")) }));
 }
 
-export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, ir = true, capital = 100000, deps } = {}) {
+// aporte: R$ por mês (a partir do 2º mês). modo "rebalancear": na revisão, compra e vende até os pesos-alvo;
+// modo "aportes" (estilo AUVP): só vende o que saiu da carteira; o dinheiro novo vai para o que está mais abaixo da meta.
+export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, ir = true, capital = 100000, deps, aporte = 0, modo = "rebalancear" } = {}) {
   const { dyFiiNoMes, cotaFundoEm } = deps;
   const ret = (k, id, D, F) => {
     if (k === "fundos") { if (!id.startsWith("TD:") && deps.ultimaCotaFundo && deps.ultimaCotaFundo(ctx, id) < F.slice(0, 8) + "01") return NaN;
@@ -32,9 +34,21 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
   let pos = {};                      // id -> {k, valor, base}
   let caixa = capital;
   const prejuizo = { acoes: 0, etf: 0, fii: 0, fundo: 0 };
-  const serie = []; let custoTot = 0, irTot = 0, giroTot = 0;
+  const serie = []; let custoTot = 0, irTot = 0, giroTot = 0, aportado = capital, alvoPesos = null;
+  const valorTotal = () => caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+  const comprar = (id, k, v) => { const c = custos ? v * CUSTO[k] : 0, liq = Math.min(v, caixa) - c; if (liq <= 0) return;
+    (pos[id] ||= { k, valor: 0, base: 0 }); pos[id].valor += liq; pos[id].base += liq + c; caixa -= liq + c; custoTot += c; giroTot += liq; };
+  // distribui o caixa pelos ativos que estão abaixo da meta (proporcional ao que falta); sobra vai pelos pesos-alvo
+  const alocarPorDeficit = () => {
+    if (!alvoPesos || caixa < 1) return;
+    const tot = valorTotal(), def = Object.entries(alvoPesos).map(([id, a]) => [id, a.k, Math.max(0, tot * a.w - (pos[id]?.valor ?? 0))]);
+    const soma = def.reduce((s, d) => s + d[2], 0), disp = caixa;
+    if (soma > 0) for (const [id, k, d] of def) comprar(id, k, d * Math.min(1, disp / soma));
+    if (caixa > 1) { const resto = caixa; for (const [id, a] of Object.entries(alvoPesos)) comprar(id, a.k, resto * a.w); }
+  };
   for (let i = 0; i < meses.length; i++) {
     const m = meses[i];
+    if (i > 0 && aporte > 0) { caixa += aporte; aportado += aporte; }
     const vAntes = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0) || capital;   // valor antes de operar (custos e IR entram no mês)
     // 1) rebalanceia no início do período (D) se for mês de revisão
     if (i % freq === 0) {
@@ -42,14 +56,15 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
       const seg = m.cart.segmentos;
       const somaPesos = Object.keys(seg).reduce((s, k) => s + (seg[k].ativos.length ? (pesosSeg ? pesosSeg[k] ?? 0 : 1) : 0), 0) || 1;
       const alvo = {};
+      alvoPesos = {};
       for (const [k, s] of Object.entries(seg)) { const ws = (pesosSeg ? pesosSeg[k] ?? 0 : 1) / somaPesos;
-        for (const a of s.ativos) alvo[a.id] = { k, valor: total * ws / s.ativos.length }; }
-      const vendasAcoes = Object.entries(pos).filter(([id, p]) => CATEGORIA_IR[p.k] === "acoes" && (alvo[id]?.valor ?? 0) < p.valor)
-        .reduce((s, [id, p]) => s + p.valor - (alvo[id]?.valor ?? 0), 0);
+        for (const a of s.ativos) { alvo[a.id] = { k, valor: total * ws / s.ativos.length }; alvoPesos[a.id] = { k, w: ws / s.ativos.length }; } }
+      const venda = (id, p) => (modo === "aportes" ? (alvo[id] ? 0 : p.valor) : p.valor - (alvo[id]?.valor ?? 0));
+      const vendasAcoes = Object.entries(pos).filter(([, p]) => CATEGORIA_IR[p.k] === "acoes").reduce((s, [id, p]) => s + Math.max(0, venda(id, p)), 0);
       const ganhoMes = { acoes: 0, etf: 0, fii: 0, fundo: 0 };
       // vendas (inclusive zerar o que saiu)
       for (const [id, p] of Object.entries(pos)) {
-        const v = p.valor - (alvo[id]?.valor ?? 0); if (v <= 1e-9) continue;
+        const v = venda(id, p); if (v <= 1e-9) continue;
         const frac = v / p.valor, baseVend = p.base * frac;
         ganhoMes[CATEGORIA_IR[p.k]] += v - baseVend;
         const c = custos ? v * CUSTO[p.k] : 0;
@@ -65,14 +80,9 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
         if (g > 0) { const t = g * ALIQ[cat]; caixa -= t; irTot += t; }
       }
       // compras
-      for (const [id, a] of Object.entries(alvo)) {
-        const atual = pos[id]?.valor ?? 0, v = a.valor - atual; if (v <= 1e-9) continue;
-        const c = custos ? v * CUSTO[a.k] : 0, liq = Math.min(v, caixa) - c;
-        if (liq <= 0) continue;
-        (pos[id] ||= { k: a.k, valor: 0, base: 0 }); pos[id].valor += liq; pos[id].base += liq + c;
-        caixa -= liq + c; custoTot += c; giroTot += v;
-      }
-    }
+      if (modo === "aportes") alocarPorDeficit();
+      else for (const [id, a] of Object.entries(alvo)) { const v = a.valor - (pos[id]?.valor ?? 0); if (v > 1e-9) comprar(id, a.k, v); }
+    } else alocarPorDeficit();        // meses sem revisão: o aporte vai para o que está abaixo da meta (nos dois modos)
     // 2) rende até F
     const v0 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
     // ativo sem dado no período (ex.: cotas de fundos ainda não publicadas pela CVM): rende o CDI do mês
@@ -86,7 +96,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
   let irLatente = 0;
   if (ir) for (const p of Object.values(pos)) { const g = p.valor - p.base; if (g > 0) irLatente += g * ALIQ[CATEGORIA_IR[p.k]]; }
   return { serie, metricas: metricas(serie), final, final_liquido: final - irLatente, custos: custoTot, ir_pago: irTot, ir_latente: irLatente,
-    giro_anual: giroTot / capital / (meses.length / 12) };
+    aportado, giro_anual: giroTot / ((capital + aportado) / 2) / (meses.length / 12) };
 }
 
 if (process.argv[1]?.endsWith("simular.mjs")) {

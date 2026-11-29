@@ -19,7 +19,8 @@ const TICKERS = { acoes: "BOVA11", small: "SMAL11", fiis: "XFIX11", intl: "IVVB1
 const CESTA_FII = ["HGLG11", "KNRI11", "XPML11", "VISC11", "HGRE11", "MXRF11", "KNCR11", "BCFF11", "HGBS11", "HGCR11", "BRCR11", "JSRE11"];
 const RENDIMENTO_FII_MES = 0.006;
 const ALVOS = { conservador: 0.04, moderado: 0.08, arrojado: 0.13 };
-const LIMITE = 0.30;    // concentração máxima de uma classe na parte de risco
+const LIMITE = 0.30;
+const MIN_RF = 0.15;    // renda fixa mínima em qualquer perfil    // concentração máxima de uma classe na parte de risco
 const NOMES = { conservador: "Conservador", moderado: "Moderado", arrojado: "Arrojado", iguais: "Pesos iguais (padrão anterior)" };
 
 // 1) preços diários 2019–2023 (só os 4 ETFs) + painel 2024+ já ajustado
@@ -108,7 +109,9 @@ if (process.argv[1]?.endsWith("perfis.mjs")) {
     return { volatilidade_hist: m.carteira.volatilidade, retorno_aa: m.carteira.anualizado, maior_queda: m.carteira.maior_queda, pior_mes: Math.min(...h.map((x) => x.carteira)),
       crises: Object.fromEntries(Object.entries(episodios).map(([n, [a, b]]) => [n, h.filter((x) => x.mes >= a && x.mes <= b).reduce((p, x) => p * (1 + x.carteira), 1) - 1])) }; };
   for (const [p, alvo] of Object.entries(ALVOS)) {
-    const a = Math.min(1, alvo / volRisco);          // sem alavancagem: se a meta for maior que a da parte de risco, fica 100% em risco
+    // sem alavancagem e com no mínimo 15% em renda fixa em qualquer perfil (regra ARCA do Primo Rico; no backtest de variantes,
+    // o Arrojado com 15% de caixa rendeu mais e caiu menos que com 0%)
+    const a = Math.min(1 - MIN_RF, alvo / volRisco);
     const pc = { rf: 1 - a, ...Object.fromEntries(risco.map((k) => [k, a * w[k]])) };
     perfis[p] = { nome: NOMES[p], vol_alvo: alvo, pesos_classe: pc, ...resumo(pc) };
   }

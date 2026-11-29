@@ -9,7 +9,7 @@ const anterior = antF && fs.existsSync(antF) ? JSON.parse(fs.readFileSync(antF, 
 
 // ---------------------------------------------------------------- REGRAS (ajuste aqui)
 export const REGRAS = {
-  max_por_segmento: 5,
+  max_por_segmento: Number(process.env.MAX_SEG) || 5,
   zona_permanencia: 10,        // ativo da carteira fica enquanto estiver no top 10 do segmento
   margem_troca: 10,
   margem_tesouro: 0.5,

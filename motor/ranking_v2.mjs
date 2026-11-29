@@ -45,7 +45,15 @@ const FIN = new Set([20, 31, 37, 35]);
 import { fileURLToPath } from "node:url";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PESOS = JSON.parse(fs.readFileSync(process.env.PESOS || path.join(RAIZ, "config", "pesos.json"), "utf8"));
-const COMPLETA = process.env.SAIDA_COMPLETA === "1";      // lista todos os ativos com subnotas (para a calibração)
+const COMPLETA = process.env.SAIDA_COMPLETA === "1";
+// variantes de teste (não usadas no sistema oficial):
+//  FILTRO_SARDINHA=1 -> sem estatais (CVM), lucro em todos os últimos 5 anos e Dív.líq/EBITDA < 3 (não financeiras)
+//  FILTRO_BAZIN=1    -> ações e bancos só com dividend yield de 12 meses >= 6%
+const ESTATAIS = new Set(fs.existsSync(process.env.ESTATAIS || path.join(RAIZ, "dados", "estatais.txt"))
+  ? fs.readFileSync(process.env.ESTATAIS || path.join(RAIZ, "dados", "estatais.txt"), "utf8").split(/\r?\n/).filter((l) => l && !l.startsWith("#")) : []);
+const passaSardinha = (r) => process.env.FILTRO_SARDINHA !== "1" ||
+  (!ESTATAIS.has(r.papel) && r.anos_lucro >= 4.99 && (r.fin || (Number.isFinite(r.dle) && r.dle < 3)));
+const passaBazin = (r) => process.env.FILTRO_BAZIN !== "1" || r.dy >= 6;      // lista todos os ativos com subnotas (para a calibração)
 const optCsv = (arq) => (fs.existsSync(path.join(dir, arq)) ? readCsv(arq) : []);
 const NEG = Object.fromEntries(optCsv("negociacao.csv").map((r) => [r.ticker, r]));      // COTAHIST B3, 3 meses
 const FUND = Object.fromEntries(optCsv("fundamentos.csv").map((r) => [r.ticker, r]));    // DFP CVM
@@ -139,8 +147,8 @@ const linhaAcao = (r) => ({ papel: r.papel, setor: r.grupo, base: r.base, nota: 
 const acoesRaw = readCsv("acoes.csv");
 const { d: acoes, excl } = prepAcoes(acoesRaw, 5e6); // liquidez mínima R$ 5 mi/dia para o top geral
 notaAcoes(acoes);
-const listaFin = acoes.filter((r) => r.fin).sort((a, b) => b.nota - a.nota).map(linhaAcao);
-const listaAcoes = acoes.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).map(linhaAcao);
+const listaFin = acoes.filter((r) => r.fin && passaSardinha(r) && passaBazin(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
+const listaAcoes = acoes.filter((r) => !r.fin && passaSardinha(r) && passaBazin(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
 const topFin = listaFin.slice(0, 10), topAcoes = listaAcoes.slice(0, 10);
 
 // SMALL CAPS: carteira SMLL (B3) se fornecida; senão, valor de mercado < R$ 10 bi
@@ -149,7 +157,7 @@ if (smllFile && fs.existsSync(smllFile)) smll = new Set(fs.readFileSync(smllFile
 const { d: scBase } = prepAcoes(acoesRaw, 1e6);    // small caps: liquidez mínima R$ 1 mi/dia
 const sc = scBase.filter((r) => smll ? smll.has(r.papel) : r.mcap_bi < 10);
 notaAcoes(sc, true);
-const listaSmall = sc.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).map(linhaAcao);
+const listaSmall = sc.filter((r) => !r.fin && passaSardinha(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
 const topSmall = listaSmall.slice(0, 10);
 
 // ------------------------------------------------------------------ FIIs

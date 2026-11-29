@@ -176,6 +176,29 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
     <p class="meta" id="evnota"></p>
   </section>
 
+  <section id="comparacao">
+    <h2>Comparação com critérios públicos do mercado</h2>
+    <p class="lead">Critérios que Primo Rico, Me Poupe!, Investidor Sardinha/AUVP, Suno, Rico e EQI divulgam abertamente (a maior parte do método deles é paga e não foi considerada), comparados com este sistema e testados no mesmo backtest.</p>
+    <div class="tbl"><table>
+      <tr><th class="l">Tema</th><th class="l">O que eles divulgam</th><th class="l">Este sistema</th><th class="l">Situação</th></tr>
+      <tr><td class="l">Classes</td><td class="l">ARCA (Primo Rico): ações, FIIs, caixa e exterior, cada classe entre 15% e 40%</td><td class="l">Mesmas classes; mínimo de 15% em renda fixa em todos os perfis</td><td class="l"><span class="chip">alinhado</span></td></tr>
+      <tr><td class="l">Base da renda fixa</td><td class="l">Me Poupe!: reserva em Tesouro Selic ou CDB com pelo menos 95–100% do CDI</td><td class="l">Tesouro Selic sempre; fundo só se superar o Selic</td><td class="l"><span class="chip">alinhado</span></td></tr>
+      <tr><td class="l">Exterior</td><td class="l">Primo Rico: essencial, por ETF; EQI: 10% nos perfis (out/2024)</td><td class="l">ETFs, 1 por índice; 15–25% conforme o perfil</td><td class="l"><span class="chip">alinhado, com mais peso que a EQI</span></td></tr>
+      <tr><td class="l">Dívida e lucro</td><td class="l">Sardinha: Dív.líq/EBITDA &lt; 3, lucro há 10 anos, setor perene, sem estatais</td><td class="l">Alerta acima de 3,5; consistência de 5 anos medida (peso 0); estatais permitidas</td><td class="l"><span class="chip">parcial · testado abaixo</span></td></tr>
+      <tr><td class="l">Dividendos</td><td class="l">Suno: histórico consistente; Bazin: DY ≥ 6%</td><td class="l">Mediana de 3 anos (padrão IDIV), sem corte fixo</td><td class="l"><span class="chip">parcial · testado abaixo</span></td></tr>
+      <tr><td class="l">Preço</td><td class="l">Suno: preço-teto com margem de segurança</td><td class="l">Comparação relativa com os pares (sem preço-teto)</td><td class="l"><span class="chip">diferente</span></td></tr>
+      <tr><td class="l">Número de ativos</td><td class="l">Primo Rico: até ~15; Rico (dividendos): 8 ações</td><td class="l">Cerca de 27 posições</td><td class="l"><span class="chip">diferente · testado abaixo</span></td></tr>
+      <tr><td class="l">Rebalanceamento</td><td class="l">AUVP: pelos aportes, sem vender; Primo Rico: volta às metas</td><td class="l">Trimestral, com venda e compra</td><td class="l"><span class="chip">testado abaixo</span></td></tr>
+      <tr><td class="l">Leitura de cenário</td><td class="l">EQI e Primo Rico ajustam pela conjuntura</td><td class="l">Não ajusta (regras fixas, para manter a imparcialidade); macro só informativo</td><td class="l"><span class="chip">diferente, de propósito</span></td></tr>
+      <tr><td class="l">Método</td><td class="l">Rico (RICO11): 100% dados, ranking mensal, testado no histórico</td><td class="l">Regras e dados públicos, ranking mensal, revisão trimestral, backtest</td><td class="l"><span class="chip">alinhado</span></td></tr>
+    </table></div>
+    <h3>Variantes testadas (jan/2025–nov/2026)</h3>
+    <div class="tbl"><table id="vsel"></table></div>
+    <div class="tbl"><table id="valoc"></table></div>
+    <p class="crit">Resultado: só a regra ARCA (mínimo de 15% em renda fixa) melhorou retorno e risco ao mesmo tempo, e foi adotada nos perfis. O rebalanceamento pelos aportes (AUVP) rendeu igual e pagou menos IR: é uma opção válida para quem faz aportes mensais. As demais não melhoraram depois de custos e IR, e a diferença é pequena demais para concluir com 23 meses.</p>
+    <p class="meta">Fontes: InfoMoney (método ARCA, 2021 e entrevista 2022), resumo do livro Me Poupe! (Voitto), AUVP (nosso processo), entrevista de Raul Sena (resumo de terceiros), Suno (guia de carteiras, preço-teto, Bazin), Rico (RICO11, carteira de dividendos), EQI (alocação recomendada out/2024). Cada pessoa ou casa pode ter critérios adicionais não públicos.</p>
+  </section>
+
   <section id="historico">
     <h2>Histórico de revisões</h2>
     <div class="tbl"><table id="htab"></table></div>
@@ -478,6 +501,18 @@ async function abrirFicha(id) {
 document.addEventListener("click", (e) => { const b = e.target.closest(".tkb"); if (b) abrirFicha(b.dataset.id); });
 document.getElementById("fclose").onclick = () => document.getElementById("ficha").close();
 document.getElementById("ficha").addEventListener("click", (e) => { if (e.target.id === "ficha") e.target.close(); });
+
+// ---------------- variantes inspiradas em critérios públicos
+const VR = __VARIANTES__;
+if (VR) {
+  const brl0 = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+  document.getElementById("vsel").innerHTML = `<tr><th class="l">Seleção de ativos</th><th>2025</th><th>2026</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>Com custos, IR e aportes</th><th>Ativos</th></tr>` +
+    VR.selecao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.total.acumulado)}">${pctf(v.total.acumulado, 1)}</td>
+      <td>${pctf(v.total.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.total.maior_queda, 1)}</td><td class="${cls(v.com_custos_ir.acumulado)}">${pctf(v.com_custos_ir.acumulado, 1)}</td><td>${v.n_ativos}</td></tr>`).join("");
+  document.getElementById("valoc").innerHTML = `<tr><th class="l">Divisão e rebalanceamento (com custos, IR e aportes de ${brl0(VR.aporte)}/mês)</th><th>2025</th><th>2026</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>IR pago</th></tr>` +
+    VR.alocacao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.acumulado)}">${pctf(v.acumulado, 1)}</td>
+      <td>${pctf(v.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.maior_queda, 1)}</td><td>${brl0(v.ir_pago)}</td></tr>`).join("");
+}
 
 // ---------------- histórico de revisões
 const HIST = __HIST__;
