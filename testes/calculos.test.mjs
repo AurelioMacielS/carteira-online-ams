@@ -124,3 +124,16 @@ test("patrimônio e lucro dos controladores (sem minoritários)", async () => {
   const ie = indicadoresEmpresa([dfp], "2026-04-01");
   assert.equal(ie.b.PLc, 500); assert.equal(ie.ttm.LLc, 50);
 });
+test("Tesouro: título de referência, retorno de 12 meses líquido de custódia e nível ajustado", async () => {
+  const { referenciasEm, nivelTesouroEm, CUSTODIA_AA } = await import("../motor/tesouro.mjs");
+  const serie = (id, tipo, venc, pts) => ({ id, tipo, venc, nome: id.slice(3), s: pts });
+  const S = {
+    "TD:Tesouro Selic 2029": serie("TD:Tesouro Selic 2029", "selic", "2029-03-01", [["2025-01-02", 100, 0.1], ["2026-01-02", 114, 0.1]]),
+    "TD:Tesouro Selic 2026": serie("TD:Tesouro Selic 2026", "selic", "2026-03-01", [["2025-01-02", 100, 0.1], ["2026-01-02", 114, 0.1]]),
+  };
+  const r = referenciasEm(S, "2026-01-02");
+  assert.equal(r.selic.id, "TD:Tesouro Selic 2029");                 // o de 2026 vence em menos de 1 ano: fica de fora
+  perto(r.selic.ret12, 0.14 - CUSTODIA_AA, 1e-9);
+  const n0 = nivelTesouroEm(S, "TD:Tesouro Selic 2029", "2025-01-02"), n1 = nivelTesouroEm(S, "TD:Tesouro Selic 2029", "2026-01-02");
+  perto(n1 / n0, 1.14 * Math.exp(-CUSTODIA_AA * 365 / 365.25), 1e-6);
+});

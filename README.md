@@ -39,6 +39,14 @@ Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no top
 - `backtest/simular.mjs`: custos, IR e frequência de troca → `historico/simulacoes.json`.
 - `motor/risco.mjs`: risco da carteira atual (volatilidade, perda num mês ruim, contribuição por segmento, crises) → `historico/risco.json`.
 
+## Fase 3 (Tesouro, consistência, macro e fichas)
+
+- `motor/tesouro.mjs`: preços e taxas oficiais do Tesouro Direto (Tesouro Transparente). Na renda fixa da carteira, o Tesouro Selic
+  entra sempre; fundos DI e de crédito privado só entram se renderam 0,5 ponto acima dele em 12 meses (`RF_AMPLA=1` inclui as demais categorias).
+- Consistência de 5 anos (anos com lucro, estabilidade do ROE, anos com lucro crescente): medida, com peso 0 até a evidência justificar.
+- `coleta/macro.mjs`: Selic, IPCA, dólar e Boletim Focus (informativo) → `dados/macro.json`.
+- `motor/fichas.mjs`: ficha de cada ativo (clique no ticker na página) → `docs/fichas.json`.
+
 ## Pastas
 
 | Pasta | Conteúdo |

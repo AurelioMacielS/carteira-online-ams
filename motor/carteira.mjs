@@ -11,7 +11,13 @@ const anterior = antF && fs.existsSync(antF) ? JSON.parse(fs.readFileSync(antF, 
 export const REGRAS = {
   max_por_segmento: 5,
   zona_permanencia: 10,        // ativo da carteira fica enquanto estiver no top 10 do segmento
-  margem_troca: 10,            // novo destaque substitui o mais fraco só se a nota for 10+ pontos maior
+  margem_troca: 10,
+  margem_tesouro: 0.5,
+  // categorias de fundos que disputam vaga com o Tesouro. Padrão: só pós-fixados (o risco da renda fixa nos perfis é o do CDI).
+  // RF_AMPLA=1 inclui multimercado, inflação e soberano (comparados ao título equivalente).
+  rf_categorias: process.env.RF_AMPLA === "1"
+    ? ["RF baixa duração (pós/DI)", "RF crédito privado", "Multimercado", "RF inflação (IPCA)", "RF soberano / grau de inv.", "RF soberano / grau de inv. / inflação"]
+    : ["RF baixa duração (pós/DI)", "RF crédito privado"],         // pontos percentuais em 12 meses que um fundo precisa render acima do Tesouro equivalente            // novo destaque substitui o mais fraco só se a nota for 10+ pontos maior
   max_alertas: 1,              // 2 ou mais alertas = não entra / sai
   // revisão trimestral (Fase 2: com custos e IR, trocar a cada 3 meses rendeu mais que todo mês). Fora desses meses só sai
   // quem tem 2+ alertas ou deixa de aparecer no ranking; vagas abertas são preenchidas. REVISAO=1 força revisão completa.
@@ -35,16 +41,43 @@ const SEG = {
   bancos: { nome: "Bancos e seguros", lista: R.acoes.lista_fin || R.acoes.financeiras, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 3 },
   small:  { nome: "Small caps", lista: R.small.lista || R.small.top, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 1 },
   fiis:   { nome: "FIIs", lista: R.fiis.lista || R.fiis.top, id: (r) => r.papel, grupo: (r) => r.segmento, maxGrupo: 2 },
-  fundos: { nome: "Fundos", lista: fundosCats.flatMap((c) => (R.fundos[c]?.top || []).map((r) => ({ ...r, categoria: c }))),
-            id: (r) => r.cnpj, grupo: (r) => r.categoria, maxGrupo: 1, ordenar: false },
+  // lista preenchida abaixo (depende de elegivel)
+  fundos: { nome: "Renda fixa (Tesouro e fundos)", lista: [], id: (r) => r.cnpj, grupo: (r) => r.categoria, maxGrupo: 1, ordenar: false },
   intl:   { nome: "Internacionais (ETFs)", lista: E["ações exterior"].top, id: (r) => r.ticker, grupo: (r) => familiaEtf(r.indice), maxGrupo: 1 },
 };
 
+// Renda fixa (Fase 3): Tesouro Selic sempre (âncora); em cada categoria, o melhor fundo só entra se rendeu em 12 meses
+// pelo menos MARGEM_TD acima do título equivalente do Tesouro (já líquido de custódia); senão, entra o próprio título.
+//   DI/baixa duração, crédito privado e multimercado -> Tesouro Selic · inflação -> Tesouro IPCA+ (~5 anos) · soberano -> Prefixado (~3 anos)
+function listaRendaFixa() {
+  const T = R.tesouro || {}, MARGEM = REGRAS.margem_tesouro;
+  const td = (k, cat) => T[k] ? { cnpj: T[k].id, nome: T[k].nome, categoria: cat, nota: 100, ret12: T[k].ret12 != null ? +(T[k].ret12 * 100).toFixed(2) : null,
+    alertas: [], tesouro: true } : null;
+  const melhorFundo = (cat) => (R.fundos[cat]?.top || []).map((r) => ({ ...r, categoria: cat })).find((r) => elegivel("fundos", r));
+  const escolhidos = [], resto = [];
+  const selic = td("selic", "Tesouro Selic");
+  if (selic) escolhidos.push(selic);
+  const regra = [["RF baixa duração (pós/DI)", "selic"], ["RF crédito privado", "selic"], ["Multimercado", "selic"],
+    ["RF inflação (IPCA)", "ipca"], ["RF soberano / grau de inv.", "pre"], ["RF soberano / grau de inv. / inflação", "pre"]];
+  for (const [cat, k] of regra) {
+    if (!R.fundos[cat] || !REGRAS.rf_categorias.includes(cat)) continue;
+    const f = melhorFundo(cat), ref = T[k]?.ret12;
+    const venceTD = f && (ref == null || f.ret12 >= (ref * 100) + MARGEM);
+    if (venceTD) escolhidos.push({ ...f, motivo_rf: ref == null ? "sem título de referência" : `rendeu ${f.ret12}% x ${(ref * 100).toFixed(1)}% do ${T[k].nome}` });
+    else if (k !== "selic") { const t = td(k, cat); if (t && !escolhidos.some((e) => e.cnpj === t.cnpj)) escolhidos.push(t); }
+    // os demais fundos da categoria ficam só como referência de permanência (não preenchem vaga nova)
+    for (const r of R.fundos[cat]?.top || []) if (!f || r.cnpj !== f.cnpj || !venceTD) resto.push({ ...r, categoria: cat, so_permanencia: true });
+  }
+  // sem dados do Tesouro (arquivos antigos): comportamento anterior, só fundos
+  if (!R.tesouro) return fundosCats.flatMap((cat) => (R.fundos[cat]?.top || []).map((r) => ({ ...r, categoria: cat })));
+  return [...escolhidos, ...resto.filter((r) => !escolhidos.some((e) => e.cnpj === r.cnpj))];
+}
 const elegivel = (seg, r) => {
   const al = r.alertas || [];
   if (seg === "fundos") return !al.some((a) => ALERTA_FUNDO_BLOQUEIA.test(a));
   return al.length <= REGRAS.max_alertas;
 };
+SEG.fundos.lista = listaRendaFixa();
 const nomeAtivo = (r) => r.papel || r.ticker || r.nome;
 
 const mesCart = (outF.match(/(\d{4})-(\d{2})/) || [])[2];
@@ -57,9 +90,9 @@ for (const [k, S] of Object.entries(SEG)) {
   const lista = S.ordenar === false ? S.lista : [...S.lista].sort((a, b) => b.nota - a.nota);
   // posição do ativo no ranking do seu segmento (fundos: dentro da categoria)
   const pos = new Map();
-  if (k === "fundos") fundosCats.forEach((c) => (R.fundos[c]?.top || []).forEach((r, i) => pos.set(r.cnpj, i + 1)));
+  if (k === "fundos") { lista.forEach((r, i) => pos.set(r.cnpj, i + 1)); }
   else lista.forEach((r, i) => pos.set(S.id(r), i + 1));
-  const atual = lista.filter((r) => !usados.has(S.id(r)) && elegivel(k, r) && (reservado.get(S.id(r)) ?? k) === k);
+  const atual = lista.filter((r) => !usados.has(S.id(r)) && elegivel(k, r) && (reservado.get(S.id(r)) ?? k) === k && !r.so_permanencia);
   const cont = {}, escolhidos = [];
   const cabe = (r) => (cont[S.grupo(r)] || 0) < S.maxGrupo;
   const add = (r, motivo) => { escolhidos.push({ ...r, _id: S.id(r), _pos: pos.get(S.id(r)), _motivo: motivo });
@@ -75,9 +108,9 @@ for (const [k, S] of Object.entries(SEG)) {
     for (const h of anterior.segmentos[k].ativos) {
       const novo = lista.find((r) => S.id(r) === h.id);
       const p = pos.get(h.id);
-      if (novo && p <= zona && elegivel(k, novo) && !usados.has(h.id) && cabe(novo)) add(novo, "mantido");
+      if (novo && p <= zona && elegivel(k, novo) && !usados.has(h.id) && cabe(novo) && !(revisao && novo.so_permanencia)) add(novo, "mantido");
       else mudancas.push({ segmento: S.nome, tipo: "sai", ativo: h.nome,
-        motivo: !novo || !p ? "saiu do ranking" : p > zona ? `caiu para #${p} (fora do top ${zona})`
+        motivo: !novo || !p ? "saiu do ranking" : revisao && novo.so_permanencia ? "rendeu menos que o Tesouro equivalente + margem" : p > zona ? `caiu para #${p} (fora do top ${zona})`
           : !elegivel(k, novo) ? "alertas: " + novo.alertas.join("; ") : usados.has(h.id) ? "já está em outro segmento" : "limite de diversificação" });
     }
     // 2) troca por destaque: candidato com nota ≥ mais fraco + margem (só nos meses de revisão)

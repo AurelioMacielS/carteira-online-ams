@@ -225,7 +225,14 @@ export function indicadoresEmpresa(lista, D) {
   }
   // anuais (F-Score, Altman, Dív/EBITDA) com o DFP mais recente e o anterior, como no live
   const dfpAnt = dfps.find((d) => d.ref.slice(0, 4) === String(Number(dfp?.ref.slice(0, 4)) - 1));
-  return { ult, dfp, ttm, b, acoes, cresc, anual: dfp ? fundamentosAnuais(dfp.ult, dfp.pen, dfp.acoes, dfpAnt?.acoes) : null, nome: ult.nome, cvm: ult.cvm };
+  // consistência dos últimos 5 exercícios (DFP): anos com lucro, estabilidade do ROE e anos em que o lucro cresceu
+  const anuais = dfps.slice(-5).map((d) => { const u = d.ult, ll = u["3.11.01"] || u["3.11"] || u.LL, pl = (u.PL ?? u["2.03"]) - (u["2.03.09"] || 0);
+    return { ll, roe: pl > 0 && ok(ll) ? ll / pl * 100 : NaN }; });
+  const roes = anuais.map((x) => x.roe).filter(ok);
+  const dp = roes.length >= 3 ? Math.sqrt(roes.reduce((s, x) => s + (x - roes.reduce((a, b) => a + b, 0) / roes.length) ** 2, 0) / (roes.length - 1)) : NaN;
+  const consist = anuais.length >= 3 ? { anos_lucro: anuais.filter((x) => x.ll > 0).length / anuais.length * 5, roe_dp: dp,
+    lucro_cresc: anuais.slice(1).filter((x, i) => ok(x.ll) && ok(anuais[i].ll) && x.ll > anuais[i].ll).length / (anuais.length - 1) * 4 } : null;
+  return { ult, dfp, ttm, b, acoes, cresc, consist, anual: dfp ? fundamentosAnuais(dfp.ult, dfp.pen, dfp.acoes, dfpAnt?.acoes) : null, nome: ult.nome, cvm: ult.cvm };
 }
 
 // Piotroski F-Score, Altman Z'' (emergentes) e Dívida líquida/EBITDA a partir de um exercício (u) e do anterior (p)

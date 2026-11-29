@@ -6,11 +6,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { contexto, gravarDados, dyFiiNoMes, cotaFundoEm, cdiPeriodo } from "./dados_em.mjs";
+import { contexto, gravarDados, dyFiiNoMes, cotaFundoEm, cdiPeriodo, ultimaCotaFundo } from "./dados_em.mjs";
 import { precoEm, retornoTotal } from "../motor/pit.mjs";
 import { metricas } from "../motor/metricas.mjs";
 
 const inicio = process.argv[2] || "2025-01";
+const diaMenos = (d, n) => { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() - n); return x.toISOString().slice(0, 10); };
 const fimMes = (a, m) => new Date(Date.UTC(a, m, 0)).toISOString().slice(0, 10);   // último dia do mês m (1-12)
 const ctx = await contexto();
 // último pregão disponível no COTAHIST
@@ -52,7 +53,8 @@ for (let i = 0; i < datas.length; i++) {
     for (const a of s.ativos) {
       pesoTot += a.peso;
       let r;
-      if (k === "fundos") { const q0 = cotaFundoEm(ctx, a.id, D), q1 = cotaFundoEm(ctx, a.id, F); r = q0 > 0 && q1 > 0 ? q1 / q0 - 1 : NaN; }
+      if (k === "fundos" && !a.id.startsWith("TD:") && ultimaCotaFundo(ctx, a.id) < diaMenos(F, 7)) r = NaN;   // CVM ainda não publicou as cotas do mês
+      else if (k === "fundos") { const q0 = cotaFundoEm(ctx, a.id, D), q1 = cotaFundoEm(ctx, a.id, F); r = q0 > 0 && q1 > 0 ? q1 / q0 - 1 : NaN; }
       else {
         const p0 = precoEm(ctx.painel[a.id], D), p1 = precoEm(ctx.painel[a.id], F);
         if (!(p0 > 0 && p1 > 0)) r = NaN;

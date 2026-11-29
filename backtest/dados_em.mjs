@@ -5,6 +5,7 @@ import path from "node:path";
 import readline from "node:readline";
 import { CACHE, painelPrecos, demonstracoes, indicadoresEmpresa, precoEm, negociacao, volatilidade, lerProventos, somaProventos, num, ok,
   eventosSocietarios, ajustarProventos } from "../motor/pit.mjs";
+import { carregarTesouro, referenciasEm, nivelTesouroEm } from "../motor/tesouro.mjs";
 
 async function* linhas(f) { for await (const l of readline.createInterface({ input: fs.createReadStream(f, { encoding: "latin1" }), crlfDelay: Infinity })) yield l; }
 async function lerCsv(f, filtro) {
@@ -43,7 +44,8 @@ export async function contexto() {
   console.log("carregando FIIs…"); const fii = await carregarFiis();
   console.log("carregando fundos…"); const fundos = await carregarFundos();
   const cdi = await carregarCdi();
-  return { painel, docs, prov, cnpjDe, acoesPorUnit, setorDe, setorEmp, fii, fundos, cdi };
+  const tesouro = carregarTesouro(path.join(CACHE, "tesouro", "precos.csv"));
+  return { painel, docs, prov, cnpjDe, acoesPorUnit, setorDe, setorEmp, fii, fundos, cdi, tesouro };
 }
 
 // ------------------------------------------------------------------ AÇÕES EM D
@@ -76,7 +78,8 @@ export function acoesEm(ctx, D) {
       evebitda: ev / (ttm["3.05"] + Math.abs(ttm["7.04.01"] || 0)), mebit: ttm["3.05"] / ttm["3.01"] * 100, mliq: ttm.LLc / ttm["3.01"] * 100,
       lcorr: b["1.01"] / b["2.01"], roic: ttm["3.05"] * 0.66 / (pl + divida) * 100, roe: ttm.LLc / pl * 100,
       liq2m_mil: neg2[t].vol_dia / 1e3, pl_mil: pl, divliq_pl: (divida - caixa) / pl, cresc5a: ie.cresc,
-      mom: momento(painel[t], D), vol12: volatilidade(painel[t], D) });
+      mom: momento(painel[t], D), vol12: volatilidade(painel[t], D),
+      anos_lucro: ie.consist?.anos_lucro, roe_dp: ie.consist?.roe_dp, lucro_cresc: ie.consist?.lucro_cresc });
     if (ie.anual) fund.push({ ticker: t, cnpj, exercicio: ie.dfp.ref.slice(0, 4), ...ie.anual });
     empresas[t.slice(0, 4)] = Math.max(empresas[t.slice(0, 4)] || 0, mcap);
   }
@@ -257,14 +260,17 @@ export function fundosEm(ctx, Dpedido) {
   }
   return { data: D, cdi12: r2(cdi12 * 100), cols: ["nome", "gestor", "cnpj", "anbima", "ret12", "ret6", "vol", "mdd", "sharpe", "pl_mi", "cotistas", "nota"], cats };
 }
-export function cotaFundoEm(ctx, cnpj, D) { const s = ctx.fundos.series[cnpj]; if (!s) return NaN; let r = NaN; for (const x of s) { if (x[0] <= D) r = x[1]; else break; } return r; }
+export function ultimaCotaFundo(ctx, cnpj) { return ctx.fundos.series[cnpj]?.at(-1)?.[0] || ""; }
+export function cotaFundoEm(ctx, cnpj, D) {
+  if (cnpj.startsWith("TD:")) return nivelTesouroEm(ctx.tesouro, cnpj, D);      // título do Tesouro (líquido de custódia)
+  const s = ctx.fundos.series[cnpj]; if (!s) return NaN; let r = NaN; for (const x of s) { if (x[0] <= D) r = x[1]; else break; } return r; }
 
 // ------------------------------------------------------------------ GRAVA A PASTA DE DADOS DE D
 const csvTxt = (cols, rows) => [cols.join(";"), ...rows.map((r) => cols.map((c) => (r[c] === undefined || r[c] === null || (typeof r[c] === "number" && !ok(r[c])) ? "" : typeof r[c] === "number" ? +r[c].toFixed(6) : r[c])).join(";"))].join("\n") + "\n";
 export function gravarDados(ctx, D, dir) {
   fs.mkdirSync(dir, { recursive: true });
   const a = acoesEm(ctx, D);
-  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a", "mom", "vol12"], a.linhas));
+  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a", "mom", "vol12", "anos_lucro", "roe_dp", "lucro_cresc"], a.linhas));
   fs.writeFileSync(path.join(dir, "fundamentos.csv"), csvTxt(["ticker", "cnpj", "exercicio", "fscore", "fscore_max", "altman_z", "divliq_ebitda", "roa"], a.fund));
   fs.writeFileSync(path.join(dir, "negociacao.csv"), csvTxt(["ticker", "presenca", "vol_medio_mi", "preco_medio", "fech_ultimo"], a.negs));
   fs.writeFileSync(path.join(dir, "smll.txt"), a.smll.join("\n") + "\n");
@@ -273,6 +279,7 @@ export function gravarDados(ctx, D, dir) {
   fs.writeFileSync(path.join(dir, "fii_cvm.csv"), csvTxt(["ticker", "cotistas", "tx_adm_12m", "meses", "pct_imoveis", "pct_recebiveis", "pct_fii", "dy_mes", "vacancia", "inadimplencia", "concentracao", "n_imoveis_cvm"], f.cvm));
   if (fs.existsSync("dados/fii_segmentos.csv")) fs.copyFileSync("dados/fii_segmentos.csv", path.join(dir, "fii_segmentos.csv"));
   fs.writeFileSync(path.join(dir, "fundos_top.json"), JSON.stringify(fundosEm(ctx, D)));
+  fs.writeFileSync(path.join(dir, "tesouro.json"), JSON.stringify({ data: D, titulos: referenciasEm(ctx.tesouro || {}, D) }));
   // ETFs: base manual (taxa, PL) + liquidez e preço em D
   const neg3 = negociacao(ctx.painel, D, 3);
   const base = fs.readFileSync("dados/etfs_base.csv", "utf8").trim().split(/\r?\n/);

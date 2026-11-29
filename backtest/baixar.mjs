@@ -67,6 +67,8 @@ for (let k = 1; k <= 2; k++) {
 }
 
 let falhas = 0;
+try { const { baixarTesouro } = await import("../motor/tesouro.mjs"); await baixarTesouro(CACHE); console.log("  ok: Tesouro Direto (preços e taxas)"); }
+catch (e) { falhas++; console.log("FALHA: Tesouro", String(e)); }
 for (const [url, nome, atual] of tarefas) {
   try { await baixar(url, nome, { atual }); } catch (e) { falhas++; console.log("FALHA:", String(e)); }
 }

@@ -5,6 +5,11 @@
   "max_por_segmento": 5,
   "zona_permanencia": 10,
   "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
   "max_alertas": 1,
   "meses_revisao": [
    1,
@@ -271,17 +276,17 @@
    ]
   },
   "fundos": {
-   "nome": "Fundos",
+   "nome": "Renda fixa (Tesouro e fundos)",
    "peso": 36.4,
    "ativos": [
     {
-     "id": "13.823.084/0001-05",
-     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
-     "grupo": "RF crédito privado",
-     "nota": 81.9,
-     "posicao": 5,
+     "id": "TD:Tesouro Selic 2028",
+     "nome": "Tesouro Selic 2028",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
      "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
@@ -290,42 +295,20 @@
      "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
      "grupo": "RF baixa duração (pós/DI)",
      "nota": 89.1,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 7.3,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
     {
-     "id": "42.774.627/0001-40",
-     "nome": "V8 CASH PLATINUM CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
-     "grupo": "RF soberano / grau de inv.",
-     "nota": 83.1,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "09.814.233/0001-00",
-     "nome": "BTG PACTUAL TESOURO IPCA GERAL FUNDO DE INVESTIMENTO RENDA FIXA",
-     "grupo": "RF inflação (IPCA)",
-     "nota": 82.4,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "42.698.615/0001-83",
-     "nome": "ITAÚ ARTAX MULTIMERCADO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC RESP L",
-     "grupo": "Multimercado",
-     "nota": 84.1,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 7.3,
+     "id": "49.647.466/0001-72",
+     "nome": "BRADESCO SOLARO FI FINANCEIRO - CIC RF CRED PRIV LP - RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 82.6,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     }
@@ -393,54 +376,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Fundos",
-   "tipo": "sai",
-   "ativo": "PORTO SEGURO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADO ",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "sai",
-   "ativo": "VINLAND MACRO SELEÇÃO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC MULTIMER",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "sai",
-   "ativo": "ITAÚ RENDA FIXA DIFERENCIADO CRÉDITO PRIVADO FUNDO DE INVESTIMENTO FIN",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "sai",
-   "ativo": "ICATU VANGUARDA INFLAÇÃO FIF - CI RENDA FIXA CRÉD PRIV LONGO PRAZO - R",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "entra",
-   "ativo": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "entra",
-   "ativo": "V8 CASH PLATINUM CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "entra",
-   "ativo": "BTG PACTUAL TESOURO IPCA GERAL FUNDO DE INVESTIMENTO RENDA FIXA",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "entra",
-   "ativo": "ITAÚ ARTAX MULTIMERCADO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC RESP L",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

@@ -5,6 +5,11 @@
   "max_por_segmento": 5,
   "zona_permanencia": 10,
   "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
   "max_alertas": 1,
   "meses_revisao": [
    1,
@@ -269,7 +274,7 @@
    ]
   },
   "fundos": {
-   "nome": "Fundos",
+   "nome": "Renda fixa (Tesouro e fundos)",
    "peso": 36.4,
    "ativos": [
     {
@@ -277,42 +282,20 @@
      "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
      "grupo": "RF baixa duração (pós/DI)",
      "nota": 90.3,
-     "posicao": 1,
+     "posicao": 3,
      "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
     {
-     "id": "42.774.627/0001-40",
-     "nome": "V8 CASH PLATINUM CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
-     "grupo": "RF soberano / grau de inv.",
-     "nota": 87.9,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "09.814.233/0001-00",
-     "nome": "BTG PACTUAL TESOURO IPCA GERAL FUNDO DE INVESTIMENTO RENDA FIXA",
-     "grupo": "RF inflação (IPCA)",
-     "nota": 83.1,
+     "id": "TD:Tesouro Selic 2029",
+     "nome": "Tesouro Selic 2029",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "42.698.615/0001-83",
-     "nome": "ITAÚ ARTAX MULTIMERCADO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC RESP L",
-     "grupo": "Multimercado",
-     "nota": 87.7,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
@@ -321,9 +304,9 @@
      "nome": "A1 HIGH GRADE PÓS FIXADO FEEDER 2 FIF DA CIC RENDA FIXA CRÉDITO PRIVAD",
      "grupo": "RF crédito privado",
      "nota": 92.7,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 7.3,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     }
@@ -402,18 +385,6 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "GARE11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "sai",
-   "ativo": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "entra",
-   "ativo": "A1 HIGH GRADE PÓS FIXADO FEEDER 2 FIF DA CIC RENDA FIXA CRÉDITO PRIVAD",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

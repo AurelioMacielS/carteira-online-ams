@@ -51,6 +51,9 @@ jobs:
       - name: Cadastro de tickers e fundamentos anuais (CVM)
         run: node coleta/cvm_cia.mjs
 
+      - name: Contexto macroeconômico (Banco Central, Focus)
+        run: node coleta/macro.mjs
+
       - name: Indicadores ponto no tempo (mesmo motor do backtest)
         run: node --max-old-space-size=12288 coleta/montar_mes.mjs
 
@@ -69,6 +72,7 @@ jobs:
           cp saida/resultado.json "historico/ranking_${MES}.json"
           node --max-old-space-size=8192 motor/risco.mjs "historico/carteira_${MES}.json"
           node motor/desempenho.mjs
+          node --max-old-space-size=8192 motor/fichas.mjs saida/resultado.json "historico/carteira_${MES}.json"
           node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
           node motor/resumo_issue.mjs "historico/carteira_${MES}.json" "$PAINEL"
 

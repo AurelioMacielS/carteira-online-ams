@@ -5,6 +5,11 @@
   "max_por_segmento": 5,
   "zona_permanencia": 10,
   "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
   "max_alertas": 1,
   "meses_revisao": [
    1,
@@ -267,61 +272,39 @@
    ]
   },
   "fundos": {
-   "nome": "Fundos",
+   "nome": "Renda fixa (Tesouro e fundos)",
    "peso": 36.4,
    "ativos": [
     {
-     "id": "18.719.154/0001-01",
-     "nome": "PORTO SEGURO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADO ",
+     "id": "TD:Tesouro Selic 2028",
+     "nome": "Tesouro Selic 2028",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 12.1,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "51.253.495/0001-00",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
      "grupo": "RF baixa duração (pós/DI)",
-     "nota": 83.4,
-     "posicao": 4,
+     "nota": 89.4,
+     "posicao": 2,
      "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
     {
-     "id": "04.899.128/0001-90",
-     "nome": "SULAMÉRICA EXCELLENCE FIF RENDA FIXA CRÉDITO PRIVADO DE RESPONSABILIDA",
-     "grupo": "RF soberano / grau de inv.",
-     "nota": 88.5,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "51.112.363/0001-50",
-     "nome": "ABSOLUTE HIDRA IPCA FI EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO",
-     "grupo": "RF inflação (IPCA)",
-     "nota": 89.2,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "35.505.971/0001-78",
-     "nome": "SPX SEAHAWK FIF CIC RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO RESP LIMITA",
+     "id": "32.387.924/0001-89",
+     "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA",
      "grupo": "RF crédito privado",
-     "nota": 84.1,
-     "posicao": 4,
+     "nota": 88.2,
+     "posicao": 3,
      "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "36.249.245/0001-02",
-     "nome": "VINLAND MACRO SELEÇÃO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC MULTIMER",
-     "grupo": "Multimercado",
-     "nota": 83.5,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     }

@@ -12,6 +12,7 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { lerProventos, retornoTotal, eventosSocietarios, ajustarProventos } from "./pit.mjs";
+import { carregarTesouro, nivelTesouroEm } from "./tesouro.mjs";
 
 const status = JSON.parse(fs.readFileSync("dados/status.json", "utf8"));
 const mesUlt = status.negociacao?.mes_fechamento;              // último mês com fechamento (ex.: 2026-10)
@@ -34,7 +35,11 @@ const carteiras = Object.fromEntries(fs.readdirSync("historico").filter((f) => /
 if (mesUlt) {
   const cnpjs = new Set(Object.values(carteiras).flatMap((c) => c.segmentos.fundos?.ativos.map((a) => a.id) || []));
   const precos = lerPrecos(mesUlt) || {};
-  const faltam = [...cnpjs].filter((c) => !(c in precos));
+  // títulos do Tesouro: nível (PU líquido de custódia) no último dia útil do mês, do arquivo oficial
+  const TD = carregarTesouro("cache/tesouro/precos.csv"), fimM = new Date(Date.UTC(+mesUlt.slice(0, 4), +mesUlt.slice(5), 0)).toISOString().slice(0, 10);
+  const linhasTD = [...cnpjs].filter((c) => c.startsWith("TD:") && !(c in precos)).map((c) => [c, nivelTesouroEm(TD, c, fimM)]).filter(([, v]) => v > 0);
+  if (linhasTD.length) fs.appendFileSync(path.join(PREC, `${mesUlt}.csv`), linhasTD.map(([c, v]) => `${c};${v}`).join(String.fromCharCode(10)) + String.fromCharCode(10));
+  const faltam = [...cnpjs].filter((c) => !(c in precos) && !c.startsWith("TD:"));
   if (faltam.length) {
     try {
       const r = await fetch(`https://dados.cvm.gov.br/dados/FI/DOC/INF_DIARIO/DADOS/inf_diario_fi_${mesUlt.replace("-", "")}.zip`);

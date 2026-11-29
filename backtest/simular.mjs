@@ -23,7 +23,8 @@ export function carregarCarteiras(dir = "historico/backtest") {
 export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, ir = true, capital = 100000, deps } = {}) {
   const { dyFiiNoMes, cotaFundoEm } = deps;
   const ret = (k, id, D, F) => {
-    if (k === "fundos") { const a = cotaFundoEm(ctx, id, D), b = cotaFundoEm(ctx, id, F); return a > 0 && b > 0 ? b / a - 1 : NaN; }
+    if (k === "fundos") { if (!id.startsWith("TD:") && deps.ultimaCotaFundo && deps.ultimaCotaFundo(ctx, id) < F.slice(0, 8) + "01") return NaN;
+      const a = cotaFundoEm(ctx, id, D), b = cotaFundoEm(ctx, id, F); return a > 0 && b > 0 ? b / a - 1 : NaN; }
     const p0 = precoEm(ctx.painel[id], D), p1 = precoEm(ctx.painel[id], F);
     if (k === "fiis") return p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, id, F.slice(0, 7)) : NaN;
     return retornoTotal(p0, p1, ctx.prov[id], D, F);
@@ -74,7 +75,8 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     }
     // 2) rende até F
     const v0 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
-    for (const [id, p] of Object.entries(pos)) { const r = ret(p.k, id, m.de, m.ate); if (Number.isFinite(r)) p.valor *= 1 + r; }
+    // ativo sem dado no período (ex.: cotas de fundos ainda não publicadas pela CVM): rende o CDI do mês
+    for (const [id, p] of Object.entries(pos)) { const r = ret(p.k, id, m.de, m.ate); p.valor *= 1 + (Number.isFinite(r) ? r : m.cdi || 0); }
     caixa *= 1 + (m.cdi || 0);                         // sobra de caixa rende CDI
     const v1 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
     serie.push({ mes: m.mes, carteira: v1 / vAntes - 1, cdi: m.cdi, ibov_bova11: m.ibov_bova11, ifix_xfix11: m.ifix_xfix11, referencia: m.referencia });
@@ -91,7 +93,7 @@ if (process.argv[1]?.endsWith("simular.mjs")) {
   const de = await import("./dados_em.mjs");
   const ctx = await de.contexto();
   const meses = carregarCarteiras();
-  const deps = { dyFiiNoMes: de.dyFiiNoMes, cotaFundoEm: de.cotaFundoEm };
+  const deps = { dyFiiNoMes: de.dyFiiNoMes, cotaFundoEm: de.cotaFundoEm, ultimaCotaFundo: de.ultimaCotaFundo };
   const perfis = fs.existsSync("config/perfis.json") ? JSON.parse(fs.readFileSync("config/perfis.json", "utf8")).perfis : {};
   const cenarios = [
     ["Sem custos e sem IR · mensal (como o backtest)", { custos: false, ir: false, freq: 1 }],

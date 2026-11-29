@@ -4,11 +4,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { painelPrecos, CACHE } from "./pit.mjs";
+import { carregarTesouro } from "./tesouro.mjs";
 
 const cartF = process.argv[2];
 const C = JSON.parse(fs.readFileSync(cartF, "utf8"));
 const painel = await painelPrecos();
 const fundos = fs.existsSync(path.join(CACHE, "fundos.json")) ? JSON.parse(fs.readFileSync(path.join(CACHE, "fundos.json"), "utf8")).series : {};
+const tesouro = carregarTesouro(path.join(CACHE, "tesouro", "precos.csv"));
 const perfis = fs.existsSync("config/perfis.json") ? JSON.parse(fs.readFileSync("config/perfis.json", "utf8")) : null;
 
 // datas: pregões dos últimos 12 meses (BOVA11)
@@ -18,7 +20,8 @@ const ini = d0.toISOString().slice(0, 10).replace(/-/g, "");
 const dias = bova.filter((x) => x[0] > ini).map((x) => x[0]);
 const serieAtivo = (k, id) => {
   const m = {};
-  if (k === "fundos") for (const [d, q] of fundos[id] || []) m[d.replace(/-/g, "")] = q;
+  if (id.startsWith("TD:")) for (const [d, pu] of tesouro[id]?.s || []) m[d.replace(/-/g, "")] = pu;
+  else if (k === "fundos") for (const [d, q] of fundos[id] || []) m[d.replace(/-/g, "")] = q;
   else for (const [d, f] of painel[id] || []) m[d] = f;
   // retornos diários alinhados às datas (dia sem preço = 0, carrega o último)
   let ult = null; const r = [];

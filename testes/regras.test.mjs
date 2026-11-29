@@ -129,3 +129,17 @@ test("carteira: fora dos meses de revisão, queda no ranking não tira ninguém;
   assert.ok(nomes(c, "acoes").includes("C1"), "fevereiro não é mês de revisão: C1 fica");
   assert.ok(!nomes(c, "acoes").includes("B1"), "2 alertas: sai em qualquer mês");
 });
+test("renda fixa: Tesouro Selic sempre; fundo só entra se render 0,5 ponto acima do Selic; multimercado fora por padrão", () => {
+  const fundo = (cnpj, ret12) => ({ cnpj, nome: "FUNDO " + cnpj, ret12, alertas: [], nota: 80 });
+  const res = resultado({ acoes: base() });
+  res.tesouro = { selic: { id: "TD:Tesouro Selic 2029", nome: "Tesouro Selic 2029", ret12: 0.14 } };
+  res.fundos = { "RF baixa duração (pós/DI)": { top: [fundo("11.111.111/0001-11", 14.6)] },     // +0,6 ponto: entra
+    "RF crédito privado": { top: [fundo("22.222.222/0001-22", 14.3)] },                             // +0,3 ponto: não entra
+    "Multimercado": { top: [fundo("33.333.333/0001-33", 20)] } };                                   // fora por padrão
+  const c = carteira(res);
+  const rf = c.segmentos.fundos.ativos.map((a) => a.id);
+  assert.ok(rf.includes("TD:Tesouro Selic 2029"));
+  assert.ok(rf.includes("11.111.111/0001-11"));
+  assert.ok(!rf.includes("22.222.222/0001-22"));
+  assert.ok(!rf.includes("33.333.333/0001-33"));
+});

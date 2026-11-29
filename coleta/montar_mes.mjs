@@ -12,7 +12,7 @@ const ctx = await contexto();
 const D = ctx.painel.BOVA11.at(-1)[0].replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3");   // último pregão no COTAHIST
 const tmp = path.join("saida", "pit_" + D);
 const info = gravarDados(ctx, D, tmp);
-for (const f of ["acoes.csv", "fundamentos.csv", "negociacao.csv", "fiis.csv", "fii_cvm.csv", "fundos_top.json", "etfs.csv"])
+for (const f of ["acoes.csv", "fundamentos.csv", "negociacao.csv", "fiis.csv", "fii_cvm.csv", "fundos_top.json", "etfs.csv", "tesouro.json"])
   fs.copyFileSync(path.join(tmp, f), path.join("dados", f));
 const st = JSON.parse(fs.readFileSync("dados/status.json", "utf8"));
 st.motor_pit = { ok: true, data: new Date().toISOString().slice(0, 10), data_base: D, ...info };

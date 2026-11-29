@@ -5,6 +5,11 @@
   "max_por_segmento": 5,
   "zona_permanencia": 10,
   "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
   "max_alertas": 1,
   "meses_revisao": [
    1,
@@ -271,61 +276,39 @@
    ]
   },
   "fundos": {
-   "nome": "Fundos",
+   "nome": "Renda fixa (Tesouro e fundos)",
    "peso": 36.4,
    "ativos": [
     {
-     "id": "18.719.154/0001-01",
-     "nome": "PORTO SEGURO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADO ",
+     "id": "TD:Tesouro Selic 2028",
+     "nome": "Tesouro Selic 2028",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 12.1,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "51.253.495/0001-00",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
      "grupo": "RF baixa duração (pós/DI)",
-     "nota": 79.9,
-     "posicao": 10,
+     "nota": 86.9,
+     "posicao": 2,
      "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
     {
-     "id": "36.249.245/0001-02",
-     "nome": "VINLAND MACRO SELEÇÃO FUNDO DE INVESTIMENTO FINANCEIRO DA CIC MULTIMER",
-     "grupo": "Multimercado",
-     "nota": 77.8,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "13.823.084/0001-05",
-     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "id": "49.647.466/0001-72",
+     "nome": "BRADESCO SOLARO FI FINANCEIRO - CIC RF CRED PRIV LP - RESP LIMITADA",
      "grupo": "RF crédito privado",
-     "nota": 89.1,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "20.335.522/0001-51",
-     "nome": "ITAÚ RENDA FIXA DIFERENCIADO CRÉDITO PRIVADO FUNDO DE INVESTIMENTO FIN",
-     "grupo": "RF soberano / grau de inv.",
-     "nota": 85.9,
-     "posicao": 1,
+     "nota": 90.6,
+     "posicao": 3,
      "situacao": "vaga",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "19.719.727/0001-51",
-     "nome": "ICATU VANGUARDA INFLAÇÃO FIF - CI RENDA FIXA CRÉD PRIV LONGO PRAZO - R",
-     "grupo": "RF inflação (IPCA)",
-     "nota": 81.9,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     }
@@ -491,27 +474,15 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
-   "segmento": "Fundos",
+   "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "sai",
-   "ativo": "ABSOLUTE HIDRA IPCA FI EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO",
-   "motivo": "saiu do ranking"
+   "ativo": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
   },
   {
-   "segmento": "Fundos",
-   "tipo": "sai",
-   "ativo": "ITAÚ HIGH GRADE RENDA FIXA CRÉD PRIV FIF CIC RESPONSABILIDADE LIMITADA",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Fundos",
+   "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",
-   "ativo": "ITAÚ RENDA FIXA DIFERENCIADO CRÉDITO PRIVADO FUNDO DE INVESTIMENTO FIN",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Fundos",
-   "tipo": "entra",
-   "ativo": "ICATU VANGUARDA INFLAÇÃO FIF - CI RENDA FIXA CRÉD PRIV LONGO PRAZO - R",
+   "ativo": "BRADESCO SOLARO FI FINANCEIRO - CIC RF CRED PRIV LP - RESP LIMITADA",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

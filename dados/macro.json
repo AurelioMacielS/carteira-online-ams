@@ -1,0 +1,39 @@
+{
+ "atualizado": "2026-11-29",
+ "fonte": "Banco Central do Brasil (SGS e Boletim Focus)",
+ "selic_meta": {
+  "valor": 13.75,
+  "data": "2026-12-09"
+ },
+ "ipca_12m": {
+  "valor": 4.63,
+  "data": "2026-10-01"
+ },
+ "dolar_ptax": {
+  "valor": 5.543,
+  "data": "2026-11-27"
+ },
+ "cdi_12m": null,
+ "focus": {
+  "data": "2026-11-19",
+  "expectativas": {
+   "PIB Total": {
+    "2026": 1.7018,
+    "2027": 0.9995
+   },
+   "IPCA": {
+    "2026": 5.1505,
+    "2027": 5.1214
+   },
+   "Selic": {
+    "2026": 13.75,
+    "2027": 13
+   },
+   "Câmbio": {
+    "2026": 5.55,
+    "2027": 5.5
+   }
+  }
+ },
+ "ok": true
+}

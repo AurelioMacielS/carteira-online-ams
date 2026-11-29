@@ -8,7 +8,8 @@
     "saude": 0.203,
     "crescimento": 0.16,
     "momento": 0,
-    "baixa_vol": 0
+    "baixa_vol": 0,
+    "consistencia": 0
   },
   "small": {
     "valuation": 0.349,
@@ -19,14 +20,16 @@
     "crescimento": 0.092,
     "liquidez": 0.123,
     "momento": 0,
-    "baixa_vol": 0.05
+    "baixa_vol": 0.05,
+    "consistencia": 0
   },
   "financeiras": {
     "valuation": 0.275,
     "rentabilidade": 0.125,
     "dividendos": 0.1,
     "momento": 0,
-    "baixa_vol": 0
+    "baixa_vol": 0,
+    "consistencia": 0
   },
   "fii_papel": {
     "dy": 0.5,

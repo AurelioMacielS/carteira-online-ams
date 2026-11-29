@@ -102,14 +102,15 @@ function notaAcoes(d, small = false) {
     const P = (k, hi = true) => pct(g, k, hi);
     const ey = P("ey"), pvp = P("pvp", false), eby = P("ebit_yield"), roe = P("roe_c"), roic = P("roic"),
       ml = P("mliq_c"), dy = P("dy_c"), dl = P("divliq_pl", false), lc = P("lcorr"), cr = P("cresc5a"), roePvp = P("roe_pvp"),
-      alt = P("altman"), dle = P("dle", false), lq = P("lliq"), mom = P("mom"), bv = P("vol12", false);
+      alt = P("altman"), dle = P("dle", false), lq = P("lliq"), mom = P("mom"), bv = P("vol12", false),
+      cAnos = P("anos_lucro"), cDp = P("roe_dp", false), cCresc = P("lucro_cresc");
     g.forEach((r, i) => {
       if (r.fin) { // bancos/seguradoras (Damodaran): ROE/(P/VP) 40, ROE 25, DY 20, P/L 15 -> valuation = (40*roe_pvp + 15*ey)/55
-        r.sub = { valuation: (40 * roePvp[i] + 15 * ey[i]) / 55, rentabilidade: roe[i], dividendos: dy[i], saude: 50, crescimento: cr[i], qualidade: 50, liquidez: lq[i], momento: mom[i], baixa_vol: bv[i] };
+        r.sub = { valuation: (40 * roePvp[i] + 15 * ey[i]) / 55, rentabilidade: roe[i], dividendos: dy[i], saude: 50, crescimento: cr[i], qualidade: 50, liquidez: lq[i], momento: mom[i], baixa_vol: bv[i], consistencia: avg(cAnos[i], cDp[i], cCresc[i]) };
       } else {
         r.sub = { valuation: avg(ey[i], pvp[i], eby[i]), rentabilidade: avg(roe[i], roic[i], ml[i]), dividendos: dy[i],
           saude: avg(dl[i], lc[i], alt[i], dle[i]), crescimento: cr[i], qualidade: ok(r.qual) ? r.qual : 50, liquidez: lq[i],
-          momento: mom[i], baixa_vol: bv[i] };
+          momento: mom[i], baixa_vol: bv[i], consistencia: avg(cAnos[i], cDp[i], cCresc[i]) };
       }
       // pesos: financeiras (Damodaran) · demais (fatores valor/qualidade + Piotroski) · small caps (liquidez com peso próprio)
       const W = r.fin ? PESOS.financeiras : small ? PESOS.small : PESOS.acoes;
@@ -230,7 +231,7 @@ for (const [cat, v] of Object.entries(fj.cats)) {
 
 fs.writeFileSync(outFile, JSON.stringify({
   gerado_em: process.env.DATA_REF || new Date().toISOString().slice(0, 10), cotas_fundos: fj.data,
-  cdi12: fj.cdi12, acoes: { universo: acoes.length, excluidas: excl, top: topAcoes, financeiras: topFin, lista: listaAcoes, lista_fin: listaFin },
+  cdi12: fj.cdi12, tesouro: fs.existsSync(path.join(dir, "tesouro.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "tesouro.json"), "utf8")).titulos : null, acoes: { universo: acoes.length, excluidas: excl, top: topAcoes, financeiras: topFin, lista: listaAcoes, lista_fin: listaFin },
   small: { criterio: smll ? `carteira SMLL B3 (${smll.size} tickers)` : "valor de mercado < R$ 10 bi (proxy)", universo: sc.length, top: topSmall, lista: listaSmall },
   fiis: { universo: f.length, excluidos: fExcl, top: topFiis, lista: [...f].sort((a, b) => b.nota - a.nota).map(linhaFii), segmentos: fiisPorSeg }, fundos,
   ...(COMPLETA ? { todas: {

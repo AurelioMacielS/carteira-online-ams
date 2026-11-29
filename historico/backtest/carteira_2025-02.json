@@ -5,6 +5,11 @@
   "max_por_segmento": 5,
   "zona_permanencia": 10,
   "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
   "max_alertas": 1,
   "meses_revisao": [
    1,
@@ -269,39 +274,28 @@
    ]
   },
   "fundos": {
-   "nome": "Fundos",
+   "nome": "Renda fixa (Tesouro e fundos)",
    "peso": 36.4,
    "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2027",
+     "nome": "Tesouro Selic 2027",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 12.1,
+     "alertas": [],
+     "preco": null
+    },
     {
      "id": "18.719.154/0001-01",
      "nome": "PORTO SEGURO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADO ",
      "grupo": "RF baixa duração (pós/DI)",
      "nota": 84.1,
-     "posicao": 2,
+     "posicao": 4,
      "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "04.899.128/0001-90",
-     "nome": "SULAMÉRICA EXCELLENCE FIF RENDA FIXA CRÉDITO PRIVADO DE RESPONSABILIDA",
-     "grupo": "RF soberano / grau de inv.",
-     "nota": 92.7,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "51.112.363/0001-50",
-     "nome": "ABSOLUTE HIDRA IPCA FI EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO",
-     "grupo": "RF inflação (IPCA)",
-     "nota": 86,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
@@ -310,20 +304,9 @@
      "nome": "SPX SEAHAWK FIF CIC RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO RESP LIMITA",
      "grupo": "RF crédito privado",
      "nota": 84.5,
-     "posicao": 1,
+     "posicao": 3,
      "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "22.428.807/0001-62",
-     "nome": "ITAÚ AURORA YIELD PLUS FIF CIC MULT RESP LIMITADA",
-     "grupo": "Multimercado",
-     "nota": 82.4,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     }

@@ -30,7 +30,7 @@ if (process.argv[1]?.endsWith("fatores.mjs")) {
   const datas = [];
   for (let a = +inicio.slice(0, 4), m = +inicio.slice(5) - 1; ; m++) { if (m === 0) { a--; m = 12; } if (m > 12) { a++; m = 1; } const D = fimMes(a, m); if (D >= ult) break; datas.push(D); }
   const UNIV = ["acoes", "fin", "small", "fii_papel", "fii_tijolo"];
-  const ic = {};                                       // ic[universo][criterio] = [{mes, ic}]
+  const ic = {}, notasHist = {};                                       // ic[universo][criterio] = [{mes, ic}]
   const add = (u, k, mes, v) => ((ic[u] ||= {})[k] ||= []).push({ mes, ic: v });
   for (let i = 0; i < datas.length; i++) {
     const D = datas[i], F = i + 1 < datas.length ? datas[i + 1] : ult, mes = F.slice(0, 7);
@@ -39,6 +39,11 @@ if (process.argv[1]?.endsWith("fatores.mjs")) {
     execFileSync(process.execPath, ["motor/ranking_v2.mjs", dir, path.join(dir, "completo.json"), path.join(dir, "smll.txt")],
       { env: { ...process.env, SAIDA_COMPLETA: "1" }, stdio: ["ignore", "ignore", "inherit"] });
     const R = JSON.parse(fs.readFileSync(path.join(dir, "completo.json"), "utf8")).todas;
+    // histórico compacto das notas (para a ficha de cada ativo): nota e posição no seu grupo
+    const notasMes = {};
+    for (const [g, l] of [["acoes", R.acoes], ["small", R.small], ["fiis", R.fiis]]) [...l].sort((x, y) => y.nota - x.nota)
+      .forEach((r, i) => { if (!notasMes[r.papel] || g !== "small") notasMes[r.papel] = [r.nota, i + 1, g]; });
+    notasHist[F.slice(0, 7)] = notasMes;
     const ret = (t, fii) => { const p0 = precoEm(ctx.painel[t], D), p1 = precoEm(ctx.painel[t], F);
       return fii ? (p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, t, mes) : NaN) : retornoTotal(p0, p1, ctx.prov[t], D, F); };
     const grupos = { acoes: R.acoes.filter((r) => !r.fin), fin: R.acoes.filter((r) => r.fin), small: R.small,
@@ -60,6 +65,8 @@ if (process.argv[1]?.endsWith("fatores.mjs")) {
       validacao_2026: resumoIC(l.filter((x) => x.mes >= "2026").map((x) => x.ic)), total: resumoIC(l.map((x) => x.ic)), meses: l };
   }
   fs.writeFileSync("historico/fatores.json", JSON.stringify(out, null, 1));
+  const ant = fs.existsSync("historico/notas.json") ? JSON.parse(fs.readFileSync("historico/notas.json", "utf8")) : {};
+  fs.writeFileSync("historico/notas.json", JSON.stringify({ ...ant, ...notasHist }));
   const f = (x) => (x == null ? "   –  " : (x >= 0 ? "+" : "") + x.toFixed(3));
   for (const [u, ks] of Object.entries(out.universos)) {
     console.log(`\n== ${u}   (IC médio · t · meses positivos)          2025 (calibração)        2026 (validação)`);

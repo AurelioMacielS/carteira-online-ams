@@ -5,6 +5,11 @@
   "max_por_segmento": 5,
   "zona_permanencia": 10,
   "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
   "max_alertas": 1,
   "meses_revisao": [
    1,
@@ -163,7 +168,7 @@
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
-     "nota": 75.95,
+     "nota": 76.96,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.2,
@@ -174,8 +179,8 @@
      "id": "KEPL3",
      "nome": "KEPL3",
      "grupo": "Máquinas e Equipamentos",
-     "nota": 50.44,
-     "posicao": 40,
+     "nota": 51.74,
+     "posicao": 34,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
@@ -185,7 +190,7 @@
      "id": "RECV3",
      "nome": "RECV3",
      "grupo": "Petróleo e Gás",
-     "nota": 94.15,
+     "nota": 95.74,
      "posicao": 1,
      "situacao": "vaga",
      "peso": 2.2,
@@ -196,7 +201,7 @@
      "id": "LREN3",
      "nome": "LREN3",
      "grupo": "Comércio (varejo)",
-     "nota": 72.84,
+     "nota": 73.64,
      "posicao": 3,
      "situacao": "vaga",
      "peso": 2.2,
@@ -269,39 +274,28 @@
    ]
   },
   "fundos": {
-   "nome": "Fundos",
+   "nome": "Renda fixa (Tesouro e fundos)",
    "peso": 36.4,
    "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2029",
+     "nome": "Tesouro Selic 2029",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 12.1,
+     "alertas": [],
+     "preco": null
+    },
     {
      "id": "51.253.495/0001-00",
      "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
      "grupo": "RF baixa duração (pós/DI)",
      "nota": 90.4,
-     "posicao": 1,
+     "posicao": 2,
      "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "42.774.627/0001-40",
-     "nome": "V8 CASH PLATINUM CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
-     "grupo": "RF soberano / grau de inv.",
-     "nota": 88.2,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "11.060.913/0001-10",
-     "nome": "CAIXA BRASIL IMA-B 5 TÍTULOS PÚBLICOS FUNDO DE INVESTIMENTO FINANCEIRO",
-     "grupo": "RF inflação (IPCA)",
-     "nota": 90.8,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 7.3,
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     },
@@ -310,20 +304,9 @@
      "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA",
      "grupo": "RF crédito privado",
      "nota": 94.6,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 7.3,
-     "alertas": [],
-     "preco": null
-    },
-    {
-     "id": "06.015.368/0001-00",
-     "nome": "BB MULTIMERCADO LONGO PRAZO JUROS E MOEDAS FUNDO DE INVESTIMENTO EM CO",
-     "grupo": "Multimercado",
-     "nota": 91.9,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 7.3,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 12.1,
      "alertas": [],
      "preco": null
     }
@@ -414,6 +397,12 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "LREN3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

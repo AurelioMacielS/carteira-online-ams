@@ -69,14 +69,23 @@ input[type=number]{font:500 14px var(--mono);padding:6px 8px;border:1px solid va
 td input[type=number]{width:6em;font-size:13px;padding:3px 6px}
 .dl{display:flex;flex-wrap:wrap;gap:8px}
 .dl a{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);padding:7px 12px;border-radius:999px;text-decoration:none}
+.tkb{font:inherit;font-weight:500;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+dialog#ficha{border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);padding:0;width:min(760px,calc(100vw - 32px));max-height:calc(100vh - 48px)}
+dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
+.fwrap{padding:20px;display:grid;gap:14px;position:relative}
+.fclose{position:absolute;top:8px;right:10px;font:500 22px var(--body);background:none;border:0;color:var(--muted);cursor:pointer}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px}
+.spark svg{width:100%;height:auto}
 .empty{border:1px dashed var(--line);border-radius:6px;padding:14px;color:var(--muted);font-size:14px}
 </style>
 
+<dialog id="ficha" aria-labelledby="fichaTit"><div class="fwrap"><button type="button" class="fclose" id="fclose" aria-label="Fechar">×</button><div id="fcorpo"></div></div></dialog>
 <div class="wrap">
   <header style="display:grid;gap:8px">
     <span class="meta">B3 · CVM · ANBIMA · BANCO CENTRAL · DADOS DE {{DATA}}</span>
     <h1>Ranking e carteira modelo</h1>
     <p class="meta">Atualização automática mensal · {{STATUS}}</p>
+    <p class="meta" id="macro"></p>
     <p class="lead">Triagem por números públicos, com critérios revisados a partir das metodologias oficiais da B3, da CVM e de autores de referência. Cada lista mostra os 10 primeiros pela nota de 0 a 100, calculada dentro de grupos comparáveis.</p>
     <p class="note">Material de estudo. Não é recomendação de compra nem de venda. Nota alta significa "bons números públicos hoje", não "bom investimento". Antes de qualquer decisão, leia os documentos oficiais do ativo (formulário de referência, informe do FII, lâmina do fundo).</p>
   </header>
@@ -262,7 +271,7 @@ function table(cols, rows) {
     const v = r[k];
     if (c === "nota") return notaCell(v);
     if (c === "al") return `<td class="al">${(v || []).join("; ")}</td>`;
-    if (c === "tk") return `<td class="tk l">${v}</td>`;
+    if (c === "tk") return `<td class="tk l"><button type="button" class="tkb" data-id="${v}">${v}</button></td>`;
     if (c === "l") return `<td class="l">${v ?? "–"}</td>`;
     return `<td>${fmt(v)}</td>`;
   }).join("")}</tr>`).join("");
@@ -280,7 +289,7 @@ const TABS = [
   { id: "fiis", label: "FIIs", crit: "DY 12m 25% (teto 14%) · P/VP 20% · liquidez 15% · volatilidade 15% · patrimônio 10% · nº de imóveis 10% (tijolo) ou nº de cotistas 10% (papel e FoF) · taxa 5%. Percentis dentro do segmento.",
     rows: () => D.fiis.top, cols: colsFii, univ: () => `Universo: ${D.fiis.universo} FIIs que passaram nos filtros.` },
   { id: "fundos", label: "Fundos", crit: "Fundos abertos da CVM para o público geral, com PL ≥ R$ 100 mi, ≥ 100 cotistas e 12 meses de cotas. Sharpe sobre o CDI 35% · retorno 12m 30% · queda máxima 20% · patrimônio 15%, dentro de cada categoria.",
-    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até {{COTAS}}.` },
+    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até {{COTAS}}.` + (D.tesouro ? ` Tesouro Direto (12 meses, já descontada a custódia de 0,20% a.a.): ` + Object.values(D.tesouro).map((x) => `${x.nome} ${x.ret12 == null ? "–" : fmt(x.ret12 * 100, 1) + "%"} (taxa hoje ${fmt(x.taxa_aa, 2)}%${/Selic/.test(x.nome) ? " + Selic" : /IPCA/.test(x.nome) ? " + IPCA" : " a.a."})`).join(" · ") + ". Na carteira, fundo só entra no lugar do Tesouro Selic se rendeu 0,5 ponto a mais em 12 meses." : "") },
   { id: "intl", label: "Internacionais", crit: "ETFs listados na B3 que seguem índices estrangeiros, com negociação ≥ R$ 1 mi/dia e PL ≥ R$ 50 mi. Custo 40% · liquidez 33% · patrimônio 27%. O retorno passado é exibido, mas não entra na nota: em ETF de índice, o que se compara é a qualidade do veículo.",
     select: [...etfTipos.map((t) => "ETF: " + t), "Fundos CVM: investimento no exterior"],
     rows: (k) => k.startsWith("ETF: ") ? E[k.slice(5)].top.slice(0, 10) : D.fundos["Investimento no exterior"].top,
@@ -333,7 +342,7 @@ function renderC() {
     if (!ws) continue;
     h += `<tr><td class="seg" colspan="7">${s.nome} · ${fmt(ws, 1)}%</td></tr>`;
     for (const a of s.ativos) { n++;
-      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome}</td><td class="l">${a.grupo}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${a.alertas.join("; ")}</td></tr>`; }
+      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome.length < 8 ? `<button type="button" class="tkb" data-id="${a.id}">${a.nome}</button>` : a.nome}</td><td class="l">${a.grupo}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${a.alertas.join("; ")}</td></tr>`; }
   }
   document.getElementById("ctb").innerHTML = h;
   document.getElementById("csum").textContent = `${n} ativos · ranking de ${C.data_ranking.split("-").reverse().join("/")} · pesos iguais dentro de cada segmento`;
@@ -428,6 +437,47 @@ function renderEv() {
 }
 if (FT) { document.getElementById("evbtn").innerHTML = Object.entries(UNIV).map(([u, [n]]) => `<button type="button" data-u="${u}">${n}</button>`).join("");
   document.querySelectorAll("#evbtn button").forEach((b) => b.onclick = () => { uAtual = b.dataset.u; renderEv(); }); renderEv(); }
+
+// ---------------- contexto macro (Banco Central), só informativo
+const MC = __MACRO__;
+if (MC?.ok) { const e = MC.focus?.expectativas || {}, a = Object.keys(e.IPCA || {}).sort();
+  document.getElementById("macro").textContent = `Contexto (Banco Central): Selic ${fmt(MC.selic_meta.valor, 2)}% · IPCA 12 meses ${fmt(MC.ipca_12m.valor, 2)}% · dólar R$ ${fmt(MC.dolar_ptax.valor, 2)}` +
+    (a.length ? ` · Boletim Focus (${MC.focus.data.split("-").reverse().join("/")}): ` + a.map((y) => `${y}: IPCA ${fmt(e.IPCA?.[y], 2)}%, Selic ${fmt(e.Selic?.[y], 2)}%, PIB ${fmt(e["PIB Total"]?.[y], 1)}%`).join(" · ") : ""); }
+
+// ---------------- ficha de cada ativo
+let FICHAS = null;
+const linhaSvg = (pts, cor = "var(--accent)") => { if (pts.length < 2) return "<p class='crit'>Sem histórico suficiente.</p>";
+  const vs = pts.map((p) => p[1]), lo = Math.min(...vs), hi = Math.max(...vs), W = 320, H = 90, pad = (hi - lo) * 0.1 || 1;
+  const x = (i) => 6 + (W - 12) * i / (pts.length - 1), y = (v) => 6 + (H - 22) * (1 - (v - lo + pad) / (hi - lo + 2 * pad));
+  return `<svg viewBox="0 0 ${W} ${H}" role="img"><polyline fill="none" stroke="${cor}" stroke-width="2" points="${pts.map((p, i) => `${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" ")}"/>
+    <circle cx="${x(pts.length - 1)}" cy="${y(vs.at(-1))}" r="3" fill="${cor}"/>
+    <text x="6" y="${H - 3}" font-size="10" fill="var(--muted)">${pts[0][0]}</text><text x="${W - 6}" y="${H - 3}" font-size="10" fill="var(--muted)" text-anchor="end">${pts.at(-1)[0]}</text>
+    <text x="${W - 6}" y="12" font-size="10" fill="var(--muted)" text-anchor="end">${fmt(vs.at(-1), 2)}</text></svg>`; };
+const mi = (v) => (v == null ? "–" : (v / 1e3).toLocaleString("pt-BR", { maximumFractionDigits: 0 }));    // R$ mil -> R$ milhões
+async function abrirFicha(id) {
+  const dlg = document.getElementById("ficha"), corpo = document.getElementById("fcorpo");
+  corpo.innerHTML = "<p class='crit'>Carregando…</p>"; dlg.showModal();
+  try { FICHAS ||= (await (await fetch("fichas.json")).json()).fichas; } catch (e) { corpo.innerHTML = "<p class='crit'>Não foi possível carregar as fichas.</p>"; return; }
+  const f = FICHAS[id];
+  if (!f) { corpo.innerHTML = `<h2 id="fichaTit">${id}</h2><p class="crit">Sem ficha para este ativo (as fichas cobrem a carteira e os 10 primeiros de cada ranking).</p>`; return; }
+  const sub = f.atual?.sub ? Object.entries(f.atual.sub).filter(([, v]) => typeof v === "number") : [];
+  corpo.innerHTML = `<h2 id="fichaTit">${f.id} ${f.na_carteira ? '<span class="chip">na carteira</span>' : ""}</h2>
+    <p class="crit">${f.nome || ""}${f.atual?.setor ? " · " + f.atual.setor : ""}${f.atual ? ` · nota atual <b>${fmt(f.atual.nota, 1)}</b>` : ""}</p>
+    ${f.atual?.alertas?.length ? `<p class="note">${f.atual.alertas.join(" · ")}</p>` : ""}
+    <div class="fgrid">
+      <div><h3>Preço (fim de cada mês, ajustado)</h3><div class="spark">${linhaSvg(f.precos)}</div></div>
+      <div><h3>Nota no ranking, mês a mês</h3><div class="spark">${linhaSvg(f.notas.map((n) => [n[0], n[1]]), "var(--warn)")}</div></div>
+    </div>
+    ${sub.length ? `<h3>Subnotas atuais (0–100, comparando com os pares)</h3><div class="tbl"><table>${sub.map(([k, v]) => `<tr><td class="l">${k}</td><td class="n"><span class="bar" style="width:${Math.max(2, v)}px"></span>${fmt(v, 0)}</td></tr>`).join("")}</table></div>` : ""}
+    ${f.anual?.length ? `<h3>Últimos exercícios (CVM, R$ milhões)</h3><div class="tbl"><table><tr><th class="l">Ano</th><th>Receita</th><th>Lucro</th><th>ROE</th><th>Margem líquida</th></tr>${f.anual.map((a) => `<tr><td class="l">${a.ano}</td><td>${mi(a.receita)}</td><td class="${cls(a.lucro)}">${mi(a.lucro)}</td><td>${a.roe == null ? "–" : fmt(a.roe, 1) + "%"}</td><td>${a.margem == null ? "–" : fmt(a.margem, 1) + "%"}</td></tr>`).join("")}</table></div>` : ""}
+    ${f.fii ? `<h3>Informes da CVM</h3><p class="crit">Cotistas ${fmt(f.fii.cotistas, 0)} · taxa de adm. ${fmt(f.fii.tx_adm_12m, 2)}% a.a. · rendimento do último mês ${f.fii.dy_mes == null ? "–" : fmt(f.fii.dy_mes * 100, 2) + "%"}${f.fii.vacancia != null ? ` · vacância ${fmt(f.fii.vacancia * 100, 1)}% · inadimplência ${fmt(f.fii.inadimplencia * 100, 1)}%` : ""}</p>` : ""}
+    <h3>Na carteira modelo</h3>${f.eventos.length ? `<div class="tbl"><table><tr><th class="l">Mês</th><th class="l">Movimento</th><th class="l">Motivo</th><th class="l">Tipo</th></tr>${f.eventos.map((e) => `<tr><td class="l">${e.mes}</td><td class="l">${e.movimento}</td><td class="l">${e.motivo}</td><td class="l"><span class="chip">${e.tipo}</span></td></tr>`).join("")}</table></div>` : "<p class='crit'>Nunca entrou na carteira.</p>"}
+    ${f.documentos?.length ? `<h3>Documentos recentes na CVM</h3><ul>${f.documentos.map((d) => `<li>${d.data.split("-").reverse().join("/")} · ${d.tipo}: <a href="${d.link}" target="_blank" rel="noopener">${d.assunto || "abrir"}</a></li>`).join("")}</ul>` : ""}
+    <p class="meta">Informação para estudo; não é recomendação. Notas anteriores a ${new Date().getFullYear()} vêm da simulação com dados da época.</p>`;
+}
+document.addEventListener("click", (e) => { const b = e.target.closest(".tkb"); if (b) abrirFicha(b.dataset.id); });
+document.getElementById("fclose").onclick = () => document.getElementById("ficha").close();
+document.getElementById("ficha").addEventListener("click", (e) => { if (e.target.id === "ficha") e.target.close(); });
 
 // ---------------- histórico de revisões
 const HIST = __HIST__;

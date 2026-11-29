@@ -2,6 +2,35 @@
  "gerado_em": "2026-11-29",
  "cotas_fundos": "2026-10-30",
  "cdi12": 14.31,
+ "tesouro": {
+  "selic": {
+   "id": "TD:Tesouro Selic 2029",
+   "nome": "Tesouro Selic 2029",
+   "vencimento": "2029-03-01",
+   "pu": 20355.49,
+   "taxa_aa": 0.07,
+   "ret12": 0.1409420883977468,
+   "ret12_de": "Tesouro Selic 2029"
+  },
+  "ipca": {
+   "id": "TD:Tesouro IPCA+ 2032",
+   "nome": "Tesouro IPCA+ 2032",
+   "vencimento": "2032-08-15",
+   "pu": 3195.78,
+   "taxa_aa": 7.34,
+   "ret12": 0.14731002968773943,
+   "ret12_de": "Tesouro IPCA+ 2029"
+  },
+  "pre": {
+   "id": "TD:Tesouro Prefixado 2029",
+   "nome": "Tesouro Prefixado 2029",
+   "vencimento": "2029-01-01",
+   "pu": 763.98,
+   "taxa_aa": 13.85,
+   "ret12": 0.1059238934973028,
+   "ret12_de": "Tesouro Prefixado 2029"
+  }
+ },
  "acoes": {
   "universo": 121,
   "excluidas": {
@@ -38,8 +67,9 @@
      "crescimento": 80,
      "qualidade": 44,
      "liquidez": 40,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 60,
+     "baixa_vol": 80,
+     "consistencia": 57
     },
     "alertas": []
    },
@@ -71,8 +101,9 @@
      "crescimento": 73,
      "qualidade": 67,
      "liquidez": 60,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 20,
+     "baixa_vol": 73,
+     "consistencia": 60
     },
     "alertas": []
    },
@@ -104,8 +135,9 @@
      "crescimento": 100,
      "qualidade": 78,
      "liquidez": 20,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 40,
+     "baixa_vol": 40,
+     "consistencia": 63
     },
     "alertas": []
    },
@@ -138,7 +170,8 @@
      "qualidade": 44,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 90,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -170,8 +203,9 @@
      "crescimento": 80,
      "qualidade": 67,
      "liquidez": 20,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 40,
+     "consistencia": 57
     },
     "alertas": []
    },
@@ -203,8 +237,9 @@
      "crescimento": 60,
      "qualidade": 78,
      "liquidez": 47,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 73,
+     "baixa_vol": 100,
+     "consistencia": 36
     },
     "alertas": []
    },
@@ -236,8 +271,9 @@
      "crescimento": 89,
      "qualidade": 89,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 78,
+     "baixa_vol": 89,
+     "consistencia": 87
     },
     "alertas": [
      "P/L < 3: lucro possivelmente não recorrente"
@@ -271,8 +307,9 @@
      "crescimento": 56,
      "qualidade": 78,
      "liquidez": 22,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 89,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -305,7 +342,8 @@
      "qualidade": 67,
      "liquidez": 0,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 0,
+     "consistencia": 39
     },
     "alertas": [
      "Dív.líq/PL > 2"
@@ -339,8 +377,9 @@
      "crescimento": 100,
      "qualidade": 56,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 83,
+     "baixa_vol": 33,
+     "consistencia": 58
     },
     "alertas": []
    }
@@ -374,8 +413,9 @@
      "crescimento": 100,
      "qualidade": 50,
      "liquidez": 22,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 89,
+     "baixa_vol": 0,
+     "consistencia": 39
     },
     "alertas": []
    },
@@ -407,8 +447,9 @@
      "crescimento": 67,
      "qualidade": 50,
      "liquidez": 44,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 44,
+     "baixa_vol": 44,
+     "consistencia": 37
     },
     "alertas": []
    },
@@ -440,8 +481,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 75,
+     "baixa_vol": 75,
+     "consistencia": 46
     },
     "alertas": []
    },
@@ -473,8 +515,9 @@
      "crescimento": 22,
      "qualidade": 50,
      "liquidez": 11,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 56,
+     "consistencia": 33
     },
     "alertas": []
    },
@@ -506,8 +549,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 25,
+     "consistencia": 38
     },
     "alertas": []
    },
@@ -539,8 +583,9 @@
      "crescimento": 89,
      "qualidade": 50,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 56,
+     "baixa_vol": 67,
+     "consistencia": 78
     },
     "alertas": []
    },
@@ -572,8 +617,9 @@
      "crescimento": 56,
      "qualidade": 50,
      "liquidez": 89,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 33,
+     "consistencia": 41
     },
     "alertas": []
    },
@@ -605,8 +651,9 @@
      "crescimento": 100,
      "qualidade": 50,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 50,
+     "consistencia": 54
     },
     "alertas": []
    },
@@ -638,8 +685,9 @@
      "crescimento": 11,
      "qualidade": 50,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 78,
+     "baixa_vol": 89,
+     "consistencia": 72
     },
     "alertas": []
    },
@@ -671,8 +719,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 63
     },
     "alertas": []
    }
@@ -706,8 +755,9 @@
      "crescimento": 80,
      "qualidade": 44,
      "liquidez": 40,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 60,
+     "baixa_vol": 80,
+     "consistencia": 57
     },
     "alertas": []
    },
@@ -739,8 +789,9 @@
      "crescimento": 73,
      "qualidade": 67,
      "liquidez": 60,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 20,
+     "baixa_vol": 73,
+     "consistencia": 60
     },
     "alertas": []
    },
@@ -772,8 +823,9 @@
      "crescimento": 100,
      "qualidade": 78,
      "liquidez": 20,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 40,
+     "baixa_vol": 40,
+     "consistencia": 63
     },
     "alertas": []
    },
@@ -806,7 +858,8 @@
      "qualidade": 44,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 90,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -838,8 +891,9 @@
      "crescimento": 80,
      "qualidade": 67,
      "liquidez": 20,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 40,
+     "consistencia": 57
     },
     "alertas": []
    },
@@ -871,8 +925,9 @@
      "crescimento": 60,
      "qualidade": 78,
      "liquidez": 47,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 73,
+     "baixa_vol": 100,
+     "consistencia": 36
     },
     "alertas": []
    },
@@ -904,8 +959,9 @@
      "crescimento": 89,
      "qualidade": 89,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 78,
+     "baixa_vol": 89,
+     "consistencia": 87
     },
     "alertas": [
      "P/L < 3: lucro possivelmente não recorrente"
@@ -939,8 +995,9 @@
      "crescimento": 56,
      "qualidade": 78,
      "liquidez": 22,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 89,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -973,7 +1030,8 @@
      "qualidade": 67,
      "liquidez": 0,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 0,
+     "consistencia": 39
     },
     "alertas": [
      "Dív.líq/PL > 2"
@@ -1007,8 +1065,9 @@
      "crescimento": 100,
      "qualidade": 56,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 83,
+     "baixa_vol": 33,
+     "consistencia": 58
     },
     "alertas": []
    },
@@ -1040,8 +1099,9 @@
      "crescimento": 56,
      "qualidade": 89,
      "liquidez": 44,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 89,
+     "consistencia": 37
     },
     "alertas": []
    },
@@ -1073,8 +1133,9 @@
      "crescimento": 60,
      "qualidade": 67,
      "liquidez": 40,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 37
     },
     "alertas": []
    },
@@ -1106,8 +1167,9 @@
      "crescimento": 50,
      "qualidade": 67,
      "liquidez": 20,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 30,
+     "baixa_vol": 40,
+     "consistencia": 73
     },
     "alertas": []
    },
@@ -1139,8 +1201,9 @@
      "crescimento": 25,
      "qualidade": 100,
      "liquidez": 80,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 20,
+     "consistencia": 43
     },
     "alertas": []
    },
@@ -1172,8 +1235,9 @@
      "crescimento": 50,
      "qualidade": 89,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 75,
+     "baixa_vol": 60,
+     "consistencia": 70
     },
     "alertas": []
    },
@@ -1205,8 +1269,9 @@
      "crescimento": 20,
      "qualidade": 78,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 80,
+     "baixa_vol": 80,
+     "consistencia": 30
     },
     "alertas": [
      "liquidez corrente < 1"
@@ -1241,7 +1306,8 @@
      "qualidade": 44,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 100,
+     "consistencia": 58
     },
     "alertas": []
    },
@@ -1273,8 +1339,9 @@
      "crescimento": 67,
      "qualidade": 67,
      "liquidez": 40,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 80,
+     "baixa_vol": 0,
+     "consistencia": 23
     },
     "alertas": []
    },
@@ -1306,8 +1373,9 @@
      "crescimento": 75,
      "qualidade": 100,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 29
     },
     "alertas": []
    },
@@ -1339,8 +1407,9 @@
      "crescimento": 60,
      "qualidade": 78,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 17,
+     "consistencia": 64
     },
     "alertas": []
    },
@@ -1372,8 +1441,9 @@
      "crescimento": 78,
      "qualidade": 67,
      "liquidez": 10,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 10,
+     "baixa_vol": 80,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -1405,8 +1475,9 @@
      "crescimento": 0,
      "qualidade": 44,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 13,
+     "baixa_vol": 33,
+     "consistencia": 47
     },
     "alertas": []
    },
@@ -1438,8 +1509,9 @@
      "crescimento": 40,
      "qualidade": 67,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 0,
+     "consistencia": 8
     },
     "alertas": []
    },
@@ -1472,7 +1544,8 @@
      "qualidade": 89,
      "liquidez": 90,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 50,
+     "consistencia": 38
     },
     "alertas": []
    },
@@ -1504,8 +1577,9 @@
      "crescimento": 33,
      "qualidade": 67,
      "liquidez": 53,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 93,
+     "baixa_vol": 7,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -1537,8 +1611,9 @@
      "crescimento": 33,
      "qualidade": 89,
      "liquidez": 44,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 44,
+     "baixa_vol": 33,
+     "consistencia": 26
     },
     "alertas": []
    },
@@ -1570,8 +1645,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 50,
+     "consistencia": 42
     },
     "alertas": []
    },
@@ -1603,8 +1679,9 @@
      "crescimento": 56,
      "qualidade": 78,
      "liquidez": 30,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 52
     },
     "alertas": []
    },
@@ -1636,8 +1713,9 @@
      "crescimento": 93,
      "qualidade": 56,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 7,
+     "baixa_vol": 27,
+     "consistencia": 84
     },
     "alertas": []
    },
@@ -1669,8 +1747,9 @@
      "crescimento": 39,
      "qualidade": 44,
      "liquidez": 70,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 60,
+     "baixa_vol": 10,
+     "consistencia": 57
     },
     "alertas": []
    },
@@ -1702,8 +1781,9 @@
      "crescimento": 20,
      "qualidade": 67,
      "liquidez": 87,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 40,
+     "consistencia": 40
     },
     "alertas": []
    },
@@ -1735,8 +1815,9 @@
      "crescimento": 50,
      "qualidade": 67,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 75,
+     "baixa_vol": 75,
+     "consistencia": 33
     },
     "alertas": []
    },
@@ -1768,8 +1849,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -1801,8 +1883,9 @@
      "crescimento": 100,
      "qualidade": 67,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 50,
+     "consistencia": 33
     },
     "alertas": []
    },
@@ -1834,8 +1917,9 @@
      "crescimento": 78,
      "qualidade": 44,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 33,
+     "consistencia": 59
     },
     "alertas": []
    },
@@ -1867,8 +1951,9 @@
      "crescimento": 75,
      "qualidade": 67,
      "liquidez": 40,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 30
     },
     "alertas": []
    },
@@ -1900,8 +1985,9 @@
      "crescimento": 50,
      "qualidade": 56,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 75,
+     "baixa_vol": 50,
+     "consistencia": 58
     },
     "alertas": []
    },
@@ -1933,8 +2019,9 @@
      "crescimento": 40,
      "qualidade": 56,
      "liquidez": 60,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 40,
+     "baixa_vol": 100,
+     "consistencia": 43
     },
     "alertas": []
    },
@@ -1966,8 +2053,9 @@
      "crescimento": 100,
      "qualidade": 33,
      "liquidez": 11,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 56,
+     "baixa_vol": 44,
+     "consistencia": 54
     },
     "alertas": []
    },
@@ -1999,8 +2087,9 @@
      "crescimento": 53,
      "qualidade": 44,
      "liquidez": 27,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 27,
+     "baixa_vol": 87,
+     "consistencia": 27
     },
     "alertas": []
    },
@@ -2032,8 +2121,9 @@
      "crescimento": 22,
      "qualidade": 67,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 20,
+     "consistencia": 73
     },
     "alertas": []
    },
@@ -2065,8 +2155,9 @@
      "crescimento": 78,
      "qualidade": 78,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 22,
+     "baixa_vol": 67,
+     "consistencia": 44
     },
     "alertas": []
    },
@@ -2098,8 +2189,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 80,
+     "consistencia": 50
     },
     "alertas": []
    },
@@ -2131,8 +2223,9 @@
      "crescimento": 25,
      "qualidade": 67,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 75,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -2164,8 +2257,9 @@
      "crescimento": 25,
      "qualidade": 44,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 75,
+     "baixa_vol": 75,
+     "consistencia": 38
     },
     "alertas": [
      "DY > 15%: provável dividendo extraordinário"
@@ -2199,8 +2293,9 @@
      "crescimento": 22,
      "qualidade": 78,
      "liquidez": 11,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 56,
+     "consistencia": 31
     },
     "alertas": []
    },
@@ -2232,8 +2327,9 @@
      "crescimento": 10,
      "qualidade": 56,
      "liquidez": 10,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 20,
+     "baixa_vol": 70,
+     "consistencia": 47
     },
     "alertas": []
    },
@@ -2265,8 +2361,9 @@
      "crescimento": 50,
      "qualidade": 56,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 50
     },
     "alertas": []
    },
@@ -2298,8 +2395,9 @@
      "crescimento": 39,
      "qualidade": 56,
      "liquidez": 80,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 90,
+     "baixa_vol": 40,
+     "consistencia": 53
     },
     "alertas": []
    },
@@ -2332,7 +2430,8 @@
      "qualidade": 89,
      "liquidez": 60,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 40,
+     "consistencia": 47
     },
     "alertas": []
    },
@@ -2364,8 +2463,9 @@
      "crescimento": 22,
      "qualidade": 78,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 89,
+     "baixa_vol": 67,
+     "consistencia": 17
     },
     "alertas": []
    },
@@ -2397,8 +2497,9 @@
      "crescimento": 47,
      "qualidade": 44,
      "liquidez": 40,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 80,
+     "baixa_vol": 47,
+     "consistencia": 62
     },
     "alertas": []
    },
@@ -2430,8 +2531,9 @@
      "crescimento": 67,
      "qualidade": 56,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 56,
+     "baixa_vol": 11,
+     "consistencia": 59
     },
     "alertas": [
      "Dív.líq/PL > 2"
@@ -2465,8 +2567,9 @@
      "crescimento": 50,
      "qualidade": 56,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 63
     },
     "alertas": []
    },
@@ -2498,8 +2601,9 @@
      "crescimento": 44,
      "qualidade": 56,
      "liquidez": 78,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 22,
+     "baixa_vol": 78,
+     "consistencia": 52
     },
     "alertas": []
    },
@@ -2532,7 +2636,8 @@
      "qualidade": 100,
      "liquidez": 0,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 0,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -2564,8 +2669,9 @@
      "crescimento": 67,
      "qualidade": 44,
      "liquidez": 93,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 87,
+     "baixa_vol": 93,
+     "consistencia": 78
     },
     "alertas": []
    },
@@ -2597,8 +2703,9 @@
      "crescimento": 25,
      "qualidade": 78,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -2630,8 +2737,9 @@
      "crescimento": 67,
      "qualidade": 22,
      "liquidez": 22,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 22,
+     "consistencia": 57
     },
     "alertas": [
      "F-Score ≤ 2: fundamentos piorando"
@@ -2665,8 +2773,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 40,
+     "baixa_vol": 60,
+     "consistencia": 30
     },
     "alertas": []
    },
@@ -2698,8 +2807,9 @@
      "crescimento": 33,
      "qualidade": 44,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 67,
+     "consistencia": 72
     },
     "alertas": []
    },
@@ -2732,7 +2842,8 @@
      "qualidade": 67,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 50,
+     "consistencia": 50
     },
     "alertas": [
      "Dív.líq/PL > 2"
@@ -2766,8 +2877,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 80,
+     "baixa_vol": 60,
+     "consistencia": 63
     },
     "alertas": [
      "receita caiu em 5 anos"
@@ -2801,8 +2913,9 @@
      "crescimento": 7,
      "qualidade": 67,
      "liquidez": 7,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 13,
+     "consistencia": 31
     },
     "alertas": []
    },
@@ -2834,8 +2947,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 60,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 80,
+     "baixa_vol": 100,
+     "consistencia": 33
     },
     "alertas": [
      "Dív.líq/EBITDA > 3,5"
@@ -2869,8 +2983,9 @@
      "crescimento": 20,
      "qualidade": 67,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 17,
+     "baixa_vol": 50,
+     "consistencia": 58
     },
     "alertas": []
    },
@@ -2902,8 +3017,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 83,
+     "consistencia": 28
     },
     "alertas": [
      "liquidez corrente < 1"
@@ -2937,8 +3053,9 @@
      "crescimento": 89,
      "qualidade": 56,
      "liquidez": 89,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 78,
+     "baixa_vol": 100,
+     "consistencia": 56
     },
     "alertas": []
    },
@@ -2970,8 +3087,9 @@
      "crescimento": 11,
      "qualidade": 56,
      "liquidez": 56,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 11,
+     "consistencia": 56
     },
     "alertas": []
    },
@@ -3004,7 +3122,8 @@
      "qualidade": 33,
      "liquidez": 0,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 25,
+     "consistencia": 25
     },
     "alertas": []
    },
@@ -3036,8 +3155,9 @@
      "crescimento": 100,
      "qualidade": 89,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 50,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -3070,7 +3190,8 @@
      "qualidade": 44,
      "liquidez": 0,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 25,
+     "consistencia": 75
     },
     "alertas": [
      "DY > 15%: provável dividendo extraordinário",
@@ -3105,8 +3226,9 @@
      "crescimento": 30,
      "qualidade": 67,
      "liquidez": 80,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 90,
+     "baixa_vol": 50,
+     "consistencia": 43
     },
     "alertas": []
    },
@@ -3138,8 +3260,9 @@
      "crescimento": 80,
      "qualidade": 56,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 20,
+     "baixa_vol": 80,
+     "consistencia": 70
     },
     "alertas": []
    },
@@ -3171,8 +3294,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 78,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 44,
+     "consistencia": 30
     },
     "alertas": []
    },
@@ -3204,8 +3328,9 @@
      "crescimento": 33,
      "qualidade": 56,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 44,
+     "baixa_vol": 0,
+     "consistencia": 65
     },
     "alertas": []
    },
@@ -3237,8 +3362,9 @@
      "crescimento": 40,
      "qualidade": 44,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 20,
+     "consistencia": 67
     },
     "alertas": [
      "Dív.líq/EBITDA > 3,5"
@@ -3272,8 +3398,9 @@
      "crescimento": 100,
      "qualidade": 44,
      "liquidez": 80,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 20,
+     "consistencia": 57
     },
     "alertas": []
    },
@@ -3305,8 +3432,9 @@
      "crescimento": 11,
      "qualidade": 56,
      "liquidez": 20,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 20,
+     "baixa_vol": 30,
+     "consistencia": 37
     },
     "alertas": []
    },
@@ -3338,8 +3466,9 @@
      "crescimento": 0,
      "qualidade": 56,
      "liquidez": 40,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 60,
+     "baixa_vol": 60,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -3371,8 +3500,9 @@
      "crescimento": 87,
      "qualidade": 44,
      "liquidez": 13,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 47,
+     "baixa_vol": 67,
+     "consistencia": 53
     },
     "alertas": []
    },
@@ -3404,8 +3534,9 @@
      "crescimento": 100,
      "qualidade": 44,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 22,
+     "consistencia": 72
     },
     "alertas": []
    },
@@ -3437,8 +3568,9 @@
      "crescimento": 40,
      "qualidade": 78,
      "liquidez": 80,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 60,
+     "baixa_vol": 20,
+     "consistencia": 20
     },
     "alertas": []
    },
@@ -3470,8 +3602,9 @@
      "crescimento": 20,
      "qualidade": 56,
      "liquidez": 30,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 70,
+     "baixa_vol": 100,
+     "consistencia": 33
     },
     "alertas": [
      "Dív.líq/EBITDA > 3,5"
@@ -3505,8 +3638,9 @@
      "crescimento": 13,
      "qualidade": 78,
      "liquidez": 20,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 60,
+     "baixa_vol": 53,
+     "consistencia": 47
     },
     "alertas": []
    },
@@ -3538,8 +3672,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 11,
+     "baixa_vol": 56,
+     "consistencia": 48
     },
     "alertas": []
    },
@@ -3571,8 +3706,9 @@
      "crescimento": 20,
      "qualidade": 78,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 60,
+     "consistencia": 77
     },
     "alertas": []
    },
@@ -3604,8 +3740,9 @@
      "crescimento": 100,
      "qualidade": 44,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 40,
+     "baixa_vol": 20,
+     "consistencia": 32
     },
     "alertas": []
    },
@@ -3637,8 +3774,9 @@
      "crescimento": 0,
      "qualidade": 78,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 25,
+     "consistencia": 8
     },
     "alertas": []
    },
@@ -3670,8 +3808,9 @@
      "crescimento": 40,
      "qualidade": 89,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 60,
+     "consistencia": 38
     },
     "alertas": []
    },
@@ -3703,8 +3842,9 @@
      "crescimento": 70,
      "qualidade": 44,
      "liquidez": 60,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 10,
+     "baixa_vol": 0,
+     "consistencia": 27
     },
     "alertas": [
      "Dív.líq/EBITDA > 3,5"
@@ -3738,8 +3878,9 @@
      "crescimento": 100,
      "qualidade": 22,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 0,
+     "consistencia": 83
     },
     "alertas": [
      "F-Score ≤ 2: fundamentos piorando"
@@ -3773,8 +3914,9 @@
      "crescimento": 0,
      "qualidade": 56,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 30,
+     "baixa_vol": 70,
+     "consistencia": 40
     },
     "alertas": []
    },
@@ -3806,8 +3948,9 @@
      "crescimento": 80,
      "qualidade": 56,
      "liquidez": 73,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 51
     },
     "alertas": [
      "Dív.líq/PL > 2",
@@ -3842,8 +3985,9 @@
      "crescimento": 44,
      "qualidade": 78,
      "liquidez": 89,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 11,
+     "baixa_vol": 0,
+     "consistencia": 24
     },
     "alertas": [
      "Dív.líq/PL > 2",
@@ -3878,8 +4022,9 @@
      "crescimento": 11,
      "qualidade": 67,
      "liquidez": 56,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 78,
+     "consistencia": 43
     },
     "alertas": []
    },
@@ -3912,7 +4057,8 @@
      "qualidade": 78,
      "liquidez": 83,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 100,
+     "consistencia": 75
     },
     "alertas": [
      "liquidez corrente < 1"
@@ -3946,8 +4092,9 @@
      "crescimento": 100,
      "qualidade": 67,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 21
     },
     "alertas": []
    },
@@ -3979,8 +4126,9 @@
      "crescimento": 80,
      "qualidade": 33,
      "liquidez": 17,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 67,
+     "consistencia": 58
     },
     "alertas": []
    },
@@ -4012,8 +4160,9 @@
      "crescimento": 60,
      "qualidade": 78,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 20,
+     "baixa_vol": 0,
+     "consistencia": 30
     },
     "alertas": []
    },
@@ -4046,7 +4195,8 @@
      "qualidade": 67,
      "liquidez": 20,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 100,
+     "consistencia": 60
     },
     "alertas": []
    },
@@ -4079,7 +4229,8 @@
      "qualidade": 67,
      "liquidez": 67,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 33,
+     "consistencia": 6
     },
     "alertas": []
    },
@@ -4111,8 +4262,9 @@
      "crescimento": 27,
      "qualidade": 44,
      "liquidez": 80,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 53,
+     "baixa_vol": 80,
+     "consistencia": 48
     },
     "alertas": []
    },
@@ -4144,8 +4296,9 @@
      "crescimento": 100,
      "qualidade": 67,
      "liquidez": 70,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 30,
+     "consistencia": 37
     },
     "alertas": []
    },
@@ -4177,8 +4330,9 @@
      "crescimento": 100,
      "qualidade": 56,
      "liquidez": 60,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 70,
+     "baixa_vol": 90,
+     "consistencia": 63
     },
     "alertas": [
      "Dív.líq/PL > 2"
@@ -4212,8 +4366,9 @@
      "crescimento": 90,
      "qualidade": 56,
      "liquidez": 90,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 40,
+     "baixa_vol": 10,
+     "consistencia": 37
     },
     "alertas": [
      "Dív.líq/PL > 2",
@@ -4250,8 +4405,9 @@
      "crescimento": 100,
      "qualidade": 50,
      "liquidez": 22,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 89,
+     "baixa_vol": 0,
+     "consistencia": 39
     },
     "alertas": []
    },
@@ -4283,8 +4439,9 @@
      "crescimento": 67,
      "qualidade": 50,
      "liquidez": 44,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 44,
+     "baixa_vol": 44,
+     "consistencia": 37
     },
     "alertas": []
    },
@@ -4316,8 +4473,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 75,
+     "baixa_vol": 75,
+     "consistencia": 46
     },
     "alertas": []
    },
@@ -4349,8 +4507,9 @@
      "crescimento": 22,
      "qualidade": 50,
      "liquidez": 11,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 56,
+     "consistencia": 33
     },
     "alertas": []
    },
@@ -4382,8 +4541,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 25,
+     "consistencia": 38
     },
     "alertas": []
    },
@@ -4415,8 +4575,9 @@
      "crescimento": 89,
      "qualidade": 50,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 56,
+     "baixa_vol": 67,
+     "consistencia": 78
     },
     "alertas": []
    },
@@ -4448,8 +4609,9 @@
      "crescimento": 56,
      "qualidade": 50,
      "liquidez": 89,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 33,
+     "consistencia": 41
     },
     "alertas": []
    },
@@ -4481,8 +4643,9 @@
      "crescimento": 100,
      "qualidade": 50,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 50,
+     "consistencia": 54
     },
     "alertas": []
    },
@@ -4514,8 +4677,9 @@
      "crescimento": 11,
      "qualidade": 50,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 78,
+     "baixa_vol": 89,
+     "consistencia": 72
     },
     "alertas": []
    },
@@ -4547,8 +4711,9 @@
      "crescimento": 50,
      "qualidade": 50,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 63
     },
     "alertas": []
    },
@@ -4580,8 +4745,9 @@
      "crescimento": 0,
      "qualidade": 50,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 11,
+     "consistencia": 57
     },
     "alertas": [
      "receita caiu em 5 anos"
@@ -4615,8 +4781,9 @@
      "crescimento": 44,
      "qualidade": 50,
      "liquidez": 56,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 11,
+     "baixa_vol": 78,
+     "consistencia": 39
     },
     "alertas": []
    },
@@ -4648,8 +4815,9 @@
      "crescimento": 33,
      "qualidade": 50,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 100,
+     "consistencia": 74
     },
     "alertas": []
    },
@@ -4682,7 +4850,8 @@
      "qualidade": 50,
      "liquidez": 100,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 0,
+     "consistencia": 50
     },
     "alertas": []
    },
@@ -4714,8 +4883,9 @@
      "crescimento": 78,
      "qualidade": 50,
      "liquidez": 78,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 22,
+     "baixa_vol": 22,
+     "consistencia": 30
     },
     "alertas": []
    }
@@ -4729,7 +4899,7 @@
     "papel": "RECV3",
     "setor": "Petróleo e Gás",
     "base": "Petróleo e Gás",
-    "nota": 94.15,
+    "nota": 95.74,
     "cot": 10.54,
     "pl": 4.85,
     "pvp": 0.7,
@@ -4753,8 +4923,9 @@
      "crescimento": 100,
      "qualidade": 67,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -4762,7 +4933,7 @@
     "papel": "POMO4",
     "setor": "Material de Transporte",
     "base": "macro: Bens industriais",
-    "nota": 75.95,
+    "nota": 76.96,
     "cot": 3.78,
     "pl": 4.4,
     "pvp": 1.1,
@@ -4786,8 +4957,9 @@
      "crescimento": 64,
      "qualidade": 67,
      "liquidez": 82,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 27,
+     "baixa_vol": 82,
+     "consistencia": 59
     },
     "alertas": []
    },
@@ -4795,7 +4967,7 @@
     "papel": "LREN3",
     "setor": "Comércio (varejo)",
     "base": "Comércio (varejo)",
-    "nota": 72.84,
+    "nota": 73.64,
     "cot": 10.4,
     "pl": 6.73,
     "pvp": 0.96,
@@ -4819,8 +4991,9 @@
      "crescimento": 33,
      "qualidade": 89,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 75,
+     "consistencia": 71
     },
     "alertas": []
    },
@@ -4828,7 +5001,7 @@
     "papel": "LEVE3",
     "setor": "Automóveis e Motocicletas",
     "base": "macro: Bens industriais",
-    "nota": 70.87,
+    "nota": 72.47,
     "cot": 32.31,
     "pl": 6.56,
     "pvp": 3.93,
@@ -4852,8 +5025,9 @@
      "crescimento": 55,
      "qualidade": 78,
      "liquidez": 64,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 82,
+     "baixa_vol": 100,
+     "consistencia": 38
     },
     "alertas": []
    },
@@ -4861,7 +5035,7 @@
     "papel": "CEAB3",
     "setor": "Comércio (varejo)",
     "base": "Comércio (varejo)",
-    "nota": 69.65,
+    "nota": 68.86,
     "cot": 8.99,
     "pl": 4.01,
     "pvp": 0.68,
@@ -4885,8 +5059,9 @@
      "crescimento": 0,
      "qualidade": 100,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 25,
+     "consistencia": 46
     },
     "alertas": []
    },
@@ -4894,7 +5069,7 @@
     "papel": "JHSF3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 67,
+    "nota": 68.24,
     "cot": 11,
     "pl": 3.44,
     "pvp": 0.93,
@@ -4918,41 +5093,43 @@
      "crescimento": 56,
      "qualidade": 89,
      "liquidez": 44,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 89,
+     "consistencia": 37
     },
     "alertas": []
    },
    {
-    "papel": "BMOB3",
-    "setor": "Tecnologia",
-    "base": "macro: Tecnologia e telecom",
-    "nota": 66.77,
-    "cot": 27.77,
-    "pl": 13.98,
-    "pvp": 2.32,
-    "dy": 7.79,
-    "roe": 16.62,
-    "roic": 12.72,
-    "mliq": 8.21,
-    "divliq_pl": -0.29,
-    "cresc5a": 58.14,
-    "liq_mi": 27.71,
-    "mcap_bi": 2.26,
-    "fscore": "5/9",
-    "altman": 7.14,
-    "dle": -1.61,
+    "papel": "MILS3",
+    "setor": "Diversos",
+    "base": "Diversos",
+    "nota": 66.85,
+    "cot": 16.4,
+    "pl": 7.29,
+    "pvp": 1.85,
+    "dy": 4.02,
+    "roe": 25.36,
+    "roic": 13.17,
+    "mliq": 26.71,
+    "divliq_pl": 0.58,
+    "cresc5a": 29.41,
+    "liq_mi": 22.81,
+    "mcap_bi": 3.74,
+    "fscore": "7/9",
+    "altman": 6.63,
+    "dle": 1.43,
     "presenca": 100,
     "sub": {
-     "valuation": 44,
-     "rentabilidade": 67,
-     "dividendos": 100,
-     "saude": 83,
-     "crescimento": 100,
-     "qualidade": 56,
-     "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "valuation": 33,
+     "rentabilidade": 88,
+     "dividendos": 75,
+     "saude": 88,
+     "crescimento": 63,
+     "qualidade": 78,
+     "liquidez": 25,
+     "momento": 88,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -4984,8 +5161,9 @@
      "crescimento": 50,
      "qualidade": 44,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 50,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -5017,41 +5195,43 @@
      "crescimento": 100,
      "qualidade": 78,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 50,
+     "consistencia": 71
     },
     "alertas": []
    },
    {
-    "papel": "MILS3",
-    "setor": "Diversos",
-    "base": "Diversos",
-    "nota": 65.25,
-    "cot": 16.4,
-    "pl": 7.29,
-    "pvp": 1.85,
-    "dy": 4.02,
-    "roe": 25.36,
-    "roic": 13.17,
-    "mliq": 26.71,
-    "divliq_pl": 0.58,
-    "cresc5a": 29.41,
-    "liq_mi": 22.81,
-    "mcap_bi": 3.74,
-    "fscore": "7/9",
-    "altman": 6.63,
-    "dle": 1.43,
+    "papel": "BMOB3",
+    "setor": "Tecnologia",
+    "base": "macro: Tecnologia e telecom",
+    "nota": 66.23,
+    "cot": 27.77,
+    "pl": 13.98,
+    "pvp": 2.32,
+    "dy": 7.79,
+    "roe": 16.62,
+    "roic": 12.72,
+    "mliq": 8.21,
+    "divliq_pl": -0.29,
+    "cresc5a": 58.14,
+    "liq_mi": 27.71,
+    "mcap_bi": 2.26,
+    "fscore": "5/9",
+    "altman": 7.14,
+    "dle": -1.61,
     "presenca": 100,
     "sub": {
-     "valuation": 33,
-     "rentabilidade": 88,
-     "dividendos": 75,
-     "saude": 88,
-     "crescimento": 63,
-     "qualidade": 78,
-     "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "valuation": 44,
+     "rentabilidade": 67,
+     "dividendos": 100,
+     "saude": 83,
+     "crescimento": 100,
+     "qualidade": 56,
+     "liquidez": 67,
+     "momento": 67,
+     "baixa_vol": 33,
+     "consistencia": 67
     },
     "alertas": []
    }
@@ -5061,7 +5241,7 @@
     "papel": "RECV3",
     "setor": "Petróleo e Gás",
     "base": "Petróleo e Gás",
-    "nota": 94.15,
+    "nota": 95.74,
     "cot": 10.54,
     "pl": 4.85,
     "pvp": 0.7,
@@ -5085,8 +5265,9 @@
      "crescimento": 100,
      "qualidade": 67,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -5094,7 +5275,7 @@
     "papel": "POMO4",
     "setor": "Material de Transporte",
     "base": "macro: Bens industriais",
-    "nota": 75.95,
+    "nota": 76.96,
     "cot": 3.78,
     "pl": 4.4,
     "pvp": 1.1,
@@ -5118,8 +5299,9 @@
      "crescimento": 64,
      "qualidade": 67,
      "liquidez": 82,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 27,
+     "baixa_vol": 82,
+     "consistencia": 59
     },
     "alertas": []
    },
@@ -5127,7 +5309,7 @@
     "papel": "LREN3",
     "setor": "Comércio (varejo)",
     "base": "Comércio (varejo)",
-    "nota": 72.84,
+    "nota": 73.64,
     "cot": 10.4,
     "pl": 6.73,
     "pvp": 0.96,
@@ -5151,8 +5333,9 @@
      "crescimento": 33,
      "qualidade": 89,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 75,
+     "consistencia": 71
     },
     "alertas": []
    },
@@ -5160,7 +5343,7 @@
     "papel": "LEVE3",
     "setor": "Automóveis e Motocicletas",
     "base": "macro: Bens industriais",
-    "nota": 70.87,
+    "nota": 72.47,
     "cot": 32.31,
     "pl": 6.56,
     "pvp": 3.93,
@@ -5184,8 +5367,9 @@
      "crescimento": 55,
      "qualidade": 78,
      "liquidez": 64,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 82,
+     "baixa_vol": 100,
+     "consistencia": 38
     },
     "alertas": []
    },
@@ -5193,7 +5377,7 @@
     "papel": "CEAB3",
     "setor": "Comércio (varejo)",
     "base": "Comércio (varejo)",
-    "nota": 69.65,
+    "nota": 68.86,
     "cot": 8.99,
     "pl": 4.01,
     "pvp": 0.68,
@@ -5217,8 +5401,9 @@
      "crescimento": 0,
      "qualidade": 100,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 25,
+     "consistencia": 46
     },
     "alertas": []
    },
@@ -5226,7 +5411,7 @@
     "papel": "JHSF3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 67,
+    "nota": 68.24,
     "cot": 11,
     "pl": 3.44,
     "pvp": 0.93,
@@ -5250,41 +5435,43 @@
      "crescimento": 56,
      "qualidade": 89,
      "liquidez": 44,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 89,
+     "consistencia": 37
     },
     "alertas": []
    },
    {
-    "papel": "BMOB3",
-    "setor": "Tecnologia",
-    "base": "macro: Tecnologia e telecom",
-    "nota": 66.77,
-    "cot": 27.77,
-    "pl": 13.98,
-    "pvp": 2.32,
-    "dy": 7.79,
-    "roe": 16.62,
-    "roic": 12.72,
-    "mliq": 8.21,
-    "divliq_pl": -0.29,
-    "cresc5a": 58.14,
-    "liq_mi": 27.71,
-    "mcap_bi": 2.26,
-    "fscore": "5/9",
-    "altman": 7.14,
-    "dle": -1.61,
+    "papel": "MILS3",
+    "setor": "Diversos",
+    "base": "Diversos",
+    "nota": 66.85,
+    "cot": 16.4,
+    "pl": 7.29,
+    "pvp": 1.85,
+    "dy": 4.02,
+    "roe": 25.36,
+    "roic": 13.17,
+    "mliq": 26.71,
+    "divliq_pl": 0.58,
+    "cresc5a": 29.41,
+    "liq_mi": 22.81,
+    "mcap_bi": 3.74,
+    "fscore": "7/9",
+    "altman": 6.63,
+    "dle": 1.43,
     "presenca": 100,
     "sub": {
-     "valuation": 44,
-     "rentabilidade": 67,
-     "dividendos": 100,
-     "saude": 83,
-     "crescimento": 100,
-     "qualidade": 56,
-     "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "valuation": 33,
+     "rentabilidade": 88,
+     "dividendos": 75,
+     "saude": 88,
+     "crescimento": 63,
+     "qualidade": 78,
+     "liquidez": 25,
+     "momento": 88,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -5316,8 +5503,9 @@
      "crescimento": 50,
      "qualidade": 44,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 50,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -5349,74 +5537,43 @@
      "crescimento": 100,
      "qualidade": 78,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 50,
+     "consistencia": 71
     },
     "alertas": []
    },
    {
-    "papel": "MILS3",
-    "setor": "Diversos",
-    "base": "Diversos",
-    "nota": 65.25,
-    "cot": 16.4,
-    "pl": 7.29,
-    "pvp": 1.85,
-    "dy": 4.02,
-    "roe": 25.36,
-    "roic": 13.17,
-    "mliq": 26.71,
-    "divliq_pl": 0.58,
-    "cresc5a": 29.41,
-    "liq_mi": 22.81,
-    "mcap_bi": 3.74,
-    "fscore": "7/9",
-    "altman": 6.63,
-    "dle": 1.43,
+    "papel": "BMOB3",
+    "setor": "Tecnologia",
+    "base": "macro: Tecnologia e telecom",
+    "nota": 66.23,
+    "cot": 27.77,
+    "pl": 13.98,
+    "pvp": 2.32,
+    "dy": 7.79,
+    "roe": 16.62,
+    "roic": 12.72,
+    "mliq": 8.21,
+    "divliq_pl": -0.29,
+    "cresc5a": 58.14,
+    "liq_mi": 27.71,
+    "mcap_bi": 2.26,
+    "fscore": "5/9",
+    "altman": 7.14,
+    "dle": -1.61,
     "presenca": 100,
     "sub": {
-     "valuation": 33,
-     "rentabilidade": 88,
-     "dividendos": 75,
-     "saude": 88,
-     "crescimento": 63,
-     "qualidade": 78,
-     "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "PGMN3",
-    "setor": "Comércio e Distribuição",
-    "base": "Comércio e Distribuição",
-    "nota": 64.61,
-    "cot": 2.93,
-    "pl": 6.07,
-    "pvp": 0.6,
-    "dy": 8.79,
-    "roe": 9.9,
-    "roic": 12.53,
-    "mliq": 2.18,
-    "divliq_pl": 0.42,
-    "cresc5a": 16.8,
-    "liq_mi": 54.8,
-    "mcap_bi": 2.1,
-    "fscore": "6/9",
-    "altman": 5.94,
-    "dle": 1.12,
-    "presenca": 100,
-    "sub": {
-     "valuation": 92,
-     "rentabilidade": 33,
+     "valuation": 44,
+     "rentabilidade": 67,
      "dividendos": 100,
-     "saude": 63,
-     "crescimento": 75,
-     "qualidade": 67,
-     "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "saude": 83,
+     "crescimento": 100,
+     "qualidade": 56,
+     "liquidez": 67,
+     "momento": 67,
+     "baixa_vol": 33,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -5424,7 +5581,7 @@
     "papel": "VTRU3",
     "setor": "Diversos",
     "base": "Diversos",
-    "nota": 64.47,
+    "nota": 65.67,
     "cot": 15.08,
     "pl": 2.06,
     "pvp": 0.55,
@@ -5448,8 +5605,9 @@
      "crescimento": 88,
      "qualidade": 89,
      "liquidez": 38,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 75,
+     "baixa_vol": 88,
+     "consistencia": 88
     },
     "alertas": [
      "P/L < 3: lucro possivelmente não recorrente"
@@ -5459,7 +5617,7 @@
     "papel": "SLCE3",
     "setor": "Agropecuária",
     "base": "macro: Consumo não cíclico",
-    "nota": 62.87,
+    "nota": 64.47,
     "cot": 16.74,
     "pl": 13.92,
     "pvp": 1.49,
@@ -5483,8 +5641,9 @@
      "crescimento": 33,
      "qualidade": 67,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 39
     },
     "alertas": []
    },
@@ -5492,7 +5651,7 @@
     "papel": "VULC3",
     "setor": "Tecidos e Vestuário",
     "base": "Tecidos e Vestuário",
-    "nota": 62.54,
+    "nota": 64.13,
     "cot": 11.61,
     "pl": 6.92,
     "pvp": 1.3,
@@ -5517,40 +5676,42 @@
      "qualidade": 44,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 100,
+     "consistencia": 58
     },
     "alertas": []
    },
    {
-    "papel": "ANIM3",
-    "setor": "Diversos",
-    "base": "Diversos",
-    "nota": 60.72,
-    "cot": 3.02,
-    "pl": 5.16,
-    "pvp": 0.43,
-    "dy": 2.58,
-    "roe": 8.26,
-    "roic": 8.69,
-    "mliq": 4.87,
-    "divliq_pl": 1.61,
-    "cresc5a": 23.12,
-    "liq_mi": 41.52,
-    "mcap_bi": 1.06,
-    "fscore": "8/9",
-    "altman": 5.31,
-    "dle": 2.79,
+    "papel": "PGMN3",
+    "setor": "Comércio e Distribuição",
+    "base": "Comércio e Distribuição",
+    "nota": 63.02,
+    "cot": 2.93,
+    "pl": 6.07,
+    "pvp": 0.6,
+    "dy": 8.79,
+    "roe": 9.9,
+    "roic": 12.53,
+    "mliq": 2.18,
+    "divliq_pl": 0.42,
+    "cresc5a": 16.8,
+    "liq_mi": 54.8,
+    "mcap_bi": 2.1,
+    "fscore": "6/9",
+    "altman": 5.94,
+    "dle": 1.12,
     "presenca": 100,
     "sub": {
-     "valuation": 88,
-     "rentabilidade": 50,
-     "dividendos": 50,
-     "saude": 28,
-     "crescimento": 38,
-     "qualidade": 89,
+     "valuation": 92,
+     "rentabilidade": 33,
+     "dividendos": 100,
+     "saude": 63,
+     "crescimento": 75,
+     "qualidade": 67,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 42
     },
     "alertas": []
    },
@@ -5558,7 +5719,7 @@
     "papel": "SAPR11",
     "setor": "Água e Saneamento",
     "base": "macro: Utilidade pública",
-    "nota": 60.26,
+    "nota": 61.86,
     "cot": 35.83,
     "pl": 21.18,
     "pvp": 0.87,
@@ -5582,8 +5743,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 100,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -5591,7 +5753,7 @@
     "papel": "RANI3",
     "setor": "Madeira e Papel",
     "base": "macro: Materiais básicos",
-    "nota": 59.89,
+    "nota": 60.95,
     "cot": 8.18,
     "pl": 12.93,
     "pvp": 1.27,
@@ -5615,74 +5777,9 @@
      "crescimento": 100,
      "qualidade": 67,
      "liquidez": 17,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "INTB3",
-    "setor": "Computadores e Equipamentos",
-    "base": "macro: Bens industriais",
-    "nota": 59.8,
-    "cot": 16.5,
-    "pl": 8.64,
-    "pvp": 1.6,
-    "dy": 7.66,
-    "roe": 18.56,
-    "roic": 8.4,
-    "mliq": 13.57,
-    "divliq_pl": -0.2,
-    "cresc5a": 15.88,
-    "liq_mi": 28.65,
-    "mcap_bi": 5.4,
-    "fscore": "6/9",
-    "altman": 8.57,
-    "dle": -0.36,
-    "presenca": 100,
-    "sub": {
-     "valuation": 42,
-     "rentabilidade": 73,
-     "dividendos": 36,
-     "saude": 95,
-     "crescimento": 27,
-     "qualidade": 67,
-     "liquidez": 73,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "USIM5",
-    "setor": "Siderurgia e Metalurgia",
-    "base": "macro: Materiais básicos",
-    "nota": 59.75,
-    "cot": 4.96,
-    "pl": 4.21,
-    "pvp": 0.29,
-    "dy": 0,
-    "roe": 6.88,
-    "roic": 3.49,
-    "mliq": 5.94,
-    "divliq_pl": -0.03,
-    "cresc5a": 10.3,
-    "liq_mi": 93.15,
-    "mcap_bi": 6.11,
-    "fscore": "6/9",
-    "altman": 8.09,
-    "dle": null,
-    "presenca": 100,
-    "sub": {
-     "valuation": 94,
-     "rentabilidade": 41,
-     "dividendos": 8,
-     "saude": 70,
-     "crescimento": 80,
-     "qualidade": 67,
-     "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 17,
+     "baixa_vol": 83,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -5690,7 +5787,7 @@
     "papel": "CBAV3",
     "setor": "Mineração",
     "base": "macro: Materiais básicos",
-    "nota": 59.12,
+    "nota": 60.71,
     "cot": 11.35,
     "pl": 6.88,
     "pvp": 1.3,
@@ -5714,41 +5811,43 @@
      "crescimento": 60,
      "qualidade": 78,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 53
     },
     "alertas": []
    },
    {
-    "papel": "GGPS3",
-    "setor": "Serviços Diversos",
-    "base": "macro: Bens industriais",
-    "nota": 58.18,
-    "cot": 12.13,
-    "pl": 9.91,
-    "pvp": 1.97,
-    "dy": 2.68,
-    "roe": 19.85,
-    "roic": 10.49,
-    "mliq": 5.06,
-    "divliq_pl": 0.41,
-    "cresc5a": 28.45,
-    "liq_mi": 110.45,
-    "mcap_bi": 9.13,
-    "fscore": "5/9",
-    "altman": 6.79,
-    "dle": 1.26,
+    "papel": "ANIM3",
+    "setor": "Diversos",
+    "base": "Diversos",
+    "nota": 60.32,
+    "cot": 3.02,
+    "pl": 5.16,
+    "pvp": 0.43,
+    "dy": 2.58,
+    "roe": 8.26,
+    "roic": 8.69,
+    "mliq": 4.87,
+    "divliq_pl": 1.61,
+    "cresc5a": 23.12,
+    "liq_mi": 41.52,
+    "mcap_bi": 1.06,
+    "fscore": "8/9",
+    "altman": 5.31,
+    "dle": 2.79,
     "presenca": 100,
     "sub": {
-     "valuation": 42,
-     "rentabilidade": 70,
-     "dividendos": 18,
-     "saude": 66,
-     "crescimento": 91,
-     "qualidade": 56,
-     "liquidez": 91,
-     "momento": 50,
-     "baixa_vol": 50
+     "valuation": 88,
+     "rentabilidade": 50,
+     "dividendos": 50,
+     "saude": 28,
+     "crescimento": 38,
+     "qualidade": 89,
+     "liquidez": 50,
+     "momento": 38,
+     "baixa_vol": 38,
+     "consistencia": 23
     },
     "alertas": []
    },
@@ -5756,7 +5855,7 @@
     "papel": "ALOS3",
     "setor": "Exploração de Imóveis",
     "base": "Exploração de Imóveis",
-    "nota": 58.02,
+    "nota": 59.62,
     "cot": 28.84,
     "pl": 13.11,
     "pvp": 1.13,
@@ -5780,41 +5879,111 @@
      "crescimento": 100,
      "qualidade": 100,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 17
     },
     "alertas": []
    },
    {
-    "papel": "LWSA3",
-    "setor": "Tecnologia",
-    "base": "macro: Tecnologia e telecom",
-    "nota": 56.96,
-    "cot": 3.54,
-    "pl": 7.51,
-    "pvp": 0.81,
-    "dy": 8.4,
-    "roe": 10.81,
-    "roic": 5.23,
-    "mliq": 17.14,
-    "divliq_pl": -0.15,
-    "cresc5a": 24.98,
-    "liq_mi": 22.21,
-    "mcap_bi": 1.93,
+    "papel": "INTB3",
+    "setor": "Computadores e Equipamentos",
+    "base": "macro: Bens industriais",
+    "nota": 58.49,
+    "cot": 16.5,
+    "pl": 8.64,
+    "pvp": 1.6,
+    "dy": 7.66,
+    "roe": 18.56,
+    "roic": 8.4,
+    "mliq": 13.57,
+    "divliq_pl": -0.2,
+    "cresc5a": 15.88,
+    "liq_mi": 28.65,
+    "mcap_bi": 5.4,
     "fscore": "6/9",
-    "altman": 5.47,
+    "altman": 8.57,
+    "dle": -0.36,
+    "presenca": 100,
+    "sub": {
+     "valuation": 42,
+     "rentabilidade": 73,
+     "dividendos": 36,
+     "saude": 95,
+     "crescimento": 27,
+     "qualidade": 67,
+     "liquidez": 73,
+     "momento": 100,
+     "baixa_vol": 9,
+     "consistencia": 68
+    },
+    "alertas": []
+   },
+   {
+    "papel": "USIM5",
+    "setor": "Siderurgia e Metalurgia",
+    "base": "macro: Materiais básicos",
+    "nota": 58.15,
+    "cot": 4.96,
+    "pl": 4.21,
+    "pvp": 0.29,
+    "dy": 0,
+    "roe": 6.88,
+    "roic": 3.49,
+    "mliq": 5.94,
+    "divliq_pl": -0.03,
+    "cresc5a": 10.3,
+    "liq_mi": 93.15,
+    "mcap_bi": 6.11,
+    "fscore": "6/9",
+    "altman": 8.09,
     "dle": null,
     "presenca": 100,
     "sub": {
-     "valuation": 100,
-     "rentabilidade": 33,
-     "dividendos": 67,
-     "saude": 38,
-     "crescimento": 33,
+     "valuation": 94,
+     "rentabilidade": 41,
+     "dividendos": 8,
+     "saude": 70,
+     "crescimento": 80,
      "qualidade": 67,
-     "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "liquidez": 67,
+     "momento": 83,
+     "baixa_vol": 0,
+     "consistencia": 22
+    },
+    "alertas": []
+   },
+   {
+    "papel": "GGPS3",
+    "setor": "Serviços Diversos",
+    "base": "macro: Bens industriais",
+    "nota": 57.74,
+    "cot": 12.13,
+    "pl": 9.91,
+    "pvp": 1.97,
+    "dy": 2.68,
+    "roe": 19.85,
+    "roic": 10.49,
+    "mliq": 5.06,
+    "divliq_pl": 0.41,
+    "cresc5a": 28.45,
+    "liq_mi": 110.45,
+    "mcap_bi": 9.13,
+    "fscore": "5/9",
+    "altman": 6.79,
+    "dle": 1.26,
+    "presenca": 100,
+    "sub": {
+     "valuation": 42,
+     "rentabilidade": 70,
+     "dividendos": 18,
+     "saude": 66,
+     "crescimento": 91,
+     "qualidade": 56,
+     "liquidez": 91,
+     "momento": 9,
+     "baixa_vol": 36,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -5822,7 +5991,7 @@
     "papel": "MDIA3",
     "setor": "Alimentos Processados",
     "base": "macro: Consumo não cíclico",
-    "nota": 56.72,
+    "nota": 57.25,
     "cot": 16.11,
     "pl": 9.15,
     "pvp": 0.63,
@@ -5846,8 +6015,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 67,
+     "consistencia": 50
     },
     "alertas": []
    },
@@ -5855,7 +6025,7 @@
     "papel": "TOTS3",
     "setor": "Tecnologia",
     "base": "macro: Tecnologia e telecom",
-    "nota": 55.55,
+    "nota": 56.08,
     "cot": 37.44,
     "pl": 14.84,
     "pvp": 3.97,
@@ -5879,41 +6049,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "VLID3",
-    "setor": "Serviços Diversos",
-    "base": "macro: Bens industriais",
-    "nota": 55.48,
-    "cot": 16.1,
-    "pl": 5.64,
-    "pvp": 0.72,
-    "dy": 5.69,
-    "roe": 12.76,
-    "roic": 8.29,
-    "mliq": 11.05,
-    "divliq_pl": 0.07,
-    "cresc5a": 1.24,
-    "liq_mi": 6.23,
-    "mcap_bi": 1.26,
-    "fscore": "4/9",
-    "altman": 7.64,
-    "dle": 0.05,
-    "presenca": 100,
-    "sub": {
-     "valuation": 91,
-     "rentabilidade": 55,
-     "dividendos": 55,
-     "saude": 75,
-     "crescimento": 0,
-     "qualidade": 44,
-     "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 67,
+     "consistencia": 67
     },
     "alertas": []
    },
@@ -5921,7 +6059,7 @@
     "papel": "TEND3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 55.47,
+    "nota": 56,
     "cot": 18.66,
     "pl": 4.36,
     "pvp": 1.5,
@@ -5945,8 +6083,111 @@
      "crescimento": 22,
      "qualidade": 78,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 89,
+     "baixa_vol": 67,
+     "consistencia": 17
+    },
+    "alertas": []
+   },
+   {
+    "papel": "DIRR3",
+    "setor": "Construção Civil",
+    "base": "Construção Civil",
+    "nota": 55.64,
+    "cot": 10.34,
+    "pl": 6.49,
+    "pvp": 2.14,
+    "dy": 14.99,
+    "roe": 32.92,
+    "roic": 13.9,
+    "mliq": 17.13,
+    "divliq_pl": 0.25,
+    "cresc5a": 23.68,
+    "liq_mi": 150.28,
+    "mcap_bi": 5.37,
+    "fscore": "5/9",
+    "altman": 6.31,
+    "dle": 0.61,
+    "presenca": 100,
+    "sub": {
+     "valuation": 30,
+     "rentabilidade": 63,
+     "dividendos": 78,
+     "saude": 50,
+     "crescimento": 44,
+     "qualidade": 56,
+     "liquidez": 78,
+     "momento": 22,
+     "baixa_vol": 78,
+     "consistencia": 52
+    },
+    "alertas": []
+   },
+   {
+    "papel": "LWSA3",
+    "setor": "Tecnologia",
+    "base": "macro: Tecnologia e telecom",
+    "nota": 55.36,
+    "cot": 3.54,
+    "pl": 7.51,
+    "pvp": 0.81,
+    "dy": 8.4,
+    "roe": 10.81,
+    "roic": 5.23,
+    "mliq": 17.14,
+    "divliq_pl": -0.15,
+    "cresc5a": 24.98,
+    "liq_mi": 22.21,
+    "mcap_bi": 1.93,
+    "fscore": "6/9",
+    "altman": 5.47,
+    "dle": null,
+    "presenca": 100,
+    "sub": {
+     "valuation": 100,
+     "rentabilidade": 33,
+     "dividendos": 67,
+     "saude": 38,
+     "crescimento": 33,
+     "qualidade": 67,
+     "liquidez": 33,
+     "momento": 33,
+     "baixa_vol": 0,
+     "consistencia": 6
+    },
+    "alertas": []
+   },
+   {
+    "papel": "VLID3",
+    "setor": "Serviços Diversos",
+    "base": "macro: Bens industriais",
+    "nota": 55.33,
+    "cot": 16.1,
+    "pl": 5.64,
+    "pvp": 0.72,
+    "dy": 5.69,
+    "roe": 12.76,
+    "roic": 8.29,
+    "mliq": 11.05,
+    "divliq_pl": 0.07,
+    "cresc5a": 1.24,
+    "liq_mi": 6.23,
+    "mcap_bi": 1.26,
+    "fscore": "4/9",
+    "altman": 7.64,
+    "dle": 0.05,
+    "presenca": 100,
+    "sub": {
+     "valuation": 91,
+     "rentabilidade": 55,
+     "dividendos": 55,
+     "saude": 75,
+     "crescimento": 0,
+     "qualidade": 44,
+     "liquidez": 0,
+     "momento": 18,
+     "baixa_vol": 45,
+     "consistencia": 50
     },
     "alertas": []
    },
@@ -5954,7 +6195,7 @@
     "papel": "VAMO3",
     "setor": "Diversos",
     "base": "Diversos",
-    "nota": 54.8,
+    "nota": 53.61,
     "cot": 3.32,
     "pl": 9.74,
     "pvp": 1.17,
@@ -5979,42 +6220,44 @@
      "qualidade": 56,
      "liquidez": 75,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 13,
+     "consistencia": 60
     },
     "alertas": [
      "Dív.líq/PL > 2"
     ]
    },
    {
-    "papel": "DIRR3",
+    "papel": "CURY3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 54.75,
-    "cot": 10.34,
-    "pl": 6.49,
-    "pvp": 2.14,
-    "dy": 14.99,
-    "roe": 32.92,
-    "roic": 13.9,
-    "mliq": 17.13,
-    "divliq_pl": 0.25,
-    "cresc5a": 23.68,
-    "liq_mi": 150.28,
-    "mcap_bi": 5.37,
+    "nota": 53.51,
+    "cot": 29.54,
+    "pl": 7.86,
+    "pvp": 5.12,
+    "dy": 13.88,
+    "roe": 65.06,
+    "roic": 28.94,
+    "mliq": 17.64,
+    "divliq_pl": -0.18,
+    "cresc5a": 36.37,
+    "liq_mi": 161.43,
+    "mcap_bi": 9.1,
     "fscore": "5/9",
-    "altman": 6.31,
-    "dle": 0.61,
+    "altman": 7.06,
+    "dle": -0.24,
     "presenca": 100,
     "sub": {
-     "valuation": 30,
-     "rentabilidade": 63,
-     "dividendos": 78,
-     "saude": 50,
-     "crescimento": 44,
+     "valuation": 11,
+     "rentabilidade": 81,
+     "dividendos": 0,
+     "saude": 61,
+     "crescimento": 89,
      "qualidade": 56,
-     "liquidez": 78,
-     "momento": 50,
-     "baixa_vol": 50
+     "liquidez": 89,
+     "momento": 78,
+     "baixa_vol": 100,
+     "consistencia": 56
     },
     "alertas": []
    },
@@ -6022,7 +6265,7 @@
     "papel": "MDNE3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 53.42,
+    "nota": 52.89,
     "cot": 20.49,
     "pl": 3.57,
     "pvp": 0.87,
@@ -6046,78 +6289,11 @@
      "crescimento": 78,
      "qualidade": 44,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 33,
+     "consistencia": 59
     },
     "alertas": []
-   },
-   {
-    "papel": "VIVA3",
-    "setor": "Tecidos e Vestuário",
-    "base": "Tecidos e Vestuário",
-    "nota": 53.21,
-    "cot": 17.81,
-    "pl": 8.1,
-    "pvp": 1.27,
-    "dy": 3.92,
-    "roe": 15.71,
-    "roic": 11.01,
-    "mliq": 16.21,
-    "divliq_pl": 0.03,
-    "cresc5a": 23.64,
-    "liq_mi": 99.82,
-    "mcap_bi": 4.18,
-    "fscore": "5/9",
-    "altman": 9.43,
-    "dle": 0.15,
-    "presenca": 100,
-    "sub": {
-     "valuation": 67,
-     "rentabilidade": 42,
-     "dividendos": 0,
-     "saude": 81,
-     "crescimento": 50,
-     "qualidade": 56,
-     "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "ALUP11",
-    "setor": "Energia Elétrica",
-    "base": "Energia Elétrica",
-    "nota": 52.89,
-    "cot": 34.54,
-    "pl": 11.05,
-    "pvp": 1.18,
-    "dy": 2.87,
-    "roe": 10.66,
-    "roic": 7.87,
-    "mliq": 19.73,
-    "divliq_pl": 1.01,
-    "cresc5a": -6.46,
-    "liq_mi": 57.13,
-    "mcap_bi": 11.39,
-    "fscore": "6/9",
-    "altman": 5.83,
-    "dle": 2.84,
-    "presenca": 100,
-    "sub": {
-     "valuation": 100,
-     "rentabilidade": 67,
-     "dividendos": 0,
-     "saude": 75,
-     "crescimento": 0,
-     "qualidade": 67,
-     "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": [
-     "receita caiu em 5 anos"
-    ]
    },
    {
     "papel": "SMFT3",
@@ -6148,73 +6324,8 @@
      "qualidade": 67,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "GOAU4",
-    "setor": "Siderurgia e Metalurgia",
-    "base": "macro: Materiais básicos",
-    "nota": 52.11,
-    "cot": 11.63,
-    "pl": 15.89,
-    "pvp": 0.78,
-    "dy": 3.44,
-    "roe": 4.92,
-    "roic": 12.02,
-    "mliq": 1.38,
-    "divliq_pl": 0.39,
-    "cresc5a": 9.78,
-    "liq_mi": 158.59,
-    "mcap_bi": 15.38,
-    "fscore": "4/9",
-    "altman": 7.29,
-    "dle": 1.05,
-    "presenca": 100,
-    "sub": {
-     "valuation": 67,
-     "rentabilidade": 39,
-     "dividendos": 33,
-     "saude": 59,
-     "crescimento": 40,
-     "qualidade": 44,
-     "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "CURY3",
-    "setor": "Construção Civil",
-    "base": "Construção Civil",
-    "nota": 51.91,
-    "cot": 29.54,
-    "pl": 7.86,
-    "pvp": 5.12,
-    "dy": 13.88,
-    "roe": 65.06,
-    "roic": 28.94,
-    "mliq": 17.64,
-    "divliq_pl": -0.18,
-    "cresc5a": 36.37,
-    "liq_mi": 161.43,
-    "mcap_bi": 9.1,
-    "fscore": "5/9",
-    "altman": 7.06,
-    "dle": -0.24,
-    "presenca": 100,
-    "sub": {
-     "valuation": 11,
-     "rentabilidade": 81,
-     "dividendos": 0,
-     "saude": 61,
-     "crescimento": 89,
-     "qualidade": 56,
-     "liquidez": 89,
-     "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 50,
+     "consistencia": 50
     },
     "alertas": []
    },
@@ -6222,7 +6333,7 @@
     "papel": "SEER3",
     "setor": "Diversos",
     "base": "Diversos",
-    "nota": 51.6,
+    "nota": 52,
     "cot": 12.09,
     "pl": 19.63,
     "pvp": 1.03,
@@ -6246,8 +6357,147 @@
      "crescimento": 25,
      "qualidade": 78,
      "liquidez": 13,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 63,
+     "consistencia": 31
+    },
+    "alertas": []
+   },
+   {
+    "papel": "KEPL3",
+    "setor": "Máquinas e Equipamentos",
+    "base": "macro: Bens industriais",
+    "nota": 51.74,
+    "cot": 7.4,
+    "pl": 8.2,
+    "pvp": 1.58,
+    "dy": 1.95,
+    "roe": 19.25,
+    "roic": 3.53,
+    "mliq": 11.49,
+    "divliq_pl": -0.02,
+    "cresc5a": 17.29,
+    "liq_mi": 14.81,
+    "mcap_bi": 1.28,
+    "fscore": "4/9",
+    "altman": 8.29,
+    "dle": 0.07,
+    "presenca": 100,
+    "sub": {
+     "valuation": 42,
+     "rentabilidade": 48,
+     "dividendos": 73,
+     "saude": 75,
+     "crescimento": 45,
+     "qualidade": 44,
+     "liquidez": 36,
+     "momento": 36,
+     "baixa_vol": 91,
+     "consistencia": 27
+    },
+    "alertas": []
+   },
+   {
+    "papel": "VIVA3",
+    "setor": "Tecidos e Vestuário",
+    "base": "Tecidos e Vestuário",
+    "nota": 51.62,
+    "cot": 17.81,
+    "pl": 8.1,
+    "pvp": 1.27,
+    "dy": 3.92,
+    "roe": 15.71,
+    "roic": 11.01,
+    "mliq": 16.21,
+    "divliq_pl": 0.03,
+    "cresc5a": 23.64,
+    "liq_mi": 99.82,
+    "mcap_bi": 4.18,
+    "fscore": "5/9",
+    "altman": 9.43,
+    "dle": 0.15,
+    "presenca": 100,
+    "sub": {
+     "valuation": 67,
+     "rentabilidade": 42,
+     "dividendos": 0,
+     "saude": 81,
+     "crescimento": 50,
+     "qualidade": 56,
+     "liquidez": 100,
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 63
+    },
+    "alertas": []
+   },
+   {
+    "papel": "ALUP11",
+    "setor": "Energia Elétrica",
+    "base": "Energia Elétrica",
+    "nota": 51.29,
+    "cot": 34.54,
+    "pl": 11.05,
+    "pvp": 1.18,
+    "dy": 2.87,
+    "roe": 10.66,
+    "roic": 7.87,
+    "mliq": 19.73,
+    "divliq_pl": 1.01,
+    "cresc5a": -6.46,
+    "liq_mi": 57.13,
+    "mcap_bi": 11.39,
+    "fscore": "6/9",
+    "altman": 5.83,
+    "dle": 2.84,
+    "presenca": 100,
+    "sub": {
+     "valuation": 100,
+     "rentabilidade": 67,
+     "dividendos": 0,
+     "saude": 75,
+     "crescimento": 0,
+     "qualidade": 67,
+     "liquidez": 0,
+     "momento": 100,
+     "baixa_vol": 0,
+     "consistencia": 83
+    },
+    "alertas": [
+     "receita caiu em 5 anos"
+    ]
+   },
+   {
+    "papel": "GOAU4",
+    "setor": "Siderurgia e Metalurgia",
+    "base": "macro: Materiais básicos",
+    "nota": 51.04,
+    "cot": 11.63,
+    "pl": 15.89,
+    "pvp": 0.78,
+    "dy": 3.44,
+    "roe": 4.92,
+    "roic": 12.02,
+    "mliq": 1.38,
+    "divliq_pl": 0.39,
+    "cresc5a": 9.78,
+    "liq_mi": 158.59,
+    "mcap_bi": 15.38,
+    "fscore": "4/9",
+    "altman": 7.29,
+    "dle": 1.05,
+    "presenca": 100,
+    "sub": {
+     "valuation": 67,
+     "rentabilidade": 39,
+     "dividendos": 33,
+     "saude": 59,
+     "crescimento": 40,
+     "qualidade": 44,
+     "liquidez": 100,
+     "momento": 67,
+     "baixa_vol": 17,
+     "consistencia": 53
     },
     "alertas": []
    },
@@ -6255,7 +6505,7 @@
     "papel": "MULT3",
     "setor": "Exploração de Imóveis",
     "base": "Exploração de Imóveis",
-    "nota": 51.52,
+    "nota": 50.99,
     "cot": 30.11,
     "pl": 9.51,
     "pvp": 2.11,
@@ -6279,41 +6529,9 @@
      "crescimento": 67,
      "qualidade": 56,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "SBFG3",
-    "setor": "Comércio (varejo)",
-    "base": "Comércio (varejo)",
-    "nota": 51.12,
-    "cot": 5.06,
-    "pl": 3.7,
-    "pvp": 0.36,
-    "dy": 10.73,
-    "roe": 9.8,
-    "roic": 6.1,
-    "mliq": 3.72,
-    "divliq_pl": 0.89,
-    "cresc5a": 26.3,
-    "liq_mi": 51.45,
-    "mcap_bi": 1.17,
-    "fscore": "6/9",
-    "altman": 5.42,
-    "dle": 2.27,
-    "presenca": 100,
-    "sub": {
-     "valuation": 75,
-     "rentabilidade": 42,
-     "dividendos": 50,
-     "saude": 13,
-     "crescimento": 67,
-     "qualidade": 67,
-     "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 33,
+     "consistencia": 50
     },
     "alertas": []
    },
@@ -6346,40 +6564,78 @@
      "qualidade": 56,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 50,
+     "consistencia": 50
     },
     "alertas": []
    },
    {
-    "papel": "KEPL3",
-    "setor": "Máquinas e Equipamentos",
-    "base": "macro: Bens industriais",
-    "nota": 50.44,
-    "cot": 7.4,
-    "pl": 8.2,
-    "pvp": 1.58,
-    "dy": 1.95,
-    "roe": 19.25,
-    "roic": 3.53,
-    "mliq": 11.49,
-    "divliq_pl": -0.02,
-    "cresc5a": 17.29,
-    "liq_mi": 14.81,
-    "mcap_bi": 1.28,
-    "fscore": "4/9",
-    "altman": 8.29,
-    "dle": 0.07,
+    "papel": "HYPE3",
+    "setor": "Comércio e Distribuição",
+    "base": "Comércio e Distribuição",
+    "nota": 49.92,
+    "cot": 24.39,
+    "pl": 9.48,
+    "pvp": 1.16,
+    "dy": 4.43,
+    "roe": 12.27,
+    "roic": 7.49,
+    "mliq": 20.07,
+    "divliq_pl": 0.38,
+    "cresc5a": 13.49,
+    "liq_mi": 115.58,
+    "mcap_bi": 17.17,
+    "fscore": "6/9",
+    "altman": 5.52,
+    "dle": 3.68,
     "presenca": 100,
     "sub": {
      "valuation": 42,
-     "rentabilidade": 48,
-     "dividendos": 73,
+     "rentabilidade": 58,
+     "dividendos": 75,
+     "saude": 38,
+     "crescimento": 0,
+     "qualidade": 67,
+     "liquidez": 75,
+     "momento": 75,
+     "baixa_vol": 100,
+     "consistencia": 38
+    },
+    "alertas": [
+     "Dív.líq/EBITDA > 3,5"
+    ]
+   },
+   {
+    "papel": "IGTI11",
+    "setor": "Exploração de Imóveis",
+    "base": "Exploração de Imóveis",
+    "nota": 49.73,
+    "cot": 24.85,
+    "pl": 10.46,
+    "pvp": 1.86,
+    "dy": 2.72,
+    "roe": 17.75,
+    "roic": 10.49,
+    "mliq": 61.01,
+    "divliq_pl": 0.33,
+    "cresc5a": 17.05,
+    "liq_mi": 151.71,
+    "mcap_bi": 9.97,
+    "fscore": "6/9",
+    "altman": 6.55,
+    "dle": 1.77,
+    "presenca": 100,
+    "sub": {
+     "valuation": 33,
+     "rentabilidade": 72,
+     "dividendos": 0,
      "saude": 75,
-     "crescimento": 45,
-     "qualidade": 44,
-     "liquidez": 36,
-     "momento": 50,
-     "baixa_vol": 50
+     "crescimento": 33,
+     "qualidade": 67,
+     "liquidez": 33,
+     "momento": 0,
+     "baixa_vol": 67,
+     "consistencia": 61
     },
     "alertas": []
    },
@@ -6411,41 +6667,43 @@
      "crescimento": 100,
      "qualidade": 89,
      "liquidez": 50,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 67,
+     "baixa_vol": 50,
+     "consistencia": 46
     },
     "alertas": []
    },
    {
-    "papel": "IGTI11",
-    "setor": "Exploração de Imóveis",
-    "base": "Exploração de Imóveis",
-    "nota": 49.19,
-    "cot": 24.85,
-    "pl": 10.46,
-    "pvp": 1.86,
-    "dy": 2.72,
-    "roe": 17.75,
-    "roic": 10.49,
-    "mliq": 61.01,
-    "divliq_pl": 0.33,
-    "cresc5a": 17.05,
-    "liq_mi": 151.71,
-    "mcap_bi": 9.97,
+    "papel": "SBFG3",
+    "setor": "Comércio (varejo)",
+    "base": "Comércio (varejo)",
+    "nota": 49.53,
+    "cot": 5.06,
+    "pl": 3.7,
+    "pvp": 0.36,
+    "dy": 10.73,
+    "roe": 9.8,
+    "roic": 6.1,
+    "mliq": 3.72,
+    "divliq_pl": 0.89,
+    "cresc5a": 26.3,
+    "liq_mi": 51.45,
+    "mcap_bi": 1.17,
     "fscore": "6/9",
-    "altman": 6.55,
-    "dle": 1.77,
+    "altman": 5.42,
+    "dle": 2.27,
     "presenca": 100,
     "sub": {
-     "valuation": 33,
-     "rentabilidade": 72,
-     "dividendos": 0,
-     "saude": 75,
-     "crescimento": 33,
+     "valuation": 75,
+     "rentabilidade": 42,
+     "dividendos": 50,
+     "saude": 13,
+     "crescimento": 67,
      "qualidade": 67,
-     "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "liquidez": 25,
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 25
     },
     "alertas": []
    },
@@ -6453,7 +6711,7 @@
     "papel": "TGMA3",
     "setor": "Transporte",
     "base": "macro: Bens industriais",
-    "nota": 49.09,
+    "nota": 49.23,
     "cot": 34.09,
     "pl": 46.65,
     "pvp": 2.17,
@@ -6477,8 +6735,9 @@
      "crescimento": 36,
      "qualidade": 44,
      "liquidez": 55,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 91,
+     "baixa_vol": 55,
+     "consistencia": 64
     },
     "alertas": []
    },
@@ -6486,7 +6745,7 @@
     "papel": "LAVV3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 48.71,
+    "nota": 48.53,
     "cot": 8.97,
     "pl": 5.03,
     "pvp": 1.14,
@@ -6510,51 +6769,53 @@
      "crescimento": 100,
      "qualidade": 33,
      "liquidez": 11,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 56,
+     "baixa_vol": 44,
+     "consistencia": 54
     },
     "alertas": []
    },
    {
-    "papel": "HYPE3",
-    "setor": "Comércio e Distribuição",
-    "base": "Comércio e Distribuição",
-    "nota": 48.33,
-    "cot": 24.39,
-    "pl": 9.48,
-    "pvp": 1.16,
-    "dy": 4.43,
-    "roe": 12.27,
-    "roic": 7.49,
-    "mliq": 20.07,
-    "divliq_pl": 0.38,
-    "cresc5a": 13.49,
-    "liq_mi": 115.58,
-    "mcap_bi": 17.17,
-    "fscore": "6/9",
-    "altman": 5.52,
-    "dle": 3.68,
+    "papel": "GRND3",
+    "setor": "Tecidos e Vestuário",
+    "base": "Tecidos e Vestuário",
+    "nota": 47.73,
+    "cot": 4.11,
+    "pl": 6.59,
+    "pvp": 1.13,
+    "dy": 30.55,
+    "roe": 17.1,
+    "roic": 4.96,
+    "mliq": 22.21,
+    "divliq_pl": -0.03,
+    "cresc5a": 6.38,
+    "liq_mi": 14.07,
+    "mcap_bi": 3.71,
+    "fscore": "4/9",
+    "altman": 8.39,
+    "dle": -2.42,
     "presenca": 100,
     "sub": {
-     "valuation": 42,
-     "rentabilidade": 58,
+     "valuation": 75,
+     "rentabilidade": 42,
      "dividendos": 75,
-     "saude": 38,
-     "crescimento": 0,
-     "qualidade": 67,
-     "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "saude": 75,
+     "crescimento": 25,
+     "qualidade": 44,
+     "liquidez": 0,
+     "momento": 75,
+     "baixa_vol": 75,
+     "consistencia": 38
     },
     "alertas": [
-     "Dív.líq/EBITDA > 3,5"
+     "DY > 15%: provável dividendo extraordinário"
     ]
    },
    {
     "papel": "ASAI3",
     "setor": "Comércio e Distribuição",
     "base": "Comércio e Distribuição",
-    "nota": 48.03,
+    "nota": 47.24,
     "cot": 11.13,
     "pl": 12.39,
     "pvp": 2.22,
@@ -6579,7 +6840,8 @@
      "qualidade": 78,
      "liquidez": 100,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 25,
+     "consistencia": 21
     },
     "alertas": []
    },
@@ -6612,112 +6874,12 @@
      "qualidade": 67,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 50,
+     "consistencia": 50
     },
     "alertas": [
      "Dív.líq/PL > 2"
     ]
-   },
-   {
-    "papel": "GRND3",
-    "setor": "Tecidos e Vestuário",
-    "base": "Tecidos e Vestuário",
-    "nota": 46.94,
-    "cot": 4.11,
-    "pl": 6.59,
-    "pvp": 1.13,
-    "dy": 30.55,
-    "roe": 17.1,
-    "roic": 4.96,
-    "mliq": 22.21,
-    "divliq_pl": -0.03,
-    "cresc5a": 6.38,
-    "liq_mi": 14.07,
-    "mcap_bi": 3.71,
-    "fscore": "4/9",
-    "altman": 8.39,
-    "dle": -2.42,
-    "presenca": 100,
-    "sub": {
-     "valuation": 75,
-     "rentabilidade": 42,
-     "dividendos": 75,
-     "saude": 75,
-     "crescimento": 25,
-     "qualidade": 44,
-     "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": [
-     "DY > 15%: provável dividendo extraordinário"
-    ]
-   },
-   {
-    "papel": "EZTC3",
-    "setor": "Construção Civil",
-    "base": "Construção Civil",
-    "nota": 46.69,
-    "cot": 11.12,
-    "pl": 7.12,
-    "pvp": 0.58,
-    "dy": 2.43,
-    "roe": 8.19,
-    "roic": 2.76,
-    "mliq": 32.95,
-    "divliq_pl": 0.01,
-    "cresc5a": 9.86,
-    "liq_mi": 74.75,
-    "mcap_bi": 3.08,
-    "fscore": "5/9",
-    "altman": 9.26,
-    "dle": 0.32,
-    "presenca": 100,
-    "sub": {
-     "valuation": 37,
-     "rentabilidade": 37,
-     "dividendos": 67,
-     "saude": 81,
-     "crescimento": 11,
-     "qualidade": 56,
-     "liquidez": 56,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "CYRE3",
-    "setor": "Construção Civil",
-    "base": "Construção Civil",
-    "nota": 46.65,
-    "cot": 22.35,
-    "pl": 5.02,
-    "pvp": 0.83,
-    "dy": 12.21,
-    "roe": 16.6,
-    "roic": 6.8,
-    "mliq": 18.89,
-    "divliq_pl": 0.43,
-    "cresc5a": 19.77,
-    "liq_mi": 319.95,
-    "mcap_bi": 9.59,
-    "fscore": "5/9",
-    "altman": 7.84,
-    "dle": 1.96,
-    "presenca": 100,
-    "sub": {
-     "valuation": 52,
-     "rentabilidade": 37,
-     "dividendos": 33,
-     "saude": 28,
-     "crescimento": 33,
-     "qualidade": 56,
-     "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
    },
    {
     "papel": "TFCO4",
@@ -6747,8 +6909,9 @@
      "crescimento": 100,
      "qualidade": 89,
      "liquidez": 25,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 50,
+     "consistencia": 83
     },
     "alertas": []
    },
@@ -6756,7 +6919,7 @@
     "papel": "BRAP4",
     "setor": "Mineração",
     "base": "macro: Materiais básicos",
-    "nota": 45.12,
+    "nota": 45.65,
     "cot": 16.76,
     "pl": 21.28,
     "pvp": 0.8,
@@ -6781,7 +6944,76 @@
      "qualidade": 50,
      "liquidez": 83,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 67,
+     "consistencia": 31
+    },
+    "alertas": []
+   },
+   {
+    "papel": "EZTC3",
+    "setor": "Construção Civil",
+    "base": "Construção Civil",
+    "nota": 45.45,
+    "cot": 11.12,
+    "pl": 7.12,
+    "pvp": 0.58,
+    "dy": 2.43,
+    "roe": 8.19,
+    "roic": 2.76,
+    "mliq": 32.95,
+    "divliq_pl": 0.01,
+    "cresc5a": 9.86,
+    "liq_mi": 74.75,
+    "mcap_bi": 3.08,
+    "fscore": "5/9",
+    "altman": 9.26,
+    "dle": 0.32,
+    "presenca": 100,
+    "sub": {
+     "valuation": 37,
+     "rentabilidade": 37,
+     "dividendos": 67,
+     "saude": 81,
+     "crescimento": 11,
+     "qualidade": 56,
+     "liquidez": 56,
+     "momento": 33,
+     "baixa_vol": 11,
+     "consistencia": 56
+    },
+    "alertas": []
+   },
+   {
+    "papel": "CYRE3",
+    "setor": "Construção Civil",
+    "base": "Construção Civil",
+    "nota": 45.05,
+    "cot": 22.35,
+    "pl": 5.02,
+    "pvp": 0.83,
+    "dy": 12.21,
+    "roe": 16.6,
+    "roic": 6.8,
+    "mliq": 18.89,
+    "divliq_pl": 0.43,
+    "cresc5a": 19.77,
+    "liq_mi": 319.95,
+    "mcap_bi": 9.59,
+    "fscore": "5/9",
+    "altman": 7.84,
+    "dle": 1.96,
+    "presenca": 100,
+    "sub": {
+     "valuation": 52,
+     "rentabilidade": 37,
+     "dividendos": 33,
+     "saude": 28,
+     "crescimento": 33,
+     "qualidade": 56,
+     "liquidez": 100,
+     "momento": 44,
+     "baixa_vol": 0,
+     "consistencia": 65
     },
     "alertas": []
    },
@@ -6813,8 +7045,9 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 88,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 50,
+     "consistencia": 27
     },
     "alertas": []
    },
@@ -6822,7 +7055,7 @@
     "papel": "FESA4",
     "setor": "Siderurgia e Metalurgia",
     "base": "macro: Materiais básicos",
-    "nota": 44.6,
+    "nota": 44.07,
     "cot": 5.23,
     "pl": 10.55,
     "pvp": 0.53,
@@ -6846,8 +7079,9 @@
      "crescimento": 20,
      "qualidade": 67,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 33,
+     "consistencia": 72
     },
     "alertas": []
    },
@@ -6855,7 +7089,7 @@
     "papel": "ALPA4",
     "setor": "Tecidos e Vestuário",
     "base": "Tecidos e Vestuário",
-    "nota": 43.8,
+    "nota": 43,
     "cot": 13.69,
     "pl": 13.19,
     "pvp": 2.44,
@@ -6879,52 +7113,17 @@
      "crescimento": 0,
      "qualidade": 78,
      "liquidez": 75,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 25,
+     "consistencia": 8
     },
     "alertas": []
-   },
-   {
-    "papel": "MOVI3",
-    "setor": "Diversos",
-    "base": "Diversos",
-    "nota": 43.37,
-    "cot": 7.57,
-    "pl": 6.24,
-    "pvp": 0.77,
-    "dy": 9.93,
-    "roe": 12.28,
-    "roic": 9.02,
-    "mliq": 3.41,
-    "divliq_pl": 4.89,
-    "cresc5a": 29.14,
-    "liq_mi": 191.62,
-    "mcap_bi": 3.21,
-    "fscore": "7/9",
-    "altman": 2.97,
-    "dle": 3.13,
-    "presenca": 100,
-    "sub": {
-     "valuation": 63,
-     "rentabilidade": 54,
-     "dividendos": 13,
-     "saude": 3,
-     "crescimento": 50,
-     "qualidade": 78,
-     "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": [
-     "Dív.líq/PL > 2",
-     "liquidez corrente < 1"
-    ]
    },
    {
     "papel": "PLPL3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 42.73,
+    "nota": 41.84,
     "cot": 5.04,
     "pl": 3.63,
     "pvp": 0.87,
@@ -6948,18 +7147,56 @@
      "crescimento": 67,
      "qualidade": 22,
      "liquidez": 22,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 22,
+     "consistencia": 57
     },
     "alertas": [
      "F-Score ≤ 2: fundamentos piorando"
     ]
    },
    {
+    "papel": "MOVI3",
+    "setor": "Diversos",
+    "base": "Diversos",
+    "nota": 41.77,
+    "cot": 7.57,
+    "pl": 6.24,
+    "pvp": 0.77,
+    "dy": 9.93,
+    "roe": 12.28,
+    "roic": 9.02,
+    "mliq": 3.41,
+    "divliq_pl": 4.89,
+    "cresc5a": 29.14,
+    "liq_mi": 191.62,
+    "mcap_bi": 3.21,
+    "fscore": "7/9",
+    "altman": 2.97,
+    "dle": 3.13,
+    "presenca": 100,
+    "sub": {
+     "valuation": 63,
+     "rentabilidade": 54,
+     "dividendos": 13,
+     "saude": 3,
+     "crescimento": 50,
+     "qualidade": 78,
+     "liquidez": 100,
+     "momento": 13,
+     "baixa_vol": 0,
+     "consistencia": 25
+    },
+    "alertas": [
+     "Dív.líq/PL > 2",
+     "liquidez corrente < 1"
+    ]
+   },
+   {
     "papel": "TAEE11",
     "setor": "Energia Elétrica",
     "base": "Energia Elétrica",
-    "nota": 39.95,
+    "nota": 41.55,
     "cot": 41.29,
     "pl": 39.07,
     "pvp": 1.73,
@@ -6983,46 +7220,11 @@
      "crescimento": 100,
      "qualidade": 56,
      "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 0,
+     "baixa_vol": 100,
+     "consistencia": 17
     },
     "alertas": [
-     "Dív.líq/EBITDA > 3,5"
-    ]
-   },
-   {
-    "papel": "LOGG3",
-    "setor": "Exploração de Imóveis",
-    "base": "Exploração de Imóveis",
-    "nota": 39.78,
-    "cot": 21.98,
-    "pl": 4.98,
-    "pvp": 0.53,
-    "dy": 34.42,
-    "roe": 10.62,
-    "roic": 6.7,
-    "mliq": 150.73,
-    "divliq_pl": 0.59,
-    "cresc5a": 11.94,
-    "liq_mi": 27.77,
-    "mcap_bi": 1.91,
-    "fscore": "4/9",
-    "altman": 5.54,
-    "dle": 3.69,
-    "presenca": 100,
-    "sub": {
-     "valuation": 89,
-     "rentabilidade": 39,
-     "dividendos": 100,
-     "saude": 8,
-     "crescimento": 0,
-     "qualidade": 44,
-     "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": [
-     "DY > 15%: provável dividendo extraordinário",
      "Dív.líq/EBITDA > 3,5"
     ]
    },
@@ -7054,16 +7256,54 @@
      "crescimento": 0,
      "qualidade": 56,
      "liquidez": 33,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 50,
+     "consistencia": 36
     },
     "alertas": []
+   },
+   {
+    "papel": "LOGG3",
+    "setor": "Exploração de Imóveis",
+    "base": "Exploração de Imóveis",
+    "nota": 38.18,
+    "cot": 21.98,
+    "pl": 4.98,
+    "pvp": 0.53,
+    "dy": 34.42,
+    "roe": 10.62,
+    "roic": 6.7,
+    "mliq": 150.73,
+    "divliq_pl": 0.59,
+    "cresc5a": 11.94,
+    "liq_mi": 27.77,
+    "mcap_bi": 1.91,
+    "fscore": "4/9",
+    "altman": 5.54,
+    "dle": 3.69,
+    "presenca": 100,
+    "sub": {
+     "valuation": 89,
+     "rentabilidade": 39,
+     "dividendos": 100,
+     "saude": 8,
+     "crescimento": 0,
+     "qualidade": 44,
+     "liquidez": 0,
+     "momento": 33,
+     "baixa_vol": 0,
+     "consistencia": 72
+    },
+    "alertas": [
+     "DY > 15%: provável dividendo extraordinário",
+     "Dív.líq/EBITDA > 3,5"
+    ]
    },
    {
     "papel": "POSI3",
     "setor": "Computadores e Equipamentos",
     "base": "macro: Bens industriais",
-    "nota": 39.12,
+    "nota": 38.11,
     "cot": 3.53,
     "pl": 25.48,
     "pvp": 0.31,
@@ -7087,8 +7327,9 @@
      "crescimento": 9,
      "qualidade": 67,
      "liquidez": 9,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 45,
+     "baixa_vol": 18,
+     "consistencia": 30
     },
     "alertas": []
    },
@@ -7096,7 +7337,7 @@
     "papel": "TTEN3",
     "setor": "Agropecuária",
     "base": "macro: Consumo não cíclico",
-    "nota": 38.47,
+    "nota": 36.88,
     "cot": 11.81,
     "pl": 10.02,
     "pvp": 1.13,
@@ -7120,54 +7361,19 @@
      "crescimento": 100,
      "qualidade": 22,
      "liquidez": 67,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 33,
+     "baixa_vol": 0,
+     "consistencia": 83
     },
     "alertas": [
      "F-Score ≤ 2: fundamentos piorando"
     ]
    },
    {
-    "papel": "ECOR3",
-    "setor": "Transporte",
-    "base": "macro: Bens industriais",
-    "nota": 36.15,
-    "cot": 7.72,
-    "pl": 10.26,
-    "pvp": 1.19,
-    "dy": 3.92,
-    "roe": 11.58,
-    "roic": 7.34,
-    "mliq": 4.17,
-    "divliq_pl": 5.45,
-    "cresc5a": 23.56,
-    "liq_mi": 159.94,
-    "mcap_bi": 5.37,
-    "fscore": "5/9",
-    "altman": 4.69,
-    "dle": 3.83,
-    "presenca": 100,
-    "sub": {
-     "valuation": 48,
-     "rentabilidade": 36,
-     "dividendos": 27,
-     "saude": 14,
-     "crescimento": 73,
-     "qualidade": 56,
-     "liquidez": 100,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": [
-     "Dív.líq/PL > 2",
-     "Dív.líq/EBITDA > 3,5"
-    ]
-   },
-   {
     "papel": "FRAS3",
     "setor": "Material de Transporte",
     "base": "macro: Bens industriais",
-    "nota": 35.9,
+    "nota": 36.63,
     "cot": 20.33,
     "pl": 19.41,
     "pvp": 2.23,
@@ -7191,74 +7397,9 @@
      "crescimento": 82,
      "qualidade": 44,
      "liquidez": 18,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "MYPK3",
-    "setor": "Automóveis e Motocicletas",
-    "base": "macro: Bens industriais",
-    "nota": 35.6,
-    "cot": 10.69,
-    "pl": 39.72,
-    "pvp": 0.4,
-    "dy": 0,
-    "roe": 1,
-    "roic": 6.54,
-    "mliq": 0.26,
-    "divliq_pl": 0.92,
-    "cresc5a": 11.89,
-    "liq_mi": 13.39,
-    "mcap_bi": 1.6,
-    "fscore": "7/9",
-    "altman": 5.66,
-    "dle": 2.7,
-    "presenca": 100,
-    "sub": {
-     "valuation": 58,
-     "rentabilidade": 6,
-     "dividendos": 45,
-     "saude": 16,
-     "crescimento": 18,
-     "qualidade": 78,
-     "liquidez": 27,
-     "momento": 50,
-     "baixa_vol": 50
-    },
-    "alertas": []
-   },
-   {
-    "papel": "SOJA3",
-    "setor": "Agropecuária",
-    "base": "macro: Consumo não cíclico",
-    "nota": 35.52,
-    "cot": 5.34,
-    "pl": 47.33,
-    "pvp": 0.55,
-    "dy": 5.57,
-    "roe": 1.16,
-    "roic": 3.76,
-    "mliq": 0.61,
-    "divliq_pl": 0.79,
-    "cresc5a": 34.83,
-    "liq_mi": 6.46,
-    "mcap_bi": 0.75,
-    "fscore": "3/9",
-    "altman": 8.61,
-    "dle": 2.45,
-    "presenca": 100,
-    "sub": {
-     "valuation": 44,
-     "rentabilidade": 0,
-     "dividendos": 100,
-     "saude": 58,
-     "crescimento": 67,
-     "qualidade": 33,
-     "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 64,
+     "baixa_vol": 73,
+     "consistencia": 52
     },
     "alertas": []
    },
@@ -7266,7 +7407,7 @@
     "papel": "YDUQ3",
     "setor": "Diversos",
     "base": "Diversos",
-    "nota": 35.3,
+    "nota": 36.1,
     "cot": 11.83,
     "pl": 22.64,
     "pvp": 0.99,
@@ -7290,41 +7431,77 @@
      "crescimento": 13,
      "qualidade": 67,
      "liquidez": 63,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 25,
+     "baixa_vol": 75,
+     "consistencia": 42
     },
     "alertas": []
    },
    {
-    "papel": "PRNR3",
-    "setor": "Serviços Diversos",
+    "papel": "MYPK3",
+    "setor": "Automóveis e Motocicletas",
     "base": "macro: Bens industriais",
-    "nota": 34.77,
-    "cot": 13.6,
-    "pl": 15.95,
-    "pvp": 1.61,
+    "nota": 36.04,
+    "cot": 10.69,
+    "pl": 39.72,
+    "pvp": 0.4,
     "dy": 0,
-    "roe": 10.11,
-    "roic": 8,
-    "mliq": 2.61,
-    "divliq_pl": 1.32,
-    "cresc5a": 45.21,
-    "liq_mi": 16.09,
-    "mcap_bi": 0.78,
-    "fscore": "4/9",
-    "altman": 5.02,
-    "dle": 2.64,
+    "roe": 1,
+    "roic": 6.54,
+    "mliq": 0.26,
+    "divliq_pl": 0.92,
+    "cresc5a": 11.89,
+    "liq_mi": 13.39,
+    "mcap_bi": 1.6,
+    "fscore": "7/9",
+    "altman": 5.66,
+    "dle": 2.7,
     "presenca": 100,
     "sub": {
-     "valuation": 33,
-     "rentabilidade": 30,
-     "dividendos": 9,
-     "saude": 11,
-     "crescimento": 100,
-     "qualidade": 44,
-     "liquidez": 45,
-     "momento": 50,
-     "baixa_vol": 50
+     "valuation": 58,
+     "rentabilidade": 6,
+     "dividendos": 45,
+     "saude": 16,
+     "crescimento": 18,
+     "qualidade": 78,
+     "liquidez": 27,
+     "momento": 73,
+     "baixa_vol": 64,
+     "consistencia": 45
+    },
+    "alertas": []
+   },
+   {
+    "papel": "SOJA3",
+    "setor": "Agropecuária",
+    "base": "macro: Consumo não cíclico",
+    "nota": 34.99,
+    "cot": 5.34,
+    "pl": 47.33,
+    "pvp": 0.55,
+    "dy": 5.57,
+    "roe": 1.16,
+    "roic": 3.76,
+    "mliq": 0.61,
+    "divliq_pl": 0.79,
+    "cresc5a": 34.83,
+    "liq_mi": 6.46,
+    "mcap_bi": 0.75,
+    "fscore": "3/9",
+    "altman": 8.61,
+    "dle": 2.45,
+    "presenca": 100,
+    "sub": {
+     "valuation": 44,
+     "rentabilidade": 0,
+     "dividendos": 100,
+     "saude": 58,
+     "crescimento": 67,
+     "qualidade": 33,
+     "liquidez": 0,
+     "momento": 67,
+     "baixa_vol": 33,
+     "consistencia": 28
     },
     "alertas": []
    },
@@ -7332,7 +7509,7 @@
     "papel": "EVEN3",
     "setor": "Construção Civil",
     "base": "Construção Civil",
-    "nota": 34.77,
+    "nota": 34.94,
     "cot": 3.64,
     "pl": 5.63,
     "pvp": 0.37,
@@ -7356,8 +7533,80 @@
      "crescimento": 0,
      "qualidade": 67,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 11,
+     "baixa_vol": 56,
+     "consistencia": 48
+    },
+    "alertas": []
+   },
+   {
+    "papel": "ECOR3",
+    "setor": "Transporte",
+    "base": "macro: Bens industriais",
+    "nota": 34.56,
+    "cot": 7.72,
+    "pl": 10.26,
+    "pvp": 1.19,
+    "dy": 3.92,
+    "roe": 11.58,
+    "roic": 7.34,
+    "mliq": 4.17,
+    "divliq_pl": 5.45,
+    "cresc5a": 23.56,
+    "liq_mi": 159.94,
+    "mcap_bi": 5.37,
+    "fscore": "5/9",
+    "altman": 4.69,
+    "dle": 3.83,
+    "presenca": 100,
+    "sub": {
+     "valuation": 48,
+     "rentabilidade": 36,
+     "dividendos": 27,
+     "saude": 14,
+     "crescimento": 73,
+     "qualidade": 56,
+     "liquidez": 100,
+     "momento": 0,
+     "baixa_vol": 0,
+     "consistencia": 53
+    },
+    "alertas": [
+     "Dív.líq/PL > 2",
+     "Dív.líq/EBITDA > 3,5"
+    ]
+   },
+   {
+    "papel": "PRNR3",
+    "setor": "Serviços Diversos",
+    "base": "macro: Bens industriais",
+    "nota": 34.05,
+    "cot": 13.6,
+    "pl": 15.95,
+    "pvp": 1.61,
+    "dy": 0,
+    "roe": 10.11,
+    "roic": 8,
+    "mliq": 2.61,
+    "divliq_pl": 1.32,
+    "cresc5a": 45.21,
+    "liq_mi": 16.09,
+    "mcap_bi": 0.78,
+    "fscore": "4/9",
+    "altman": 5.02,
+    "dle": 2.64,
+    "presenca": 100,
+    "sub": {
+     "valuation": 33,
+     "rentabilidade": 30,
+     "dividendos": 9,
+     "saude": 11,
+     "crescimento": 100,
+     "qualidade": 44,
+     "liquidez": 45,
+     "momento": 55,
+     "baixa_vol": 27,
+     "consistencia": 30
     },
     "alertas": []
    },
@@ -7365,7 +7614,7 @@
     "papel": "ARML3",
     "setor": "Diversos",
     "base": "Diversos",
-    "nota": 34.48,
+    "nota": 33.68,
     "cot": 4.9,
     "pl": 26.4,
     "pvp": 1.15,
@@ -7389,8 +7638,9 @@
      "crescimento": 100,
      "qualidade": 44,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 63,
+     "baixa_vol": 25,
+     "consistencia": 71
     },
     "alertas": []
    },
@@ -7398,7 +7648,7 @@
     "papel": "PNVL3",
     "setor": "Comércio e Distribuição",
     "base": "Comércio e Distribuição",
-    "nota": 32.5,
+    "nota": 33.3,
     "cot": 12.31,
     "pl": 12.37,
     "pvp": 1.37,
@@ -7422,8 +7672,9 @@
      "crescimento": 25,
      "qualidade": 78,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 75,
+     "consistencia": 79
     },
     "alertas": []
    },
@@ -7431,7 +7682,7 @@
     "papel": "AUAU3",
     "setor": "Comércio (varejo)",
     "base": "Comércio (varejo)",
-    "nota": 27.4,
+    "nota": 28.99,
     "cot": 4.67,
     "pl": 18.19,
     "pvp": 1.23,
@@ -7456,7 +7707,8 @@
      "qualidade": 67,
      "liquidez": 0,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 100,
+     "consistencia": 63
     },
     "alertas": []
    },
@@ -7464,7 +7716,7 @@
     "papel": "ORVR3",
     "setor": "Água e Saneamento",
     "base": "macro: Utilidade pública",
-    "nota": 26.84,
+    "nota": 25.24,
     "cot": 19.65,
     "pl": 195.07,
     "pvp": 2.21,
@@ -7489,7 +7741,8 @@
      "qualidade": 67,
      "liquidez": 50,
      "momento": 50,
-     "baixa_vol": 50
+     "baixa_vol": 0,
+     "consistencia": 0
     },
     "alertas": []
    },
@@ -7497,7 +7750,7 @@
     "papel": "DESK3",
     "setor": "Telecomunicações",
     "base": "macro: Tecnologia e telecom",
-    "nota": 23.57,
+    "nota": 25.16,
     "cot": 20.17,
     "pl": 29.99,
     "pvp": 1.67,
@@ -7521,8 +7774,9 @@
      "crescimento": 67,
      "qualidade": 33,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 100,
+     "consistencia": 61
     },
     "alertas": []
    },
@@ -7530,7 +7784,7 @@
     "papel": "OPCT3",
     "setor": "Petróleo e Gás",
     "base": "Petróleo e Gás",
-    "nota": 11.53,
+    "nota": 9.93,
     "cot": 8.81,
     "pl": 29.61,
     "pvp": 1.06,
@@ -7554,8 +7808,9 @@
      "crescimento": 0,
      "qualidade": 78,
      "liquidez": 0,
-     "momento": 50,
-     "baixa_vol": 50
+     "momento": 100,
+     "baixa_vol": 0,
+     "consistencia": 17
     },
     "alertas": []
    }
