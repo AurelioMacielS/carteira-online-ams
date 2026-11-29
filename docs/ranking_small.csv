@@ -1,0 +1,31 @@
+﻿papel;setor;base;nota;cot;pl;pvp;dy;roe;roic;mliq;divliq_pl;cresc5a;liq_mi;mcap_bi;fscore;altman;dle;presenca;alertas
+RECV3;Petróleo e Gás;Petróleo e Gás;81,67;10,54;5,04;0,7;16,18;13,86;10,22;20,56;35;5,05;25,95;3,1;6/9;6,55;1,03;100;DY > 15%: provável dividendo extraordinário | Dív.líq/PL > 2
+MDIA3;Alimentos Processados;macro: Consumo não cíclico;70,83;16,11;9,24;0,63;5,94;6,86;7,72;5,7;-12;1,11;23,47;5,43;6/9;8,95;-0,44;100;
+INTB3;Computadores e Equipamentos;macro: Bens industriais;70,23;16,5;8,65;1,61;7,66;18,57;18,44;13,6;-20;4,26;28,65;5,42;6/9;8,57;-0,36;100;
+TGMA3;Transporte;macro: Bens industriais;69,6;34,09;7,73;2,17;10,94;28,1;27,77;11,06;0;20,19;20,63;2,25;4/9;9,47;0,25;100;
+LREN3;Comércio (varejo);Comércio (varejo);68,12;10,4;7,17;1,03;8,85;14,31;23,79;9,17;-11;5,54;353,66;10,52;8/9;6,85;-0,49;100;
+CSMG3;Água e Saneamento;macro: Utilidade pública;67,57;62,9;18,86;2,63;3,17;13,95;11,78;14,13;89;9,54;349,18;23,91;4/9;5,91;2,29;100;Dív.líq/PL > 2
+POMO4;Material de Transporte;macro: Bens industriais;67,08;3,78;4,44;1,11;5,69;24,98;15,93;11,97;42;17,64;101,7;4,73;6/9;6,95;0,98;100;Dív.líq/PL > 2
+TOTS3;Tecnologia;macro: Tecnologia e telecom;64,51;37,44;15,27;4,08;1,88;26,73;24,42;20,89;62;16,32;236,31;21,68;6/9;7,57;0,03;100;Dív.líq/PL > 2
+SEER3;Diversos;Diversos;64,18;12,09;5,31;1,03;7,3;19,45;17,5;12,7;22;9,35;15,29;1,55;7/9;5,61;0,68;100;Dív.líq/PL > 2
+CURY3;Construção Civil;Construção Civil;64,17;29,54;7,86;5,12;13,55;65,06;40,16;20,26;-18;32,98;161,43;9,11;5/9;7,06;-0,24;100;
+ALOS3;Exploração de Imóveis;Exploração de Imóveis;63,89;28,84;13,22;1,14;12,15;8,65;6,58;40,68;-22;25,04;273,82;14,5;9/9;5,63;-1,12;100;
+PGMN3;Comércio e Distribuição;Comércio e Distribuição;63,54;2,93;6,13;0,61;8,05;9,9;12,72;2,19;42;16,32;54,8;2,13;6/9;5,94;1,12;100;Dív.líq/PL > 2
+LEVE3;Automóveis e Motocicletas;macro: Bens industriais;62,4;32,31;6,56;3,93;9,31;59,93;34,46;12,53;79;7,72;22,43;4,38;7/9;6,58;0,96;100;Dív.líq/PL > 2
+BMOB3;Tecnologia;macro: Tecnologia e telecom;61,94;27,77;14,73;2,45;7,75;16,62;11,88;8,95;-29;9,18;27,71;2,38;5/9;7,14;-1,61;100;
+TAEE11;Energia Elétrica;Energia Elétrica;60,97;41,29;8,64;1,73;7,57;20,01;10,02;40,85;162;13,58;119,83;14,23;5/9;5,57;3,66;100;Dív.líq/PL > 2 | Dív.líq/EBITDA > 3,5
+VTRU3;Diversos;Diversos;57,59;15,08;2,07;0,55;3,7;26,53;15,21;45,86;31;7,77;24,3;2,26;8/9;5,89;1,98;100;P/L < 3: lucro possivelmente não recorrente | Dív.líq/PL > 2
+RANI3;Madeira e Papel;macro: Materiais básicos;56,88;8,18;13,02;1,28;5,12;9,82;12,39;8,45;68;0,72;10,09;1,89;6/9;6,7;1,64;100;Dív.líq/PL > 2
+MILS3;Diversos;Diversos;56,32;16,4;7,5;1,9;4,02;25,36;22,01;26,73;58;17,58;22,81;3,84;7/9;6,63;1,43;100;Dív.líq/PL > 2
+VLID3;Serviços Diversos;macro: Bens industriais;56,15;16,1;5,76;0,74;12,97;12,76;15,49;11,34;7;-0,24;6,23;1,29;4/9;7,64;0,05;100;Dív.líq/PL > 2 | receita caiu em 5 anos
+DIRR3;Construção Civil;Construção Civil;54,54;10,34;6,51;2,14;14,99;32,92;10,24;22,32;25;25,03;150,31;5,38;5/9;6,31;0,61;100;Dív.líq/PL > 2
+SLCE3;Agropecuária;macro: Consumo não cíclico;54,33;16,74;13,99;1,5;4,81;10,7;11,62;5,97;124;1,77;48,81;8,36;6/9;5,65;2,32;100;Dív.líq/PL > 2
+JHSF3;Construção Civil;Construção Civil;53,66;11;3,55;0,96;7,16;27,16;13,65;49,77;33;20,42;59,94;7,49;8/9;6,87;0,21;100;Dív.líq/PL > 2
+VIVA3;Tecidos e Vestuário;Tecidos e Vestuário;53,58;17,81;8,15;1,28;3,92;15,71;15,47;16,21;3;15,12;99,83;4,21;5/9;9,43;0,15;100;Dív.líq/PL > 2
+USIM5;Siderurgia e Metalurgia;macro: Materiais básicos;53,54;4,96;4,29;0,3;0;6,88;5,44;6,96;-3;-6,46;93,15;6,32;6/9;8,09;;100;receita caiu em 5 anos
+RIAA3;Comércio (varejo);Comércio (varejo);52,83;6,61;2,15;0,61;49,83;28,33;8,75;14,39;25;6,98;28,46;3,32;5/9;6,75;0,05;100;P/L < 3: lucro possivelmente não recorrente | DY > 15%: provável dividendo extraordinário | Dív.líq/PL > 2
+CEAB3;Comércio (varejo);Comércio (varejo);51,83;8,99;4,18;0,7;5,8;16,83;14,7;8,23;5;8,25;146,85;2,76;;;;100;Dív.líq/PL > 2
+BRAP4;Mineração;Mineração;50,42;16,76;21,28;0,8;14,24;3,76;-0,54;0;-6;;102,04;6,59;;;;100;
+MDNE3;Construção Civil;Construção Civil;50,05;20,49;3,6;0,88;16,55;24,29;11,01;21,33;14;38,9;52,43;2,15;4/9;6,14;0,7;100;DY > 15%: provável dividendo extraordinário | Dív.líq/PL > 2
+HYPE3;Comércio e Distribuição;Comércio e Distribuição;49,79;24,39;9,48;1,16;4,31;12,27;10,77;20,05;38;3,39;115,59;17,13;6/9;5,52;3,68;100;Dív.líq/PL > 2 | Dív.líq/EBITDA > 3,5
+SAPR11;Água e Saneamento;macro: Utilidade pública;49,58;35,83;21,18;0,87;1,54;4,12;11,71;6,66;20;8,26;82,38;10,79;6/9;5,81;0,6;100;Dív.líq/PL > 2

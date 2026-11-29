@@ -20,7 +20,9 @@ const familiaEtf = (i) => /S&P ?500/i.test(i) ? "S&P 500" : /Nasdaq-100/i.test(i
   : /FTSE (Global|All-World)|World/i.test(i) ? "Global" : i;
 
 // cada segmento: lista ordenada pela nota + chave de diversificação + limite por chave
-const fundosCats = ["RF baixa duração (pós/DI)", "RF soberano / grau de inv. / inflação", "RF crédito privado", "Multimercado"];
+// categorias de fundos (as antigas ficam para ler carteiras/arquivos anteriores à divisão RF soberano x inflação)
+const fundosCats = ["RF baixa duração (pós/DI)", "RF soberano / grau de inv.", "RF inflação (IPCA)", "RF soberano / grau de inv. / inflação", "RF crédito privado", "Multimercado"]
+  .filter((c, i, a) => R.fundos[c] && !(c.endsWith("/ inflação") && (R.fundos["RF soberano / grau de inv."] || R.fundos["RF inflação (IPCA)"])));
 const SEG = {
   acoes:  { nome: "Ações", lista: R.acoes.lista || R.acoes.top, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 1 },
   bancos: { nome: "Bancos e seguros", lista: R.acoes.lista_fin || R.acoes.financeiras, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 3 },
@@ -98,7 +100,8 @@ for (const [k, lst] of Object.entries(carteira)) {
   const ws = REGRAS.pesos_segmento[k] / somaSeg;
   out.segmentos[k] = { nome: SEG[k].nome, peso: Math.round(ws * 1000) / 10, ativos: lst.map((r) => ({
     id: r._id, nome: nomeAtivo(r), grupo: SEG[k].grupo(r), nota: r.nota, posicao: r._pos, situacao: r._motivo,
-    peso: Math.round(ws / lst.length * 1000) / 10, alertas: r.alertas || [] })) };
+    peso: Math.round(ws / lst.length * 1000) / 10, alertas: r.alertas || [],
+    preco: k === "fundos" ? null : (r.cot ?? r.preco ?? null) })) };
 }
 fs.writeFileSync(outF, JSON.stringify(out, null, 1));
 for (const [k, s] of Object.entries(out.segmentos)) console.log(`${s.nome} (${s.peso}%):`, s.ativos.map((a) => `${a.nome.slice(0, 28)} #${a.posicao} ${a.peso}%`).join(" | "));

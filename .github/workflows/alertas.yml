@@ -1,0 +1,35 @@
+name: Alertas semanais (CVM)
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"     # toda segunda-feira, 08h de Brasília
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: atualizacao
+  cancel-in-progress: false
+
+jobs:
+  alertas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Fatos relevantes e recuperação judicial das empresas da carteira
+        run: node coleta/alertas_cvm.mjs https://aureliomaciels.github.io/carteira-online-ams/
+      - name: Aviso por e-mail (issue no GitHub), só se houver documentos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f saida/alerta.md ]; then
+            gh issue create --title "$(cat saida/alerta_title.txt)" --body-file saida/alerta.md
+          else
+            echo "Nada a avisar nesta semana."
+          fi

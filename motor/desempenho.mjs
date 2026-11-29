@@ -1,0 +1,98 @@
+// Rentabilidade mensal da carteira modelo, comparada com Ibovespa, IFIX e CDI.
+// uso: node motor/desempenho.mjs        (raiz do repositório; precisa do comando "unzip")
+//
+// Convenção: a carteira_AAAA-MM é montada com os fechamentos do mês anterior (COTAHIST) e vale para o mês AAAA-MM.
+// Retorno do mês M = preço no fechamento de M ÷ preço no fechamento de M-1 − 1, ponderado pelos pesos da carteira_M.
+//  - ações e ETFs: só variação de preço (o COTAHIST não traz proventos de ações)
+//  - FIIs: variação de preço + rendimento do mês informado à CVM (último informe disponível)
+//  - fundos: variação da cota (informe diário CVM), que já é líquida de taxas
+//  - Ibovespa ≈ BOVA11 e IFIX ≈ XFIX11 (ETFs que reinvestem os proventos); CDI do Banco Central (série 4391)
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+
+const status = JSON.parse(fs.readFileSync("dados/status.json", "utf8"));
+const mesUlt = status.negociacao?.mes_fechamento;              // último mês com fechamento (ex.: 2026-10)
+const PREC = "historico/precos";
+const lerPrecos = (mes) => {
+  const f = path.join(PREC, `${mes}.csv`);
+  if (!fs.existsSync(f)) return null;
+  return Object.fromEntries(fs.readFileSync(f, "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(";")).map(([k, v]) => [k, Number(v)]));
+};
+const mesAnterior = (m) => { const [a, b] = m.split("-").map(Number); const d = new Date(Date.UTC(a, b - 2, 1)); return d.toISOString().slice(0, 7); };
+const carteiras = Object.fromEntries(fs.readdirSync("historico").filter((f) => /^carteira_\d{4}-\d{2}\.json$/.test(f))
+  .map((f) => [f.slice(9, 16), JSON.parse(fs.readFileSync(path.join("historico", f), "utf8"))]));
+
+// 1) cotas de fundos no fechamento de mesUlt (CVM, informe diário) para todos os fundos que já estiveram na carteira
+if (mesUlt) {
+  const cnpjs = new Set(Object.values(carteiras).flatMap((c) => c.segmentos.fundos?.ativos.map((a) => a.id) || []));
+  const precos = lerPrecos(mesUlt) || {};
+  const faltam = [...cnpjs].filter((c) => !(c in precos));
+  if (faltam.length) {
+    try {
+      const r = await fetch(`https://dados.cvm.gov.br/dados/FI/DOC/INF_DIARIO/DADOS/inf_diario_fi_${mesUlt.replace("-", "")}.zip`);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "infd-"));
+      fs.writeFileSync(path.join(tmp, "i.zip"), Buffer.from(await r.arrayBuffer()));
+      execFileSync("unzip", ["-o", "-q", path.join(tmp, "i.zip"), "-d", tmp]);
+      const txt = fs.readdirSync(tmp).find((f) => /\.csv$/i.test(f));
+      const [h, ...rows] = fs.readFileSync(path.join(tmp, txt), "latin1").trim().split(/\r?\n/);
+      const c = h.split(";"), iC = c.indexOf("CNPJ_FUNDO_CLASSE"), iS = c.indexOf("ID_SUBCLASSE"), iD = c.indexOf("DT_COMPTC"), iQ = c.indexOf("VL_QUOTA");
+      const ult = {};
+      for (const l of rows) { const v = l.split(";"); if (!faltam.includes(v[iC]) || v[iS]) continue;
+        if (!ult[v[iC]] || v[iD] > ult[v[iC]].d) ult[v[iC]] = { d: v[iD], q: Number(v[iQ]) }; }
+      const linhas = Object.entries(ult).map(([k, x]) => `${k};${x.q}`);
+      fs.appendFileSync(path.join(PREC, `${mesUlt}.csv`), linhas.join("\n") + (linhas.length ? "\n" : ""));
+      fs.rmSync(tmp, { recursive: true, force: true });
+      console.log(`cotas de fundos ${mesUlt}: ${linhas.length}/${faltam.length}`);
+    } catch (e) { console.log("aviso: cotas de fundos indisponíveis:", String(e).slice(0, 120)); }
+  }
+}
+
+// 2) CDI mensal (BCB SGS 4391, % no mês)
+let cdi = {};
+try {
+  const hojeBR = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
+  const r = await fetch(`https://api.bcb.gov.br/dados/serie/bcdata.sgs.4391/dados?formato=json&dataInicial=01/01/2024&dataFinal=${hojeBR}`);
+  for (const x of await r.json()) { const [d, m, a] = x.data.split("/"); cdi[`${a}-${m}`] = Number(x.valor) / 100; }
+} catch (e) { console.log("aviso: CDI indisponível:", String(e).slice(0, 120)); }
+
+// 3) rendimento mensal dos FIIs (CVM): aproximação com o último informe mensal
+const dyFii = {};
+if (fs.existsSync("dados/fii_cvm.csv"))
+  for (const l of fs.readFileSync("dados/fii_cvm.csv", "utf8").trim().split(/\r?\n/).slice(1)) { const v = l.split(";"); if (v[7] !== "") dyFii[v[0]] = Number(v[7]); }
+
+// 4) retorno de cada mês que tem carteira, preços do mês e do mês anterior
+const arq = "historico/desempenho.json";
+const hist = fs.existsSync(arq) ? JSON.parse(fs.readFileSync(arq, "utf8")) : { meses: [] };
+const feitos = new Map(hist.meses.map((m) => [m.mes, m]));
+for (const [mes, cart] of Object.entries(carteiras).sort()) {
+  const p0 = lerPrecos(mesAnterior(mes)), p1 = lerPrecos(mes);
+  if (!p0 || !p1) continue;
+  const segs = {}; let soma = 0, pesoOk = 0, pesoTot = 0;
+  for (const [k, s] of Object.entries(cart.segmentos)) {
+    let sr = 0, sw = 0;
+    for (const a of s.ativos) {
+      pesoTot += a.peso;
+      const x0 = p0[a.id], x1 = p1[a.id];
+      if (!(x0 > 0 && x1 > 0)) continue;
+      const r = x1 / x0 - 1 + (k === "fiis" ? dyFii[a.id] || 0 : 0);
+      sr += a.peso * r; sw += a.peso;
+    }
+    if (sw) segs[k] = { nome: s.nome, retorno: sr / sw };
+    soma += sr; pesoOk += sw;
+  }
+  if (!pesoOk) continue;
+  const bench = (t) => (p0[t] > 0 && p1[t] > 0 ? p1[t] / p0[t] - 1 : null);
+  feitos.set(mes, { mes, carteira: soma / pesoOk, cobertura: pesoOk / pesoTot, ibov_bova11: bench("BOVA11"), ifix_xfix11: bench("XFIX11"),
+    cdi: cdi[mes] ?? null, segmentos: segs });
+}
+const meses = [...feitos.values()].sort((a, b) => a.mes.localeCompare(b.mes));
+const acum = (k) => meses.reduce((s, m) => (m[k] == null ? s : s * (1 + m[k])), 1) - 1;
+const out = { atualizado: new Date().toISOString().slice(0, 10), meses,
+  acumulado: { carteira: acum("carteira"), ibov_bova11: acum("ibov_bova11"), ifix_xfix11: acum("ifix_xfix11"), cdi: acum("cdi") },
+  notas: ["Ações e ETFs: só variação de preço (sem dividendos).", "FIIs: preço + rendimento do último informe mensal da CVM.",
+    "Fundos: variação da cota (líquida de taxas).", "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.", "Não considera custos de corretagem nem impostos."] };
+fs.writeFileSync(arq, JSON.stringify(out, null, 1));
+console.log(`desempenho: ${meses.length} mês(es) calculado(s)`, meses.length ? out.acumulado : "(o primeiro sai depois do fechamento do mês da primeira carteira)");

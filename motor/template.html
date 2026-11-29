@@ -55,6 +55,21 @@ a{color:var(--accent)}
 input[type=range]{accent-color:var(--accent);width:100%}
 td.seg{font-weight:600;text-align:left;background:var(--accent-soft);color:var(--accent)}
 .chip{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:3px;background:var(--accent-soft);color:var(--accent)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 12px;display:grid;gap:2px}
+.tile b{font-family:var(--mono);font-size:20px;font-weight:500;font-variant-numeric:tabular-nums}
+.tile span{font-size:12px;color:var(--muted)}
+.tile.main{border-color:var(--accent)}
+.pos{color:var(--accent)} .neg{color:var(--warn)}
+#dchart svg{width:100%;height:auto;max-width:100%}
+.simctl{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end}
+.simctl label{display:grid;gap:4px;font-size:13px}
+.simctl label.chk{display:flex;gap:6px;align-items:center}
+input[type=number]{font:500 14px var(--mono);padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);width:9em}
+td input[type=number]{width:6em;font-size:13px;padding:3px 6px}
+.dl{display:flex;flex-wrap:wrap;gap:8px}
+.dl a{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);padding:7px 12px;border-radius:999px;text-decoration:none}
+.empty{border:1px dashed var(--line);border-radius:6px;padding:14px;color:var(--muted);font-size:14px}
 </style>
 
 <div class="wrap">
@@ -98,6 +113,40 @@ td.seg{font-weight:600;text-align:left;background:var(--accent-soft);color:var(-
     </div>
     <h3>Mudanças desta revisão</h3>
     <div id="cmud"></div>
+  </section>
+
+  <section id="rentabilidade">
+    <h2>Rentabilidade da carteira modelo</h2>
+    <p class="lead">Retorno mês a mês da carteira (pesos iguais por segmento), comparado com Ibovespa, IFIX e CDI. Serve para avaliar se as regras funcionam; resultado passado não garante resultado futuro.</p>
+    <div class="tiles" id="dtiles"></div>
+    <div id="dchart"></div>
+    <div class="tbl"><table id="dtab"></table></div>
+    <p class="meta" id="dnotas"></p>
+  </section>
+
+  <section id="historico">
+    <h2>Histórico de revisões</h2>
+    <div class="tbl"><table id="htab"></table></div>
+  </section>
+
+  <section id="simulador">
+    <h2>Simulador de aporte e rebalanceamento</h2>
+    <p class="lead">Conta mecânica: distribui um valor pelos pesos escolhidos acima e, se você informar quantas cotas já tem de cada ativo, mostra quanto falta ou sobra em relação aos pesos. Os números ficam só neste navegador.</p>
+    <div class="simctl">
+      <label for="aporte">Valor a aplicar (R$)<input type="number" id="aporte" min="0" step="100" value="10000" inputmode="decimal"></label>
+      <label class="chk"><input type="checkbox" id="usarpos"> Considerar o que já tenho (preencha a coluna "Tenho")</label>
+    </div>
+    <div class="tbl"><table id="stab"></table></div>
+    <p class="meta" id="ssum"></p>
+  </section>
+
+  <section id="baixar">
+    <h2>Baixar dados</h2>
+    <p class="crit">Arquivos CSV (abrem no Excel; separador ponto e vírgula, decimal com vírgula).</p>
+    <div class="dl">
+      <a href="carteira.csv">Carteira atual</a><a href="historico_trocas.csv">Histórico de trocas</a><a href="rentabilidade.csv">Rentabilidade mensal</a>
+      <a href="ranking_acoes.csv">Ranking de ações</a><a href="ranking_fiis.csv">Ranking de FIIs</a><a href="ranking_small.csv">Ranking de small caps</a>
+    </div>
   </section>
 
   <section>
@@ -160,8 +209,8 @@ const D = __DATA__;
 const E = __ETF__;
 const fmt = (v, d = 2) => v === null || v === undefined || Number.isNaN(v) ? "–" : (typeof v === "number" ? v.toLocaleString("pt-BR", { maximumFractionDigits: d }) : v);
 const notaCell = (n) => `<td class="n"><span class="bar" style="width:${Math.max(2, n * 0.5)}px"></span>${fmt(n, 1)}</td>`;
-const colsAcao = [["Ticker","papel","tk"],["Nota","nota","nota"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["Dív.líq/PL","divliq_pl"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
-const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","segmento","l"],["P/VP","pvp"],["DY 12m %","dy12"],["Liq. R$ mi/dia","liq_mi"],["PL R$ mi","pl_mi"],["Imóveis","ativos"],["Vol. %","vol"],["Taxa % a.a.","taxa"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
+const colsAcao = [["Ticker","papel","tk"],["Nota","nota","nota"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["F-Score","fscore"],["Altman Z''","altman"],["Dív.líq/EBITDA","dle"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
+const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","segmento","l"],["P/VP","pvp"],["DY 12m %","dy12"],["Vacância %","vacancia"],["Inadimpl. %","inadimplencia"],["Liq. R$ mi/dia","liq_mi"],["PL R$ mi","pl_mi"],["Vol. %","vol"],["Taxa % a.a.","taxa"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
 const colsFundo = [["Fundo","nome","l"],["Nota","nota","nota"],["Gestor","gestor","l"],["CNPJ","cnpj","l"],["Ret. 12m %","ret12"],["% CDI","pct_cdi"],["Vol. %","vol"],["Queda máx. %","mdd"],["Sharpe","sharpe"],["PL R$ mi","pl_mi"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
 const colsEtf = [["Ticker","ticker","tk"],["Nota","nota","nota"],["Índice","indice","l"],["Gestora","gestora","l"],["Taxa % a.a.","taxa"],["PL R$ mi","pl"],["Neg. R$ mi/dia","liq"],["Ret. 12m %","ret12"]];
 function table(cols, rows) {
@@ -237,9 +286,82 @@ function renderC() {
   }
   document.getElementById("ctb").innerHTML = h;
   document.getElementById("csum").textContent = `${n} ativos · ranking de ${C.data_ranking.split("-").reverse().join("/")} · pesos iguais dentro de cada segmento`;
+  if (simPronto) renderSim();
 }
 renderC();
 document.getElementById("cmud").innerHTML = C.mudancas.length
   ? `<div class="tbl"><table><tr><th class="l">Segmento</th><th class="l">Movimento</th><th class="l">Ativo</th><th class="l">Motivo</th></tr>${C.mudancas.map((m) => `<tr><td class="l">${m.segmento}</td><td class="l">${m.tipo}</td><td class="l">${m.ativo}</td><td class="l">${m.motivo}</td></tr>`).join("")}</table></div>`
   : `<p class="crit">Nenhuma troca nesta revisão: todos os ativos continuam dentro das regras.</p>`;
+
+// ---------------- rentabilidade
+const DS = __DESEMP__;
+const pctf = (x, d = 2) => x == null ? "–" : (x >= 0 ? "+" : "") + (x * 100).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }) + "%";
+const cls = (x) => x == null ? "" : x >= 0 ? "pos" : "neg";
+const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["ibov_bova11", "Ibovespa (BOVA11)", "var(--fg)", "5 4"],
+  ["ifix_xfix11", "IFIX (XFIX11)", "var(--warn)", "2 3"], ["cdi", "CDI", "var(--muted)", "8 3 2 3"]];
+(function renderDesemp() {
+  const M = DS.meses || [];
+  document.getElementById("dnotas").textContent = (DS.notas || []).join(" ");
+  if (!M.length) {
+    document.getElementById("dtiles").innerHTML = "";
+    document.getElementById("dchart").innerHTML = `<p class="empty">O primeiro resultado aparece na revisão após o fechamento do primeiro mês da carteira. Cada mês compara a carteira montada no início do mês com os preços do fim do mês.</p>`;
+    return;
+  }
+  document.getElementById("dtiles").innerHTML = SERIES.map(([k, nome], i) =>
+    `<div class="tile ${i ? "" : "main"}"><span>${nome} · acumulado</span><b class="${cls(DS.acumulado[k])}">${pctf(DS.acumulado[k])}</b></div>`).join("");
+  // gráfico: índice base 100 acumulado
+  const pts = {}; for (const [k] of SERIES) { let v = 100; pts[k] = [100]; for (const m of M) { v *= 1 + (m[k] ?? 0); pts[k].push(v); } }
+  const all = Object.values(pts).flat(), lo = Math.min(...all), hi = Math.max(...all), pad = (hi - lo) * 0.1 || 1;
+  const W = 640, H = 240, L = 44, R = 12, T = 12, B = 28, n = M.length;
+  const x = (i) => L + (W - L - R) * (n ? i / n : 0), y = (v) => T + (H - T - B) * (1 - (v - (lo - pad)) / ((hi + pad) - (lo - pad)));
+  const ticks = [lo - pad, (lo + hi) / 2, hi + pad].map((v) => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${v.toFixed(1)}</text>`).join("");
+  const rot = ["início", ...M.map((m) => m.mes.slice(5) + "/" + m.mes.slice(2, 4))].map((t, i) => (n > 12 && i % 3) ? "" : `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="var(--muted)">${t}</text>`).join("");
+  const linhas = SERIES.map(([k, , cor, dash]) => `<polyline fill="none" stroke="${cor}" stroke-width="${k === "carteira" ? 2.5 : 1.5}" ${dash ? `stroke-dasharray="${dash}"` : ""} points="${pts[k].map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/><circle cx="${x(n)}" cy="${y(pts[k][n])}" r="3" fill="${cor}"/>`).join("");
+  const leg = SERIES.map(([, nome, cor, dash]) => `<span style="display:inline-flex;gap:6px;align-items:center;margin-right:14px;font-size:12px"><svg width="22" height="6"><line x1="0" x2="22" y1="3" y2="3" stroke="${cor}" stroke-width="2" ${dash ? `stroke-dasharray="${dash}"` : ""}/></svg>${nome}</span>`).join("");
+  document.getElementById("dchart").innerHTML = `<div>${leg}</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Rentabilidade acumulada, base 100">${ticks}${rot}${linhas}</svg>`;
+  document.getElementById("dtab").innerHTML = `<tr><th class="l">Mês</th><th>Carteira</th><th>Ibovespa</th><th>IFIX</th><th>CDI</th><th>Cobertura</th></tr>` +
+    [...M].reverse().map((m) => `<tr><td class="l">${m.mes.slice(5)}/${m.mes.slice(0, 4)}</td>${SERIES.map(([k]) => `<td class="${cls(m[k])}">${pctf(m[k])}</td>`).join("")}<td>${fmt(m.cobertura * 100, 0)}%</td></tr>`).join("");
+})();
+
+// ---------------- histórico de revisões
+const HIST = __HIST__;
+document.getElementById("htab").innerHTML = `<tr><th class="l">Revisão</th><th>Ativos</th><th class="l">Entraram</th><th class="l">Saíram</th></tr>` +
+  [...HIST].reverse().map((h) => `<tr><td class="l">${h.mes.slice(5)}/${h.mes.slice(0, 4)}</td><td>${h.ativos}</td><td class="l al" style="color:var(--accent)">${h.entraram.join(", ") || "–"}</td><td class="al">${h.sairam.map((s) => `${s.ativo} <span class="meta">(${s.motivo})</span>`).join("; ") || "–"}</td></tr>`).join("");
+
+// ---------------- simulador de aporte e rebalanceamento
+var simPronto = false;
+let posicao = {};
+try { posicao = JSON.parse(localStorage.getItem("posicao") || "{}") || {}; } catch (e) {}
+try { const a = localStorage.getItem("aporte"); if (a) document.getElementById("aporte").value = a; document.getElementById("usarpos").checked = localStorage.getItem("usarpos") === "1"; } catch (e) {}
+const brl = (v) => v == null || Number.isNaN(v) ? "–" : v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+function renderSim() {
+  const tot = segs.reduce((s, k) => s + pesos[k], 0) || 1;
+  const aporte = Math.max(0, Number(document.getElementById("aporte").value) || 0), usar = document.getElementById("usarpos").checked;
+  const lin = [];
+  for (const k of segs) { const s = C.segmentos[k], ws = pesos[k] / tot; if (!ws) continue;
+    for (const a of s.ativos) { const q = Number(posicao[a.id]) || 0; const fundo = k === "fundos";
+      lin.push({ a, fundo, w: ws / s.ativos.length, atual: usar ? (fundo ? q : q * (a.preco || 0)) : 0, q }); } }
+  const total = lin.reduce((s, l) => s + l.atual, 0) + aporte;
+  let sobra = aporte, h = `<tr><th class="l">Ativo</th><th>Peso %</th><th>Preço</th><th>Tenho</th><th>Valor atual</th><th>Alvo</th><th class="l">Movimento</th></tr>`;
+  for (const l of lin) {
+    const alvo = total * l.w, dif = alvo - l.atual;
+    let mov;
+    if (l.fundo) { mov = dif >= 0 ? `aplicar ${brl(dif)}` : `resgatar ${brl(-dif)}`; sobra -= dif; }
+    else if (!l.a.preco) mov = "sem preço";
+    else { const n = dif >= 0 ? Math.floor(dif / l.a.preco) : -Math.ceil(-dif / l.a.preco); sobra -= n * l.a.preco;
+      mov = n > 0 ? `comprar ${n} cota${n > 1 ? "s" : ""}` : n < 0 ? `vender ${-n} cota${n < -1 ? "s" : ""}` : "manter"; }
+    h += `<tr><td class="l tk">${l.a.nome.length > 24 ? l.a.nome.slice(0, 24) + "…" : l.a.nome}</td><td>${fmt(l.w * 100, 1)}</td><td>${l.fundo ? "–" : fmt(l.a.preco)}</td>
+      <td><input type="number" min="0" step="${l.fundo ? 100 : 1}" id="pos-${l.a.id.replace(/\W/g, "")}" data-id="${l.a.id}" value="${l.q || ""}" placeholder="${l.fundo ? "R$" : "cotas"}" aria-label="Quanto tenho de ${l.a.nome}"></td>
+      <td>${brl(l.atual)}</td><td>${brl(alvo)}</td><td class="l">${mov}</td></tr>`;
+  }
+  document.getElementById("stab").innerHTML = h;
+  document.getElementById("stab").querySelectorAll("input").forEach((inp) => inp.onchange = (e) => {
+    posicao[e.target.dataset.id] = e.target.value; try { localStorage.setItem("posicao", JSON.stringify(posicao)); } catch (err) {} renderSim(); });
+  document.getElementById("ssum").textContent = `Total considerado: ${brl(total)} · sobra por arredondamento de cotas: ${brl(sobra)} · preços do último fechamento usado no ranking; confira a cotação na hora de operar. Ações compradas em quantidade fora do lote de 100 são negociadas no mercado fracionário (ticker com F).`;
+}
+["aporte", "usarpos"].forEach((id) => document.getElementById(id).addEventListener("input", () => {
+  try { localStorage.setItem("aporte", document.getElementById("aporte").value); localStorage.setItem("usarpos", document.getElementById("usarpos").checked ? "1" : "0"); } catch (e) {}
+  renderSim(); }));
+simPronto = true;
+renderSim();
 </script>

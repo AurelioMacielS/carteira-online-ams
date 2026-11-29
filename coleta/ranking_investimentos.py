@@ -406,8 +406,12 @@ EXT = re.compile(r"S&P|SP 500|GLOBA|BDR|AMERICAN|NASDAQ|EXTERIOR|\bIE\b|DÓLAR|U
 PJ = re.compile(r"INSTITUI|CORPORAT|EMPRESA|INSTITUCIONAL|PREFEITURA|PODER P[ÚU]BLICO|RPPS|PREVIDENCI", re.I)
 
 
-def categoria_fundo(cl: str, anb: str, nome: str) -> str:
+INFLACAO = re.compile(r"IPCA|IMA-?B|INFLA|IGP-?M", re.I)
+
+
+def categoria_fundo(cl: str, anb: str, nome: str, bench: str = "") -> str:
     anb = anb or ""
+    bench = bench if isinstance(bench, str) else ""
     if cl == "Cambial": return "Cambial"
     if "Exterior" in anb or (cl in ("Ações", "Multimercado") and EXT.search(nome)):
         return "Investimento no exterior"
@@ -415,7 +419,8 @@ def categoria_fundo(cl: str, anb: str, nome: str) -> str:
     if cl == "Multimercado": return "Multimercado"
     if "Duração Baixa" in anb or "Simples" in anb: return "RF baixa duração (pós/DI)"
     if "Crédito Livre" in anb: return "RF crédito privado"
-    return "RF soberano / grau de inv. / inflação"
+    if INFLACAO.search(bench) or INFLACAO.search(nome or ""): return "RF inflação (IPCA)"
+    return "RF soberano / grau de inv."
 
 
 def _zip_csv(url: str, **kw) -> dict[str, pd.DataFrame]:
@@ -492,12 +497,16 @@ def baixar_e_ranquear_fundos() -> dict:
                            r6=last["VL_QUOTA"] / q6["VL_QUOTA"] - 1, vol=vol, mdd=mdd,
                            pl=last["VL_PATRIM_LIQ"], cot=int(last["NR_COTST"])))
     m = pd.DataFrame(linhas).merge(
-        c[["cnpj", "Denominacao_Social", "Classificacao", "Classificacao_Anbima", "Gestor"]],
+        c.assign(Indicador_Desempenho=c["Indicador_Desempenho"] if "Indicador_Desempenho" in c else "")[
+            ["cnpj", "Denominacao_Social", "Classificacao", "Classificacao_Anbima", "Gestor", "Indicador_Desempenho"]],
         on="cnpj")
     m = m[~m["Classificacao_Anbima"].fillna("").str.contains("Mono|FMP|Fechados")]
     m = m[~m["Denominacao_Social"].str.contains(PJ)]
-    m["cat"] = [categoria_fundo(a, b, n) for a, b, n in
-                zip(m["Classificacao"], m["Classificacao_Anbima"], m["Denominacao_Social"])]
+    m["cat"] = [categoria_fundo(a, b, n, i) for a, b, n, i in
+                zip(m["Classificacao"], m["Classificacao_Anbima"], m["Denominacao_Social"], m["Indicador_Desempenho"])]
+    # multimercado com volatilidade < 1% a.a. se comporta como renda fixa/CDI: sai do grupo para não distorcer a comparação
+    excl_mm = int(((m["cat"] == "Multimercado") & (m["vol"] < 0.01)).sum())
+    m = m[~((m["cat"] == "Multimercado") & (m["vol"] < 0.01))]
     m["sharpe"] = (m["r12"] - cdi12) / m["vol"].clip(lower=P["vol_piso"])
     cats = {}
     for cat, g in m.groupby("cat"):
@@ -513,7 +522,7 @@ def baixar_e_ranquear_fundos() -> dict:
              round(r.r12 * 100, 2), round(r.r6 * 100, 2), round(r.vol * 100, 2),
              round(r.mdd * 100, 2), round(r.sharpe, 2), int(r.pl / 1e6), r.cot, round(r.nota, 1)]
             for r in g.itertuples()]}
-    return {"data": f"{fim:%Y-%m-%d}", "cdi12": round(cdi12 * 100, 2),
+    return {"data": f"{fim:%Y-%m-%d}", "cdi12": round(cdi12 * 100, 2), "multimercado_tipo_cdi_excluidos": excl_mm,
             "cols": ["nome", "gestor", "cnpj", "anbima", "ret12", "ret6", "vol", "mdd",
                      "sharpe", "pl_mi", "cotistas", "nota"], "cats": cats}
 
@@ -521,7 +530,8 @@ def baixar_e_ranquear_fundos() -> dict:
 def fundos_para_dict(fj: dict) -> dict:
     """Converte o formato compacto (listas) em dicionários legíveis."""
     out = {}
-    ordem = ["RF baixa duração (pós/DI)", "RF soberano / grau de inv. / inflação",
+    ordem = ["RF baixa duração (pós/DI)", "RF soberano / grau de inv.", "RF inflação (IPCA)",
+             "RF soberano / grau de inv. / inflação",
              "RF crédito privado", "Multimercado", "Ações Brasil",
              "Investimento no exterior", "Cambial"]
     for k in ordem:

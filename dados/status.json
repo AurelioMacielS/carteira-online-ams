@@ -8,8 +8,7 @@
  "etf_liquidez": {
   "ok": true,
   "data": "2026-11-29",
-  "mes": "10/2026",
-  "pregoes": 21,
+  "meses": 3,
   "etfs_com_negocios": 62
  },
  "acoes": {
@@ -29,6 +28,21 @@
   "ok": true,
   "data": "2026-11-29",
   "referencia": "2026-10-01",
+  "trimestral": "2026-09-30",
   "fundos": 670
+ },
+ "negociacao": {
+  "ok": true,
+  "data": "2026-11-29",
+  "periodo": "8/2026 a 10/2026",
+  "pregoes": 63,
+  "ativos": 2143,
+  "mes_fechamento": "2026-10"
+ },
+ "cvm_cia": {
+  "ok": true,
+  "data": "2026-11-29",
+  "exercicio": 2025,
+  "tickers": 424
  }
 }

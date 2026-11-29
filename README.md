@@ -5,10 +5,17 @@ Triagem por números públicos (B3, CVM, Banco Central e sites de dados de merca
 
 Todo dia 3 o GitHub Actions:
 
-1. baixa os dados (ações, FIIs, fundos, carteira do índice SMLL e volume dos ETFs no COTAHIST da B3);
-2. refaz o ranking de cada classe (`motor/ranking_v2.mjs`, `motor/etf_v2.mjs`);
+1. baixa os dados: ações, FIIs e fundos; carteira do SMLL, negociação e preços (COTAHIST) da B3;
+   demonstrações das empresas (DFP), informes mensal e trimestral dos FIIs e cotas de fundos da CVM; CDI do Banco Central;
+2. refaz o ranking de cada classe (`motor/ranking_v2.mjs`, `motor/etf_v2.mjs`), com filtros dos índices B3
+   (presença ≥ 95%, sem penny stock), Piotroski F-Score, Altman Z'', Dív.líq/EBITDA e vacância/inadimplência dos FIIs;
 3. compara com a carteira do mês anterior e aplica as regras de troca (`motor/carteira.mjs`);
-4. salva tudo em `historico/` e publica a página em `docs/index.html` (GitHub Pages).
+4. calcula a rentabilidade do mês da carteira contra Ibovespa (BOVA11), IFIX (XFIX11) e CDI (`motor/desempenho.mjs`);
+5. salva tudo em `historico/`, publica a página e os CSVs em `docs/` (GitHub Pages) e abre uma issue com o resumo,
+   que o GitHub envia por e-mail.
+
+Toda segunda-feira, `alertas.yml` procura fatos relevantes e avisos de recuperação judicial das empresas da carteira na CVM
+e abre uma issue se encontrar algo.
 
 Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no topo.
 

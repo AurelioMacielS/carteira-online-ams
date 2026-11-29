@@ -41,6 +41,12 @@ const MACRO = {1:"Consumo não cíclico",3:"Consumo não cíclico",6:"Consumo n�
   30:"Petróleo e gás",33:"Tecnologia e telecom",40:"Tecnologia e telecom",
   20:"Financeiro",31:"Financeiro",37:"Financeiro",12:"Outros",18:"Outros",28:"Outros",29:"Outros",35:"Financeiro"};
 const FIN = new Set([20, 31, 37, 35]);
+const optCsv = (arq) => (fs.existsSync(path.join(dir, arq)) ? readCsv(arq) : []);
+const NEG = Object.fromEntries(optCsv("negociacao.csv").map((r) => [r.ticker, r]));      // COTAHIST B3, 3 meses
+const FUND = Object.fromEntries(optCsv("fundamentos.csv").map((r) => [r.ticker, r]));    // DFP CVM
+const temNeg = Object.keys(NEG).length > 0;
+// filtros dos índices B3 (Manual de Definições e Procedimentos): presença >= 95% dos pregões e sem penny stock (preço médio < R$ 1)
+const filtroB3 = (t) => !temNeg || (NEG[t] && NEG[t].presenca >= 0.95 && NEG[t].preco_medio >= 1);
 const MIN_PARES = 5;
 
 function prepAcoes(raw, liqMin) {
@@ -50,6 +56,10 @@ function prepAcoes(raw, liqMin) {
     "patrimônio negativo": d.filter((r) => !(r.pl_mil > 0)).length,
   };
   d = d.filter((r) => r.pl > 0 && r.pvp > 0 && r.pl_mil > 0 && r.roe > 0);
+  if (temNeg) {
+    excl["presença < 95% ou penny stock (critério B3)"] = d.filter((r) => !filtroB3(r.papel)).length;
+    d = d.filter((r) => filtroB3(r.papel));
+  }
   // uma ação por empresa (a mais líquida)
   d.sort((a, b) => b.liq2m_mil - a.liq2m_mil);
   const seen = new Set();
@@ -66,6 +76,11 @@ function prepAcoes(raw, liqMin) {
     r.roe_pvp = r.roe_c / r.pvp;                     // retorno "comprado" por real de patrimônio pago
     r.mliq_c = ok(r.mliq) ? Math.max(-50, Math.min(r.mliq, 60)) : NaN;
     r.grupo = SETORES[r.setor];
+    const fu = !r.fin && FUND[r.papel];
+    r.fscore = fu ? fu.fscore : NaN; r.fmax = fu ? fu.fscore_max : NaN;
+    r.qual = fu && fu.fscore_max ? fu.fscore / fu.fscore_max * 100 : NaN;     // Piotroski em 0–100 (absoluto, não percentil)
+    r.altman = fu ? fu.altman_z : NaN; r.dle = fu ? fu.divliq_ebitda : NaN;
+    r.lliq = Math.log(r.liq2m_mil); r.presenca = NEG[r.papel]?.presenca;
   }
   // grupo de comparação: setor (>=5 pares) senão macrossetor
   const cnt = {};
@@ -74,22 +89,25 @@ function prepAcoes(raw, liqMin) {
   return { d, excl };
 }
 
-function notaAcoes(d) {
+function notaAcoes(d, small = false) {
   const grupos = {};
   d.forEach((r) => (grupos[r.base] ||= []).push(r));
   for (const g of Object.values(grupos)) {
     const P = (k, hi = true) => pct(g, k, hi);
     const ey = P("ey"), pvp = P("pvp", false), eby = P("ebit_yield"), roe = P("roe_c"), roic = P("roic"),
-      ml = P("mliq_c"), dy = P("dy_c"), dl = P("divliq_pl", false), lc = P("lcorr"), cr = P("cresc5a"), roePvp = P("roe_pvp");
+      ml = P("mliq_c"), dy = P("dy_c"), dl = P("divliq_pl", false), lc = P("lcorr"), cr = P("cresc5a"), roePvp = P("roe_pvp"),
+      alt = P("altman"), dle = P("dle", false), lq = P("lliq");
     g.forEach((r, i) => {
       if (r.fin) { // bancos/seguradoras (Damodaran): ROE/(P/VP) 40, ROE 25, DY 20, P/L 15 -> valuation = (40*roe_pvp + 15*ey)/55
-        r.sub = { valuation: (40 * roePvp[i] + 15 * ey[i]) / 55, rentabilidade: roe[i], dividendos: dy[i], saude: 50, crescimento: cr[i] };
+        r.sub = { valuation: (40 * roePvp[i] + 15 * ey[i]) / 55, rentabilidade: roe[i], dividendos: dy[i], saude: 50, crescimento: cr[i], qualidade: 50, liquidez: lq[i] };
       } else {
         r.sub = { valuation: avg(ey[i], pvp[i], eby[i]), rentabilidade: avg(roe[i], roic[i], ml[i]), dividendos: dy[i],
-          saude: avg(dl[i], lc[i]), crescimento: cr[i] };
+          saude: avg(dl[i], lc[i], alt[i], dle[i]), crescimento: cr[i], qualidade: ok(r.qual) ? r.qual : 50, liquidez: lq[i] };
       }
-      const W = r.fin ? { valuation: .55, rentabilidade: .25, dividendos: .20, saude: 0, crescimento: 0 }
-                      : { valuation: .30, rentabilidade: .30, dividendos: .15, saude: .15, crescimento: .10 };
+      // pesos: financeiras (Damodaran) · demais (fatores valor/qualidade + Piotroski) · small caps (liquidez com peso próprio)
+      const W = r.fin ? { valuation: .55, rentabilidade: .25, dividendos: .20 }
+        : small ? { valuation: .20, rentabilidade: .25, qualidade: .10, dividendos: .15, saude: .15, crescimento: .05, liquidez: .10 }
+        : { valuation: .25, rentabilidade: .25, qualidade: .10, dividendos: .15, saude: .15, crescimento: .10 };
       let n = 0; for (const k in W) n += W[k] * r.sub[k];
       // sinais de alerta (cada um tira 5 pontos; transparente e auditável)
       r.alertas = [];
@@ -98,6 +116,9 @@ function notaAcoes(d) {
       if (!r.fin && r.divliq_pl > 2) r.alertas.push("Dív.líq/PL > 2");
       if (!r.fin && ok(r.lcorr) && r.lcorr < 1) r.alertas.push("liquidez corrente < 1");
       if (r.cresc5a < 0) r.alertas.push("receita caiu em 5 anos");
+      if (ok(r.altman) && r.altman < 1.1) r.alertas.push("Altman Z'' < 1,1: zona de risco financeiro");
+      if (ok(r.dle) && r.dle > 3.5) r.alertas.push("Dív.líq/EBITDA > 3,5");
+      if (ok(r.fscore) && r.fscore <= 2) r.alertas.push("F-Score ≤ 2: fundamentos piorando");
       r.nota = Math.max(0, n - 5 * r.alertas.length);
     });
   }
@@ -105,7 +126,8 @@ function notaAcoes(d) {
 }
 const linhaAcao = (r) => ({ papel: r.papel, setor: r.grupo, base: r.base, nota: r2(r.nota), cot: r.cot, pl: r2(r.pl), pvp: r2(r.pvp),
   dy: r2(r.dy), roe: r2(r.roe), roic: r2(r.roic), mliq: r2(r.mliq), divliq_pl: r2(r.divliq_pl), cresc5a: r2(r.cresc5a),
-  liq_mi: r2(r.liq2m_mil / 1e3), mcap_bi: r2(r.mcap_bi), sub: Object.fromEntries(Object.entries(r.sub).map(([k, v]) => [k, Math.round(v)])), alertas: r.alertas });
+  liq_mi: r2(r.liq2m_mil / 1e3), mcap_bi: r2(r.mcap_bi), fscore: ok(r.fscore) ? `${r.fscore}/${r.fmax}` : null,
+  altman: r2(r.altman), dle: r2(r.dle), presenca: ok(r.presenca) ? Math.round(r.presenca * 100) : null, sub: Object.fromEntries(Object.entries(r.sub).map(([k, v]) => [k, Math.round(v)])), alertas: r.alertas });
 
 const acoesRaw = readCsv("acoes.csv");
 const { d: acoes, excl } = prepAcoes(acoesRaw, 5e6); // liquidez mínima R$ 5 mi/dia para o top geral
@@ -119,7 +141,7 @@ let smll = null;
 if (smllFile && fs.existsSync(smllFile)) smll = new Set(fs.readFileSync(smllFile, "utf8").split(/\W+/).filter(Boolean).map((t) => t.toUpperCase()));
 const { d: scBase } = prepAcoes(acoesRaw, 1e6);    // small caps: liquidez mínima R$ 1 mi/dia
 const sc = scBase.filter((r) => smll ? smll.has(r.papel) : r.mcap_bi < 10);
-notaAcoes(sc);
+notaAcoes(sc, true);
 const listaSmall = sc.filter((r) => !r.fin).sort((a, b) => b.nota - a.nota).slice(0, 30).map(linhaAcao);
 const topSmall = listaSmall.slice(0, 10);
 
@@ -141,7 +163,8 @@ let f = fRaw.map((r) => {
   return { ...r, setor, cotistas, tx_adm: semTaxa && ok(c.tx_adm_12m) ? c.tx_adm_12m : r.tx_adm, segmento: SEG[setor] || null };
 });
 const fExcl = { "segmento não classificado/desenvolvimento": f.filter((r) => !r.segmento).length };
-f = f.filter((r) => r.segmento && r.liq_mil >= 1000 && r.pvp >= 0.6 && r.pvp <= 1.3 && r.dy12 > 0 && r.dy12 <= 18 &&
+fExcl["presença < 95% ou penny (critério B3/IFIX)"] = f.filter((r) => r.segmento && !filtroB3(r.papel)).length;
+f = f.filter((r) => r.segmento && filtroB3(r.papel) && r.liq_mil >= 1000 && r.pvp >= 0.6 && r.pvp <= 1.3 && r.dy12 > 0 && r.dy12 <= 18 &&
   r.pl_mi >= 500 && (r.cotistas >= 5000 || !ok(r.cotistas)));
 for (const r of f) {
   r.taxa = (ok(r.tx_gestao) ? r.tx_gestao : 0) + (ok(r.tx_adm) ? r.tx_adm : 0) || NaN;
@@ -149,26 +172,35 @@ for (const r of f) {
   r.consist = ok(r.dy12med) && r.dy12 > 0 ? -Math.abs(r.dy12med * 12 / r.dy12 - 1) : NaN; // média mensal coerente com o acumulado
   r.dy_c = Math.min(r.dy12, 14);
   r.lliq = Math.log(r.liq_mil); r.lpl = Math.log(r.pl_mi); r.lcot = ok(r.cotistas) ? Math.log(r.cotistas) : NaN;
+  const c = cvm[r.papel] || {};
+  r.vac = c.vacancia; r.inad = c.inadimplencia; r.conc = c.concentracao;
 }
 const fg = {};
 f.forEach((r) => (fg[r.segmento] ||= []).push(r));
 for (const g of Object.values(fg)) {
   const dy = pct(g, "dy_c"), pvp = pct(g, "pvp", false), lq = pct(g, "lliq"), vol = pct(g, "vol", false), pl = pct(g, "lpl"),
-    at = pct(g, "ativos"), tx = pct(g, "taxa", false), ct = pct(g, "lcot");
+    at = pct(g, "ativos"), tx = pct(g, "taxa", false), ct = pct(g, "lcot"),
+    vac = pct(g, "vac", false), inad = pct(g, "inad", false), conc = pct(g, "conc", false);
   g.forEach((r, i) => {
     const papel = PAPEL.has(r.segmento);
-    const W = { dy: .25, pvp: .20, liq: .15, vol: .15, pl: .10, ativos: papel ? 0 : .10, taxa: .05, cot: papel ? .10 : 0 };
-    const s = { dy: dy[i], pvp: pvp[i], liq: lq[i], vol: vol[i], pl: pl[i], ativos: at[i], taxa: tx[i], cot: ct[i] };
+    // papel: DY 25 · P/VP 20 · liquidez 15 · taxa 15 · volatilidade 15 · patrimônio 10
+    // tijolo: DY 20 · P/VP 15 · vacância 15 · inadimplência 10 · concentração 10 · liquidez 15 · taxa 10 · patrimônio 5 (informe trimestral CVM)
+    const W = papel ? { dy: .25, pvp: .20, liq: .15, taxa: .15, vol: .15, pl: .10 }
+      : { dy: .20, pvp: .15, vac: .15, inad: .10, conc: .10, liq: .15, taxa: .10, pl: .05 };
+    const s = { dy: dy[i], pvp: pvp[i], liq: lq[i], vol: vol[i], pl: pl[i], ativos: at[i], taxa: tx[i], cot: ct[i], vac: vac[i], inad: inad[i], conc: conc[i] };
     let n = 0; for (const k in W) n += W[k] * s[k];
     r.alertas = [];
     if (r.dy12 > 15) r.alertas.push("DY 12m > 15%: checar recorrência");
-    if (!papel && r.ativos <= 2) r.alertas.push("1-2 imóveis: concentração");
+    if (!papel && (ok(r.conc) ? r.conc > 0.5 : r.ativos <= 2)) r.alertas.push("um imóvel responde por mais da metade da receita");
+    if (!papel && r.vac > 0.15) r.alertas.push("vacância > 15%");
+    if (!papel && r.inad > 0.05) r.alertas.push("inadimplência > 5%");
     if (r.pvp < 0.7) r.alertas.push("desconto > 30%: investigar motivo");
     r.nota = Math.max(0, n - 5 * r.alertas.length);
   });
 }
 const linhaFii = (r) => ({ papel: r.papel, segmento: r.segmento, nota: r2(r.nota), cot: r.cot, pvp: r.pvp, dy12: r.dy12, liq_mi: r2(r.liq_mil / 1e3),
-  pl_mi: r.pl_mi, ativos: PAPEL.has(r.segmento) ? null : r.ativos, vol: r.vol, taxa: r2(r.taxa), cotistas: r.cotistas, alertas: r.alertas });
+  pl_mi: r.pl_mi, ativos: PAPEL.has(r.segmento) ? null : r.ativos, vol: r.vol, taxa: r2(r.taxa), cotistas: r.cotistas, vacancia: ok(r.vac) && !PAPEL.has(r.segmento) ? r2(r.vac * 100) : null,
+  inadimplencia: ok(r.inad) && !PAPEL.has(r.segmento) ? r2(r.inad * 100) : null, alertas: r.alertas });
 const topFiis = [...f].sort((a, b) => b.nota - a.nota).slice(0, 10).map(linhaFii);
 const fiisPorSeg = Object.fromEntries(Object.entries(fg).map(([k, g]) => [k, { n: g.length, top: [...g].sort((a, b) => b.nota - a.nota).slice(0, 5).map(linhaFii) }]));
 

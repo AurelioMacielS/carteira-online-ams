@@ -4,7 +4,7 @@ const [inp, out] = process.argv.slice(2);
 const num = (s) => { if (!s) return NaN; const x = s.replace(/R\$|%|\s/g, "").replace(/\./g, "").replace(",", "."); return x === "" ? NaN : +x; };
 const [h, ...rows] = fs.readFileSync(inp, "utf8").trim().split(/\r?\n/);
 const all = rows.map((l) => { const v = l.replace(/&amp;/g, "&").split(";");
-  return { ticker: v[0], indice: v[1].replace(/&amp;/g, "&"), gestora: v[2], taxa: num(v[3]), pl: num(v[4]), liq: num(v[5]), ret12: num(v[6]) }; });
+  return { ticker: v[0], indice: v[1].replace(/&amp;/g, "&"), gestora: v[2], taxa: num(v[3]), pl: num(v[4]), liq: num(v[5]), ret12: num(v[6]), preco: v[8] ? Number(v[8]) : null }; });
 const CRIPTO = /bitcoin|ether|crypto|cripto|galaxy|teva/i, RF = /aggregate|treasury|bond| agg /i, COMMOD = /silver|gold/i;
 const RENDA = /high income|boosted|multiestrat/i;  // estratégias com opções/alavancagem: classe à parte
 const tipo = (e) => CRIPTO.test(e.indice) ? "cripto" : RF.test(e.indice) ? "renda fixa exterior" : COMMOD.test(e.indice) ? "commodity"

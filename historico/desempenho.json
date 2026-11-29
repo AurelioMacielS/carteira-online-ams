@@ -1,0 +1,17 @@
+{
+ "atualizado": "2026-11-29",
+ "meses": [],
+ "acumulado": {
+  "carteira": 0,
+  "ibov_bova11": 0,
+  "ifix_xfix11": 0,
+  "cdi": 0
+ },
+ "notas": [
+  "Ações e ETFs: só variação de preço (sem dividendos).",
+  "FIIs: preço + rendimento do último informe mensal da CVM.",
+  "Fundos: variação da cota (líquida de taxas).",
+  "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.",
+  "Não considera custos de corretagem nem impostos."
+ ]
+}

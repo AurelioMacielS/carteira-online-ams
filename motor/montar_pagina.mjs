@@ -12,8 +12,33 @@ const falhas = Object.entries(st).filter(([, v]) => !v.ok).map(([k, v]) => `${NO
 const notas = st.fiis?.fonte?.includes("plano B") ? " · FIIs: Fundamentus (plano B), cotistas e taxa pela CVM" : "";
 const statusTxt = (falhas.length ? "Atenção: não atualizados nesta rodada: " + falhas.join(", ") : "todas as fontes atualizadas") + notas;
 
+// histórico de revisões e rentabilidade
+const arqs = fs.readdirSync("historico").filter((f) => /^carteira_\d{4}-\d{2}\.json$/.test(f)).sort();
+const HIST = arqs.map((f, i) => { const c = JSON.parse(ler("historico/" + f));
+  const ent = c.mudancas.filter((x) => x.tipo === "entra").map((x) => x.ativo), sai = c.mudancas.filter((x) => x.tipo === "sai").map((x) => ({ ativo: x.ativo, motivo: x.motivo }));
+  return { mes: f.slice(9, 16), ativos: Object.values(c.segmentos).reduce((s, g) => s + g.ativos.length, 0), entraram: i === 0 && !ent.length ? ["montagem inicial"] : ent, sairam: sai, mudancas: c.mudancas }; });
+const DES = fs.existsSync("historico/desempenho.json") ? JSON.parse(ler("historico/desempenho.json")) : { meses: [], acumulado: {}, notas: [] };
+
+// CSVs para Excel (BOM UTF-8, ponto e vírgula, decimal com vírgula)
+const cel = (v) => v == null ? "" : typeof v === "number" ? String(v).replace(".", ",") : Array.isArray(v) ? v.join(" | ") : String(v).replace(/[;\r\n]/g, " ");
+const csv = (nome, linhas) => { fs.mkdirSync("docs", { recursive: true });
+  if (!linhas.length) { fs.writeFileSync("docs/" + nome, "﻿sem registros ainda\r\n"); return; }
+  const cols = Object.keys(linhas[0]);
+  fs.writeFileSync("docs/" + nome, "﻿" + [cols.join(";"), ...linhas.map((l) => cols.map((c) => cel(l[c])).join(";"))].join("\r\n") + "\r\n"); };
+const CART = JSON.parse(ler(cartF));
+csv("carteira.csv", Object.values(CART.segmentos).flatMap((s) => s.ativos.map((a) => ({ segmento: s.nome, ativo: a.nome, id: a.id, grupo: a.grupo,
+  nota: a.nota, posicao_ranking: a.posicao, peso_pct: a.peso, preco: a.preco, situacao: a.situacao, alertas: a.alertas }))));
+csv("historico_trocas.csv", HIST.flatMap((h) => h.mudancas.map((x) => ({ revisao: h.mes, segmento: x.segmento, movimento: x.tipo, ativo: x.ativo, motivo: x.motivo }))));
+csv("rentabilidade.csv", DES.meses.map((x) => ({ mes: x.mes, carteira_pct: +(x.carteira * 100).toFixed(2), ibovespa_bova11_pct: x.ibov_bova11 == null ? null : +(x.ibov_bova11 * 100).toFixed(2),
+  ifix_xfix11_pct: x.ifix_xfix11 == null ? null : +(x.ifix_xfix11 * 100).toFixed(2), cdi_pct: x.cdi == null ? null : +(x.cdi * 100).toFixed(2), cobertura_pct: Math.round(x.cobertura * 100) })));
+const semSub = (l) => l.map(({ sub, ...r }) => r);
+csv("ranking_acoes.csv", semSub([...(R.acoes.lista || R.acoes.top), ...(R.acoes.lista_fin || R.acoes.financeiras)]));
+csv("ranking_small.csv", semSub(R.small.lista || R.small.top));
+csv("ranking_fiis.csv", R.fiis.lista || R.fiis.top);
+
 let t = ler("motor/template.html")
   .replace("__DATA__", seguro(ler(resF))).replace("__ETF__", seguro(ler(etfF))).replace("__CARTEIRA__", seguro(ler(cartF)))
+  .replace("__DESEMP__", seguro(JSON.stringify(DES))).replace("__HIST__", seguro(JSON.stringify(HIST)))
   .replaceAll("{{DATA}}", br(R.gerado_em)).replaceAll("{{STATUS}}", statusTxt)
   .replaceAll("{{SMLL_DATA}}", st.smll?.carteira || br(st.smll?.data) || "–")
   .replaceAll("{{ETF_LIQ}}", st.etf_liquidez?.mes ? "média de " + st.etf_liquidez.mes : "base manual")

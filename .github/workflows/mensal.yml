@@ -7,10 +7,14 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
-  group: mensal
+  group: atualizacao
   cancel-in-progress: false
+
+env:
+  PAINEL: https://aureliomaciels.github.io/carteira-online-ams/
 
 jobs:
   atualizar:
@@ -32,13 +36,16 @@ jobs:
       - name: Coletar ações, FIIs e fundos (Fundamentus, Funds Explorer, CVM, BCB)
         run: python coleta/coletar.py
 
-      - name: Coletar dados oficiais da B3 (SMLL e liquidez dos ETFs)
+      - name: Dados oficiais da B3 (SMLL, negociação, preços, liquidez dos ETFs)
         run: node coleta/b3.mjs
 
-      - name: Informe mensal dos FIIs (CVM)
+      - name: Informes mensal e trimestral dos FIIs (CVM)
         run: node coleta/cvm_fii.mjs
 
-      - name: Ranking, carteira e página
+      - name: Demonstrações das companhias (CVM DFP) e cadastro de tickers
+        run: node coleta/cvm_cia.mjs
+
+      - name: Ranking, carteira, rentabilidade e página
         run: |
           MES=$(date +%Y-%m)
           ANT=$(ls historico/carteira_*.json 2>/dev/null | grep -v "carteira_${MES}.json" | sort | tail -1 || true)
@@ -49,7 +56,9 @@ jobs:
           node motor/etf_v2.mjs "$ETFS" saida/etf.json
           node motor/carteira.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json" $ANT
           cp saida/resultado.json "historico/ranking_${MES}.json"
+          node motor/desempenho.mjs
           node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
+          node motor/resumo_issue.mjs "historico/carteira_${MES}.json" "$PAINEL"
 
       - name: Salvar no repositório (publica no GitHub Pages)
         run: |
@@ -58,3 +67,16 @@ jobs:
           git add dados historico docs
           git commit -m "Atualização mensal $(date +%Y-%m)" || echo "Nada mudou"
           git push
+
+      - name: Aviso por e-mail (issue no GitHub)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "$(cat saida/issue_title.txt)" --body-file saida/issue.md
+
+      - name: Aviso de falha
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Falha na atualização mensal $(date +%Y-%m)" \
+            --body "A atualização automática parou com erro. Detalhes: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

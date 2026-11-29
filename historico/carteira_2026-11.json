@@ -20,58 +20,63 @@
    "peso": 16.7,
    "ativos": [
     {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 72.95,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 16.11
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
-     "nota": 75,
-     "posicao": 1,
+     "nota": 72.86,
+     "posicao": 2,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": [
       "Dív.líq/PL > 2"
-     ]
-    },
-    {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 72.81,
-     "posicao": 2,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": []
+     ],
+     "preco": 6.9
     },
     {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
-     "nota": 72.34,
+     "nota": 70.98,
      "posicao": 3,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 34.09
     },
     {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 70,
+     "nota": 70.88,
      "posicao": 4,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": [
       "Dív.líq/PL > 2"
-     ]
+     ],
+     "preco": 12.09
     },
     {
      "id": "INTB3",
      "nome": "INTB3",
      "grupo": "Computadores e Equipamentos",
-     "nota": 69.3,
+     "nota": 69.55,
      "posicao": 5,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 16.5
     }
    ]
   },
@@ -87,7 +92,8 @@
      "posicao": 1,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 11.76
     },
     {
      "id": "BRSR6",
@@ -97,7 +103,8 @@
      "posicao": 2,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 13.66
     },
     {
      "id": "WIZC3",
@@ -107,7 +114,8 @@
      "posicao": 3,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 6.36
     },
     {
      "id": "BBSE3",
@@ -117,7 +125,8 @@
      "posicao": 4,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 37.34
     },
     {
      "id": "BMGB4",
@@ -127,7 +136,8 @@
      "posicao": 5,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 5.22
     }
    ]
   },
@@ -136,64 +146,65 @@
    "peso": 16.7,
    "ativos": [
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 67.5,
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 68.12,
      "posicao": 5,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ]
-    },
-    {
-     "id": "PGMN3",
-     "nome": "PGMN3",
-     "grupo": "Comércio e Distribuição",
-     "nota": 66.88,
-     "posicao": 6,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ]
-    },
-    {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 66.82,
-     "posicao": 7,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ]
-    },
-    {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 60.63,
-     "posicao": 10,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ]
+     "alertas": [],
+     "preco": 10.4
     },
     {
      "id": "CSMG3",
      "nome": "CSMG3",
      "grupo": "Água e Saneamento",
-     "nota": 60,
-     "posicao": 11,
+     "nota": 67.57,
+     "posicao": 6,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": [
       "Dív.líq/PL > 2"
-     ]
+     ],
+     "preco": 62.9
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 67.08,
+     "posicao": 7,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 3.78
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 64.51,
+     "posicao": 8,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 37.44
+    },
+    {
+     "id": "CURY3",
+     "nome": "CURY3",
+     "grupo": "Construção Civil",
+     "nota": 64.17,
+     "posicao": 10,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 29.54
     }
    ]
   },
@@ -205,55 +216,60 @@
      "id": "GGRC11",
      "nome": "GGRC11",
      "grupo": "Logística",
-     "nota": 79,
+     "nota": 80.5,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 68.68,
-     "posicao": 2,
-     "situacao": "inicial",
-     "peso": 3.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ]
+     "alertas": [],
+     "preco": 8.58
     },
     {
      "id": "XPML11",
      "nome": "XPML11",
      "grupo": "Shoppings",
-     "nota": 68.39,
+     "nota": 79.64,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 90.25
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 68.9,
      "posicao": 3,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 6.93
     },
     {
      "id": "RECR11",
      "nome": "RECR11",
      "grupo": "Papel (CRI)",
-     "nota": 62.57,
+     "nota": 65.79,
      "posicao": 5,
      "situacao": "inicial",
      "peso": 3.3,
      "alertas": [
       "DY 12m > 15%: checar recorrência"
-     ]
+     ],
+     "preco": 69.99
     },
     {
-     "id": "HGRU11",
-     "nome": "HGRU11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 59.25,
-     "posicao": 8,
+     "id": "GTWR11",
+     "nome": "GTWR11",
+     "grupo": "Lajes corporativas",
+     "nota": 64.38,
+     "posicao": 6,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 77.28
     }
    ]
   },
@@ -269,7 +285,8 @@
      "posicao": 1,
      "situacao": "inicial",
      "peso": 4.2,
-     "alertas": []
+     "alertas": [],
+     "preco": null
     },
     {
      "id": "24.773.832/0001-09",
@@ -279,7 +296,8 @@
      "posicao": 1,
      "situacao": "inicial",
      "peso": 4.2,
-     "alertas": []
+     "alertas": [],
+     "preco": null
     },
     {
      "id": "32.387.924/0001-89",
@@ -289,7 +307,8 @@
      "posicao": 1,
      "situacao": "inicial",
      "peso": 4.2,
-     "alertas": []
+     "alertas": [],
+     "preco": null
     },
     {
      "id": "06.015.368/0001-00",
@@ -299,7 +318,8 @@
      "posicao": 3,
      "situacao": "inicial",
      "peso": 4.2,
-     "alertas": []
+     "alertas": [],
+     "preco": null
     }
    ]
   },
@@ -308,54 +328,59 @@
    "peso": 16.7,
    "ativos": [
     {
-     "id": "SPXR11",
-     "nome": "SPXR11",
+     "id": "IVVB11",
+     "nome": "IVVB11",
      "grupo": "S&P 500",
-     "nota": 87.5,
+     "nota": 85.7,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 466.5
     },
     {
      "id": "TECK11",
      "nome": "TECK11",
      "grupo": "NYSE FANG+ Index",
-     "nota": 76.6,
-     "posicao": 3,
+     "nota": 70.9,
+     "posicao": 4,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 123.71
     },
     {
      "id": "WRLD11",
      "nome": "WRLD11",
      "grupo": "Global",
-     "nota": 57.9,
-     "posicao": 8,
+     "nota": 57.6,
+     "posicao": 7,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 153.29
     },
     {
      "id": "NASD11",
      "nome": "NASD11",
      "grupo": "Nasdaq-100",
-     "nota": 53.3,
+     "nota": 52.3,
      "posicao": 9,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 21.48
     },
     {
      "id": "UTEC11",
      "nome": "UTEC11",
      "grupo": "Bloomberg US 3000 Technology Index",
-     "nota": 31.6,
-     "posicao": 13,
+     "nota": 29.5,
+     "posicao": 11,
      "situacao": "inicial",
      "peso": 3.3,
-     "alertas": []
+     "alertas": [],
+     "preco": 30.15
     }
    ]
   }
