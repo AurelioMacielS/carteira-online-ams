@@ -1,0 +1,245 @@
+<title>Ranking de Investimentos v2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: relatório em coluna única; abas por classe de ativo; tabelas com rolagem própria */
+:root{
+  --bg:#f6f7f5; --surface:#ffffff; --fg:#17201b; --muted:#5d6a62; --line:#dde3de;
+  --accent:#0f6b4f; --accent-soft:#e2f0ea; --warn:#9a5b00; --warn-soft:#fbefdc;
+  --display:"Fraunces",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111613; --surface:#18201b; --fg:#e6ece8; --muted:#9aa89f; --line:#2b352f;
+  --accent:#5cc79f; --accent-soft:#1d3329; --warn:#f0b35a; --warn-soft:#3a2c17; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111613; --surface:#18201b; --fg:#e6ece8; --muted:#9aa89f; --line:#2b352f;
+  --accent:#5cc79f; --accent-soft:#1d3329; --warn:#f0b35a; --warn-soft:#3a2c17; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+h1{font-family:var(--display);font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-size:24px;margin:0 0 8px;text-wrap:balance}
+h3{font-size:16px;margin:18px 0 6px}
+p{margin:0;max-width:70ch}
+.lead{color:var(--muted)}
+.meta{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+.note{background:var(--warn-soft);color:var(--fg);border-left:3px solid var(--warn);padding:10px 14px;border-radius:4px;max-width:none}
+section{display:grid;gap:10px;min-width:0}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:8px;z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.tabs button{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:7px 12px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.tabs button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.crit{font-size:13px;color:var(--muted);max-width:none}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--surface);position:sticky;top:0}
+td.l,th.l{text-align:left}
+td.n{font-family:var(--mono);font-weight:500}
+td.tk{font-family:var(--mono);font-weight:500}
+td.al{white-space:normal;min-width:220px;text-align:left;color:var(--warn);font-size:12px}
+tr:last-child td{border-bottom:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:var(--accent);vertical-align:middle;margin-right:6px}
+select{font:500 13px var(--body);padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg)}
+ul{margin:0;padding-left:20px;display:grid;gap:6px}
+li{max-width:80ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid2>div{min-width:0}
+.tag{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:3px;background:var(--accent-soft);color:var(--accent);margin-left:4px}
+a{color:var(--accent)}
+.src li{font-size:13px}
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 18px}
+.sliders label{display:grid;gap:2px;font-size:13px}
+.sliders span{font-family:var(--mono);font-size:12px;color:var(--muted)}
+input[type=range]{accent-color:var(--accent);width:100%}
+td.seg{font-weight:600;text-align:left;background:var(--accent-soft);color:var(--accent)}
+.chip{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:3px;background:var(--accent-soft);color:var(--accent)}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <span class="meta">B3 · CVM · ANBIMA · BANCO CENTRAL · DADOS DE {{DATA}}</span>
+    <h1>Ranking e carteira modelo</h1>
+    <p class="meta">Atualização automática mensal · {{STATUS}}</p>
+    <p class="lead">Triagem por números públicos, com critérios revisados a partir das metodologias oficiais da B3, da CVM e de autores de referência. Cada lista mostra os 10 primeiros pela nota de 0 a 100, calculada dentro de grupos comparáveis.</p>
+    <p class="note">Material de estudo. Não é recomendação de compra nem de venda. Nota alta significa "bons números públicos hoje", não "bom investimento". Antes de qualquer decisão, leia os documentos oficiais do ativo (formulário de referência, informe do FII, lâmina do fundo).</p>
+  </header>
+
+  <section>
+    <h2>Os 10 primeiros por classe</h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <p class="crit" id="crit"></p>
+    <div id="extra"></div>
+    <div class="tbl"><table id="tb"></table></div>
+    <p class="meta" id="univ"></p>
+  </section>
+
+  <section id="carteira">
+    <h2>Carteira modelo</h2>
+    <p class="lead">Resultado mecânico do ranking: até 5 ativos por segmento, escolhidos pela ordem da nota e por regras fixas de diversificação. Não leva em conta objetivo, prazo, perfil de risco nem situação fiscal de ninguém.</p>
+    <p class="note">A divisão entre segmentos começa igual para todos (neutra). Quanto colocar em cada classe depende do perfil de cada investidor (análise de suitability, Resolução CVM 30), e isso esta página não faz. Mexa nos controles para ver o efeito nos percentuais.</p>
+    <div class="sliders" id="sliders"></div>
+    <div class="tbl"><table id="ctb"></table></div>
+    <p class="meta" id="csum"></p>
+    <div class="grid2">
+      <div><h3>Regras de seleção</h3><ul>
+        <li>Ordem da nota do ranking, até 5 por segmento, peso igual dentro do segmento.</li>
+        <li>Ativo com 2 ou mais alertas fica de fora. Fundos com alerta de público restrito, poucos cotistas ou cara de CDI (no multimercado) ficam de fora.</li>
+        <li>Diversificação: 1 ação por setor; até 3 bancos ou 3 seguradoras; 2 FIIs por segmento; 1 fundo por categoria; 1 ETF por índice de referência (S&amp;P 500, Nasdaq-100, global etc.).</li>
+        <li>Um ativo aparece em um só segmento. Se já está em Ações, a lista de small caps passa para o próximo.</li>
+      </ul></div>
+      <div><h3>Regras da revisão mensal</h3><ul>
+        <li><strong>Fica</strong> enquanto continuar no top 10 do segmento e sem alertas excessivos.</li>
+        <li><strong>Sai</strong> quando cai para fora do top 10, some do ranking ou passa a ter 2+ alertas.</li>
+        <li><strong>Troca por destaque</strong> só quando um novo ativo tem nota pelo menos 10 pontos acima do mais fraco da carteira. A margem evita trocas por oscilação pequena.</li>
+        <li>Vaga aberta é preenchida pelo melhor ativo elegível do ranking. Cada troca fica registrada com o motivo.</li>
+      </ul></div>
+    </div>
+    <h3>Mudanças desta revisão</h3>
+    <div id="cmud"></div>
+  </section>
+
+  <section>
+    <h2>O que mudou nesta versão</h2>
+    <div class="grid2">
+      <div><h3>Ações</h3><ul>
+        <li>Bancos e seguradoras agora têm modelo próprio, sem EV/EBIT, ROIC e dívida. Nota: ROE/(P/VP) 40%, ROE 25%, DY 20%, P/L 15%. Base: Damodaran, <em>Valuing Financial Service Firms</em>.</li>
+        <li>Setores com menos de 5 empresas são comparados com o macrossetor, e não com a bolsa inteira.</li>
+        <li>Crescimento de receita igual a 0,0 passa a ser dado ausente, e não nota ruim.</li>
+        <li>DY acima de 12% não rende pontos extras. Cada alerta (P/L &lt; 3, DY &gt; 15%, dívida alta, liquidez corrente &lt; 1, receita em queda) tira 5 pontos.</li>
+        <li>Top geral exige liquidez mínima de R$ 5 mi/dia. Fica uma ação por empresa.</li>
+      </ul></div>
+      <div><h3>Small caps, FIIs e internacionais</h3><ul>
+        <li>Small caps: universo é a carteira oficial do índice SMLL da B3 (104 ativos), com liquidez mínima de R$ 1 mi/dia.</li>
+        <li>FIIs: filtros mais rígidos (liquidez ≥ R$ 1 mi/dia, patrimônio ≥ R$ 500 mi, P/VP entre 0,6 e 1,3, DY até 18%, ≥ 5 mil cotistas). FII de papel ganha peso para número de cotistas no lugar de número de imóveis.</li>
+        <li>Fundos: alerta para multimercado com volatilidade abaixo de 1% a.a. (comportamento de CDI) e para nomes que indicam público restrito. Queda máxima e índice de Calmar exibidos.</li>
+        <li>Internacionais: ETFs listados na B3 com índice estrangeiro, separados por tipo (ações, renda fixa, cripto, renda com opções). Nota: custo 40%, liquidez 33%, patrimônio 27%.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Próximas melhorias, com fonte</h2>
+    <p class="crit">Itens que dependem de dados que esta coleta ainda não tem. Todos usam dados públicos e gratuitos.</p>
+    <div class="grid2">
+      <div><h3>Ações e small caps</h3><ul>
+        <li>Aplicar os filtros de elegibilidade dos índices B3: presença em 95% dos pregões, Índice de Negociabilidade, sem penny stock, sem recuperação judicial. Dados: arquivo COTAHIST da B3.</li>
+        <li>DY no padrão do IDIV: mediana de 3 janelas de 12 meses, exigindo pagamento em todas. Neutraliza dividendo extraordinário.</li>
+        <li>Piotroski F-Score (0–9) e Altman Z'' (emergentes) a partir das demonstrações DFP/ITR da CVM, para reduzir "armadilhas de valor".</li>
+        <li>Dívida líquida/EBITDA no lugar de dívida/PL, e liquidez como critério de nota (10%) nas small caps.</li>
+        <li>Definir o tratamento dos BDRs de empresas brasileiras, que entram no Ibovespa a partir de maio/2027 (Ofício Circular B3 075/2026).</li>
+      </ul></div>
+      <div><h3>FIIs e fundos</h3><ul>
+        <li>FIIs de tijolo: vacância e inadimplência ponderadas pela receita, concentração por imóvel (informe trimestral CVM). Taxa real a partir do informe mensal.</li>
+        <li>FIIs: comparar DY com rentabilidade patrimonial para ver se o rendimento é sustentável.</li>
+        <li>Fundos: grupos de comparação pela classificação ANBIMA e pelo benchmark declarado, o que resolve o caso dos multimercados com cara de CDI.</li>
+        <li>Fundos: janelas de 36 meses, índice de Sortino, consistência (percentual de janelas acima do benchmark), custo total e prazo de resgate, todos disponíveis na Lâmina e no Informe Diário da CVM.</li>
+        <li>ETFs: tracking error contra o índice e spread de compra e venda.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Fontes</h2>
+    <ul class="src">
+      <li>B3, metodologias SMLL, IDIV, IFIX e BDRX; Manual de Definições e Procedimentos dos Índices; carteira do SMLL de {{SMLL_DATA}} (API da B3); volume dos ETFs do arquivo oficial COTAHIST ({{ETF_LIQ}}). <a href="https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-small-cap-smll.htm" target="_blank" rel="noopener">b3.com.br</a></li>
+      <li>B3 Bora Investir: indicadores para comparar ações do mesmo setor; segurança em FIIs. <a href="https://borainvestir.b3.com.br/" target="_blank" rel="noopener">borainvestir.b3.com.br</a></li>
+      <li>CVM, Resolução 175 e dados abertos (cadastro, informe diário, lâmina, informes de FII). <a href="https://dados.cvm.gov.br/" target="_blank" rel="noopener">dados.cvm.gov.br</a></li>
+      <li>Portal do Investidor (gov.br) e cartilha de classificação de fundos da ANBIMA.</li>
+      <li>Banco Central, série SGS 12 (CDI): {{CDI}}% em 12 meses até {{COTAS}}.</li>
+      <li>Damodaran (NYU Stern), avaliação de empresas financeiras. Piotroski (2000) e Altman, como referência para as próximas melhorias.</li>
+      <li>Números das ações: Fundamentus. FIIs: Funds Explorer. ETFs: taxa e patrimônio da base dados/etfs_base.csv (etfsbrasil.com.br, nov/2026; revisar manualmente), liquidez do COTAHIST da B3.</li>
+    </ul>
+    <p class="meta">Os pesos são escolha de metodologia; nenhuma fonte oficial define pesos. Taxas de alguns ETFs divergem entre as fontes consultadas.</p>
+  </section>
+</div>
+
+<script>
+const D = __DATA__;
+const E = __ETF__;
+const fmt = (v, d = 2) => v === null || v === undefined || Number.isNaN(v) ? "–" : (typeof v === "number" ? v.toLocaleString("pt-BR", { maximumFractionDigits: d }) : v);
+const notaCell = (n) => `<td class="n"><span class="bar" style="width:${Math.max(2, n * 0.5)}px"></span>${fmt(n, 1)}</td>`;
+const colsAcao = [["Ticker","papel","tk"],["Nota","nota","nota"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["Dív.líq/PL","divliq_pl"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
+const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","segmento","l"],["P/VP","pvp"],["DY 12m %","dy12"],["Liq. R$ mi/dia","liq_mi"],["PL R$ mi","pl_mi"],["Imóveis","ativos"],["Vol. %","vol"],["Taxa % a.a.","taxa"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
+const colsFundo = [["Fundo","nome","l"],["Nota","nota","nota"],["Gestor","gestor","l"],["CNPJ","cnpj","l"],["Ret. 12m %","ret12"],["% CDI","pct_cdi"],["Vol. %","vol"],["Queda máx. %","mdd"],["Sharpe","sharpe"],["PL R$ mi","pl_mi"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
+const colsEtf = [["Ticker","ticker","tk"],["Nota","nota","nota"],["Índice","indice","l"],["Gestora","gestora","l"],["Taxa % a.a.","taxa"],["PL R$ mi","pl"],["Neg. R$ mi/dia","liq"],["Ret. 12m %","ret12"]];
+function table(cols, rows) {
+  const h = `<tr><th>#</th>${cols.map(([t,,c]) => `<th class="${c === "l" || c === "al" ? "l" : ""}">${t}</th>`).join("")}</tr>`;
+  const b = rows.map((r, i) => `<tr><td>${i + 1}</td>${cols.map(([, k, c]) => {
+    const v = r[k];
+    if (c === "nota") return notaCell(v);
+    if (c === "al") return `<td class="al">${(v || []).join("; ")}</td>`;
+    if (c === "tk") return `<td class="tk l">${v}</td>`;
+    if (c === "l") return `<td class="l">${v ?? "–"}</td>`;
+    return `<td>${fmt(v)}</td>`;
+  }).join("")}</tr>`).join("");
+  return h + b;
+}
+const fundCats = Object.keys(D.fundos).filter((k) => k !== "Investimento no exterior");
+const etfTipos = ["ações exterior", "renda fixa exterior", "cripto", "renda com opções"];
+const TABS = [
+  { id: "acoes", label: "Ações", crit: "Ações não financeiras com liquidez ≥ R$ 5 mi/dia. Valuation 30% (1/P/L, P/VP, EBIT/EV) · rentabilidade 30% (ROE, ROIC, margem) · dividendos 15% · saúde 15% (dívida líquida/PL, liquidez corrente) · crescimento 10%. Percentis dentro do setor ou do macrossetor.",
+    rows: () => D.acoes.top, cols: colsAcao, univ: () => `Universo: ${D.acoes.universo} ações elegíveis (inclui financeiras, ranqueadas na aba ao lado).` },
+  { id: "bancos", label: "Bancos e seguros", crit: "Modelo para financeiras (Damodaran): ROE/(P/VP) 40% · ROE 25% · DY 20% · P/L 15%. EV/EBIT, ROIC e dívida não se aplicam a bancos.",
+    rows: () => D.acoes.financeiras, cols: colsAcao, univ: () => "Universo: bancos, seguradoras e serviços financeiros com liquidez ≥ R$ 5 mi/dia." },
+  { id: "small", label: "Small caps", crit: "Universo oficial: carteira do índice Small Cap (SMLL) da B3 em {{SMLL_DATA}}, excluindo financeiras. Mesmos critérios das ações, com liquidez mínima de R$ 1 mi/dia.",
+    rows: () => D.small.top, cols: colsAcao, univ: () => `Critério: ${D.small.criterio}. ${D.small.universo} com dados e lucro positivo.` },
+  { id: "fiis", label: "FIIs", crit: "DY 12m 25% (teto 14%) · P/VP 20% · liquidez 15% · volatilidade 15% · patrimônio 10% · nº de imóveis 10% (tijolo) ou nº de cotistas 10% (papel e FoF) · taxa 5%. Percentis dentro do segmento.",
+    rows: () => D.fiis.top, cols: colsFii, univ: () => `Universo: ${D.fiis.universo} FIIs que passaram nos filtros.` },
+  { id: "fundos", label: "Fundos", crit: "Fundos abertos da CVM para o público geral, com PL ≥ R$ 100 mi, ≥ 100 cotistas e 12 meses de cotas. Sharpe sobre o CDI 35% · retorno 12m 30% · queda máxima 20% · patrimônio 15%, dentro de cada categoria.",
+    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até {{COTAS}}.` },
+  { id: "intl", label: "Internacionais", crit: "ETFs listados na B3 que seguem índices estrangeiros, com negociação ≥ R$ 1 mi/dia e PL ≥ R$ 50 mi. Custo 40% · liquidez 33% · patrimônio 27%. O retorno passado é exibido, mas não entra na nota: em ETF de índice, o que se compara é a qualidade do veículo.",
+    select: [...etfTipos.map((t) => "ETF: " + t), "Fundos CVM: investimento no exterior"],
+    rows: (k) => k.startsWith("ETF: ") ? E[k.slice(5)].top.slice(0, 10) : D.fundos["Investimento no exterior"].top,
+    cols: (k) => k.startsWith("ETF: ") ? colsEtf : colsFundo,
+    univ: (k) => k.startsWith("ETF: ") ? `${E[k.slice(5)].elegiveis} de ${E[k.slice(5)].total} ETFs desse tipo passaram nos filtros. Liquidez: COTAHIST B3 ({{ETF_LIQ}}). Taxa e PL: base manual.` : `${D.fundos["Investimento no exterior"].n} fundos na categoria (CVM).` },
+];
+let cur = "acoes", sub = {};
+try { cur = localStorage.getItem("tab") || cur; } catch (e) {}
+function render() {
+  const t = TABS.find((x) => x.id === cur) || TABS[0];
+  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.id === t.id));
+  document.getElementById("crit").textContent = t.crit;
+  const ex = document.getElementById("extra");
+  let k = null;
+  if (t.select) {
+    k = sub[t.id] || t.select[0];
+    ex.innerHTML = `<label class="crit" for="sel-${t.id}">Categoria </label><select id="sel-${t.id}">${t.select.map((s) => `<option${s === k ? " selected" : ""}>${s}</option>`).join("")}</select>`;
+    ex.querySelector("select").onchange = (e) => { sub[t.id] = e.target.value; render(); };
+  } else ex.innerHTML = "";
+  const cols = typeof t.cols === "function" ? t.cols(k) : t.cols;
+  document.getElementById("tb").innerHTML = table(cols, t.rows(k));
+  document.getElementById("univ").textContent = t.univ(k);
+}
+document.getElementById("tabs").innerHTML = TABS.map((t) => `<button role="tab" data-id="${t.id}">${t.label}</button>`).join("");
+document.querySelectorAll("#tabs button").forEach((b) => b.onclick = () => { cur = b.dataset.id; try { localStorage.setItem("tab", cur); } catch (e) {} render(); });
+render();
+
+// ---------------- carteira modelo
+const C = __CARTEIRA__;
+const segs = Object.keys(C.segmentos);
+let pesos = Object.fromEntries(segs.map((k) => [k, 1]));
+try { const s = JSON.parse(localStorage.getItem("pesos") || "null"); if (s) segs.forEach((k) => { if (typeof s[k] === "number") pesos[k] = s[k]; }); } catch (e) {}
+document.getElementById("sliders").innerHTML = segs.map((k) =>
+  `<label for="w-${k}">${C.segmentos[k].nome} <span id="wv-${k}"></span><input type="range" id="w-${k}" min="0" max="4" step="0.5" value="${pesos[k]}"></label>`).join("");
+segs.forEach((k) => document.getElementById("w-" + k).oninput = (e) => { pesos[k] = +e.target.value; try { localStorage.setItem("pesos", JSON.stringify(pesos)); } catch (err) {} renderC(); });
+function renderC() {
+  const tot = segs.reduce((s, k) => s + pesos[k], 0) || 1;
+  let h = `<tr><th class="l">Ativo</th><th class="l">Grupo</th><th>Nota</th><th>Posição no ranking</th><th>Peso %</th><th class="l">Situação</th><th class="l">Alertas</th></tr>`, n = 0;
+  for (const k of segs) {
+    const s = C.segmentos[k], ws = pesos[k] / tot * 100;
+    document.getElementById("wv-" + k).textContent = fmt(ws, 1) + "%";
+    if (!ws) continue;
+    h += `<tr><td class="seg" colspan="7">${s.nome} · ${fmt(ws, 1)}%</td></tr>`;
+    for (const a of s.ativos) { n++;
+      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome}</td><td class="l">${a.grupo}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${a.alertas.join("; ")}</td></tr>`; }
+  }
+  document.getElementById("ctb").innerHTML = h;
+  document.getElementById("csum").textContent = `${n} ativos · ranking de ${C.data_ranking.split("-").reverse().join("/")} · pesos iguais dentro de cada segmento`;
+}
+renderC();
+document.getElementById("cmud").innerHTML = C.mudancas.length
+  ? `<div class="tbl"><table><tr><th class="l">Segmento</th><th class="l">Movimento</th><th class="l">Ativo</th><th class="l">Motivo</th></tr>${C.mudancas.map((m) => `<tr><td class="l">${m.segmento}</td><td class="l">${m.tipo}</td><td class="l">${m.ativo}</td><td class="l">${m.motivo}</td></tr>`).join("")}</table></div>`
+  : `<p class="crit">Nenhuma troca nesta revisão: todos os ativos continuam dentro das regras.</p>`;
+</script>

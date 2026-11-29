@@ -1,0 +1,3606 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ranking de Investimentos v2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: relatório em coluna única; abas por classe de ativo; tabelas com rolagem própria */
+:root{
+  --bg:#f6f7f5; --surface:#ffffff; --fg:#17201b; --muted:#5d6a62; --line:#dde3de;
+  --accent:#0f6b4f; --accent-soft:#e2f0ea; --warn:#9a5b00; --warn-soft:#fbefdc;
+  --display:"Fraunces",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111613; --surface:#18201b; --fg:#e6ece8; --muted:#9aa89f; --line:#2b352f;
+  --accent:#5cc79f; --accent-soft:#1d3329; --warn:#f0b35a; --warn-soft:#3a2c17; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111613; --surface:#18201b; --fg:#e6ece8; --muted:#9aa89f; --line:#2b352f;
+  --accent:#5cc79f; --accent-soft:#1d3329; --warn:#f0b35a; --warn-soft:#3a2c17; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+h1{font-family:var(--display);font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-size:24px;margin:0 0 8px;text-wrap:balance}
+h3{font-size:16px;margin:18px 0 6px}
+p{margin:0;max-width:70ch}
+.lead{color:var(--muted)}
+.meta{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+.note{background:var(--warn-soft);color:var(--fg);border-left:3px solid var(--warn);padding:10px 14px;border-radius:4px;max-width:none}
+section{display:grid;gap:10px;min-width:0}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:8px;z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.tabs button{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:7px 12px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.tabs button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.crit{font-size:13px;color:var(--muted);max-width:none}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--surface);position:sticky;top:0}
+td.l,th.l{text-align:left}
+td.n{font-family:var(--mono);font-weight:500}
+td.tk{font-family:var(--mono);font-weight:500}
+td.al{white-space:normal;min-width:220px;text-align:left;color:var(--warn);font-size:12px}
+tr:last-child td{border-bottom:0}
+.bar{display:inline-block;height:6px;border-radius:3px;background:var(--accent);vertical-align:middle;margin-right:6px}
+select{font:500 13px var(--body);padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg)}
+ul{margin:0;padding-left:20px;display:grid;gap:6px}
+li{max-width:80ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid2>div{min-width:0}
+.tag{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:3px;background:var(--accent-soft);color:var(--accent);margin-left:4px}
+a{color:var(--accent)}
+.src li{font-size:13px}
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 18px}
+.sliders label{display:grid;gap:2px;font-size:13px}
+.sliders span{font-family:var(--mono);font-size:12px;color:var(--muted)}
+input[type=range]{accent-color:var(--accent);width:100%}
+td.seg{font-weight:600;text-align:left;background:var(--accent-soft);color:var(--accent)}
+.chip{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:3px;background:var(--accent-soft);color:var(--accent)}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <span class="meta">B3 · CVM · ANBIMA · BANCO CENTRAL · DADOS DE 29/11/2026</span>
+    <h1>Ranking e carteira modelo</h1>
+    <p class="meta">Atualização automática mensal · todas as fontes atualizadas</p>
+    <p class="lead">Triagem por números públicos, com critérios revisados a partir das metodologias oficiais da B3, da CVM e de autores de referência. Cada lista mostra os 10 primeiros pela nota de 0 a 100, calculada dentro de grupos comparáveis.</p>
+    <p class="note">Material de estudo. Não é recomendação de compra nem de venda. Nota alta significa "bons números públicos hoje", não "bom investimento". Antes de qualquer decisão, leia os documentos oficiais do ativo (formulário de referência, informe do FII, lâmina do fundo).</p>
+  </header>
+
+  <section>
+    <h2>Os 10 primeiros por classe</h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <p class="crit" id="crit"></p>
+    <div id="extra"></div>
+    <div class="tbl"><table id="tb"></table></div>
+    <p class="meta" id="univ"></p>
+  </section>
+
+  <section id="carteira">
+    <h2>Carteira modelo</h2>
+    <p class="lead">Resultado mecânico do ranking: até 5 ativos por segmento, escolhidos pela ordem da nota e por regras fixas de diversificação. Não leva em conta objetivo, prazo, perfil de risco nem situação fiscal de ninguém.</p>
+    <p class="note">A divisão entre segmentos começa igual para todos (neutra). Quanto colocar em cada classe depende do perfil de cada investidor (análise de suitability, Resolução CVM 30), e isso esta página não faz. Mexa nos controles para ver o efeito nos percentuais.</p>
+    <div class="sliders" id="sliders"></div>
+    <div class="tbl"><table id="ctb"></table></div>
+    <p class="meta" id="csum"></p>
+    <div class="grid2">
+      <div><h3>Regras de seleção</h3><ul>
+        <li>Ordem da nota do ranking, até 5 por segmento, peso igual dentro do segmento.</li>
+        <li>Ativo com 2 ou mais alertas fica de fora. Fundos com alerta de público restrito, poucos cotistas ou cara de CDI (no multimercado) ficam de fora.</li>
+        <li>Diversificação: 1 ação por setor; até 3 bancos ou 3 seguradoras; 2 FIIs por segmento; 1 fundo por categoria; 1 ETF por índice de referência (S&amp;P 500, Nasdaq-100, global etc.).</li>
+        <li>Um ativo aparece em um só segmento. Se já está em Ações, a lista de small caps passa para o próximo.</li>
+      </ul></div>
+      <div><h3>Regras da revisão mensal</h3><ul>
+        <li><strong>Fica</strong> enquanto continuar no top 10 do segmento e sem alertas excessivos.</li>
+        <li><strong>Sai</strong> quando cai para fora do top 10, some do ranking ou passa a ter 2+ alertas.</li>
+        <li><strong>Troca por destaque</strong> só quando um novo ativo tem nota pelo menos 10 pontos acima do mais fraco da carteira. A margem evita trocas por oscilação pequena.</li>
+        <li>Vaga aberta é preenchida pelo melhor ativo elegível do ranking. Cada troca fica registrada com o motivo.</li>
+      </ul></div>
+    </div>
+    <h3>Mudanças desta revisão</h3>
+    <div id="cmud"></div>
+  </section>
+
+  <section>
+    <h2>O que mudou nesta versão</h2>
+    <div class="grid2">
+      <div><h3>Ações</h3><ul>
+        <li>Bancos e seguradoras agora têm modelo próprio, sem EV/EBIT, ROIC e dívida. Nota: ROE/(P/VP) 40%, ROE 25%, DY 20%, P/L 15%. Base: Damodaran, <em>Valuing Financial Service Firms</em>.</li>
+        <li>Setores com menos de 5 empresas são comparados com o macrossetor, e não com a bolsa inteira.</li>
+        <li>Crescimento de receita igual a 0,0 passa a ser dado ausente, e não nota ruim.</li>
+        <li>DY acima de 12% não rende pontos extras. Cada alerta (P/L &lt; 3, DY &gt; 15%, dívida alta, liquidez corrente &lt; 1, receita em queda) tira 5 pontos.</li>
+        <li>Top geral exige liquidez mínima de R$ 5 mi/dia. Fica uma ação por empresa.</li>
+      </ul></div>
+      <div><h3>Small caps, FIIs e internacionais</h3><ul>
+        <li>Small caps: universo é a carteira oficial do índice SMLL da B3 (104 ativos), com liquidez mínima de R$ 1 mi/dia.</li>
+        <li>FIIs: filtros mais rígidos (liquidez ≥ R$ 1 mi/dia, patrimônio ≥ R$ 500 mi, P/VP entre 0,6 e 1,3, DY até 18%, ≥ 5 mil cotistas). FII de papel ganha peso para número de cotistas no lugar de número de imóveis.</li>
+        <li>Fundos: alerta para multimercado com volatilidade abaixo de 1% a.a. (comportamento de CDI) e para nomes que indicam público restrito. Queda máxima e índice de Calmar exibidos.</li>
+        <li>Internacionais: ETFs listados na B3 com índice estrangeiro, separados por tipo (ações, renda fixa, cripto, renda com opções). Nota: custo 40%, liquidez 33%, patrimônio 27%.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Próximas melhorias, com fonte</h2>
+    <p class="crit">Itens que dependem de dados que esta coleta ainda não tem. Todos usam dados públicos e gratuitos.</p>
+    <div class="grid2">
+      <div><h3>Ações e small caps</h3><ul>
+        <li>Aplicar os filtros de elegibilidade dos índices B3: presença em 95% dos pregões, Índice de Negociabilidade, sem penny stock, sem recuperação judicial. Dados: arquivo COTAHIST da B3.</li>
+        <li>DY no padrão do IDIV: mediana de 3 janelas de 12 meses, exigindo pagamento em todas. Neutraliza dividendo extraordinário.</li>
+        <li>Piotroski F-Score (0–9) e Altman Z'' (emergentes) a partir das demonstrações DFP/ITR da CVM, para reduzir "armadilhas de valor".</li>
+        <li>Dívida líquida/EBITDA no lugar de dívida/PL, e liquidez como critério de nota (10%) nas small caps.</li>
+        <li>Definir o tratamento dos BDRs de empresas brasileiras, que entram no Ibovespa a partir de maio/2027 (Ofício Circular B3 075/2026).</li>
+      </ul></div>
+      <div><h3>FIIs e fundos</h3><ul>
+        <li>FIIs de tijolo: vacância e inadimplência ponderadas pela receita, concentração por imóvel (informe trimestral CVM). Taxa real a partir do informe mensal.</li>
+        <li>FIIs: comparar DY com rentabilidade patrimonial para ver se o rendimento é sustentável.</li>
+        <li>Fundos: grupos de comparação pela classificação ANBIMA e pelo benchmark declarado, o que resolve o caso dos multimercados com cara de CDI.</li>
+        <li>Fundos: janelas de 36 meses, índice de Sortino, consistência (percentual de janelas acima do benchmark), custo total e prazo de resgate, todos disponíveis na Lâmina e no Informe Diário da CVM.</li>
+        <li>ETFs: tracking error contra o índice e spread de compra e venda.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Fontes</h2>
+    <ul class="src">
+      <li>B3, metodologias SMLL, IDIV, IFIX e BDRX; Manual de Definições e Procedimentos dos Índices; carteira do SMLL de 30/11/26 (API da B3); volume dos ETFs do arquivo oficial COTAHIST (média de 10/2026). <a href="https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-small-cap-smll.htm" target="_blank" rel="noopener">b3.com.br</a></li>
+      <li>B3 Bora Investir: indicadores para comparar ações do mesmo setor; segurança em FIIs. <a href="https://borainvestir.b3.com.br/" target="_blank" rel="noopener">borainvestir.b3.com.br</a></li>
+      <li>CVM, Resolução 175 e dados abertos (cadastro, informe diário, lâmina, informes de FII). <a href="https://dados.cvm.gov.br/" target="_blank" rel="noopener">dados.cvm.gov.br</a></li>
+      <li>Portal do Investidor (gov.br) e cartilha de classificação de fundos da ANBIMA.</li>
+      <li>Banco Central, série SGS 12 (CDI): 14,16% em 12 meses até 26/11/2026.</li>
+      <li>Damodaran (NYU Stern), avaliação de empresas financeiras. Piotroski (2000) e Altman, como referência para as próximas melhorias.</li>
+      <li>Números das ações: Fundamentus. FIIs: Funds Explorer. ETFs: taxa e patrimônio da base dados/etfs_base.csv (etfsbrasil.com.br, nov/2026; revisar manualmente), liquidez do COTAHIST da B3.</li>
+    </ul>
+    <p class="meta">Os pesos são escolha de metodologia; nenhuma fonte oficial define pesos. Taxas de alguns ETFs divergem entre as fontes consultadas.</p>
+  </section>
+</div>
+
+<script>
+const D = {
+ "gerado_em": "2026-11-29",
+ "cotas_fundos": "2026-11-26",
+ "cdi12": 14.16,
+ "acoes": {
+  "universo": 131,
+  "excluidas": {
+   "lucro negativo/P/L inválido": 30,
+   "patrimônio negativo": 4
+  },
+  "top": [
+   {
+    "papel": "FIQE3",
+    "setor": "Telecomunicações",
+    "base": "macro: Tecnologia e telecom",
+    "nota": 80,
+    "cot": 6.9,
+    "pl": 12.16,
+    "pvp": 2.2,
+    "dy": 9.12,
+    "roe": 18.06,
+    "roic": 13.83,
+    "mliq": 16.74,
+    "divliq_pl": 0.28,
+    "cresc5a": 20.01,
+    "liq_mi": 13.12,
+    "mcap_bi": 2.76,
+    "sub": {
+     "valuation": 73,
+     "rentabilidade": 80,
+     "dividendos": 100,
+     "saude": 60,
+     "crescimento": 100
+    },
+    "alertas": []
+   },
+   {
+    "papel": "SEER3",
+    "setor": "Diversos",
+    "base": "Diversos",
+    "nota": 75,
+    "cot": 12.09,
+    "pl": 5.31,
+    "pvp": 1.03,
+    "dy": 7.3,
+    "roe": 19.45,
+    "roic": 17.5,
+    "mliq": 12.7,
+    "divliq_pl": 0.22,
+    "cresc5a": 9.35,
+    "liq_mi": 15.29,
+    "mcap_bi": 1.55,
+    "sub": {
+     "valuation": 81,
+     "rentabilidade": 81,
+     "dividendos": 78,
+     "saude": 67,
+     "crescimento": 44
+    },
+    "alertas": []
+   },
+   {
+    "papel": "POMO4",
+    "setor": "Material de Transporte",
+    "base": "macro: Bens industriais",
+    "nota": 73.91,
+    "cot": 3.78,
+    "pl": 4.44,
+    "pvp": 1.11,
+    "dy": 5.69,
+    "roe": 24.98,
+    "roic": 15.93,
+    "mliq": 11.97,
+    "divliq_pl": 0.42,
+    "cresc5a": 17.64,
+    "liq_mi": 101.7,
+    "mcap_bi": 4.73,
+    "sub": {
+     "valuation": 88,
+     "rentabilidade": 75,
+     "dividendos": 75,
+     "saude": 47,
+     "crescimento": 69
+    },
+    "alertas": []
+   },
+   {
+    "papel": "MDIA3",
+    "setor": "Alimentos Processados",
+    "base": "macro: Consumo não cíclico",
+    "nota": 72.81,
+    "cot": 16.11,
+    "pl": 9.24,
+    "pvp": 0.63,
+    "dy": 5.94,
+    "roe": 6.86,
+    "roic": 7.72,
+    "mliq": 5.7,
+    "divliq_pl": -0.12,
+    "cresc5a": 1.11,
+    "liq_mi": 23.48,
+    "mcap_bi": 5.43,
+    "sub": {
+     "valuation": 90,
+     "rentabilidade": 58,
+     "dividendos": 100,
+     "saude": 81,
+     "crescimento": 13
+    },
+    "alertas": []
+   },
+   {
+    "papel": "TGMA3",
+    "setor": "Transporte",
+    "base": "macro: Bens industriais",
+    "nota": 72.34,
+    "cot": 34.09,
+    "pl": 7.73,
+    "pvp": 2.17,
+    "dy": 10.94,
+    "roe": 28.1,
+    "roic": 27.77,
+    "mliq": 11.06,
+    "divliq_pl": 0,
+    "cresc5a": 20.19,
+    "liq_mi": 20.63,
+    "mcap_bi": 2.25,
+    "sub": {
+     "valuation": 54,
+     "rentabilidade": 79,
+     "dividendos": 94,
+     "saude": 72,
+     "crescimento": 75
+    },
+    "alertas": []
+   },
+   {
+    "papel": "PGMN3",
+    "setor": "Comércio e Distribuição",
+    "base": "Comércio e Distribuição",
+    "nota": 70,
+    "cot": 2.93,
+    "pl": 6.13,
+    "pvp": 0.61,
+    "dy": 8.05,
+    "roe": 9.9,
+    "roic": 12.72,
+    "mliq": 2.19,
+    "divliq_pl": 0.42,
+    "cresc5a": 16.32,
+    "liq_mi": 54.8,
+    "mcap_bi": 2.13,
+    "sub": {
+     "valuation": 93,
+     "rentabilidade": 33,
+     "dividendos": 100,
+     "saude": 60,
+     "crescimento": 80
+    },
+    "alertas": []
+   },
+   {
+    "papel": "SBSP3",
+    "setor": "Água e Saneamento",
+    "base": "macro: Utilidade pública",
+    "nota": 69.38,
+    "cot": 29.95,
+    "pl": 14.57,
+    "pvp": 2.27,
+    "dy": 4.75,
+    "roe": 15.55,
+    "roic": 12.54,
+    "mliq": 17.52,
+    "divliq_pl": 0.8,
+    "cresc5a": 18.61,
+    "liq_mi": 822.87,
+    "mcap_bi": 106.05,
+    "sub": {
+     "valuation": 58,
+     "rentabilidade": 92,
+     "dividendos": 75,
+     "saude": 38,
+     "crescimento": 75
+    },
+    "alertas": []
+   },
+   {
+    "papel": "INTB3",
+    "setor": "Computadores e Equipamentos",
+    "base": "macro: Bens industriais",
+    "nota": 69.3,
+    "cot": 16.5,
+    "pl": 8.65,
+    "pvp": 1.61,
+    "dy": 7.66,
+    "roe": 18.57,
+    "roic": 18.44,
+    "mliq": 13.6,
+    "divliq_pl": -0.2,
+    "cresc5a": 4.26,
+    "liq_mi": 28.65,
+    "mcap_bi": 5.42,
+    "sub": {
+     "valuation": 53,
+     "rentabilidade": 77,
+     "dividendos": 81,
+     "saude": 95,
+     "crescimento": 38
+    },
+    "alertas": []
+   },
+   {
+    "papel": "ISAE4",
+    "setor": "Energia Elétrica",
+    "base": "Energia Elétrica",
+    "nota": 68.41,
+    "cot": 26.77,
+    "pl": 6.39,
+    "pvp": 0.79,
+    "dy": 7.02,
+    "roe": 12.35,
+    "roic": 8.52,
+    "mliq": 28.67,
+    "divliq_pl": 0.71,
+    "cresc5a": 18.12,
+    "liq_mi": 192.51,
+    "mcap_bi": 18.84,
+    "sub": {
+     "valuation": 76,
+     "rentabilidade": 42,
+     "dividendos": 73,
+     "saude": 86,
+     "crescimento": 91
+    },
+    "alertas": []
+   },
+   {
+    "papel": "CMIG4",
+    "setor": "Energia Elétrica",
+    "base": "Energia Elétrica",
+    "nota": 68.18,
+    "cot": 11.32,
+    "pl": 5.87,
+    "pvp": 1.05,
+    "dy": 9.02,
+    "roe": 17.95,
+    "roic": 10.38,
+    "mliq": 12.46,
+    "divliq_pl": 0.64,
+    "cresc5a": 6.57,
+    "liq_mi": 201.58,
+    "mcap_bi": 32.25,
+    "sub": {
+     "valuation": 82,
+     "rentabilidade": 58,
+     "dividendos": 100,
+     "saude": 45,
+     "crescimento": 45
+    },
+    "alertas": []
+   }
+  ],
+  "financeiras": [
+   {
+    "papel": "PINE4",
+    "setor": "Bancos",
+    "base": "Bancos",
+    "nota": 80.5,
+    "cot": 11.76,
+    "pl": 4.37,
+    "pvp": 1.6,
+    "dy": 6.85,
+    "roe": 36.68,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 60.07,
+    "liq_mi": 18.49,
+    "mcap_bi": 2.98,
+    "sub": {
+     "valuation": 90,
+     "rentabilidade": 100,
+     "dividendos": 30,
+     "saude": 50,
+     "crescimento": 100
+    },
+    "alertas": []
+   },
+   {
+    "papel": "BRSR6",
+    "setor": "Bancos",
+    "base": "Bancos",
+    "nota": 77.5,
+    "cot": 13.66,
+    "pl": 4.1,
+    "pvp": 0.48,
+    "dy": 11.26,
+    "roe": 11.71,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 8.69,
+    "liq_mi": 34.18,
+    "mcap_bi": 5.58,
+    "sub": {
+     "valuation": 100,
+     "rentabilidade": 10,
+     "dividendos": 100,
+     "saude": 50,
+     "crescimento": 60
+    },
+    "alertas": []
+   },
+   {
+    "papel": "WIZC3",
+    "setor": "Previdência e Seguros",
+    "base": "macro: Financeiro",
+    "nota": 76.25,
+    "cot": 6.36,
+    "pl": 5.16,
+    "pvp": 1.28,
+    "dy": 9.89,
+    "roe": 24.8,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 8.87,
+    "liq_mi": 7.48,
+    "mcap_bi": 1.02,
+    "sub": {
+     "valuation": 100,
+     "rentabilidade": 25,
+     "dividendos": 75,
+     "saude": 50,
+     "crescimento": 50
+    },
+    "alertas": []
+   },
+   {
+    "papel": "BBSE3",
+    "setor": "Previdência e Seguros",
+    "base": "macro: Financeiro",
+    "nota": 72.5,
+    "cot": 37.34,
+    "pl": 7.89,
+    "pvp": 5.38,
+    "dy": 12.46,
+    "roe": 68.17,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": null,
+    "liq_mi": 321.4,
+    "mcap_bi": 72.51,
+    "sub": {
+     "valuation": 50,
+     "rentabilidade": 100,
+     "dividendos": 100,
+     "saude": 50,
+     "crescimento": 50
+    },
+    "alertas": []
+   },
+   {
+    "papel": "BMGB4",
+    "setor": "Bancos",
+    "base": "Bancos",
+    "nota": 72.5,
+    "cot": 5.22,
+    "pl": 5.47,
+    "pvp": 0.77,
+    "dy": 10,
+    "roe": 14.1,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 8.74,
+    "liq_mi": 13.25,
+    "mcap_bi": 3.38,
+    "sub": {
+     "valuation": 80,
+     "rentabilidade": 50,
+     "dividendos": 80,
+     "saude": 50,
+     "crescimento": 70
+    },
+    "alertas": []
+   },
+   {
+    "papel": "ABCB4",
+    "setor": "Bancos",
+    "base": "Bancos",
+    "nota": 64,
+    "cot": 24.95,
+    "pl": 6.48,
+    "pvp": 0.89,
+    "dy": 10.11,
+    "roe": 13.79,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 4.52,
+    "liq_mi": 22.35,
+    "mcap_bi": 6.69,
+    "sub": {
+     "valuation": 70,
+     "rentabilidade": 30,
+     "dividendos": 90,
+     "saude": 50,
+     "crescimento": 50
+    },
+    "alertas": []
+   },
+   {
+    "papel": "BBDC4",
+    "setor": "Bancos",
+    "base": "Bancos",
+    "nota": 52,
+    "cot": 16.07,
+    "pl": 7.01,
+    "pvp": 0.95,
+    "dy": 9.5,
+    "roe": 13.62,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 13.06,
+    "liq_mi": 1310.65,
+    "mcap_bi": 179.05,
+    "sub": {
+     "valuation": 60,
+     "rentabilidade": 20,
+     "dividendos": 70,
+     "saude": 50,
+     "crescimento": 90
+    },
+    "alertas": []
+   },
+   {
+    "papel": "PSSA3",
+    "setor": "Previdência e Seguros",
+    "base": "macro: Financeiro",
+    "nota": 51.25,
+    "cot": 43.65,
+    "pl": 7.65,
+    "pvp": 1.69,
+    "dy": 6.87,
+    "roe": 22.09,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 13.02,
+    "liq_mi": 138.35,
+    "mcap_bi": 28.24,
+    "sub": {
+     "valuation": 75,
+     "rentabilidade": 0,
+     "dividendos": 50,
+     "saude": 50,
+     "crescimento": 100
+    },
+    "alertas": []
+   },
+   {
+    "papel": "SANB11",
+    "setor": "Bancos",
+    "base": "Bancos",
+    "nota": 47.5,
+    "cot": 27.66,
+    "pl": 7.41,
+    "pvp": 1.04,
+    "dy": 7.85,
+    "roe": 14.07,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 10,
+    "liq_mi": 160.88,
+    "mcap_bi": 103.5,
+    "sub": {
+     "valuation": 50,
+     "rentabilidade": 40,
+     "dividendos": 50,
+     "saude": 50,
+     "crescimento": 80
+    },
+    "alertas": []
+   },
+   {
+    "papel": "ITSA4",
+    "setor": "Bancos",
+    "base": "Bancos",
+    "nota": 46,
+    "cot": 14.09,
+    "pl": 8.36,
+    "pvp": 1.61,
+    "dy": 8,
+    "roe": 19.3,
+    "roic": null,
+    "mliq": null,
+    "divliq_pl": null,
+    "cresc5a": 0.86,
+    "liq_mi": 548.99,
+    "mcap_bi": 157.74,
+    "sub": {
+     "valuation": 30,
+     "rentabilidade": 70,
+     "dividendos": 60,
+     "saude": 50,
+     "crescimento": 20
+    },
+    "alertas": []
+   }
+  ]
+ },
+ "small": {
+  "criterio": "carteira SMLL B3 (103 tickers)",
+  "universo": 82,
+  "top": [
+   {
+    "papel": "RECV3",
+    "setor": "Petróleo e Gás",
+    "base": "Petróleo e Gás",
+    "nota": 85,
+    "cot": 10.54,
+    "pl": 5.04,
+    "pvp": 0.7,
+    "dy": 16.18,
+    "roe": 13.86,
+    "roic": 10.22,
+    "mliq": 20.56,
+    "divliq_pl": 0.35,
+    "cresc5a": 5.05,
+    "liq_mi": 25.95,
+    "mcap_bi": 3.1,
+    "sub": {
+     "valuation": 100,
+     "rentabilidade": 100,
+     "dividendos": 100,
+     "saude": 100,
+     "crescimento": 0
+    },
+    "alertas": [
+     "DY > 15%: provável dividendo extraordinário"
+    ]
+   },
+   {
+    "papel": "SEER3",
+    "setor": "Diversos",
+    "base": "Diversos",
+    "nota": 73.13,
+    "cot": 12.09,
+    "pl": 5.31,
+    "pvp": 1.03,
+    "dy": 7.3,
+    "roe": 19.45,
+    "roic": 17.5,
+    "mliq": 12.7,
+    "divliq_pl": 0.22,
+    "cresc5a": 9.35,
+    "liq_mi": 15.29,
+    "mcap_bi": 1.55,
+    "sub": {
+     "valuation": 79,
+     "rentabilidade": 79,
+     "dividendos": 75,
+     "saude": 63,
+     "crescimento": 50
+    },
+    "alertas": []
+   },
+   {
+    "papel": "TAEE11",
+    "setor": "Energia Elétrica",
+    "base": "Energia Elétrica",
+    "nota": 72.5,
+    "cot": 41.29,
+    "pl": 8.64,
+    "pvp": 1.73,
+    "dy": 7.57,
+    "roe": 20.01,
+    "roic": 10.02,
+    "mliq": 40.85,
+    "divliq_pl": 1.62,
+    "cresc5a": 13.58,
+    "liq_mi": 119.83,
+    "mcap_bi": 14.23,
+    "sub": {
+     "valuation": 33,
+     "rentabilidade": 100,
+     "dividendos": 100,
+     "saude": 50,
+     "crescimento": 100
+    },
+    "alertas": []
+   },
+   {
+    "papel": "PGMN3",
+    "setor": "Comércio e Distribuição",
+    "base": "Comércio e Distribuição",
+    "nota": 71.88,
+    "cot": 2.93,
+    "pl": 6.13,
+    "pvp": 0.61,
+    "dy": 8.05,
+    "roe": 9.9,
+    "roic": 12.72,
+    "mliq": 2.19,
+    "divliq_pl": 0.42,
+    "cresc5a": 16.32,
+    "liq_mi": 54.8,
+    "mcap_bi": 2.13,
+    "sub": {
+     "valuation": 92,
+     "rentabilidade": 42,
+     "dividendos": 100,
+     "saude": 63,
+     "crescimento": 75
+    },
+    "alertas": []
+   },
+   {
+    "papel": "POMO4",
+    "setor": "Material de Transporte",
+    "base": "macro: Bens industriais",
+    "nota": 71.82,
+    "cot": 3.78,
+    "pl": 4.44,
+    "pvp": 1.11,
+    "dy": 5.69,
+    "roe": 24.98,
+    "roic": 15.93,
+    "mliq": 11.97,
+    "divliq_pl": 0.42,
+    "cresc5a": 17.64,
+    "liq_mi": 101.7,
+    "mcap_bi": 4.73,
+    "sub": {
+     "valuation": 85,
+     "rentabilidade": 79,
+     "dividendos": 64,
+     "saude": 45,
+     "crescimento": 64
+    },
+    "alertas": []
+   },
+   {
+    "papel": "TGMA3",
+    "setor": "Transporte",
+    "base": "macro: Bens industriais",
+    "nota": 71.59,
+    "cot": 34.09,
+    "pl": 7.73,
+    "pvp": 2.17,
+    "dy": 10.94,
+    "roe": 28.1,
+    "roic": 27.77,
+    "mliq": 11.06,
+    "divliq_pl": 0,
+    "cresc5a": 20.19,
+    "liq_mi": 20.63,
+    "mcap_bi": 2.25,
+    "sub": {
+     "valuation": 48,
+     "rentabilidade": 82,
+     "dividendos": 91,
+     "saude": 77,
+     "crescimento": 73
+    },
+    "alertas": []
+   },
+   {
+    "papel": "MDIA3",
+    "setor": "Alimentos Processados",
+    "base": "macro: Consumo não cíclico",
+    "nota": 70,
+    "cot": 16.11,
+    "pl": 9.24,
+    "pvp": 0.63,
+    "dy": 5.94,
+    "roe": 6.86,
+    "roic": 7.72,
+    "mliq": 5.7,
+    "divliq_pl": -0.12,
+    "cresc5a": 1.11,
+    "liq_mi": 23.48,
+    "mcap_bi": 5.43,
+    "sub": {
+     "valuation": 83,
+     "rentabilidade": 60,
+     "dividendos": 100,
+     "saude": 80,
+     "crescimento": 0
+    },
+    "alertas": []
+   },
+   {
+    "papel": "VLID3",
+    "setor": "Serviços Diversos",
+    "base": "macro: Bens industriais",
+    "nota": 69.32,
+    "cot": 16.1,
+    "pl": 5.76,
+    "pvp": 0.74,
+    "dy": 12.97,
+    "roe": 12.76,
+    "roic": 15.49,
+    "mliq": 11.34,
+    "divliq_pl": 0.07,
+    "cresc5a": -0.24,
+    "liq_mi": 6.23,
+    "mcap_bi": 1.29,
+    "sub": {
+     "valuation": 91,
+     "rentabilidade": 64,
+     "dividendos": 100,
+     "saude": 68,
+     "crescimento": 27
+    },
+    "alertas": [
+     "receita caiu em 5 anos"
+    ]
+   },
+   {
+    "papel": "INTB3",
+    "setor": "Computadores e Equipamentos",
+    "base": "macro: Bens industriais",
+    "nota": 66.59,
+    "cot": 16.5,
+    "pl": 8.65,
+    "pvp": 1.61,
+    "dy": 7.66,
+    "roe": 18.57,
+    "roic": 18.44,
+    "mliq": 13.6,
+    "divliq_pl": -0.2,
+    "cresc5a": 4.26,
+    "liq_mi": 28.65,
+    "mcap_bi": 5.42,
+    "sub": {
+     "valuation": 44,
+     "rentabilidade": 82,
+     "dividendos": 73,
+     "saude": 95,
+     "crescimento": 36
+    },
+    "alertas": []
+   },
+   {
+    "papel": "RANI3",
+    "setor": "Madeira e Papel",
+    "base": "macro: Materiais básicos",
+    "nota": 65.63,
+    "cot": 8.18,
+    "pl": 13.02,
+    "pvp": 1.28,
+    "dy": 5.12,
+    "roe": 9.82,
+    "roic": 12.39,
+    "mliq": 8.45,
+    "divliq_pl": 0.68,
+    "cresc5a": 0.72,
+    "liq_mi": 10.09,
+    "mcap_bi": 1.89,
+    "sub": {
+     "valuation": 42,
+     "rentabilidade": 100,
+     "dividendos": 75,
+     "saude": 13,
+     "crescimento": 100
+    },
+    "alertas": []
+   }
+  ]
+ },
+ "fiis": {
+  "universo": 53,
+  "excluidos": {
+   "segmento não classificado/desenvolvimento": 51
+  },
+  "top": [
+   {
+    "papel": "GGRC11",
+    "segmento": "Logística",
+    "nota": 84.56,
+    "cot": 8.58,
+    "pvp": 0.76,
+    "dy12": 13.2,
+    "liq_mi": 11.68,
+    "pl_mi": 3912,
+    "ativos": 45,
+    "vol": 12.71,
+    "taxa": 1.1,
+    "cotistas": 440043,
+    "alertas": []
+   },
+   {
+    "papel": "CPTS11",
+    "segmento": "Papel (CRI)",
+    "nota": 74.35,
+    "cot": 6.93,
+    "pvp": 0.82,
+    "dy12": 15.15,
+    "liq_mi": 7.47,
+    "pl_mi": 3063,
+    "ativos": null,
+    "vol": 14.4,
+    "taxa": 0.82,
+    "cotistas": 401045,
+    "alertas": [
+     "DY 12m > 15%: checar recorrência"
+    ]
+   },
+   {
+    "papel": "PMLL11",
+    "segmento": "Shoppings",
+    "nota": 69,
+    "cot": 100.67,
+    "pvp": 0.85,
+    "dy12": 11.84,
+    "liq_mi": 5.1,
+    "pl_mi": 2387,
+    "ativos": 17,
+    "vol": 15.74,
+    "taxa": 0.5,
+    "cotistas": 138955,
+    "alertas": []
+   },
+   {
+    "papel": "XPML11",
+    "segmento": "Shoppings",
+    "nota": 67,
+    "cot": 90.25,
+    "pvp": 0.86,
+    "dy12": 10.99,
+    "liq_mi": 31.49,
+    "pl_mi": 7096,
+    "ativos": 19,
+    "vol": 20.43,
+    "taxa": 0.75,
+    "cotistas": 800705,
+    "alertas": []
+   },
+   {
+    "papel": "JSAF11",
+    "segmento": "Fundo de fundos",
+    "nota": 66.67,
+    "cot": 6.75,
+    "pvp": 0.78,
+    "dy12": 13.76,
+    "liq_mi": 1.87,
+    "pl_mi": 669,
+    "ativos": null,
+    "vol": 19.67,
+    "taxa": 1,
+    "cotistas": 25678,
+    "alertas": []
+   },
+   {
+    "papel": "XPLG11",
+    "segmento": "Logística",
+    "nota": 65.22,
+    "cot": 91.55,
+    "pvp": 0.88,
+    "dy12": 10.62,
+    "liq_mi": 6.95,
+    "pl_mi": 5359,
+    "ativos": 29,
+    "vol": 17.26,
+    "taxa": 0.95,
+    "cotistas": 360162,
+    "alertas": []
+   },
+   {
+    "papel": "TVRI11",
+    "segmento": "Híbrido/renda urbana",
+    "nota": 63,
+    "cot": 81.8,
+    "pvp": 0.82,
+    "dy12": 14.34,
+    "liq_mi": 1.16,
+    "pl_mi": 1595,
+    "ativos": 56,
+    "vol": 12.48,
+    "taxa": 0.28,
+    "cotistas": 57122,
+    "alertas": []
+   },
+   {
+    "papel": "RECR11",
+    "segmento": "Papel (CRI)",
+    "nota": 62.38,
+    "cot": 69.99,
+    "pvp": 0.8,
+    "dy12": 14.32,
+    "liq_mi": 3.54,
+    "pl_mi": 2324,
+    "ativos": null,
+    "vol": 24.07,
+    "taxa": 0.2,
+    "cotistas": 172302,
+    "alertas": []
+   },
+   {
+    "papel": "KNCR11",
+    "segmento": "Papel (CRI)",
+    "nota": 62.01,
+    "cot": 103.9,
+    "pvp": 1.02,
+    "dy12": 13.75,
+    "liq_mi": 28.83,
+    "pl_mi": 12593,
+    "ativos": null,
+    "vol": 13.15,
+    "taxa": 1,
+    "cotistas": 601937,
+    "alertas": []
+   },
+   {
+    "papel": "VGIR11",
+    "segmento": "Papel (CRI)",
+    "nota": 61.76,
+    "cot": 8.59,
+    "pvp": 0.91,
+    "dy12": 16.99,
+    "liq_mi": 6.37,
+    "pl_mi": 1386,
+    "ativos": null,
+    "vol": 14.61,
+    "taxa": 1,
+    "cotistas": 297984,
+    "alertas": [
+     "DY 12m > 15%: checar recorrência"
+    ]
+   }
+  ],
+  "segmentos": {
+   "Papel (CRI)": {
+    "n": 21,
+    "top": [
+     {
+      "papel": "CPTS11",
+      "segmento": "Papel (CRI)",
+      "nota": 74.35,
+      "cot": 6.93,
+      "pvp": 0.82,
+      "dy12": 15.15,
+      "liq_mi": 7.47,
+      "pl_mi": 3063,
+      "ativos": null,
+      "vol": 14.4,
+      "taxa": 0.82,
+      "cotistas": 401045,
+      "alertas": [
+       "DY 12m > 15%: checar recorrência"
+      ]
+     },
+     {
+      "papel": "RECR11",
+      "segmento": "Papel (CRI)",
+      "nota": 62.38,
+      "cot": 69.99,
+      "pvp": 0.8,
+      "dy12": 14.32,
+      "liq_mi": 3.54,
+      "pl_mi": 2324,
+      "ativos": null,
+      "vol": 24.07,
+      "taxa": 0.2,
+      "cotistas": 172302,
+      "alertas": []
+     },
+     {
+      "papel": "KNCR11",
+      "segmento": "Papel (CRI)",
+      "nota": 62.01,
+      "cot": 103.9,
+      "pvp": 1.02,
+      "dy12": 13.75,
+      "liq_mi": 28.83,
+      "pl_mi": 12593,
+      "ativos": null,
+      "vol": 13.15,
+      "taxa": 1,
+      "cotistas": 601937,
+      "alertas": []
+     },
+     {
+      "papel": "VGIR11",
+      "segmento": "Papel (CRI)",
+      "nota": 61.76,
+      "cot": 8.59,
+      "pvp": 0.91,
+      "dy12": 16.99,
+      "liq_mi": 6.37,
+      "pl_mi": 1386,
+      "ativos": null,
+      "vol": 14.61,
+      "taxa": 1,
+      "cotistas": 297984,
+      "alertas": [
+       "DY 12m > 15%: checar recorrência"
+      ]
+     },
+     {
+      "papel": "BTHF11",
+      "segmento": "Papel (CRI)",
+      "nota": 56.19,
+      "cot": 8.24,
+      "pvp": 0.89,
+      "dy12": 14.35,
+      "liq_mi": 3.93,
+      "pl_mi": 1905,
+      "ativos": null,
+      "vol": 22.77,
+      "taxa": 1.1,
+      "cotistas": 309327,
+      "alertas": []
+     }
+    ]
+   },
+   "Híbrido/renda urbana": {
+    "n": 6,
+    "top": [
+     {
+      "papel": "TVRI11",
+      "segmento": "Híbrido/renda urbana",
+      "nota": 63,
+      "cot": 81.8,
+      "pvp": 0.82,
+      "dy12": 14.34,
+      "liq_mi": 1.16,
+      "pl_mi": 1595,
+      "ativos": 56,
+      "vol": 12.48,
+      "taxa": 0.28,
+      "cotistas": 57122,
+      "alertas": []
+     },
+     {
+      "papel": "HGRU11",
+      "segmento": "Híbrido/renda urbana",
+      "nota": 55,
+      "cot": 117.29,
+      "pvp": 0.9,
+      "dy12": 10.02,
+      "liq_mi": 6.21,
+      "pl_mi": 3228,
+      "ativos": 98,
+      "vol": 18.57,
+      "taxa": 0.7,
+      "cotistas": 237934,
+      "alertas": []
+     },
+     {
+      "papel": "RBVA11",
+      "segmento": "Híbrido/renda urbana",
+      "nota": 54,
+      "cot": 8.15,
+      "pvp": 0.77,
+      "dy12": 12.21,
+      "liq_mi": 2.17,
+      "pl_mi": 1755,
+      "ativos": 76,
+      "vol": 19.77,
+      "taxa": 0.65,
+      "cotistas": 97146,
+      "alertas": []
+     },
+     {
+      "papel": "RZTR11",
+      "segmento": "Híbrido/renda urbana",
+      "nota": 54,
+      "cot": 69,
+      "pvp": 0.69,
+      "dy12": 13.45,
+      "liq_mi": 4.89,
+      "pl_mi": 1891,
+      "ativos": 29,
+      "vol": 26.07,
+      "taxa": 1.25,
+      "cotistas": 145497,
+      "alertas": [
+       "desconto > 30%: investigar motivo"
+      ]
+     },
+     {
+      "papel": "ALZR11",
+      "segmento": "Híbrido/renda urbana",
+      "nota": 40,
+      "cot": 9.89,
+      "pvp": 0.92,
+      "dy12": 10.31,
+      "liq_mi": 3.43,
+      "pl_mi": 1765,
+      "ativos": 20,
+      "vol": 14.61,
+      "taxa": 0.95,
+      "cotistas": 217309,
+      "alertas": []
+     }
+    ]
+   },
+   "Logística": {
+    "n": 11,
+    "top": [
+     {
+      "papel": "GGRC11",
+      "segmento": "Logística",
+      "nota": 84.56,
+      "cot": 8.58,
+      "pvp": 0.76,
+      "dy12": 13.2,
+      "liq_mi": 11.68,
+      "pl_mi": 3912,
+      "ativos": 45,
+      "vol": 12.71,
+      "taxa": 1.1,
+      "cotistas": 440043,
+      "alertas": []
+     },
+     {
+      "papel": "XPLG11",
+      "segmento": "Logística",
+      "nota": 65.22,
+      "cot": 91.55,
+      "pvp": 0.88,
+      "dy12": 10.62,
+      "liq_mi": 6.95,
+      "pl_mi": 5359,
+      "ativos": 29,
+      "vol": 17.26,
+      "taxa": 0.95,
+      "cotistas": 360162,
+      "alertas": []
+     },
+     {
+      "papel": "HGLG11",
+      "segmento": "Logística",
+      "nota": 61.5,
+      "cot": 146.3,
+      "pvp": 0.89,
+      "dy12": 9.21,
+      "liq_mi": 14.8,
+      "pl_mi": 7657,
+      "ativos": 36,
+      "vol": 12.64,
+      "taxa": 0.6,
+      "cotistas": 633787,
+      "alertas": []
+     },
+     {
+      "papel": "BTLG11",
+      "segmento": "Logística",
+      "nota": 59.78,
+      "cot": 97.8,
+      "pvp": 0.92,
+      "dy12": 9.91,
+      "liq_mi": 19.51,
+      "pl_mi": 7531,
+      "ativos": 33,
+      "vol": 11.21,
+      "taxa": 0.9,
+      "cotistas": 547067,
+      "alertas": []
+     },
+     {
+      "papel": "GARE11",
+      "segmento": "Logística",
+      "nota": 54.39,
+      "cot": 8.29,
+      "pvp": 0.92,
+      "dy12": 12.42,
+      "liq_mi": 6.1,
+      "pl_mi": 2603,
+      "ativos": 3,
+      "vol": 14.95,
+      "taxa": 1,
+      "cotistas": 572392,
+      "alertas": []
+     }
+    ]
+   },
+   "Lajes corporativas": {
+    "n": 5,
+    "top": [
+     {
+      "papel": "GTWR11",
+      "segmento": "Lajes corporativas",
+      "nota": 57.5,
+      "cot": 77.28,
+      "pvp": 0.77,
+      "dy12": 14.23,
+      "liq_mi": 1.26,
+      "pl_mi": 1205,
+      "ativos": 3,
+      "vol": 13.09,
+      "taxa": 0.25,
+      "cotistas": 31593,
+      "alertas": []
+     },
+     {
+      "papel": "FATN11",
+      "segmento": "Lajes corporativas",
+      "nota": 48.75,
+      "cot": 79.49,
+      "pvp": 0.81,
+      "dy12": 12.13,
+      "liq_mi": 2.22,
+      "pl_mi": 742,
+      "ativos": 61,
+      "vol": 18.8,
+      "taxa": 0.8,
+      "cotistas": 32011,
+      "alertas": []
+     },
+     {
+      "papel": "KORE11",
+      "segmento": "Lajes corporativas",
+      "nota": 46.25,
+      "cot": 66.1,
+      "pvp": 0.62,
+      "dy12": 12.99,
+      "liq_mi": 1.53,
+      "pl_mi": 1034,
+      "ativos": 4,
+      "vol": 26.86,
+      "taxa": 1.06,
+      "cotistas": 30762,
+      "alertas": [
+       "desconto > 30%: investigar motivo"
+      ]
+     },
+     {
+      "papel": "HGRE11",
+      "segmento": "Lajes corporativas",
+      "nota": 45.63,
+      "cot": 116.71,
+      "pvp": 0.77,
+      "dy12": 9.82,
+      "liq_mi": 1.96,
+      "pl_mi": 1781,
+      "ativos": 12,
+      "vol": 22.95,
+      "taxa": 1,
+      "cotistas": 141287,
+      "alertas": []
+     },
+     {
+      "papel": "PVBI11",
+      "segmento": "Lajes corporativas",
+      "nota": 41.88,
+      "cot": 69.39,
+      "pvp": 0.66,
+      "dy12": 6.89,
+      "liq_mi": 5.62,
+      "pl_mi": 2844,
+      "ativos": 8,
+      "vol": 31.69,
+      "taxa": 1,
+      "cotistas": 177678,
+      "alertas": [
+       "desconto > 30%: investigar motivo"
+      ]
+     }
+    ]
+   },
+   "Fundo de fundos": {
+    "n": 4,
+    "top": [
+     {
+      "papel": "JSAF11",
+      "segmento": "Fundo de fundos",
+      "nota": 66.67,
+      "cot": 6.75,
+      "pvp": 0.78,
+      "dy12": 13.76,
+      "liq_mi": 1.87,
+      "pl_mi": 669,
+      "ativos": null,
+      "vol": 19.67,
+      "taxa": 1,
+      "cotistas": 25678,
+      "alertas": []
+     },
+     {
+      "papel": "HFOF11",
+      "segmento": "Fundo de fundos",
+      "nota": 51.67,
+      "cot": 6,
+      "pvp": 0.82,
+      "dy12": 11.43,
+      "liq_mi": 2.98,
+      "pl_mi": 1588,
+      "ativos": null,
+      "vol": 21.39,
+      "taxa": 0.6,
+      "cotistas": 86309,
+      "alertas": []
+     },
+     {
+      "papel": "PSEC11",
+      "segmento": "Fundo de fundos",
+      "nota": 51.67,
+      "cot": 47.24,
+      "pvp": 0.68,
+      "dy12": 13.64,
+      "liq_mi": 1.57,
+      "pl_mi": 1286,
+      "ativos": null,
+      "vol": 24.1,
+      "taxa": 0.93,
+      "cotistas": 76232,
+      "alertas": [
+       "desconto > 30%: investigar motivo"
+      ]
+     },
+     {
+      "papel": "KFOF11",
+      "segmento": "Fundo de fundos",
+      "nota": 25,
+      "cot": 75.81,
+      "pvp": 0.91,
+      "dy12": 12.6,
+      "liq_mi": 1.22,
+      "pl_mi": 584,
+      "ativos": null,
+      "vol": 21.34,
+      "taxa": 0.92,
+      "cotistas": 27613,
+      "alertas": []
+     }
+    ]
+   },
+   "Shoppings": {
+    "n": 6,
+    "top": [
+     {
+      "papel": "PMLL11",
+      "segmento": "Shoppings",
+      "nota": 69,
+      "cot": 100.67,
+      "pvp": 0.85,
+      "dy12": 11.84,
+      "liq_mi": 5.1,
+      "pl_mi": 2387,
+      "ativos": 17,
+      "vol": 15.74,
+      "taxa": 0.5,
+      "cotistas": 138955,
+      "alertas": []
+     },
+     {
+      "papel": "XPML11",
+      "segmento": "Shoppings",
+      "nota": 67,
+      "cot": 90.25,
+      "pvp": 0.86,
+      "dy12": 10.99,
+      "liq_mi": 31.49,
+      "pl_mi": 7096,
+      "ativos": 19,
+      "vol": 20.43,
+      "taxa": 0.75,
+      "cotistas": 800705,
+      "alertas": []
+     },
+     {
+      "papel": "HGBS11",
+      "segmento": "Shoppings",
+      "nota": 55,
+      "cot": 17.81,
+      "pvp": 0.86,
+      "dy12": 10.72,
+      "liq_mi": 6.41,
+      "pl_mi": 3209,
+      "ativos": 15,
+      "vol": 17.83,
+      "taxa": 0.6,
+      "cotistas": 210086,
+      "alertas": []
+     },
+     {
+      "papel": "VISC11",
+      "segmento": "Shoppings",
+      "nota": 40.5,
+      "cot": 102.86,
+      "pvp": 0.88,
+      "dy12": 9.88,
+      "liq_mi": 6.76,
+      "pl_mi": 3368,
+      "ativos": 31,
+      "vol": 19.59,
+      "taxa": 1.05,
+      "cotistas": 344502,
+      "alertas": []
+     },
+     {
+      "papel": "HSML11",
+      "segmento": "Shoppings",
+      "nota": 37.5,
+      "cot": 83.61,
+      "pvp": 0.84,
+      "dy12": 10.33,
+      "liq_mi": 5.64,
+      "pl_mi": 2120,
+      "ativos": 9,
+      "vol": 23.23,
+      "taxa": 1.05,
+      "cotistas": 185526,
+      "alertas": []
+     }
+    ]
+   }
+  }
+ },
+ "fundos": {
+  "RF baixa duração (pós/DI)": {
+   "n": 288,
+   "top": [
+    {
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO",
+     "gestor": "MAPFRE INVESTIMENTOS",
+     "cnpj": "51.253.495/0001-00",
+     "anbima": "RF Duração Baixa Crédito Livre",
+     "ret12": 14.58,
+     "ret6": 6.98,
+     "vol": 0.07,
+     "mdd": 0,
+     "sharpe": 1.7,
+     "pl_mi": 19344,
+     "cotistas": 228253,
+     "nota": 90.4,
+     "pct_cdi": 103,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BRADESCO BANCOS II FI FINANCEIRO - CIC RF CRED PRIV",
+     "gestor": "BANCO BRADESCO",
+     "cnpj": "51.293.148/0001-00",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.44,
+     "ret6": 6.98,
+     "vol": 0.06,
+     "mdd": 0,
+     "sharpe": 1.13,
+     "pl_mi": 9368,
+     "cotistas": 16488,
+     "nota": 88.6,
+     "pct_cdi": 102,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "CAIXA TOP PRIVATE FIC DE CLASSE DE FIF RF REFERENCIADO DI LP",
+     "gestor": "CAIXA DTVM",
+     "cnpj": "19.769.018/0001-80",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.3,
+     "ret6": 6.86,
+     "vol": 0.06,
+     "mdd": 0,
+     "sharpe": 0.55,
+     "pl_mi": 15054,
+     "cotistas": 6993,
+     "nota": 88,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": [
+      "pode ter aplicação mínima alta/público restrito"
+     ]
+    },
+    {
+     "nome": "ARX FUJI FIC DE FIF RENDA FIXA CRÉDITO PRIVADO",
+     "gestor": "ARX INVESTIMENTOS",
+     "cnpj": "52.286.231/0001-07",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.34,
+     "ret6": 6.89,
+     "vol": 0.06,
+     "mdd": 0,
+     "sharpe": 0.72,
+     "pl_mi": 9680,
+     "cotistas": 115002,
+     "nota": 87.7,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "XP BANCOS FI FINANCEIRO RF REFERENCIADO DI CRÉDITO PRIVADO",
+     "gestor": "XP VISTA ASSET MANAGEMENT",
+     "cnpj": "35.377.390/0001-06",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.37,
+     "ret6": 6.89,
+     "vol": 0.04,
+     "mdd": 0,
+     "sharpe": 0.83,
+     "pl_mi": 7960,
+     "cotistas": 1142,
+     "nota": 87.7,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BNP PARIBAS MATCH RF REFERENCIADA DI CP",
+     "gestor": "BNP PARIBAS ASSET MANAGEMENT",
+     "cnpj": "09.636.393/0001-07",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.29,
+     "ret6": 6.86,
+     "vol": 0.03,
+     "mdd": 0,
+     "sharpe": 0.51,
+     "pl_mi": 13173,
+     "cotistas": 159526,
+     "nota": 87.6,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BRADESCO FIF - CIC RENDA FIXA REFERENCIADA DI MAX",
+     "gestor": "BANCO BRADESCO",
+     "cnpj": "32.312.124/0001-07",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.22,
+     "ret6": 6.82,
+     "vol": 0.07,
+     "mdd": 0,
+     "sharpe": 0.26,
+     "pl_mi": 53815,
+     "cotistas": 217529,
+     "nota": 87.1,
+     "pct_cdi": 100,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BB RENDA FIXA BANCOS CRÉDITO PRIVADO LP FIC FIF",
+     "gestor": "BB GESTÃO DE RECURSOS",
+     "cnpj": "55.052.563/0001-15",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.27,
+     "ret6": 6.86,
+     "vol": 0.09,
+     "mdd": 0,
+     "sharpe": 0.42,
+     "pl_mi": 12423,
+     "cotistas": 83044,
+     "nota": 86.8,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "CAIXA BRASIL FIC DE CLASSE DE FIF RF REFERENCIADO DI LP",
+     "gestor": "CAIXA DTVM",
+     "cnpj": "03.737.206/0001-97",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.22,
+     "ret6": 6.83,
+     "vol": 0.05,
+     "mdd": 0,
+     "sharpe": 0.26,
+     "pl_mi": 21577,
+     "cotistas": 1187,
+     "nota": 86.2,
+     "pct_cdi": 100,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BRADESCO FIF RENDA FIXA REFERENCIADA DI P",
+     "gestor": "BANCO BRADESCO",
+     "cnpj": "03.399.411/0001-90",
+     "anbima": "RF Duração Baixa Grau de Invest.",
+     "ret12": 14.2,
+     "ret6": 6.82,
+     "vol": 0.06,
+     "mdd": 0,
+     "sharpe": 0.17,
+     "pl_mi": 30695,
+     "cotistas": 703,
+     "nota": 85.9,
+     "pct_cdi": 100,
+     "calmar": null,
+     "alertas": []
+    }
+   ]
+  },
+  "RF crédito privado": {
+   "n": 167,
+   "top": [
+    {
+     "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS",
+     "gestor": "BANCO BRADESCO",
+     "cnpj": "32.387.924/0001-89",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 14.51,
+     "ret6": 6.96,
+     "vol": 0.14,
+     "mdd": 0,
+     "sharpe": 1.39,
+     "pl_mi": 31884,
+     "cotistas": 89665,
+     "nota": 95,
+     "pct_cdi": 102,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "MAG CASH 10 FUNDO DE INVESTIMENTO RENDA FIXA",
+     "gestor": "MONGERAL AEGON INVESTIMENTOS",
+     "cnpj": "47.046.855/0001-17",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 14.69,
+     "ret6": 7.01,
+     "vol": 0.17,
+     "mdd": 0,
+     "sharpe": 2.11,
+     "pl_mi": 2808,
+     "cotistas": 21223,
+     "nota": 94.6,
+     "pct_cdi": 104,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BRADESCO SOLARO FI FINANCEIRO - CIC RF CRED PRIV LP",
+     "gestor": "BANCO BRADESCO",
+     "cnpj": "49.647.466/0001-72",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 14.46,
+     "ret6": 6.92,
+     "vol": 0.19,
+     "mdd": 0,
+     "sharpe": 1.19,
+     "pl_mi": 11495,
+     "cotistas": 57158,
+     "nota": 93.3,
+     "pct_cdi": 102,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "CAIXA MAXI FIC DE CLASSE DE FIF RF CRÉDITO PRIVADO LP",
+     "gestor": "CAIXA DTVM",
+     "cnpj": "17.322.725/0001-07",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 14.35,
+     "ret6": 6.91,
+     "vol": 0.07,
+     "mdd": 0,
+     "sharpe": 0.76,
+     "pl_mi": 17243,
+     "cotistas": 33865,
+     "nota": 91.8,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "AMW CASH CLASH FUNDO DE INVESTIMENTO RENDA FIXA LP",
+     "gestor": "AMW ASSET MANAGEMENT",
+     "cnpj": "42.550.188/0001-91",
+     "anbima": "RF Duração Alta Crédito Livre",
+     "ret12": 14.59,
+     "ret6": 6.92,
+     "vol": 0.09,
+     "mdd": 0,
+     "sharpe": 1.74,
+     "pl_mi": 826,
+     "cotistas": 18284,
+     "nota": 91.2,
+     "pct_cdi": 103,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "GIANT CASH FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+     "gestor": "DAO CAPITAL",
+     "cnpj": "58.943.835/0001-65",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 14.46,
+     "ret6": 6.85,
+     "vol": 0.07,
+     "mdd": 0,
+     "sharpe": 1.21,
+     "pl_mi": 1428,
+     "cotistas": 22364,
+     "nota": 90.5,
+     "pct_cdi": 102,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "COMPASS YIELD 30 FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+     "gestor": "VINCI CG GESTORA DE RECURSOS",
+     "cnpj": "36.318.479/0001-56",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 15.18,
+     "ret6": 7.24,
+     "vol": 0.46,
+     "mdd": -0.14,
+     "sharpe": 2.2,
+     "pl_mi": 2242,
+     "cotistas": 25112,
+     "nota": 90.5,
+     "pct_cdi": 107,
+     "calmar": 108.43,
+     "alertas": []
+    },
+    {
+     "nome": "BRADESCO ZUPO FI FINANCEIRO - CIC RF CRED PRIV LP",
+     "gestor": "BANCO BRADESCO",
+     "cnpj": "34.109.809/0001-78",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 14.3,
+     "ret6": 6.87,
+     "vol": 0.17,
+     "mdd": 0,
+     "sharpe": 0.55,
+     "pl_mi": 4313,
+     "cotistas": 42720,
+     "nota": 90.1,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "KILIMA BANCOS FI RENDA FIXA CRÉDITO PRIVADO",
+     "gestor": "MONTE BRAVO ASSET MANAGEMENT",
+     "cnpj": "49.272.086/0001-09",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 14.47,
+     "ret6": 6.91,
+     "vol": 0.08,
+     "mdd": 0,
+     "sharpe": 1.25,
+     "pl_mi": 762,
+     "cotistas": 3747,
+     "nota": 89.3,
+     "pct_cdi": 102,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "AMW BANCOS FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+     "gestor": "AMW ASSET MANAGEMENT",
+     "cnpj": "48.573.062/0001-19",
+     "anbima": "RF Duração Livre Crédito Livre",
+     "ret12": 15.31,
+     "ret6": 7.31,
+     "vol": 0.15,
+     "mdd": 0,
+     "sharpe": 4.59,
+     "pl_mi": 314,
+     "cotistas": 4367,
+     "nota": 88.9,
+     "pct_cdi": 108,
+     "calmar": null,
+     "alertas": []
+    }
+   ]
+  },
+  "RF soberano / grau de inv. / inflação": {
+   "n": 207,
+   "top": [
+    {
+     "nome": "ARTESANAL FUNDO DE INVESTIMENTO DE RENDA FIXA",
+     "gestor": "ARTESANAL INVESTIMENTOS",
+     "cnpj": "24.773.832/0001-09",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.68,
+     "ret6": 7.09,
+     "vol": 0.03,
+     "mdd": 0,
+     "sharpe": 2.07,
+     "pl_mi": 1317,
+     "cotistas": 16494,
+     "nota": 91.4,
+     "pct_cdi": 104,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "PERSEVERA YIELD FUNDO DE INVESTIMENTO RENDA FIXA LP",
+     "gestor": "PERSEVERA GESTÃO DE RECURSOS",
+     "cnpj": "51.693.641/0001-00",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.84,
+     "ret6": 7.14,
+     "vol": 0.14,
+     "mdd": 0,
+     "sharpe": 2.71,
+     "pl_mi": 636,
+     "cotistas": 6005,
+     "nota": 90.2,
+     "pct_cdi": 105,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "RIZA LOTUS FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+     "gestor": "RIZA LÍQUIDOS GESTORA",
+     "cnpj": "36.498.670/0001-27",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.64,
+     "ret6": 7.12,
+     "vol": 0.22,
+     "mdd": 0,
+     "sharpe": 1.92,
+     "pl_mi": 3725,
+     "cotistas": 46179,
+     "nota": 89.8,
+     "pct_cdi": 103,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BTG PACTUAL CDB PLUS FIF RENDA FIXA",
+     "gestor": "BTG PACTUAL ASSET MANAGEMENT",
+     "cnpj": "27.717.359/0001-30",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.32,
+     "ret6": 6.88,
+     "vol": 0.04,
+     "mdd": 0,
+     "sharpe": 0.64,
+     "pl_mi": 29695,
+     "cotistas": 106592,
+     "nota": 89.6,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "ITAÚ HIGH GRADE RENDA FIXA CRÉD PRIV FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "09.093.883/0001-04",
+     "anbima": "RF Duração Média Grau de Invest.",
+     "ret12": 14.28,
+     "ret6": 6.86,
+     "vol": 0.04,
+     "mdd": 0,
+     "sharpe": 0.47,
+     "pl_mi": 24516,
+     "cotistas": 2663,
+     "nota": 88.2,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "V8 CASH PLATINUM CIC RENDA FIXA CRÉDITO PRIVADO",
+     "gestor": "V8 CAPITAL",
+     "cnpj": "42.774.627/0001-40",
+     "anbima": "RF Duração Média Grau de Invest.",
+     "ret12": 14.45,
+     "ret6": 6.92,
+     "vol": 0.23,
+     "mdd": 0,
+     "sharpe": 1.15,
+     "pl_mi": 1449,
+     "cotistas": 24321,
+     "nota": 88,
+     "pct_cdi": 102,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BTG PACTUAL CDB I FUNDO DE INVESTIMENTO RENDA FIXA",
+     "gestor": "BTG PACTUAL ASSET MANAGEMENT",
+     "cnpj": "16.565.016/0001-81",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.26,
+     "ret6": 6.85,
+     "vol": 0.03,
+     "mdd": 0,
+     "sharpe": 0.41,
+     "pl_mi": 6451,
+     "cotistas": 5932,
+     "nota": 86.6,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "EQI LIQUIDEZ FIF RENDA FIXA",
+     "gestor": "EUQUEROINVESTIR GESTÃO",
+     "cnpj": "40.054.275/0001-22",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.3,
+     "ret6": 6.75,
+     "vol": 0.1,
+     "mdd": 0,
+     "sharpe": 0.55,
+     "pl_mi": 1373,
+     "cotistas": 19862,
+     "nota": 85.4,
+     "pct_cdi": 101,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "BTG PACTUAL YIELD DI FIF RENDA FIXA",
+     "gestor": "BTG PACTUAL ASSET MANAGEMENT",
+     "cnpj": "00.840.011/0001-80",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.21,
+     "ret6": 6.83,
+     "vol": 0.05,
+     "mdd": 0,
+     "sharpe": 0.19,
+     "pl_mi": 7043,
+     "cotistas": 24938,
+     "nota": 84.9,
+     "pct_cdi": 100,
+     "calmar": null,
+     "alertas": []
+    },
+    {
+     "nome": "SOMMA TORINO FIF - CI RF CRED PRIV LP",
+     "gestor": "SOMMA INVESTIMENTOS",
+     "cnpj": "28.206.220/0001-95",
+     "anbima": "RF Duração Livre Grau de Invest.",
+     "ret12": 14.72,
+     "ret6": 7.2,
+     "vol": 0.29,
+     "mdd": -0.06,
+     "sharpe": 1.93,
+     "pl_mi": 642,
+     "cotistas": 1849,
+     "nota": 83.9,
+     "pct_cdi": 104,
+     "calmar": 245.33,
+     "alertas": []
+    }
+   ]
+  },
+  "Multimercado": {
+   "n": 170,
+   "top": [
+    {
+     "nome": "ANGÁ PORTFÓLIO FI FINANCEIRO MULTIMERCADO CRÉDITO PRIVADO",
+     "gestor": "ANGÁ INVESTIMENTOS",
+     "cnpj": "09.620.860/0001-00",
+     "anbima": "Multimercados Livre",
+     "ret12": 14.72,
+     "ret6": 7.2,
+     "vol": 0.34,
+     "mdd": 0,
+     "sharpe": 1.66,
+     "pl_mi": 705,
+     "cotistas": 6484,
+     "nota": 93.7,
+     "pct_cdi": 104,
+     "calmar": null,
+     "alertas": [
+      "vol < 1% a.a.: comportamento de renda fixa/CDI, não de multimercado"
+     ]
+    },
+    {
+     "nome": "AMW VÊNUS CRÉDITO FIC MULTIMERCADO",
+     "gestor": "AMW ASSET MANAGEMENT",
+     "cnpj": "36.854.581/0001-76",
+     "anbima": "Multimercados Livre",
+     "ret12": 15.34,
+     "ret6": 7.5,
+     "vol": 0.61,
+     "mdd": -0.12,
+     "sharpe": 1.94,
+     "pl_mi": 494,
+     "cotistas": 4451,
+     "nota": 93.5,
+     "pct_cdi": 108,
+     "calmar": 127.83,
+     "alertas": [
+      "vol < 1% a.a.: comportamento de renda fixa/CDI, não de multimercado"
+     ]
+    },
+    {
+     "nome": "BB MULTIMERCADO LP JUROS E MOEDAS FIC FIF",
+     "gestor": "BB GESTÃO DE RECURSOS",
+     "cnpj": "06.015.368/0001-00",
+     "anbima": "Multimercados Juros e Moedas",
+     "ret12": 15.63,
+     "ret6": 7.27,
+     "vol": 3.3,
+     "mdd": -1.15,
+     "sharpe": 0.44,
+     "pl_mi": 4825,
+     "cotistas": 94360,
+     "nota": 92.7,
+     "pct_cdi": 110,
+     "calmar": 13.59,
+     "alertas": []
+    },
+    {
+     "nome": "AZ QUEST LOW VOL FIF MULTIMERCADO",
+     "gestor": "AZ QUEST INVESTIMENTOS",
+     "cnpj": "10.320.188/0001-09",
+     "anbima": "Multimercados Dinâmico",
+     "ret12": 14.46,
+     "ret6": 7.04,
+     "vol": 0.97,
+     "mdd": -0.29,
+     "sharpe": 0.31,
+     "pl_mi": 3750,
+     "cotistas": 33215,
+     "nota": 92,
+     "pct_cdi": 102,
+     "calmar": 49.86,
+     "alertas": [
+      "vol < 1% a.a.: comportamento de renda fixa/CDI, não de multimercado"
+     ]
+    },
+    {
+     "nome": "SAFRA CARTEIRA PREMIUM FIF MULTIMERCADO",
+     "gestor": "SAFRA DTVM",
+     "cnpj": "17.253.869/0001-40",
+     "anbima": "Multimercados Livre",
+     "ret12": 15.19,
+     "ret6": 8.15,
+     "vol": 1.29,
+     "mdd": -0.38,
+     "sharpe": 0.8,
+     "pl_mi": 308,
+     "cotistas": 140,
+     "nota": 88.7,
+     "pct_cdi": 107,
+     "calmar": 39.97,
+     "alertas": [
+      "poucos cotistas"
+     ]
+    },
+    {
+     "nome": "ALPHAKEY LONG SHORT FIC MULTIMERCADO",
+     "gestor": "ALPHAKEY CAPITAL",
+     "cnpj": "52.304.477/0001-64",
+     "anbima": "Multimercados Livre",
+     "ret12": 17.27,
+     "ret6": 9.76,
+     "vol": 3.23,
+     "mdd": -1.14,
+     "sharpe": 0.96,
+     "pl_mi": 312,
+     "cotistas": 3172,
+     "nota": 87.8,
+     "pct_cdi": 122,
+     "calmar": 15.15,
+     "alertas": []
+    },
+    {
+     "nome": "ANDBANK CONVEXITY FI MULTIMERCADO",
+     "gestor": "ANDBANK GESTÃO DE PATRIMÔNIO",
+     "cnpj": "50.518.393/0001-06",
+     "anbima": "Multimercados Livre",
+     "ret12": 17.61,
+     "ret6": 8.64,
+     "vol": 1.51,
+     "mdd": -0.24,
+     "sharpe": 2.29,
+     "pl_mi": 164,
+     "cotistas": 538,
+     "nota": 87.2,
+     "pct_cdi": 124,
+     "calmar": 73.38,
+     "alertas": []
+    },
+    {
+     "nome": "SITA MIX FI MULTIMERCADO",
+     "gestor": "SITA GESTÃO DE RECURSOS",
+     "cnpj": "06.275.894/0001-09",
+     "anbima": "Multimercados Livre",
+     "ret12": 14.51,
+     "ret6": 6.91,
+     "vol": 0.13,
+     "mdd": 0,
+     "sharpe": 1.39,
+     "pl_mi": 229,
+     "cotistas": 312,
+     "nota": 86.8,
+     "pct_cdi": 102,
+     "calmar": null,
+     "alertas": [
+      "vol < 1% a.a.: comportamento de renda fixa/CDI, não de multimercado"
+     ]
+    },
+    {
+     "nome": "GENOA CAPITAL RADAR ADVISORY FIF CIC MULTIMERCADO",
+     "gestor": "GENOA CAPITAL",
+     "cnpj": "36.017.731/0001-97",
+     "anbima": "Multimercados Livre",
+     "ret12": 14.81,
+     "ret6": 9.36,
+     "vol": 4.18,
+     "mdd": -2.33,
+     "sharpe": 0.16,
+     "pl_mi": 931,
+     "cotistas": 16076,
+     "nota": 86.7,
+     "pct_cdi": 105,
+     "calmar": 6.36,
+     "alertas": []
+    },
+    {
+     "nome": "GENOA CAPITAL RADAR FIF CIC MULTIMERCADO",
+     "gestor": "GENOA CAPITAL",
+     "cnpj": "35.828.684/0001-07",
+     "anbima": "Multimercados Livre",
+     "ret12": 14.87,
+     "ret6": 9.41,
+     "vol": 4.23,
+     "mdd": -2.41,
+     "sharpe": 0.17,
+     "pl_mi": 758,
+     "cotistas": 2706,
+     "nota": 86.6,
+     "pct_cdi": 105,
+     "calmar": 6.17,
+     "alertas": []
+    }
+   ]
+  },
+  "Ações Brasil": {
+   "n": 88,
+   "top": [
+    {
+     "nome": "SPX PATRIOT FIF CIC EM AÇÕES",
+     "gestor": "SPX GESTÃO DE RECURSOS",
+     "cnpj": "15.334.585/0001-53",
+     "anbima": "Ações Livre",
+     "ret12": 21.05,
+     "ret6": 14.76,
+     "vol": 27.22,
+     "mdd": -19.28,
+     "sharpe": 0.25,
+     "pl_mi": 402,
+     "cotistas": 4828,
+     "nota": 94.5,
+     "pct_cdi": 149,
+     "calmar": 1.09,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "SANTANDER DIVIDENDOS AÇÕES - CIC FIF",
+     "gestor": "SANTANDER ASSET",
+     "cnpj": "13.455.174/0001-90",
+     "anbima": "Ações Dividendos",
+     "ret12": 12.72,
+     "ret6": 4.17,
+     "vol": 24.97,
+     "mdd": -19.95,
+     "sharpe": -0.06,
+     "pl_mi": 974,
+     "cotistas": 19720,
+     "nota": 93.6,
+     "pct_cdi": 90,
+     "calmar": 0.64,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "ITAÚ VÉRTICE IBOVESPA EQUITIES FIF EM AÇÕES",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "24.546.223/0001-17",
+     "anbima": "Ações Indexados",
+     "ret12": 12.67,
+     "ret6": 0.68,
+     "vol": 25.88,
+     "mdd": -21.55,
+     "sharpe": -0.06,
+     "pl_mi": 2432,
+     "cotistas": 374,
+     "nota": 91.8,
+     "pct_cdi": 89,
+     "calmar": 0.59,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "ITAÚ CAIXA AÇÕES FIF",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "07.096.546/0001-37",
+     "anbima": "Ações Livre",
+     "ret12": 12.27,
+     "ret6": 0.6,
+     "vol": 25.98,
+     "mdd": -21.44,
+     "sharpe": -0.07,
+     "pl_mi": 293,
+     "cotistas": 473,
+     "nota": 86.6,
+     "pct_cdi": 87,
+     "calmar": 0.57,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "INTER DIVIDENDOS FIF EM AÇÕES",
+     "gestor": "INTER ASSET",
+     "cnpj": "42.691.990/0001-00",
+     "anbima": "Ações Dividendos",
+     "ret12": 13.59,
+     "ret6": 1.82,
+     "vol": 21.82,
+     "mdd": -16.8,
+     "sharpe": -0.03,
+     "pl_mi": 136,
+     "cotistas": 30435,
+     "nota": 84.3,
+     "pct_cdi": 96,
+     "calmar": 0.81,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "ITAÚ PRIVATE AÇÕES INDEX IBOVESPA FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "20.354.935/0001-83",
+     "anbima": "Ações Indexados",
+     "ret12": 11.83,
+     "ret6": 0.28,
+     "vol": 25.66,
+     "mdd": -21.5,
+     "sharpe": -0.09,
+     "pl_mi": 237,
+     "cotistas": 261,
+     "nota": 82,
+     "pct_cdi": 84,
+     "calmar": 0.55,
+     "alertas": [
+      "poucos cotistas",
+      "pode ter aplicação mínima alta/público restrito",
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "PERFIN INFRA EQUITY ALOCADORES FIC AÇÕES",
+     "gestor": "PERFIN INFRA",
+     "cnpj": "40.226.121/0001-70",
+     "anbima": "Ações Livre",
+     "ret12": 15.58,
+     "ret6": 5.99,
+     "vol": 31.62,
+     "mdd": -27.1,
+     "sharpe": 0.05,
+     "pl_mi": 246,
+     "cotistas": 343,
+     "nota": 79.1,
+     "pct_cdi": 110,
+     "calmar": 0.57,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "BB AÇÕES BOLSA BRASILEIRA FIC FIF",
+     "gestor": "BB GESTÃO DE RECURSOS",
+     "cnpj": "09.005.823/0001-84",
+     "anbima": "Ações Indexados",
+     "ret12": 11.05,
+     "ret6": 0.03,
+     "vol": 25.61,
+     "mdd": -21.43,
+     "sharpe": -0.12,
+     "pl_mi": 246,
+     "cotistas": 22795,
+     "nota": 78.1,
+     "pct_cdi": 78,
+     "calmar": 0.52,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "BAHIA AM VALUATION FIF CIC EM AÇÕES",
+     "gestor": "BAHIA AM RENDA VARIÁVEL",
+     "cnpj": "09.635.172/0001-06",
+     "anbima": "Ações Livre",
+     "ret12": 11.63,
+     "ret6": 0.72,
+     "vol": 29.09,
+     "mdd": -23.57,
+     "sharpe": -0.09,
+     "pl_mi": 212,
+     "cotistas": 452,
+     "nota": 78,
+     "pct_cdi": 82,
+     "calmar": 0.49,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    },
+    {
+     "nome": "BRADESCO FIF AÇÕES DIVIDENDOS",
+     "gestor": "BANCO BRADESCO",
+     "cnpj": "06.916.384/0001-73",
+     "anbima": "Ações Dividendos",
+     "ret12": 11.12,
+     "ret6": -0.79,
+     "vol": 29.81,
+     "mdd": -25.53,
+     "sharpe": -0.1,
+     "pl_mi": 627,
+     "cotistas": 342,
+     "nota": 76.8,
+     "pct_cdi": 79,
+     "calmar": 0.44,
+     "alertas": [
+      "queda máxima > 15% em 12m"
+     ]
+    }
+   ]
+  },
+  "Investimento no exterior": {
+   "n": 57,
+   "top": [
+    {
+     "nome": "ITAÚ ESTRATÉGIA S&P500 FIF AÇÕES",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "17.757.958/0001-24",
+     "anbima": "Ações Livre",
+     "ret12": 15.65,
+     "ret6": 0.36,
+     "vol": 13.73,
+     "mdd": -7.98,
+     "sharpe": 0.11,
+     "pl_mi": 3761,
+     "cotistas": 108,
+     "nota": 91.4,
+     "pct_cdi": 111,
+     "calmar": 1.96,
+     "alertas": [
+      "poucos cotistas"
+     ]
+    },
+    {
+     "nome": "SICREDI FIF CIC MULTIMERCADO BOLSA AMERICANA LP",
+     "gestor": "SICREDI ASSET MANAGEMENT",
+     "cnpj": "24.633.818/0001-00",
+     "anbima": "Multimercados Estrat. Específica",
+     "ret12": 16.37,
+     "ret6": 0.33,
+     "vol": 13.54,
+     "mdd": -7.34,
+     "sharpe": 0.16,
+     "pl_mi": 1030,
+     "cotistas": 17139,
+     "nota": 91.2,
+     "pct_cdi": 116,
+     "calmar": 2.23,
+     "alertas": []
+    },
+    {
+     "nome": "BTG PACTUAL S&P 500 BRL FI MULTIMERCADO",
+     "gestor": "BTG PACTUAL ASSET MANAGEMENT",
+     "cnpj": "36.499.594/0001-74",
+     "anbima": "Multimercados Livre",
+     "ret12": 15.48,
+     "ret6": 0.11,
+     "vol": 14.12,
+     "mdd": -7.95,
+     "sharpe": 0.09,
+     "pl_mi": 1437,
+     "cotistas": 6598,
+     "nota": 89,
+     "pct_cdi": 109,
+     "calmar": 1.95,
+     "alertas": []
+    },
+    {
+     "nome": "ABSOLUTE ALPHA GLOBAL FIC MULTIMERCADO",
+     "gestor": "ABSOLUTE GESTÃO DE INVESTIMENTOS",
+     "cnpj": "21.983.042/0001-60",
+     "anbima": "Multimercados Estrat. Específica",
+     "ret12": 15.05,
+     "ret6": 7.27,
+     "vol": 2.05,
+     "mdd": -0.66,
+     "sharpe": 0.43,
+     "pl_mi": 300,
+     "cotistas": 5315,
+     "nota": 88.7,
+     "pct_cdi": 106,
+     "calmar": 22.8,
+     "alertas": []
+    },
+    {
+     "nome": "CAIXA INDEXA BOLSA AMERICANA FIF MULTIMERCADO LP",
+     "gestor": "CAIXA DTVM",
+     "cnpj": "30.036.235/0001-02",
+     "anbima": "Multimercados Livre",
+     "ret12": 15.25,
+     "ret6": 0.15,
+     "vol": 13.66,
+     "mdd": -8,
+     "sharpe": 0.08,
+     "pl_mi": 2292,
+     "cotistas": 8127,
+     "nota": 86.3,
+     "pct_cdi": 108,
+     "calmar": 1.91,
+     "alertas": []
+    },
+    {
+     "nome": "ITAÚ PRIVATE AÇÕES SP 500 BRL II FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "60.302.951/0001-47",
+     "anbima": "Ações Livre",
+     "ret12": 15.17,
+     "ret6": 0.15,
+     "vol": 13.71,
+     "mdd": -8,
+     "sharpe": 0.07,
+     "pl_mi": 525,
+     "cotistas": 681,
+     "nota": 82.3,
+     "pct_cdi": 107,
+     "calmar": 1.9,
+     "alertas": [
+      "pode ter aplicação mínima alta/público restrito"
+     ]
+    },
+    {
+     "nome": "ABSOLUTE ALPHA GLOBAL ADVISORY FIC MULTIMERCADO",
+     "gestor": "ABSOLUTE GESTÃO DE INVESTIMENTOS",
+     "cnpj": "29.813.769/0001-00",
+     "anbima": "Multimercados Estrat. Específica",
+     "ret12": 15.05,
+     "ret6": 7.28,
+     "vol": 2.05,
+     "mdd": -0.65,
+     "sharpe": 0.43,
+     "pl_mi": 124,
+     "cotistas": 6637,
+     "nota": 80.9,
+     "pct_cdi": 106,
+     "calmar": 23.15,
+     "alertas": []
+    },
+    {
+     "nome": "ITAÚ BDR NÍVEL 1 AÇÕES FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "37.306.507/0001-88",
+     "anbima": "Ações Livre",
+     "ret12": 18.44,
+     "ret6": 15.55,
+     "vol": 16.1,
+     "mdd": -9.21,
+     "sharpe": 0.27,
+     "pl_mi": 204,
+     "cotistas": 5716,
+     "nota": 77.9,
+     "pct_cdi": 130,
+     "calmar": 2,
+     "alertas": []
+    },
+    {
+     "nome": "SAFRA S&P REAIS PB FIF CIC MULTIMERCADO",
+     "gestor": "SAFRA DTVM",
+     "cnpj": "21.595.829/0001-54",
+     "anbima": "Multimercados Estrat. Específica",
+     "ret12": 14.82,
+     "ret6": -0.01,
+     "vol": 13.69,
+     "mdd": -8.14,
+     "sharpe": 0.05,
+     "pl_mi": 1061,
+     "cotistas": 361,
+     "nota": 77.1,
+     "pct_cdi": 105,
+     "calmar": 1.82,
+     "alertas": []
+    },
+    {
+     "nome": "ITAÚ INDEX AÇÕES ESTRATÉGIA S&P500 FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "37.306.536/0001-40",
+     "anbima": "Ações Livre",
+     "ret12": 14.73,
+     "ret6": -0.02,
+     "vol": 13.69,
+     "mdd": -8.02,
+     "sharpe": 0.04,
+     "pl_mi": 833,
+     "cotistas": 11531,
+     "nota": 76.4,
+     "pct_cdi": 104,
+     "calmar": 1.84,
+     "alertas": []
+    }
+   ]
+  },
+  "Cambial": {
+   "n": 13,
+   "top": [
+    {
+     "nome": "SANTANDER VIP CAMBIAL - FIF",
+     "gestor": "SANTANDER ASSET",
+     "cnpj": "10.362.043/0001-70",
+     "anbima": "Cambial",
+     "ret12": 12.73,
+     "ret6": 16.62,
+     "vol": 14.44,
+     "mdd": -10.45,
+     "sharpe": -0.1,
+     "pl_mi": 989,
+     "cotistas": 115,
+     "nota": 95.8,
+     "pct_cdi": 90,
+     "calmar": 1.22,
+     "alertas": [
+      "poucos cotistas",
+      "pode ter aplicação mínima alta/público restrito"
+     ]
+    },
+    {
+     "nome": "ITAÚ B CAMBIAL FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "00.822.954/0001-80",
+     "anbima": "Cambial",
+     "ret12": 12.73,
+     "ret6": 16.74,
+     "vol": 14.58,
+     "mdd": -10.61,
+     "sharpe": -0.1,
+     "pl_mi": 466,
+     "cotistas": 141,
+     "nota": 92.1,
+     "pct_cdi": 90,
+     "calmar": 1.2,
+     "alertas": [
+      "poucos cotistas"
+     ]
+    },
+    {
+     "nome": "ITAÚ INDEX CAMBIAL DÓLAR FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "37.306.612/0001-17",
+     "anbima": "Cambial",
+     "ret12": 12.62,
+     "ret6": 16.69,
+     "vol": 14.58,
+     "mdd": -10.65,
+     "sharpe": -0.11,
+     "pl_mi": 337,
+     "cotistas": 5605,
+     "nota": 79.2,
+     "pct_cdi": 89,
+     "calmar": 1.18,
+     "alertas": []
+    },
+    {
+     "nome": "ITAÚ CAMBIAL FIF CIC",
+     "gestor": "ITAÚ UNIBANCO ASSET MANAGEMENT",
+     "cnpj": "01.623.535/0001-81",
+     "anbima": "Cambial",
+     "ret12": 12.52,
+     "ret6": 16.68,
+     "vol": 14.58,
+     "mdd": -10.69,
+     "sharpe": -0.11,
+     "pl_mi": 1293,
+     "cotistas": 129,
+     "nota": 77.1,
+     "pct_cdi": 88,
+     "calmar": 1.17,
+     "alertas": [
+      "poucos cotistas"
+     ]
+    },
+    {
+     "nome": "TIVIO DÓLAR CAMBIAL FIF CIC",
+     "gestor": "TIVIO CAPITAL",
+     "cnpj": "03.319.016/0001-50",
+     "anbima": "Cambial",
+     "ret12": 12.23,
+     "ret6": 16.51,
+     "vol": 14.58,
+     "mdd": -10.8,
+     "sharpe": -0.13,
+     "pl_mi": 129,
+     "cotistas": 5310,
+     "nota": 54.2,
+     "pct_cdi": 86,
+     "calmar": 1.13,
+     "alertas": []
+    },
+    {
+     "nome": "SAFRA CARTEIRA CAMBIAL FIF",
+     "gestor": "SAFRA ASSET",
+     "cnpj": "04.103.968/0001-02",
+     "anbima": "Cambial",
+     "ret12": 12.15,
+     "ret6": 16.6,
+     "vol": 14.76,
+     "mdd": -10.94,
+     "sharpe": -0.14,
+     "pl_mi": 137,
+     "cotistas": 1057,
+     "nota": 46.7,
+     "pct_cdi": 86,
+     "calmar": 1.11,
+     "alertas": []
+    },
+    {
+     "nome": "CAIXA INDEXA DÓLAR FIC FIF CAMBIAL",
+     "gestor": "CAIXA DTVM",
+     "cnpj": "05.114.733/0001-70",
+     "anbima": "Cambial",
+     "ret12": 12.14,
+     "ret6": 16.4,
+     "vol": 14.55,
+     "mdd": -10.77,
+     "sharpe": -0.14,
+     "pl_mi": 108,
+     "cotistas": 2242,
+     "nota": 44.2,
+     "pct_cdi": 86,
+     "calmar": 1.13,
+     "alertas": []
+    },
+    {
+     "nome": "BB CAMBIAL DÓLAR LP VIP FIC FIF",
+     "gestor": "BB GESTÃO DE RECURSOS",
+     "cnpj": "04.061.044/0001-82",
+     "anbima": "Cambial",
+     "ret12": 11.59,
+     "ret6": 16.16,
+     "vol": 14.59,
+     "mdd": -11.03,
+     "sharpe": -0.18,
+     "pl_mi": 492,
+     "cotistas": 743,
+     "nota": 42.9,
+     "pct_cdi": 82,
+     "calmar": 1.05,
+     "alertas": [
+      "pode ter aplicação mínima alta/público restrito"
+     ]
+    },
+    {
+     "nome": "BTG PACTUAL DÓLAR FI CAMBIAL",
+     "gestor": "BTG PACTUAL ASSET MANAGEMENT",
+     "cnpj": "01.430.938/0001-04",
+     "anbima": "Cambial",
+     "ret12": 10.84,
+     "ret6": 14.84,
+     "vol": 14.75,
+     "mdd": -10.89,
+     "sharpe": -0.23,
+     "pl_mi": 160,
+     "cotistas": 1777,
+     "nota": 29.2,
+     "pct_cdi": 77,
+     "calmar": 1,
+     "alertas": []
+    },
+    {
+     "nome": "BB CAMBIAL DÓLAR LP FIC FIF",
+     "gestor": "BB GESTÃO DE RECURSOS",
+     "cnpj": "04.128.893/0001-06",
+     "anbima": "Cambial",
+     "ret12": 11.37,
+     "ret6": 16.04,
+     "vol": 14.59,
+     "mdd": -11.09,
+     "sharpe": -0.19,
+     "pl_mi": 147,
+     "cotistas": 6943,
+     "nota": 28.3,
+     "pct_cdi": 80,
+     "calmar": 1.03,
+     "alertas": []
+    }
+   ]
+  }
+ }
+};
+const E = {
+ "ações exterior": {
+  "elegiveis": 17,
+  "total": 42,
+  "top": [
+   {
+    "ticker": "SPXR11",
+    "indice": "S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL)",
+    "gestora": "ITAÚ ASSET",
+    "taxa": 0.22,
+    "pl": 5759.42,
+    "liq": 27.2,
+    "ret12": 17.27,
+    "tipo": "ações exterior",
+    "nota": 87.5
+   },
+   {
+    "ticker": "IVVB11",
+    "indice": "S&P 500",
+    "gestora": "BLACKROCK",
+    "taxa": 0.23,
+    "pl": 8372.54,
+    "liq": 116.37,
+    "ret12": 11.6,
+    "tipo": "ações exterior",
+    "nota": 86.3
+   },
+   {
+    "ticker": "TECK11",
+    "indice": "NYSE FANG+ Index",
+    "gestora": "ITAÚ ASSET",
+    "taxa": 0.22,
+    "pl": 1146.86,
+    "liq": 18.92,
+    "ret12": 2.86,
+    "tipo": "ações exterior",
+    "nota": 76.6
+   },
+   {
+    "ticker": "SPBZ11",
+    "indice": "S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL)",
+    "gestora": "BTG PACTUAL ASSET MANAGEMENT",
+    "taxa": 0.2,
+    "pl": 2485.01,
+    "liq": 5.81,
+    "ret12": 18.27,
+    "tipo": "ações exterior",
+    "nota": 74.3
+   },
+   {
+    "ticker": "SPXH11",
+    "indice": "S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL)",
+    "gestora": "XP ASSET",
+    "taxa": 0.2,
+    "pl": 516.22,
+    "liq": 7.45,
+    "ret12": null,
+    "tipo": "ações exterior",
+    "nota": 70
+   },
+   {
+    "ticker": "SPXI11",
+    "indice": "S&P 500 TRN",
+    "gestora": "ITAÚ ASSET",
+    "taxa": 0.24,
+    "pl": 1995.02,
+    "liq": 15.4,
+    "ret12": 10.96,
+    "tipo": "ações exterior",
+    "nota": 69.2
+   },
+   {
+    "ticker": "SPXU11",
+    "indice": "S&P500 Futures USD-BRL Currency Exposure Index",
+    "gestora": "XP ASSET",
+    "taxa": 0.16,
+    "pl": 380.8,
+    "liq": 3.04,
+    "ret12": null,
+    "tipo": "ações exterior",
+    "nota": 60.1
+   },
+   {
+    "ticker": "WRLD11",
+    "indice": "FTSE Global All Cap Index",
+    "gestora": "INVESTO",
+    "taxa": 0.36,
+    "pl": 1484.71,
+    "liq": 14.96,
+    "ret12": 11.54,
+    "tipo": "ações exterior",
+    "nota": 57.9
+   },
+   {
+    "ticker": "NASD11",
+    "indice": "Nasdaq-100 Index",
+    "gestora": "XP ASSET",
+    "taxa": 0.48,
+    "pl": 1014.48,
+    "liq": 24.68,
+    "ret12": 9.44,
+    "tipo": "ações exterior",
+    "nota": 53.3
+   },
+   {
+    "ticker": "GPUS11",
+    "indice": "S&P 500",
+    "gestora": "INVESTO",
+    "taxa": 0.25,
+    "pl": 385.82,
+    "liq": 3.27,
+    "ret12": 10.79,
+    "tipo": "ações exterior",
+    "nota": 43.8
+   },
+   {
+    "ticker": "SPXB11",
+    "indice": "S&P 500",
+    "gestora": "BTG PACTUAL ASSET MANAGEMENT",
+    "taxa": 0.23,
+    "pl": 356.97,
+    "liq": 1.64,
+    "ret12": 12.55,
+    "tipo": "ações exterior",
+    "nota": 34.7
+   },
+   {
+    "ticker": "ACWI11",
+    "indice": "Bloomberg World Large & Mid Cap Net Return Index (WORLDN)",
+    "gestora": "XP ASSET",
+    "taxa": 0.62,
+    "pl": 358.15,
+    "liq": 6.32,
+    "ret12": 11.66,
+    "tipo": "ações exterior",
+    "nota": 31.6
+   },
+   {
+    "ticker": "UTEC11",
+    "indice": "Bloomberg US 3000 Technology Index",
+    "gestora": "XP ASSET",
+    "taxa": 0.39,
+    "pl": 314.08,
+    "liq": 4.33,
+    "ret12": 16.39,
+    "tipo": "ações exterior",
+    "nota": 31.6
+   },
+   {
+    "ticker": "CHIP11",
+    "indice": "MVIS US Listed Semiconductor 25 Index",
+    "gestora": "INVESTO",
+    "taxa": 0.65,
+    "pl": 102.61,
+    "liq": 7.89,
+    "ret12": 28.82,
+    "tipo": "ações exterior",
+    "nota": 24.8
+   },
+   {
+    "ticker": "MUND11",
+    "indice": "FTSE Global All Cap Index",
+    "gestora": "INVESTO",
+    "taxa": 0.26,
+    "pl": 66.33,
+    "liq": 2.1,
+    "ret12": null,
+    "tipo": "ações exterior",
+    "nota": 21.6
+   },
+   {
+    "ticker": "VWRA11",
+    "indice": "FTSE All-World Index",
+    "gestora": "INVESTO",
+    "taxa": 0.44,
+    "pl": 189.71,
+    "liq": 2.32,
+    "ret12": 12.74,
+    "tipo": "ações exterior",
+    "nota": 21.3
+   },
+   {
+    "ticker": "XINA11",
+    "indice": "Bloomberg China Large & Mid Cap Net Return Index (CNN Index)",
+    "gestora": "XP ASSET",
+    "taxa": 0.89,
+    "pl": 146.93,
+    "liq": 1.74,
+    "ret12": -19.29,
+    "tipo": "ações exterior",
+    "nota": 5.4
+   }
+  ]
+ },
+ "renda fixa exterior": {
+  "elegiveis": 1,
+  "total": 4,
+  "top": [
+   {
+    "ticker": "USDB11",
+    "indice": "Bloomberg US Aggregate Bond Float Adjusted Index",
+    "gestora": "INVESTO",
+    "taxa": 0.28,
+    "pl": 196.96,
+    "liq": 2.1,
+    "ret12": 1.7,
+    "tipo": "renda fixa exterior",
+    "nota": 50
+   }
+  ]
+ },
+ "cripto": {
+  "elegiveis": 5,
+  "total": 9,
+  "top": [
+   {
+    "ticker": "BITH11",
+    "indice": "Nasdaq Bitcoin Reference Price Index",
+    "gestora": "HASHDEX",
+    "taxa": 0.7,
+    "pl": 1151.44,
+    "liq": 8.52,
+    "ret12": -32.72,
+    "tipo": "cripto",
+    "nota": 65
+   },
+   {
+    "ticker": "HASH11",
+    "indice": "Nasdaq CME Crypto Index",
+    "gestora": "HASHDEX",
+    "taxa": 1.3,
+    "pl": 2132.67,
+    "liq": 14.34,
+    "ret12": -37.76,
+    "tipo": "cripto",
+    "nota": 60
+   },
+   {
+    "ticker": "HODL11",
+    "indice": "MarketVector Bitcoin Benchmark Rate",
+    "gestora": "INVESTO",
+    "taxa": 0.4,
+    "pl": 228.21,
+    "liq": 2.11,
+    "ret12": -33.34,
+    "tipo": "cripto",
+    "nota": 46.8
+   },
+   {
+    "ticker": "QBTC11",
+    "indice": "CME CF Bitcoin Reference Rate",
+    "gestora": "QR ASSET MANAGEMENT",
+    "taxa": 0.7,
+    "pl": 491.23,
+    "liq": 2.71,
+    "ret12": -31.26,
+    "tipo": "cripto",
+    "nota": 41.8
+   },
+   {
+    "ticker": "ETHE11",
+    "indice": "Nasdaq Ether Reference Price Index",
+    "gestora": "HASHDEX",
+    "taxa": 0.7,
+    "pl": 224.14,
+    "liq": 4.71,
+    "ret12": -43.98,
+    "tipo": "cripto",
+    "nota": 36.5
+   }
+  ]
+ },
+ "commodity": {
+  "elegiveis": 1,
+  "total": 2,
+  "top": [
+   {
+    "ticker": "SLVR11",
+    "indice": "LBMA Silver Price",
+    "gestora": "XP ASSET",
+    "taxa": 0.9,
+    "pl": 75.27,
+    "liq": 1.39,
+    "ret12": null,
+    "tipo": "commodity",
+    "nota": 50
+   }
+  ]
+ },
+ "renda com opções": {
+  "elegiveis": 2,
+  "total": 7,
+  "top": [
+   {
+    "ticker": "SPYI11",
+    "indice": "NEOS U.S Equity High Income Index (NEOSSPYI)",
+    "gestora": "BUENA VISTA CAPITAL",
+    "taxa": 1.62,
+    "pl": 316.3,
+    "liq": 5.93,
+    "ret12": 10.49,
+    "tipo": "renda com opções",
+    "nota": 80
+   },
+   {
+    "ticker": "QQQI11",
+    "indice": "Nasdaq-100 NEOS High Income ETF Index (NDXHIEN)",
+    "gestora": "BUENA VISTA CAPITAL",
+    "taxa": 1.62,
+    "pl": 175.36,
+    "liq": 3.95,
+    "ret12": 6.13,
+    "tipo": "renda com opções",
+    "nota": 20
+   }
+  ]
+ }
+};
+const fmt = (v, d = 2) => v === null || v === undefined || Number.isNaN(v) ? "–" : (typeof v === "number" ? v.toLocaleString("pt-BR", { maximumFractionDigits: d }) : v);
+const notaCell = (n) => `<td class="n"><span class="bar" style="width:${Math.max(2, n * 0.5)}px"></span>${fmt(n, 1)}</td>`;
+const colsAcao = [["Ticker","papel","tk"],["Nota","nota","nota"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["Dív.líq/PL","divliq_pl"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
+const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","segmento","l"],["P/VP","pvp"],["DY 12m %","dy12"],["Liq. R$ mi/dia","liq_mi"],["PL R$ mi","pl_mi"],["Imóveis","ativos"],["Vol. %","vol"],["Taxa % a.a.","taxa"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
+const colsFundo = [["Fundo","nome","l"],["Nota","nota","nota"],["Gestor","gestor","l"],["CNPJ","cnpj","l"],["Ret. 12m %","ret12"],["% CDI","pct_cdi"],["Vol. %","vol"],["Queda máx. %","mdd"],["Sharpe","sharpe"],["PL R$ mi","pl_mi"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
+const colsEtf = [["Ticker","ticker","tk"],["Nota","nota","nota"],["Índice","indice","l"],["Gestora","gestora","l"],["Taxa % a.a.","taxa"],["PL R$ mi","pl"],["Neg. R$ mi/dia","liq"],["Ret. 12m %","ret12"]];
+function table(cols, rows) {
+  const h = `<tr><th>#</th>${cols.map(([t,,c]) => `<th class="${c === "l" || c === "al" ? "l" : ""}">${t}</th>`).join("")}</tr>`;
+  const b = rows.map((r, i) => `<tr><td>${i + 1}</td>${cols.map(([, k, c]) => {
+    const v = r[k];
+    if (c === "nota") return notaCell(v);
+    if (c === "al") return `<td class="al">${(v || []).join("; ")}</td>`;
+    if (c === "tk") return `<td class="tk l">${v}</td>`;
+    if (c === "l") return `<td class="l">${v ?? "–"}</td>`;
+    return `<td>${fmt(v)}</td>`;
+  }).join("")}</tr>`).join("");
+  return h + b;
+}
+const fundCats = Object.keys(D.fundos).filter((k) => k !== "Investimento no exterior");
+const etfTipos = ["ações exterior", "renda fixa exterior", "cripto", "renda com opções"];
+const TABS = [
+  { id: "acoes", label: "Ações", crit: "Ações não financeiras com liquidez ≥ R$ 5 mi/dia. Valuation 30% (1/P/L, P/VP, EBIT/EV) · rentabilidade 30% (ROE, ROIC, margem) · dividendos 15% · saúde 15% (dívida líquida/PL, liquidez corrente) · crescimento 10%. Percentis dentro do setor ou do macrossetor.",
+    rows: () => D.acoes.top, cols: colsAcao, univ: () => `Universo: ${D.acoes.universo} ações elegíveis (inclui financeiras, ranqueadas na aba ao lado).` },
+  { id: "bancos", label: "Bancos e seguros", crit: "Modelo para financeiras (Damodaran): ROE/(P/VP) 40% · ROE 25% · DY 20% · P/L 15%. EV/EBIT, ROIC e dívida não se aplicam a bancos.",
+    rows: () => D.acoes.financeiras, cols: colsAcao, univ: () => "Universo: bancos, seguradoras e serviços financeiros com liquidez ≥ R$ 5 mi/dia." },
+  { id: "small", label: "Small caps", crit: "Universo oficial: carteira do índice Small Cap (SMLL) da B3 em 30/11/26, excluindo financeiras. Mesmos critérios das ações, com liquidez mínima de R$ 1 mi/dia.",
+    rows: () => D.small.top, cols: colsAcao, univ: () => `Critério: ${D.small.criterio}. ${D.small.universo} com dados e lucro positivo.` },
+  { id: "fiis", label: "FIIs", crit: "DY 12m 25% (teto 14%) · P/VP 20% · liquidez 15% · volatilidade 15% · patrimônio 10% · nº de imóveis 10% (tijolo) ou nº de cotistas 10% (papel e FoF) · taxa 5%. Percentis dentro do segmento.",
+    rows: () => D.fiis.top, cols: colsFii, univ: () => `Universo: ${D.fiis.universo} FIIs que passaram nos filtros.` },
+  { id: "fundos", label: "Fundos", crit: "Fundos abertos da CVM para o público geral, com PL ≥ R$ 100 mi, ≥ 100 cotistas e 12 meses de cotas. Sharpe sobre o CDI 35% · retorno 12m 30% · queda máxima 20% · patrimônio 15%, dentro de cada categoria.",
+    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até 26/11/2026.` },
+  { id: "intl", label: "Internacionais", crit: "ETFs listados na B3 que seguem índices estrangeiros, com negociação ≥ R$ 1 mi/dia e PL ≥ R$ 50 mi. Custo 40% · liquidez 33% · patrimônio 27%. O retorno passado é exibido, mas não entra na nota: em ETF de índice, o que se compara é a qualidade do veículo.",
+    select: [...etfTipos.map((t) => "ETF: " + t), "Fundos CVM: investimento no exterior"],
+    rows: (k) => k.startsWith("ETF: ") ? E[k.slice(5)].top.slice(0, 10) : D.fundos["Investimento no exterior"].top,
+    cols: (k) => k.startsWith("ETF: ") ? colsEtf : colsFundo,
+    univ: (k) => k.startsWith("ETF: ") ? `${E[k.slice(5)].elegiveis} de ${E[k.slice(5)].total} ETFs desse tipo passaram nos filtros. Liquidez: COTAHIST B3 (média de 10/2026). Taxa e PL: base manual.` : `${D.fundos["Investimento no exterior"].n} fundos na categoria (CVM).` },
+];
+let cur = "acoes", sub = {};
+try { cur = localStorage.getItem("tab") || cur; } catch (e) {}
+function render() {
+  const t = TABS.find((x) => x.id === cur) || TABS[0];
+  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.id === t.id));
+  document.getElementById("crit").textContent = t.crit;
+  const ex = document.getElementById("extra");
+  let k = null;
+  if (t.select) {
+    k = sub[t.id] || t.select[0];
+    ex.innerHTML = `<label class="crit" for="sel-${t.id}">Categoria </label><select id="sel-${t.id}">${t.select.map((s) => `<option${s === k ? " selected" : ""}>${s}</option>`).join("")}</select>`;
+    ex.querySelector("select").onchange = (e) => { sub[t.id] = e.target.value; render(); };
+  } else ex.innerHTML = "";
+  const cols = typeof t.cols === "function" ? t.cols(k) : t.cols;
+  document.getElementById("tb").innerHTML = table(cols, t.rows(k));
+  document.getElementById("univ").textContent = t.univ(k);
+}
+document.getElementById("tabs").innerHTML = TABS.map((t) => `<button role="tab" data-id="${t.id}">${t.label}</button>`).join("");
+document.querySelectorAll("#tabs button").forEach((b) => b.onclick = () => { cur = b.dataset.id; try { localStorage.setItem("tab", cur); } catch (e) {} render(); });
+render();
+
+// ---------------- carteira modelo
+const C = {
+ "data_ranking": "2026-11-29",
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "max_alertas": 1,
+  "pesos_segmento": {
+   "acoes": 1,
+   "bancos": 1,
+   "small": 1,
+   "fiis": 1,
+   "fundos": 1,
+   "intl": 1
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 80,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 75,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 73.91,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 72.81,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 72.34,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "PINE4",
+     "nome": "PINE4",
+     "grupo": "Bancos",
+     "nota": 80.5,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 77.5,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "WIZC3",
+     "nome": "WIZC3",
+     "grupo": "Previdência e Seguros",
+     "nota": 76.25,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 72.5,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "BMGB4",
+     "nome": "BMGB4",
+     "grupo": "Bancos",
+     "nota": 72.5,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 85,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ]
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 72.5,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "PGMN3",
+     "nome": "PGMN3",
+     "grupo": "Comércio e Distribuição",
+     "nota": 71.88,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 69.32,
+     "posicao": 8,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ]
+    },
+    {
+     "id": "INTB3",
+     "nome": "INTB3",
+     "grupo": "Computadores e Equipamentos",
+     "nota": 66.59,
+     "posicao": 9,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "GGRC11",
+     "nome": "GGRC11",
+     "grupo": "Logística",
+     "nota": 84.56,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 74.35,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ]
+    },
+    {
+     "id": "PMLL11",
+     "nome": "PMLL11",
+     "grupo": "Shoppings",
+     "nota": 69,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "XPML11",
+     "nome": "XPML11",
+     "grupo": "Shoppings",
+     "nota": 67,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "JSAF11",
+     "nome": "JSAF11",
+     "grupo": "Fundo de fundos",
+     "nota": 66.67,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Fundos",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "51.253.495/0001-00",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 90.4,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 4.2,
+     "alertas": []
+    },
+    {
+     "id": "24.773.832/0001-09",
+     "nome": "ARTESANAL FUNDO DE INVESTIMENTO DE RENDA FIXA",
+     "grupo": "RF soberano / grau de inv. / inflação",
+     "nota": 91.4,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 4.2,
+     "alertas": []
+    },
+    {
+     "id": "32.387.924/0001-89",
+     "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS",
+     "grupo": "RF crédito privado",
+     "nota": 95,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 4.2,
+     "alertas": []
+    },
+    {
+     "id": "06.015.368/0001-00",
+     "nome": "BB MULTIMERCADO LP JUROS E MOEDAS FIC FIF",
+     "grupo": "Multimercado",
+     "nota": 92.7,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 4.2,
+     "alertas": []
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 16.7,
+   "ativos": [
+    {
+     "id": "SPXR11",
+     "nome": "SPXR11",
+     "grupo": "S&P 500",
+     "nota": 87.5,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "TECK11",
+     "nome": "TECK11",
+     "grupo": "NYSE FANG+ Index",
+     "nota": 76.6,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "WRLD11",
+     "nome": "WRLD11",
+     "grupo": "Global",
+     "nota": 57.9,
+     "posicao": 8,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "NASD11",
+     "nome": "NASD11",
+     "grupo": "Nasdaq-100",
+     "nota": 53.3,
+     "posicao": 9,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    },
+    {
+     "id": "UTEC11",
+     "nome": "UTEC11",
+     "grupo": "Bloomberg US 3000 Technology Index",
+     "nota": 31.6,
+     "posicao": 13,
+     "situacao": "inicial",
+     "peso": 3.3,
+     "alertas": []
+    }
+   ]
+  }
+ },
+ "mudancas": []
+};
+const segs = Object.keys(C.segmentos);
+let pesos = Object.fromEntries(segs.map((k) => [k, 1]));
+try { const s = JSON.parse(localStorage.getItem("pesos") || "null"); if (s) segs.forEach((k) => { if (typeof s[k] === "number") pesos[k] = s[k]; }); } catch (e) {}
+document.getElementById("sliders").innerHTML = segs.map((k) =>
+  `<label for="w-${k}">${C.segmentos[k].nome} <span id="wv-${k}"></span><input type="range" id="w-${k}" min="0" max="4" step="0.5" value="${pesos[k]}"></label>`).join("");
+segs.forEach((k) => document.getElementById("w-" + k).oninput = (e) => { pesos[k] = +e.target.value; try { localStorage.setItem("pesos", JSON.stringify(pesos)); } catch (err) {} renderC(); });
+function renderC() {
+  const tot = segs.reduce((s, k) => s + pesos[k], 0) || 1;
+  let h = `<tr><th class="l">Ativo</th><th class="l">Grupo</th><th>Nota</th><th>Posição no ranking</th><th>Peso %</th><th class="l">Situação</th><th class="l">Alertas</th></tr>`, n = 0;
+  for (const k of segs) {
+    const s = C.segmentos[k], ws = pesos[k] / tot * 100;
+    document.getElementById("wv-" + k).textContent = fmt(ws, 1) + "%";
+    if (!ws) continue;
+    h += `<tr><td class="seg" colspan="7">${s.nome} · ${fmt(ws, 1)}%</td></tr>`;
+    for (const a of s.ativos) { n++;
+      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome}</td><td class="l">${a.grupo}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${a.alertas.join("; ")}</td></tr>`; }
+  }
+  document.getElementById("ctb").innerHTML = h;
+  document.getElementById("csum").textContent = `${n} ativos · ranking de ${C.data_ranking.split("-").reverse().join("/")} · pesos iguais dentro de cada segmento`;
+}
+renderC();
+document.getElementById("cmud").innerHTML = C.mudancas.length
+  ? `<div class="tbl"><table><tr><th class="l">Segmento</th><th class="l">Movimento</th><th class="l">Ativo</th><th class="l">Motivo</th></tr>${C.mudancas.map((m) => `<tr><td class="l">${m.segmento}</td><td class="l">${m.tipo}</td><td class="l">${m.ativo}</td><td class="l">${m.motivo}</td></tr>`).join("")}</table></div>`
+  : `<p class="crit">Nenhuma troca nesta revisão: todos os ativos continuam dentro das regras.</p>`;
+</script>
+</html>

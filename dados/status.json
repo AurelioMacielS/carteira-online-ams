@@ -1,0 +1,15 @@
+{
+ "smll": {
+  "ok": true,
+  "data": "2026-11-29",
+  "ativos": 103,
+  "carteira": "30/11/26"
+ },
+ "etf_liquidez": {
+  "ok": true,
+  "data": "2026-11-29",
+  "mes": "10/2026",
+  "pregoes": 21,
+  "etfs_com_negocios": 62
+ }
+}

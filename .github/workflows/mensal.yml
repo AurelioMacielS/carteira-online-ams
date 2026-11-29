@@ -1,0 +1,57 @@
+name: Atualização mensal
+
+on:
+  schedule:
+    - cron: "0 12 3 * *"     # dia 3 de cada mês, 09h de Brasília (dá tempo de a B3 publicar o COTAHIST do mês)
+  workflow_dispatch: {}       # botão "Run workflow" para rodar quando quiser
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mensal
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar dependências Python
+        run: pip install requests pandas lxml openpyxl
+
+      - name: Coletar ações, FIIs e fundos (Fundamentus, Funds Explorer, CVM, BCB)
+        run: python coleta/coletar.py
+
+      - name: Coletar dados oficiais da B3 (SMLL e liquidez dos ETFs)
+        run: node coleta/b3.mjs
+
+      - name: Ranking, carteira e página
+        run: |
+          MES=$(date +%Y-%m)
+          ANT=$(ls historico/carteira_*.json 2>/dev/null | grep -v "carteira_${MES}.json" | sort | tail -1 || true)
+          echo "Carteira anterior: ${ANT:-nenhuma}"
+          mkdir -p saida
+          node motor/ranking_v2.mjs dados saida/resultado.json dados/smll.txt
+          ETFS=dados/etfs.csv; [ -f "$ETFS" ] || ETFS=dados/etfs_base.csv
+          node motor/etf_v2.mjs "$ETFS" saida/etf.json
+          node motor/carteira.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json" $ANT
+          cp saida/resultado.json "historico/ranking_${MES}.json"
+          node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
+
+      - name: Salvar no repositório (publica no GitHub Pages)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados historico docs
+          git commit -m "Atualização mensal $(date +%Y-%m)" || echo "Nada mudou"
+          git push
