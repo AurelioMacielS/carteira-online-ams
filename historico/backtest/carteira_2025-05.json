@@ -32,17 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 77.1,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 24.75
-    },
-    {
      "id": "ISAE4",
      "nome": "ISAE4",
      "grupo": "Energia Elétrica",
@@ -85,6 +74,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 5.56
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 61.48,
+     "posicao": 23,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 5.13
     }
    ]
   },
@@ -176,6 +176,17 @@
      "preco": 16.19
     },
     {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 76.78,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 24.75
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -196,17 +207,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 7.04
-    },
-    {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 78.38,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 7.5
     }
    ]
   },

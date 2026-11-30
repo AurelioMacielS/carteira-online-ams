@@ -232,15 +232,17 @@
      "preco": 101.19
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 71.75,
-     "posicao": 2,
+     "nota": 65.33,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 90.84
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 97.8
     },
     {
      "id": "HGRU11",
@@ -257,7 +259,7 @@
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 73.22,
+     "nota": 74.65,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
@@ -287,7 +289,7 @@
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 28.5,
      "alertas": [],
      "preco": null
@@ -349,8 +351,8 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "CPLE6",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "ativo": "SLCE3",
+   "motivo": "caiu para #26 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -368,6 +370,18 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "BCFF11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "Tesouro Selic 2024",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "Tesouro Selic 2025",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

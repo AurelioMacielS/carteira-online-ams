@@ -3,6 +3,7 @@
 // Só títulos sem cupom (Selic, IPCA+ principal, Prefixado): o retorno de quem segura o título é a variação do PU.
 import fs from "node:fs";
 import path from "node:path";
+import { addMeses } from "./pit.mjs";
 
 export const URL_TESOURO = "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv";
 export const CUSTODIA_AA = 0.002;          // taxa de custódia da B3: 0,20% ao ano sobre o saldo
@@ -31,7 +32,7 @@ export function carregarTesouro(arq = "cache/tesouro/precos.csv") {
   return series;
 }
 export function puEm(serie, D) { let r = NaN; for (const [d, pu] of serie?.s || []) { if (d <= D) r = pu; else break; } return r; }
-const addAnos = (D, a) => { const d = new Date(D + "T00:00:00Z"); d.setUTCMonth(d.getUTCMonth() + Math.round(a * 12)); return d.toISOString().slice(0, 10); };
+const addAnos = (D, a) => addMeses(D, Math.round(a * 12));
 // títulos de referência em D: Selic de 2–3 anos, IPCA+ perto de 5 anos, Prefixado perto de 3 anos (que estavam à venda em D)
 export function referenciasEm(series, D) {
   const alvo = { selic: 2.5, ipca: 5, pre: 3 }, out = {};

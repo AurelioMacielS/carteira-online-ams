@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import readline from "node:readline";
 import { CACHE, painelPrecos, demonstracoes, indicadoresEmpresa, precoEm, negociacao, volatilidade, lerProventos, somaProventos, num, ok,
-  eventosSocietarios, ajustarProventos } from "../motor/pit.mjs";
+  eventosSocietarios, ajustarProventos, addMeses } from "../motor/pit.mjs";
 import { carregarTesouro, referenciasEm, nivelTesouroEm } from "../motor/tesouro.mjs";
 
 async function* linhas(f) { for await (const l of readline.createInterface({ input: fs.createReadStream(f, { encoding: "latin1" }), crlfDelay: Infinity })) yield l; }
@@ -14,7 +14,6 @@ async function lerCsv(f, filtro) {
   for await (const l of linhas(f)) { const v = l.split(";"); if (!h) { h = v; continue; } const o = {}; h.forEach((k, i) => (o[k] = v[i])); if (!filtro || filtro(o)) out.push(o); }
   return out;
 }
-const addMeses = (D, m) => { const d = new Date(D + "T00:00:00Z"); d.setUTCMonth(d.getUTCMonth() + m); return d.toISOString().slice(0, 10); };
 // momento 12-1: retorno de D−12 meses até D−1 mês (ignora o último mês, padrão da literatura de fatores)
 export const momento = (s, D) => { const a = precoEm(s, addMeses(D, -12)), b = precoEm(s, addMeses(D, -1)); return a > 0 && b > 0 ? (b / a - 1) * 100 : NaN; };
 const r2 = (x, n = 2) => (ok(x) ? +x.toFixed(n) : "");
@@ -91,6 +90,9 @@ export function acoesEm(ctx, D) {
     if (pl > 0 && ((cotEpoca / (acoesPorUnit[t] || 1)) * qtd / 1000) / pl < 0.02) qtd *= 1000;
     // unit = pacote de n ações: o valor de mercado usa o preço por ação (preço da unit ÷ n)
     const mcap = (cotEpoca / (acoesPorUnit[t] || 1)) * qtd / 1000;                // R$ mil
+    // P/VP acima de 30 é sinal de base trocada (cotação por lote de mil ações no COTAHIST, unit com composição antiga):
+    // sem valor de mercado confiável, a ação fica fora do mês (e não distorce a regra das small caps)
+    if (pl > 0 && mcap / pl > 30) continue;
     const divida = (b["2.01.04"] || 0) + (b["2.02.01"] || 0), caixa = (b["1.01.01"] || 0) + (b["1.01.02"] || 0);
     const ev = mcap + divida - caixa;
     // DY: 12 meses e, para a nota, mediana de 3 janelas de 12 meses (metodologia do IDIV)
@@ -109,7 +111,7 @@ export function acoesEm(ctx, D) {
     if (ie.anual) fund.push({ ticker: t, cnpj, exercicio: ie.dfp.ref.slice(0, 4), ...ie.anual });
     empresas[t.slice(0, 4)] = Math.max(empresas[t.slice(0, 4)] || 0, mcap);
   }
-  for (const [t, n] of Object.entries(neg3)) negs.push({ ticker: t, presenca: n.presenca, vol_medio_mi: n.vol_dia / 1e6, preco_medio: n.preco_medio, fech_ultimo: precoEm(painel[t], D) });
+  for (const [t, n] of Object.entries(neg3)) negs.push({ ticker: t, presenca: n.presenca, vol_medio_mi: n.vol_dia / 1e6, preco_medio: n.preco_medio / fatorPosterior(ctx, t, D), fech_ultimo: precoEm(painel[t], D) / fatorPosterior(ctx, t, D) });
   // SMLL pela regra da B3: fora do grupo que soma 85% do valor de mercado (aproximação: uma linha por empresa, maior classe)
   const ord = Object.entries(empresas).sort((a, b) => b[1] - a[1]), tot = ord.reduce((s, [, v]) => s + v, 0);
   let acum = 0; const grandes = new Set();
@@ -125,28 +127,28 @@ async function carregarFiis() {
   for (const a of anos()) {
     const dir = path.join(CACHE, `fii_mensal_${a}`);
     for (const o of await lerCsv(path.join(dir, `inf_mensal_fii_geral_${a}.csv`))) {
-      const t = isin(o.Codigo_ISIN); if (t) tk[o.CNPJ_Fundo_Classe] = t;
-      const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia;
+      const t = isin(o.Codigo_ISIN); if (t) tk[(o.CNPJ_Fundo_Classe ?? o.CNPJ_Fundo)] = t;
+      const k = (o.CNPJ_Fundo_Classe ?? o.CNPJ_Fundo) + "|" + o.Data_Referencia;
       if (!entrega[k] || +o.Versao > entrega[k].v) entrega[k] = { v: +o.Versao, d: o.Data_Entrega, cotas: num(o.Quantidade_Cotas_Emitidas) };
     }
     for (const o of await lerCsv(path.join(dir, `inf_mensal_fii_complemento_${a}.csv`))) {
-      const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia;
+      const k = (o.CNPJ_Fundo_Classe ?? o.CNPJ_Fundo) + "|" + o.Data_Referencia;
       if (!comp[k] || +o.Versao >= comp[k].v) comp[k] = { v: +o.Versao, cot: num(o.Total_Numero_Cotistas), vp: num(o.Valor_Patrimonial_Cotas),
         pl: num(o.Patrimonio_Liquido), dy: ((x) => (x > 0.3 ? x / 100 : x))(num(o.Percentual_Dividend_Yield_Mes)),   // > 30% ao mês = veio em %
         tx: ((x) => (x > 0.05 ? x / 100 : x))(num(o.Percentual_Despesas_Taxa_Administracao)) };
     }
     for (const o of await lerCsv(path.join(dir, `inf_mensal_fii_ativo_passivo_${a}.csv`))) {
-      const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia, n = (x) => num(o[x]) || 0, tot = n("Total_Investido");
+      const k = (o.CNPJ_Fundo_Classe ?? o.CNPJ_Fundo) + "|" + o.Data_Referencia, n = (x) => num(o[x]) || 0, tot = n("Total_Investido");
       if (tot > 0 && (!atv[k] || +o.Versao >= atv[k].v)) atv[k] = { v: +o.Versao, rend: n("Rendimentos_Distribuir"), imov: (n("Direitos_Bens_Imoveis") + n("Acoes_Sociedades_Atividades_FII") + n("Cotas_Sociedades_Atividades_FII")) / tot,
         rec: (n("CRI") + n("CRI_CRA") + n("LCI") + n("LCI_LCA") + n("Letras_Hipotecarias") + n("LIG")) / tot, fii: n("FII") / tot };
     }
     const dt = path.join(CACHE, `fii_trim_${a}`);
     const entT = {};
-    for (const o of await lerCsv(path.join(dt, `inf_trimestral_fii_geral_${a}.csv`))) { const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia + "|" + o.Versao; entT[k] = o.Data_Entrega; }
+    for (const o of await lerCsv(path.join(dt, `inf_trimestral_fii_geral_${a}.csv`))) { const k = (o.CNPJ_Fundo_Classe ?? o.CNPJ_Fundo) + "|" + o.Data_Referencia + "|" + o.Versao; entT[k] = o.Data_Entrega; }
     for (const o of await lerCsv(path.join(dt, `inf_trimestral_fii_imovel_${a}.csv`), (o) => /renda/i.test(o.Classe || ""))) {
-      const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia + "|" + o.Versao;
+      const k = (o.CNPJ_Fundo_Classe ?? o.CNPJ_Fundo) + "|" + o.Data_Referencia + "|" + o.Versao;
       const fr = (x) => { const v = num(x) || 0; return v >= 1 ? v / 100 : v; };
-      const r = (tri[k] ||= { cnpj: o.CNPJ_Fundo_Classe, ref: o.Data_Referencia, v: +o.Versao, entrega: entT[k], w: 0, vac: 0, inad: 0, max: 0, n: 0, sv: 0, si: 0 });
+      const r = (tri[k] ||= { cnpj: (o.CNPJ_Fundo_Classe ?? o.CNPJ_Fundo), ref: o.Data_Referencia, v: +o.Versao, entrega: entT[k], w: 0, vac: 0, inad: 0, max: 0, n: 0, sv: 0, si: 0 });
       const w = num(o.Percentual_Receitas_FII) || 0;
       r.w += w; r.vac += w * fr(o.Percentual_Vacancia); r.inad += w * fr(o.Percentual_Inadimplencia); r.max = Math.max(r.max, w); r.n++;
       r.sv += fr(o.Percentual_Vacancia); r.si += fr(o.Percentual_Inadimplencia);

@@ -29,7 +29,7 @@
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "TGMA3",
@@ -38,7 +38,7 @@
      "nota": 75.52,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -51,7 +51,7 @@
      "nota": 64.69,
      "posicao": 17,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 28
     },
@@ -62,7 +62,7 @@
      "nota": 89.11,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 30.65
     },
@@ -73,7 +73,7 @@
      "nota": 75.66,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 4.495
     },
@@ -84,7 +84,7 @@
      "nota": 64.32,
      "posicao": 18,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 21.41
     }
@@ -92,7 +92,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "BBSE3",
@@ -101,7 +101,7 @@
      "nota": 70.5,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 27.83
     },
@@ -112,7 +112,7 @@
      "nota": 76,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 27.015
     },
@@ -123,7 +123,7 @@
      "nota": 85.63,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 14.26
     },
@@ -134,7 +134,7 @@
      "nota": 46,
      "posicao": 10,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 5.37
     },
@@ -145,7 +145,7 @@
      "nota": 73.13,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -155,7 +155,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.4,
+   "peso": 12.9,
    "ativos": [
     {
      "id": "CVCB3",
@@ -164,7 +164,7 @@
      "nota": 68.97,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 20.8
     },
@@ -175,7 +175,7 @@
      "nota": 71.78,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 9.22
     },
@@ -186,7 +186,7 @@
      "nota": 70.3,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 28
     },
@@ -197,7 +197,7 @@
      "nota": 70.49,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 21.03
     },
@@ -208,7 +208,7 @@
      "nota": 69.59,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -218,12 +218,68 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
-   "ativos": []
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 60.08,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 88.03
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 74.29,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 91
+    },
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.67,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 109.5
+    },
+    {
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 68.02,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 114.55
+    },
+    {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 43.04,
+     "posicao": 24,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 116.5
+    }
+   ]
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.2,
+   "peso": 28.5,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2023",
@@ -232,7 +288,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 36.2,
+     "peso": 28.5,
      "alertas": [],
      "preco": null
     }
@@ -240,7 +296,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 27.3,
+   "peso": 21.5,
    "ativos": [
     {
      "id": "IVVB11",
@@ -249,7 +305,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.3,
+     "peso": 21.5,
      "alertas": [],
      "preco": 183.68
     }

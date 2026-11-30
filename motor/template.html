@@ -118,7 +118,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
         <li>Um ativo aparece em um só segmento. Se já está em Ações, a lista de small caps passa para o próximo.</li>
       </ul></div>
       <div><h3>Regras da revisão</h3><ul>
-        <li><strong>Revisão completa a cada trimestre</strong> (janeiro, abril, julho e outubro). Com custos e IR, trocar a cada 3 meses rendeu quase o mesmo que todo mês na simulação desde 2012, com menos giro e menos custo. Nos outros meses, só sai quem passa a ter 2+ alertas ou deixa de ser negociado.</li>
+        <li><strong>Revisão completa a cada trimestre</strong> (janeiro, abril, julho e outubro). Com custos e IR, trocar a cada 3 meses rendeu mais do que todo mês na simulação desde 2012, com menos giro e menos custo. Nos outros meses, só sai quem passa a ter 2+ alertas ou deixa de ser negociado.</li>
         <li><strong>Fica</strong> enquanto continuar no top 10 do segmento e sem alertas excessivos.</li>
         <li><strong>Sai</strong> quando cai para fora do top 10, some do ranking ou passa a ter 2+ alertas.</li>
         <li><strong>Troca por destaque</strong> só quando um novo ativo tem nota pelo menos 10 pontos acima do mais fraco da carteira. A margem evita trocas por oscilação pequena.</li>
@@ -173,7 +173,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
 
   <section id="evidencia">
     <h2>Evidência de cada critério</h2>
-    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados com 2025. No histórico longo, o período antes de 2020 serve de teste fora da amostra: ali a nota ajudou pouco (IC perto de zero) e o valuation quase não funcionou; depois de 2020, todos os grupos principais ajudaram.</p>
+    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados com 2025. No histórico longo, o período antes de 2020 serve de teste fora da amostra: ali a nota ajudou pouco (IC +0,011) e o valuation não ajudou (IC 0,000); baixa volatilidade, momento e dividendos foram os que mais ajudaram. Depois de 2020, todos os grupos principais ajudaram.</p>
     <div class="tabs" id="evbtn" role="group" aria-label="Grupo de ativos"></div>
     <div class="tbl"><table id="evtab"></table></div>
     <p class="meta" id="evnota"></p>
@@ -420,7 +420,7 @@ const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["referenc
   const linhas = SERIES.map(([k, , cor, dash]) => `<polyline fill="none" stroke="${cor}" stroke-width="${k === "carteira" ? 2.5 : 1.5}" ${dash ? `stroke-dasharray="${dash}"` : ""} points="${pts[k].map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/><circle cx="${x(n)}" cy="${y(pts[k][n])}" r="3" fill="${cor}"/>`).join("");
   const leg = SERIES.map(([, nome, cor, dash]) => `<span style="display:inline-flex;gap:6px;align-items:center;margin-right:14px;font-size:12px"><svg width="22" height="6"><line x1="0" x2="22" y1="3" y2="3" stroke="${cor}" stroke-width="2" ${dash ? `stroke-dasharray="${dash}"` : ""}/></svg>${nome}</span>`).join("");
   document.getElementById("dchart").innerHTML = `<div>${leg}</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Rentabilidade acumulada, base 100">${ticks}${rot}${linhas}</svg>`;
-  document.getElementById("dtab").innerHTML = `<tr><th class="l">Mês</th><th>Carteira</th><th>Ibovespa</th><th>IFIX</th><th>CDI</th><th>Trocas</th><th class="l">Tipo</th></tr>` +
+  document.getElementById("dtab").innerHTML = `<tr><th class="l">Mês</th><th>Carteira</th><th>Referência</th><th>Ibovespa</th><th>IFIX</th><th>CDI</th><th>Trocas</th><th class="l">Tipo</th></tr>` +
     [...M].reverse().map((m) => `<tr><td class="l">${m.mes.slice(5)}/${m.mes.slice(0, 4)}${m.parcial ? "*" : ""}</td>${SERIES.map(([k]) => `<td class="${cls(m[k])}">${pctf(m[k])}</td>`).join("")}<td>${m.trocas ?? "–"}</td><td class="l"><span class="chip">${m.simulado ? "simulação" : "real"}</span></td></tr>`).join("");
   const MT = DS.metricas || {};
   const linha = (k, nome) => { const x = MT[k] || {}; return `<tr><td class="l">${nome}</td><td class="${cls(x.acumulado)}">${pctf(x.acumulado)}</td><td class="${cls(x.anualizado)}">${pctf(x.anualizado)}</td><td>${pctf(x.volatilidade).replace("+", "")}</td><td class="neg">${pctf(x.maior_queda)}</td><td>${x.sharpe == null ? "–" : fmt(x.sharpe, 2)}</td></tr>`; };

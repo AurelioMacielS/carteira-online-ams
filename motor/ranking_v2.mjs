@@ -63,7 +63,8 @@ const filtroB3 = (t) => !temNeg || (NEG[t] && NEG[t].presenca >= 0.95 && NEG[t].
 const MIN_PARES = 5;
 
 function prepAcoes(raw, liqMin) {
-  let d = raw.filter((r) => r.liq2m_mil * 1e3 >= liqMin && r.setor > 0);
+  // cópias: a passada das small caps não pode sobrescrever nota/base das ações grandes (usadas em SAIDA_COMPLETA)
+  let d = raw.filter((r) => r.liq2m_mil * 1e3 >= liqMin && r.setor > 0).map((r) => ({ ...r }));
   const excl = {
     "lucro negativo/P/L inválido": d.filter((r) => !(r.pl > 0)).length,
     "patrimônio negativo": d.filter((r) => !(r.pl_mil > 0)).length,

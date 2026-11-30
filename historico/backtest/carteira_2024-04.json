@@ -180,17 +180,6 @@
      "preco": 23.92
     },
     {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 70.44,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 9.21
-    },
-    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -213,6 +202,17 @@
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 36.31
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 70.44,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 9.21
     }
    ]
   },
@@ -349,8 +349,8 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "SLCE3",
-   "motivo": "saiu do ranking"
+   "ativo": "VULC3",
+   "motivo": "caiu para #18 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -372,6 +372,12 @@
   },
   {
    "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "SLCE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "FIQE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
@@ -380,6 +386,12 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "TAEE11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "RANI3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

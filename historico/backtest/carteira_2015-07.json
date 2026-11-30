@@ -65,26 +65,28 @@
      "preco": 16.73
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 81.78,
-     "posicao": 1,
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 65.13,
+     "posicao": 8,
      "situacao": "vaga",
      "peso": 2,
-     "alertas": [],
-     "preco": 14.48
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 43.56
     },
     {
-     "id": "ALSC3",
-     "nome": "ALSC3",
-     "grupo": "Comércio (varejo)",
-     "nota": 63.97,
-     "posicao": 10,
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 65.09,
+     "posicao": 9,
      "situacao": "vaga",
      "peso": 2,
      "alertas": [],
-     "preco": 14.5
+     "preco": 7.81
     }
    ]
   },
@@ -156,67 +158,65 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 74.37,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 14.48
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
      "nota": 69.95,
-     "posicao": 7,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 12.15
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 67.29,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 7.81
-    },
-    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
      "nota": 73.5,
-     "posicao": 5,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 14.38
     },
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 67.18,
-     "posicao": 9,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 68.5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 43.56
+     "alertas": [],
+     "preco": 21.4
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 79.32,
-     "posicao": 1,
+     "id": "CGAS5",
+     "nome": "CGAS5",
+     "grupo": "Gás",
+     "nota": 68.75,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
-     "preco": 11.86
+     "preco": 42.5
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -270,25 +270,25 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "EZTC3",
+   "ativo": "VIVT4",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "ALSC3",
+   "ativo": "MRVE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "CLSC4",
-   "motivo": "saiu do ranking"
+   "ativo": "TOTS3",
+   "motivo": "caiu para #11 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "CMIG4",
+   "ativo": "CGAS5",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

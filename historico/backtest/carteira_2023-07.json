@@ -221,26 +221,26 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 65.76,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 85.24
-    },
-    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 80.38,
+     "nota": 82.05,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 116.57
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.03,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 89.29
     },
     {
      "id": "BCFF11",
@@ -374,13 +374,13 @@
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "VILG11",
-   "motivo": "caiu para #22 (fora do top 10)"
+   "motivo": "caiu para #20 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "HGRU11",
-   "motivo": "caiu para #33 (fora do top 10)"
+   "ativo": "IRDM11",
+   "motivo": "caiu para #11 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
@@ -393,6 +393,12 @@
    "tipo": "entra",
    "ativo": "KNCR11",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Internacionais (ETFs)",
+   "tipo": "sai",
+   "ativo": "WRLD11",
+   "motivo": "saiu do ranking"
   }
  ]
 }

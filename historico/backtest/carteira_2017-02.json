@@ -43,19 +43,6 @@
      "preco": 21.46
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 68.35,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 20.61
-    },
-    {
      "id": "SAPR4",
      "nome": "SAPR4",
      "grupo": "Água e Saneamento",
@@ -78,17 +65,28 @@
      "preco": 14.67
     },
     {
-     "id": "CSAN3",
-     "nome": "CSAN3",
-     "grupo": "Petróleo e Gás",
-     "nota": 64.76,
-     "posicao": 9,
-     "situacao": "vaga",
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 67.27,
+     "posicao": 6,
+     "situacao": "mantido",
      "peso": 2,
      "alertas": [
-      "receita caiu em 5 anos"
+      "liquidez corrente < 1"
      ],
-     "preco": 40.27
+     "preco": 46.67
+    },
+    {
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 67.58,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.76
     }
    ]
   },
@@ -158,11 +156,22 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 65.62,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 18.26
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
      "nota": 67.08,
-     "posicao": 7,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -172,53 +181,42 @@
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 65.23,
-     "posicao": 10,
+     "nota": 70.15,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 21.27
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 78.35,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 12.76
-    },
-    {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 68.95,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 23.88
-    },
-    {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 69.99,
-     "posicao": 3,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 65.95,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 46.67
+     "preco": 20.61
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 61.51,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 8.696667
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -266,7 +264,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "CSAN3",
+   "ativo": "MRVE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

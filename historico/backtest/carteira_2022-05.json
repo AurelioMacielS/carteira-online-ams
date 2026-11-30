@@ -43,6 +43,17 @@
      "preco": 19.77
     },
     {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 72.08,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 52.91
+    },
+    {
      "id": "LOGG3",
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
@@ -74,19 +85,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 24.9
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 67.62,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 7.44
     }
    ]
   },
@@ -191,17 +189,6 @@
      "preco": 23.78
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 75.42,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 52.91
-    },
-    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -211,6 +198,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 4.9
+    },
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 77.33,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 14.42
     }
    ]
   },
@@ -230,15 +228,17 @@
      "preco": 102.37
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 68.9,
-     "posicao": 5,
+     "nota": 62.84,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 94.89
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 99.9
     },
     {
      "id": "HSML11",
@@ -266,7 +266,7 @@
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 72.15,
+     "nota": 73.58,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,

@@ -54,28 +54,6 @@
      "preco": 11.82
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 65.15,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 14.71
-    },
-    {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 81.9,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 16.14
-    },
-    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
@@ -85,6 +63,30 @@
      "peso": 2,
      "alertas": [],
      "preco": 32.76
+    },
+    {
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 70.04,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 23.41
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.15,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 14.71
     }
    ]
   },
@@ -156,6 +158,17 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 74.76,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 16.14
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -191,19 +204,6 @@
      "preco": 23.56
     },
     {
-     "id": "BRKM5",
-     "nome": "BRKM5",
-     "grupo": "Químicos",
-     "nota": 70.15,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 23.41
-    },
-    {
      "id": "ENBR3",
      "nome": "ENBR3",
      "grupo": "Energia Elétrica",
@@ -218,7 +218,7 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -271,14 +271,26 @@
   },
   {
    "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "EZTC3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "tipo": "sai",
+   "ativo": "TOTS3",
+   "motivo": "caiu para #32 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "MPLU3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "BRKM5",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "HGTX3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -308,8 +320,8 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "MULT3",
-   "motivo": "caiu para #36 (fora do top 10)"
+   "ativo": "CVCB3",
+   "motivo": "caiu para #23 (fora do top 10)"
   },
   {
    "segmento": "Small caps",

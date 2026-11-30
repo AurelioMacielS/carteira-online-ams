@@ -65,6 +65,17 @@
      "preco": 36.37
     },
     {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 83.29,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 45.03
+    },
+    {
      "id": "LOGG3",
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
@@ -74,17 +85,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 25.29
-    },
-    {
-     "id": "LAVV3",
-     "nome": "LAVV3",
-     "grupo": "Construção Civil",
-     "nota": 77.82,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 5.19
     }
    ]
   },
@@ -202,15 +202,15 @@
      "preco": 24.66
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 83.92,
-     "posicao": 1,
-     "situacao": "mantido",
+     "id": "BOAS3",
+     "nome": "BOAS3",
+     "grupo": "Tecnologia",
+     "nota": 71.97,
+     "posicao": 7,
+     "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
-     "preco": 45.03
+     "preco": 6
     }
    ]
   },
@@ -222,7 +222,7 @@
      "id": "KNIP11",
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
-     "nota": 70.27,
+     "nota": 70.35,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,
@@ -230,22 +230,24 @@
      "preco": 105.2
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 68.71,
-     "posicao": 3,
+     "nota": 74.49,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 95.96
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 102.95
     },
     {
      "id": "HSML11",
      "nome": "HSML11",
      "grupo": "Shoppings",
      "nota": 64.27,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [
@@ -258,22 +260,22 @@
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
      "nota": 64.55,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 118.24
     },
     {
-     "id": "BCFF11",
-     "nome": "BCFF11",
-     "grupo": "Fundo de fundos",
-     "nota": 62.06,
+     "id": "TRXF11",
+     "nome": "TRXF11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 61.63,
      "posicao": 9,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [],
-     "preco": 70.71
+     "preco": 101.07
     }
    ]
   },
@@ -335,7 +337,7 @@
      "id": "NASD11",
      "nome": "NASD11",
      "grupo": "Nasdaq-100",
-     "nota": 40,
+     "nota": 46.6,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 4.3,
@@ -346,7 +348,7 @@
      "id": "ACWI11",
      "nome": "ACWI11",
      "grupo": "Global",
-     "nota": 33.2,
+     "nota": 26.6,
      "posicao": 5,
      "situacao": "mantido",
      "peso": 4.3,
@@ -372,13 +374,13 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "LOGG3",
+   "ativo": "SLCE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "LAVV3",
+   "ativo": "LOGG3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -394,15 +396,27 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "BMOB3",
+   "motivo": "caiu para #26 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "BOAS3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "LVBI11",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "motivo": "caiu para #18 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
-   "ativo": "BCFF11",
+   "ativo": "TRXF11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

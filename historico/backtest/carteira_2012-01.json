@@ -57,7 +57,7 @@
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
-     "nota": 72.41,
+     "nota": 72.49,
      "posicao": 4,
      "situacao": "inicial",
      "peso": 2.8,
@@ -129,7 +129,7 @@
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 57,
+     "nota": 51.25,
      "posicao": 4,
      "situacao": "inicial",
      "peso": 2.8,
@@ -137,15 +137,15 @@
      "preco": 11.28
     },
     {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 55,
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 50,
      "posicao": 5,
      "situacao": "inicial",
      "peso": 2.8,
      "alertas": [],
-     "preco": 20
+     "preco": 24.1
     }
    ]
   },
@@ -154,65 +154,65 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "VALE3",
-     "nome": "VALE3",
-     "grupo": "Mineração",
-     "nota": 80.44,
-     "posicao": 1,
-     "situacao": "inicial",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 39.45
-    },
-    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 75.25,
-     "posicao": 3,
+     "nota": 74.84,
+     "posicao": 1,
      "situacao": "inicial",
      "peso": 4.5,
      "alertas": [],
      "preco": 5.48
     },
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 68.88,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 17.91
+    },
+    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
-     "nota": 71.89,
-     "posicao": 6,
+     "nota": 68.39,
+     "posicao": 5,
      "situacao": "inicial",
      "peso": 4.5,
      "alertas": [],
      "preco": 47.7
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 70.9,
-     "posicao": 7,
+     "id": "SSBR3",
+     "nome": "SSBR3",
+     "grupo": "Comércio (varejo)",
+     "nota": 66.29,
+     "posicao": 6,
      "situacao": "inicial",
      "peso": 4.5,
      "alertas": [],
-     "preco": 33.27
+     "preco": 24
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 70.83,
-     "posicao": 8,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 63.06,
+     "posicao": 10,
      "situacao": "inicial",
      "peso": 4.5,
      "alertas": [],
-     "preco": 18.13
+     "preco": 32.46
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -234,7 +234,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },

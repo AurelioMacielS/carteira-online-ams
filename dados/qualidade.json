@@ -11,10 +11,10 @@
   "conferência pvp: 3 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: HBRE3 (86%), VVEO3 (306%), TFCO4 (514%))"
  ],
  "checks": {
-  "acoes.linhas": 339,
+  "acoes.linhas": 338,
   "fiis.linhas": 347,
   "negociacao.linhas": 1040,
-  "fundamentos.linhas": 326,
+  "fundamentos.linhas": 325,
   "acoes.pvp": {
    "avaliados": 161,
    "fora": 1,
@@ -59,7 +59,7 @@
    ]
   },
   "fundamentos.fscore": {
-   "avaliados": 326,
+   "avaliados": 325,
    "fora": 0,
    "exemplos": []
   },

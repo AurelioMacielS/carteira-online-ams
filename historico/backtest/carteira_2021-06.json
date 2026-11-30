@@ -178,6 +178,17 @@
      "preco": 103.41
     },
     {
+     "id": "SHUL4",
+     "nome": "SHUL4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 62.25,
+     "posicao": 18,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 5.225
+    },
+    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -189,19 +200,6 @@
       "receita caiu em 5 anos"
      ],
      "preco": 10.15
-    },
-    {
-     "id": "TASA4",
-     "nome": "TASA4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 67.31,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 25.5
     },
     {
      "id": "LOGG3",
@@ -221,63 +219,59 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 35.86,
-     "posicao": 42,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "inadimplência > 5%"
-     ],
-     "preco": 91.09
-    },
-    {
      "id": "BRCR11",
      "nome": "BRCR11",
      "grupo": "Lajes corporativas",
-     "nota": 52.03,
-     "posicao": 18,
+     "nota": 54.54,
+     "posicao": 21,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 82.9
     },
     {
-     "id": "RECT11",
-     "nome": "RECT11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 50.17,
-     "posicao": 25,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "vacância > 15%"
-     ],
-     "preco": 80.64
-    },
-    {
-     "id": "KNIP11",
-     "nome": "KNIP11",
-     "grupo": "Papel (CRI)",
-     "nota": 72.04,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 109.6
-    },
-    {
-     "id": "BRCO11",
-     "nome": "BRCO11",
+     "id": "XPIN11",
+     "nome": "XPIN11",
      "grupo": "Logística",
-     "nota": 60.93,
-     "posicao": 6,
+     "nota": 65.83,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 109.3
+     "preco": 104.01
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 61.4,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 110.73
+    },
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.77,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 10.57
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 68.26,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 99.8
     }
    ]
   },
@@ -286,12 +280,12 @@
    "peso": 28.5,
    "ativos": [
     {
-     "id": "TD:Tesouro Selic 2024",
-     "nome": "Tesouro Selic 2024",
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 28.5,
      "alertas": [],
      "preco": null
@@ -349,18 +343,6 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "LOGG3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Renda fixa (Tesouro e fundos)",
-   "tipo": "sai",
-   "ativo": "Tesouro Selic 2023",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Renda fixa (Tesouro e fundos)",
-   "tipo": "entra",
-   "ativo": "Tesouro Selic 2024",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

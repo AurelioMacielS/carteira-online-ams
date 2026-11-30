@@ -54,6 +54,19 @@
      "preco": 18.45
     },
     {
+     "id": "BRML3",
+     "nome": "BRML3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.1,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 15.2
+    },
+    {
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
@@ -74,17 +87,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 45.87
-    },
-    {
-     "id": "EVEN3",
-     "nome": "EVEN3",
-     "grupo": "Construção Civil",
-     "nota": 66.55,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 7.16
     }
    ]
   },
@@ -102,6 +104,28 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 14.075
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 58.57,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 8.42
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 41.43,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 32.12
     },
     {
      "id": "BBAS3",
@@ -124,28 +148,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 10.5
-    },
-    {
-     "id": "SULA11",
-     "nome": "SULA11",
-     "grupo": "Previdência e Seguros",
-     "nota": 36.43,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 13.3
-    },
-    {
-     "id": "CIEL3",
-     "nome": "CIEL3",
-     "grupo": "Serviços Financeiros",
-     "nota": 41.43,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 32.12
     }
    ]
   },
@@ -168,53 +170,51 @@
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 71.62,
-     "posicao": 4,
+     "nota": 75.53,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 16.29
     },
     {
-     "id": "BRML3",
-     "nome": "BRML3",
-     "grupo": "Comércio (varejo)",
-     "nota": 70.02,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 15.2
-    },
-    {
-     "id": "VALE3",
-     "nome": "VALE3",
-     "grupo": "Mineração",
-     "nota": 67.93,
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 64.28,
      "posicao": 11,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 33.05
+     "preco": 10.57
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 68.82,
-     "posicao": 9,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 63.09,
+     "posicao": 16,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 19.635
+     "preco": 9
+    },
+    {
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 60.08,
+     "posicao": 22,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 12.6
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -236,7 +236,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },

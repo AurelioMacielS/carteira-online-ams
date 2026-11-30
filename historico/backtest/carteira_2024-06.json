@@ -173,22 +173,11 @@
      "nome": "ALOS3",
      "grupo": "Exploração de Imóveis",
      "nota": 64.54,
-     "posicao": 16,
+     "posicao": 17,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 20.97
-    },
-    {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 68.32,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 8.48
     },
     {
      "id": "FIQE3",
@@ -213,6 +202,17 @@
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 34.28
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 68.32,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 8.48
     }
    ]
   },
@@ -313,7 +313,7 @@
      "id": "XINA11",
      "nome": "XINA11",
      "grupo": "Bloomberg China Large & Mid Cap Net Return Index (CNN Index)",
-     "nota": 19.3,
+     "nota": 16.5,
      "posicao": 7,
      "situacao": "mantido",
      "peso": 4.3,

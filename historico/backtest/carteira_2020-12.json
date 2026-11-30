@@ -29,7 +29,7 @@
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "TGMA3",
@@ -38,7 +38,7 @@
      "nota": 72.27,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -51,7 +51,7 @@
      "nota": 78.55,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 25
     },
@@ -62,7 +62,7 @@
      "nota": 75.6,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 19.89
     },
@@ -73,7 +73,7 @@
      "nota": 63.48,
      "posicao": 17,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 27.2
     },
@@ -84,7 +84,7 @@
      "nota": 74.42,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 14.4
     }
@@ -92,7 +92,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "BBSE3",
@@ -101,7 +101,7 @@
      "nota": 52.5,
      "posicao": 9,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 28.56
     },
@@ -112,7 +112,7 @@
      "nota": 55,
      "posicao": 7,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 23.7
     },
@@ -123,7 +123,7 @@
      "nota": 66.25,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 13.2
     },
@@ -134,7 +134,7 @@
      "nota": 80,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -147,7 +147,7 @@
      "nota": 68.5,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 8.82
     }
@@ -155,7 +155,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.4,
+   "peso": 12.9,
    "ativos": [
     {
      "id": "JHSF3",
@@ -164,7 +164,7 @@
      "nota": 75.77,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 7.34
     },
@@ -173,9 +173,9 @@
      "nome": "ODPV3",
      "grupo": "Saúde",
      "nota": 62.72,
-     "posicao": 16,
+     "posicao": 15,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 13.09
     },
@@ -186,7 +186,7 @@
      "nota": 41.01,
      "posicao": 48,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 4.7475
     },
@@ -195,35 +195,93 @@
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
      "nota": 63.02,
-     "posicao": 15,
+     "posicao": 14,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
      "preco": 17.39
     },
     {
-     "id": "MULT3",
-     "nome": "MULT3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 69.11,
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 67.76,
      "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.3,
+     "situacao": "vaga",
+     "peso": 2.6,
      "alertas": [],
-     "preco": 22.67
+     "preco": 39.31
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
-   "ativos": []
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 69.22,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 87.53
+    },
+    {
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 78.23,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 115.05
+    },
+    {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 66.61,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 103.86
+    },
+    {
+     "id": "MALL11",
+     "nome": "MALL11",
+     "grupo": "Shoppings",
+     "nota": 63.44,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "inadimplência > 5%"
+     ],
+     "preco": 96.04
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 54.89,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 119.32
+    }
+   ]
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.2,
+   "peso": 28.5,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2023",
@@ -232,7 +290,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 36.2,
+     "peso": 28.5,
      "alertas": [],
      "preco": null
     }
@@ -240,7 +298,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 27.3,
+   "peso": 21.5,
    "ativos": [
     {
      "id": "IVVB11",
@@ -249,12 +307,25 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.3,
+     "peso": 21.5,
      "alertas": [],
      "preco": 210
     }
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "MULT3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "UNIP6",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

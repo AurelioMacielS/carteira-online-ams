@@ -184,7 +184,7 @@
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
      "nota": 69,
-     "posicao": 9,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -441,13 +441,13 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "FIQE3",
-   "motivo": "caiu para #16 (fora do top 10)"
+   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "TAEE11",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "motivo": "caiu para #13 (fora do top 10)"
   },
   {
    "segmento": "Small caps",

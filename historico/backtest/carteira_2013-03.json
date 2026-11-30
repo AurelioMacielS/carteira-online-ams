@@ -43,15 +43,15 @@
      "preco": 27.45
     },
     {
-     "id": "PETR4",
-     "nome": "PETR4",
-     "grupo": "Petróleo e Gás",
-     "nota": 66.46,
-     "posicao": 8,
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 74.14,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 16.61
+     "preco": 41.7
     },
     {
      "id": "MDIA3",
@@ -65,26 +65,26 @@
      "preco": 76
     },
     {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 66.46,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 16.61
+    },
+    {
      "id": "MILS3",
      "nome": "MILS3",
      "grupo": "Diversos",
      "nota": 70.48,
      "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 32.16
-    },
-    {
-     "id": "TRPL4",
-     "nome": "TRPL4",
-     "grupo": "Energia Elétrica",
-     "nota": 66.54,
-     "posicao": 7,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 8.9325
+     "preco": 32.16
     }
    ]
   },
@@ -154,17 +154,6 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 76.83,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 41.7
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -179,7 +168,7 @@
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 77.73,
+     "nota": 79.64,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
@@ -189,22 +178,33 @@
      "preco": 30.15
     },
     {
-     "id": "UGPA3",
-     "nome": "UGPA3",
-     "grupo": "Petróleo e Gás",
-     "nota": 68.7,
-     "posicao": 8,
+     "id": "SSBR3",
+     "nome": "SSBR3",
+     "grupo": "Comércio (varejo)",
+     "nota": 60.39,
+     "posicao": 16,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 25.65
+     "preco": 28.5
+    },
+    {
+     "id": "QGEP3",
+     "nome": "QGEP3",
+     "grupo": "Petróleo e Gás",
+     "nota": 53.19,
+     "posicao": 29,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 12.47
     },
     {
      "id": "BRAP4",
      "nome": "BRAP4",
      "grupo": "Mineração",
-     "nota": 69.06,
-     "posicao": 7,
+     "nota": 69.2,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [
@@ -216,7 +216,7 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -238,7 +238,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },
@@ -252,7 +252,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "TRPL4",
+   "ativo": "MILS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

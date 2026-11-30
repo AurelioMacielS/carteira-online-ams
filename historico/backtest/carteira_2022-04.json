@@ -43,6 +43,17 @@
      "preco": 20.37
     },
     {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 72.08,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 49.8
+    },
+    {
      "id": "LOGG3",
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
@@ -74,17 +85,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 28.69
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 74.08,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 7.56
     }
    ]
   },
@@ -189,17 +189,6 @@
      "preco": 25
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 77.89,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 49.8
-    },
-    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -209,6 +198,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 5.88
+    },
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 79.68,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 16.43
     }
    ]
   },
@@ -228,15 +228,17 @@
      "preco": 101.81
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 69.06,
-     "posicao": 5,
+     "nota": 71.45,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 95
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 99.2
     },
     {
      "id": "HSML11",
@@ -264,8 +266,8 @@
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 71.24,
-     "posicao": 3,
+     "nota": 72.91,
+     "posicao": 2,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [],
@@ -367,12 +369,6 @@
   },
   {
    "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "BOAS3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
    "tipo": "entra",
    "ativo": "TIMS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
@@ -381,12 +377,6 @@
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "BLAU3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "CPLE6",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -417,7 +407,13 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "UNIP6",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "BOAS3",
+   "motivo": "saiu do ranking"
   },
   {
    "segmento": "Small caps",
@@ -426,10 +422,16 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "BMOB3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "BCFF11",
-   "motivo": "caiu para #26 (fora do top 10)"
+   "ativo": "TRXF11",
+   "motivo": "caiu para #19 (fora do top 10)"
   },
   {
    "segmento": "FIIs",

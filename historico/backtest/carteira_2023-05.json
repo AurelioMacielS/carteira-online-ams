@@ -219,59 +219,61 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 70.19,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 75.54
-    },
-    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 68.97,
-     "posicao": 3,
+     "nota": 70.97,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 102.34
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.49,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 82.84
+    },
+    {
      "id": "VILG11",
      "nome": "VILG11",
      "grupo": "Logística",
-     "nota": 65.96,
-     "posicao": 5,
+     "nota": 67.96,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 94.3
     },
     {
-     "id": "HGRU11",
-     "nome": "HGRU11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 64.88,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 122.89
-    },
-    {
      "id": "BCFF11",
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
      "nota": 60.22,
-     "posicao": 11,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 67.79
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 64.89,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 79
     }
    ]
   },

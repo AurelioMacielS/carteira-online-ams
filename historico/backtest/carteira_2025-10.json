@@ -46,7 +46,7 @@
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 75.91,
+     "nota": 75.41,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
@@ -65,26 +65,26 @@
      "preco": 14.92
     },
     {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 70.02,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 7.32
+    },
+    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
      "nota": 73.32,
      "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 34.72
-    },
-    {
-     "id": "SBSP3",
-     "nome": "SBSP3",
-     "grupo": "Água e Saneamento",
-     "nota": 68.01,
-     "posicao": 9,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 26.434
+     "preco": 34.72
     }
    ]
   },
@@ -176,17 +176,6 @@
      "preco": 8.91
     },
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 71.31,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 7.32
-    },
-    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -207,6 +196,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 19.68
+    },
+    {
+     "id": "DIRR3",
+     "nome": "DIRR3",
+     "grupo": "Construção Civil",
+     "nota": 70.97,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 16.17
     }
    ]
   },
@@ -379,12 +379,12 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "ALOS3",
-   "motivo": "caiu para #33 (fora do top 10)"
+   "motivo": "caiu para #32 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "SBSP3",
+   "ativo": "TGMA3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -401,6 +401,12 @@
   },
   {
    "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "RECV3",
+   "motivo": "caiu para #12 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "SAPR11",
    "motivo": "vaga aberta: melhor elegível do ranking"
@@ -409,6 +415,12 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "VULC3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "DIRR3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

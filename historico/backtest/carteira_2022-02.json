@@ -58,11 +58,22 @@
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
      "nota": 77.68,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 38.17
+    },
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 83.29,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 45.98
     },
     {
      "id": "LOGG3",
@@ -74,17 +85,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 28.28
-    },
-    {
-     "id": "BOAS3",
-     "nome": "BOAS3",
-     "grupo": "Tecnologia",
-     "nota": 74.11,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 5.65
     }
    ]
   },
@@ -204,15 +204,15 @@
      "preco": 21.9
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 83.92,
-     "posicao": 1,
+     "id": "BOAS3",
+     "nome": "BOAS3",
+     "grupo": "Tecnologia",
+     "nota": 74.52,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 45.98
+     "preco": 5.65
     }
    ]
   },
@@ -232,15 +232,17 @@
      "preco": 104.2
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 67.41,
-     "posicao": 3,
+     "nota": 64.5,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 96.7
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 101.25
     },
     {
      "id": "HSML11",
@@ -260,22 +262,22 @@
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
      "nota": 65.96,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 115.15
     },
     {
-     "id": "BCFF11",
-     "nome": "BCFF11",
-     "grupo": "Fundo de fundos",
-     "nota": 39.17,
-     "posicao": 33,
+     "id": "TRXF11",
+     "nome": "TRXF11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 49.91,
+     "posicao": 21,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 72.4
+     "preco": 101
     }
    ]
   },
@@ -358,18 +360,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "LAVV3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "BOAS3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

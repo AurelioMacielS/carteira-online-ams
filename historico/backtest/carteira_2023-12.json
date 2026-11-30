@@ -200,15 +200,15 @@
      "preco": 24.4
     },
     {
-     "id": "VULC3",
-     "nome": "VULC3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 71.13,
-     "posicao": 8,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 78.2,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 21.39
+     "preco": 37.68
     }
    ]
   },
@@ -216,6 +216,28 @@
    "nome": "FIIs",
    "peso": 21.5,
    "ativos": [
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 64.92,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 118.5
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.58,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 84.22
+    },
     {
      "id": "MALL11",
      "nome": "MALL11",
@@ -239,17 +261,6 @@
      "preco": 101.8
     },
     {
-     "id": "IRDM11",
-     "nome": "IRDM11",
-     "grupo": "Papel (CRI)",
-     "nota": 72.89,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 72.43
-    },
-    {
      "id": "HFOF11",
      "nome": "HFOF11",
      "grupo": "Fundo de fundos",
@@ -259,17 +270,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 73.21
-    },
-    {
-     "id": "RZTR11",
-     "nome": "RZTR11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 65.37,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 102.06
     }
    ]
   },
@@ -350,20 +350,8 @@
   },
   {
    "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "XPML11",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HFOF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "RZTR11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

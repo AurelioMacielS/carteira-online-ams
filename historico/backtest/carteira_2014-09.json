@@ -156,15 +156,26 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 67.82,
-     "posicao": 8,
+     "id": "STBP11",
+     "nome": "STBP11",
+     "grupo": "Transporte",
+     "nota": 69.86,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 16.25
+     "preco": 17.13
+    },
+    {
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 67.71,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 11
     },
     {
      "id": "EZTC3",
@@ -181,42 +192,29 @@
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 61.56,
-     "posicao": 22,
+     "nota": 62.54,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 23.06
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 71.29,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 19.16
-    },
-    {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 67.71,
-     "posicao": 9,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 58.82,
+     "posicao": 25,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 11
+     "preco": 15.86
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -238,7 +236,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },

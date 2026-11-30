@@ -56,28 +56,6 @@
      "preco": 10.86
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 61.97,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 12.72
-    },
-    {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 74.2,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 15.76
-    },
-    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
@@ -87,6 +65,30 @@
      "peso": 2,
      "alertas": [],
      "preco": 33.1
+    },
+    {
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 62.16,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 21
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 61.97,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.72
     }
    ]
   },
@@ -158,6 +160,17 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 76.83,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 15.76
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -172,31 +185,18 @@
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 69.66,
-     "posicao": 4,
+     "nota": 73.39,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 23.35
     },
     {
-     "id": "BRKM5",
-     "nome": "BRKM5",
-     "grupo": "Químicos",
-     "nota": 55.81,
-     "posicao": 23,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 21
-    },
-    {
      "id": "ENBR3",
      "nome": "ENBR3",
      "grupo": "Energia Elétrica",
-     "nota": 72.18,
+     "nota": 74.06,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 3.3,
@@ -204,21 +204,21 @@
      "preco": 12.21
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 67.61,
-     "posicao": 7,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 69.75,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
-     "preco": 9.86
+     "preco": 15.25
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -266,7 +266,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "MRVE3",
+   "ativo": "QUAL3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

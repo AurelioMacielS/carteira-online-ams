@@ -78,15 +78,15 @@
      "preco": 7.98
     },
     {
-     "id": "SOJA3",
-     "nome": "SOJA3",
-     "grupo": "Agropecuária",
-     "nota": 71.56,
-     "posicao": 6,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 84.68,
+     "posicao": 1,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 11.79
+     "preco": 25.48
     }
    ]
   },
@@ -202,15 +202,15 @@
      "preco": 20.22
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 77.23,
-     "posicao": 4,
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 68.91,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 25.48
+     "preco": 26.8
     }
    ]
   },
@@ -366,7 +366,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "SOJA3",
+   "ativo": "MDIA3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

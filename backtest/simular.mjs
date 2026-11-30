@@ -54,10 +54,10 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     if (i % freq === 0) {
       const total = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
       const seg = m.cart.segmentos;
-      const somaPesos = Object.keys(seg).reduce((s, k) => s + (seg[k].ativos.length ? (pesosSeg ? pesosSeg[k] ?? 0 : 1) : 0), 0) || 1;
+      const somaPesos = Object.keys(seg).reduce((s, k) => s + (seg[k].ativos.length ? (pesosSeg ? pesosSeg[k] ?? 0 : seg[k].peso) : 0), 0) || 1;
       const alvo = {};
       alvoPesos = {};
-      for (const [k, s] of Object.entries(seg)) { const ws = (pesosSeg ? pesosSeg[k] ?? 0 : 1) / somaPesos;
+      for (const [k, s] of Object.entries(seg)) { const ws = (pesosSeg ? pesosSeg[k] ?? 0 : s.peso) / somaPesos;
         for (const a of s.ativos) { alvo[a.id] = { k, valor: total * ws / s.ativos.length }; alvoPesos[a.id] = { k, w: ws / s.ativos.length }; } }
       const venda = (id, p) => (modo === "aportes" ? (alvo[id] ? 0 : p.valor) : p.valor - (alvo[id]?.valor ?? 0));
       const vendasAcoes = Object.entries(pos).filter(([, p]) => CATEGORIA_IR[p.k] === "acoes").reduce((s, [id, p]) => s + Math.max(0, venda(id, p)), 0);

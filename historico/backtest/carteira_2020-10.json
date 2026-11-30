@@ -29,7 +29,7 @@
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "TGMA3",
@@ -38,7 +38,7 @@
      "nota": 80.79,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -51,7 +51,7 @@
      "nota": 89.11,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 25.44
     },
@@ -62,7 +62,7 @@
      "nota": 76.08,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 13.94
     },
@@ -73,7 +73,7 @@
      "nota": 68.19,
      "posicao": 10,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 21.79
     },
@@ -84,7 +84,7 @@
      "nota": 77.57,
      "posicao": 3,
      "situacao": "vaga",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 14.16
     }
@@ -92,7 +92,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "BBSE3",
@@ -101,7 +101,7 @@
      "nota": 56.5,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
@@ -114,7 +114,7 @@
      "nota": 76,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 24.125
     },
@@ -125,7 +125,7 @@
      "nota": 88.75,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 11.93
     },
@@ -136,7 +136,7 @@
      "nota": 78.13,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -149,7 +149,7 @@
      "nota": 68.5,
      "posicao": 4,
      "situacao": "destaque",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 9.19
     }
@@ -157,7 +157,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.4,
+   "peso": 12.9,
    "ativos": [
     {
      "id": "JHSF3",
@@ -166,7 +166,7 @@
      "nota": 78.52,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 7
     },
@@ -177,7 +177,7 @@
      "nota": 77.59,
      "posicao": 4,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 23.42
     },
@@ -188,7 +188,7 @@
      "nota": 72.59,
      "posicao": 5,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 12
     },
@@ -199,7 +199,7 @@
      "nota": 69,
      "posicao": 7,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 4.36
     },
@@ -210,7 +210,7 @@
      "nota": 67.9,
      "posicao": 9,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -220,12 +220,70 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
-   "ativos": []
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 72.57,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 91
+    },
+    {
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 74.61,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 115.26
+    },
+    {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 59,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 106.5
+    },
+    {
+     "id": "MALL11",
+     "nome": "MALL11",
+     "grupo": "Shoppings",
+     "nota": 69.92,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [
+      "inadimplência > 5%"
+     ],
+     "preco": 91.99
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 62.42,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 119.9
+    }
+   ]
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.2,
+   "peso": 28.5,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2023",
@@ -234,7 +292,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 36.2,
+     "peso": 28.5,
      "alertas": [],
      "preco": null
     }
@@ -242,7 +300,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 27.3,
+   "peso": 21.5,
    "ativos": [
     {
      "id": "IVVB11",
@@ -251,7 +309,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.3,
+     "peso": 21.5,
      "alertas": [],
      "preco": 203.98
     }
@@ -329,6 +387,30 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "HGTX3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "KNCR11",
+   "motivo": "caiu para #12 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "KNIP11",
+   "motivo": "caiu para #18 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "MALL11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "RBVA11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

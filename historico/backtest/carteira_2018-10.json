@@ -29,8 +29,21 @@
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 79.49,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 39.2
+    },
     {
      "id": "EZTC3",
      "nome": "EZTC3",
@@ -38,7 +51,7 @@
      "nota": 71.22,
      "posicao": 7,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
@@ -51,20 +64,9 @@
      "nota": 70.76,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 24.25
-    },
-    {
-     "id": "QGEP3",
-     "nome": "QGEP3",
-     "grupo": "Petróleo e Gás",
-     "nota": 81.51,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 13.25
     },
     {
      "id": "SLCE3",
@@ -73,26 +75,26 @@
      "nota": 82.23,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 60.99
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 80.36,
-     "posicao": 3,
+     "id": "QGEP3",
+     "nome": "QGEP3",
+     "grupo": "Petróleo e Gás",
+     "nota": 81.51,
+     "posicao": 2,
      "situacao": "destaque",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
-     "preco": 40.76
+     "preco": 13.25
     }
    ]
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "BBSE3",
@@ -101,7 +103,7 @@
      "nota": 81,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 24.1
     },
@@ -112,7 +114,7 @@
      "nota": 64,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -125,7 +127,7 @@
      "nota": 90,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 14.98
     },
@@ -136,7 +138,7 @@
      "nota": 79,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 12.25
     },
@@ -147,7 +149,7 @@
      "nota": 58,
      "posicao": 5,
      "situacao": "vaga",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 7.8
     }
@@ -155,7 +157,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.4,
+   "peso": 12.9,
    "ativos": [
     {
      "id": "SEER3",
@@ -164,7 +166,7 @@
      "nota": 64.84,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 16.54
     },
@@ -175,7 +177,7 @@
      "nota": 74.34,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [
       "Dív.líq/PL > 2"
      ],
@@ -188,7 +190,7 @@
      "nota": 73.36,
      "posicao": 4,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 20.27
     },
@@ -199,7 +201,7 @@
      "nota": 64.9,
      "posicao": 7,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 24.37
     },
@@ -210,7 +212,7 @@
      "nota": 64.68,
      "posicao": 9,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -220,12 +222,72 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
-   "ativos": []
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "KNRI11",
+     "nome": "KNRI11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 50,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 136
+    },
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.1,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 105.93
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 65.21,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 96.98
+    },
+    {
+     "id": "VISC11",
+     "nome": "VISC11",
+     "grupo": "Shoppings",
+     "nota": 45,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "inadimplência > 5%"
+     ],
+     "preco": 95.51
+    },
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 33.9,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 108
+    }
+   ]
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.2,
+   "peso": 28.5,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2021",
@@ -234,7 +296,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 36.2,
+     "peso": 28.5,
      "alertas": [],
      "preco": null
     }
@@ -242,7 +304,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 27.3,
+   "peso": 21.5,
    "ativos": [
     {
      "id": "IVVB11",
@@ -251,7 +313,7 @@
      "nota": 50,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.3,
+     "peso": 21.5,
      "alertas": [],
      "preco": 124.1
     }
@@ -263,12 +325,12 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "QUAL3",
-   "motivo": "substituído por UNIP6 (nota 80.36 vs 70.18)"
+   "motivo": "substituído por QGEP3 (nota 81.51 vs 70.18)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "UNIP6",
+   "ativo": "QGEP3",
    "motivo": "destaque: nota 10+ pontos acima"
   },
   {
@@ -317,6 +379,18 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "TAEE11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "JSRE11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "KNIP11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

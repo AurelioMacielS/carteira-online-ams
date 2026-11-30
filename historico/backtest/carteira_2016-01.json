@@ -54,17 +54,6 @@
      "preco": 16.75
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 89.7,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 12.76
-    },
-    {
      "id": "LREN3",
      "nome": "LREN3",
      "grupo": "Comércio (varejo)",
@@ -85,6 +74,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 13.95
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 60.73,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 10.343333
     }
    ]
   },
@@ -158,6 +158,17 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 77.21,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 12.76
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -172,43 +183,30 @@
      "id": "CGAS5",
      "nome": "CGAS5",
      "grupo": "Gás",
-     "nota": 77.25,
-     "posicao": 3,
+     "nota": 74.04,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
      "preco": 39.6
     },
     {
-     "id": "DIRR3",
-     "nome": "DIRR3",
-     "grupo": "Construção Civil",
-     "nota": 70.34,
-     "posicao": 5,
+     "id": "CVCB3",
+     "nome": "CVCB3",
+     "grupo": "Viagens e Lazer",
+     "nota": 71.76,
+     "posicao": 6,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
-     "preco": 1.17
-    },
-    {
-     "id": "MULT3",
-     "nome": "MULT3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 66.96,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 38
+     "preco": 13.5
     },
     {
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 66.64,
-     "posicao": 9,
+     "nota": 70.44,
+     "posicao": 7,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
@@ -218,7 +216,7 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -260,6 +258,12 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
+   "ativo": "MRVE3",
+   "motivo": "caiu para #14 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
    "ativo": "ANIM3",
    "motivo": "caiu para #35 (fora do top 10)"
   },
@@ -270,28 +274,28 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "TOTS3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "FESA4",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "motivo": "caiu para #11 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "EQTL3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "caiu para #18 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "VLID3",
-   "motivo": "caiu para #17 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "GRND3",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "motivo": "caiu para #12 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -302,13 +306,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "DIRR3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "MULT3",
+   "ativo": "CVCB3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

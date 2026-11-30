@@ -156,26 +156,37 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 73.36,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 16.46
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
      "nota": 69.95,
-     "posicao": 6,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 12.9
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 72.28,
-     "posicao": 4,
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 63.29,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 7.6
+     "preco": 12.433333
     },
     {
      "id": "SEER3",
@@ -183,42 +194,27 @@
      "grupo": "Diversos",
      "nota": 76.22,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 13.73
     },
     {
-     "id": "CLSC4",
-     "nome": "CLSC4",
-     "grupo": "Energia Elétrica",
-     "nota": 67.24,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 66.59,
      "posicao": 7,
      "situacao": "vaga",
      "peso": 3.3,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 15.71
-    },
-    {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 67.18,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 44.85
+     "alertas": [],
+     "preco": 22.7
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -272,37 +268,13 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "CGAS5",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
    "ativo": "KEPL3",
    "motivo": "saiu do ranking"
   },
   {
    "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "PCAR4",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "SEER3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "CLSC4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "VIVT4",
+   "ativo": "LEVE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

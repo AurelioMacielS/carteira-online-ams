@@ -221,26 +221,26 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 55.46,
-     "posicao": 14,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 85.37
-    },
-    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 73.7,
+     "nota": 75.37,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 120.64
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.65,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 88.09
     },
     {
      "id": "BCFF11",

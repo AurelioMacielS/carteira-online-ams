@@ -76,15 +76,15 @@
      "preco": 12.91
     },
     {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 70.78,
-     "posicao": 8,
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 67.15,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 36.5
+     "preco": 7.96
     }
    ]
   },
@@ -176,6 +176,17 @@
      "preco": 16.38
     },
     {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 68.31,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 20.71
+    },
+    {
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
@@ -187,26 +198,17 @@
      "preco": 9.27
     },
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 66.18,
-     "posicao": 14,
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 68.33,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [],
-     "preco": 7.96
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 68.31,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 20.71
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 12.93
     }
    ]
   },

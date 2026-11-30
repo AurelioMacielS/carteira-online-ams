@@ -204,15 +204,15 @@
      "preco": 22.25
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 83.89,
-     "posicao": 1,
-     "situacao": "vaga",
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 59.45,
+     "posicao": 33,
+     "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 38.38
+     "preco": 14.4
     }
    ]
   },
@@ -224,49 +224,49 @@
      "id": "KNIP11",
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
-     "nota": 68.26,
-     "posicao": 3,
+     "nota": 64.79,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 102.41
     },
     {
-     "id": "LVBI11",
-     "nome": "LVBI11",
-     "grupo": "Logística",
-     "nota": 61.64,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 86.93
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 60.95,
-     "posicao": 11,
+     "nota": 72.04,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 95.8
+     "preco": 101.01
     },
     {
      "id": "HSML11",
      "nome": "HSML11",
      "grupo": "Shoppings",
-     "nota": 61.77,
-     "posicao": 9,
+     "nota": 68.45,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [
       "inadimplência > 5%"
      ],
      "preco": 70.1
+    },
+    {
+     "id": "LVBI11",
+     "nome": "LVBI11",
+     "grupo": "Logística",
+     "nota": 58.3,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 86.93
     },
     {
      "id": "HGRU11",
@@ -360,18 +360,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "AGRO3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SLCE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

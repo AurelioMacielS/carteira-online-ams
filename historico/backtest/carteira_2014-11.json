@@ -158,65 +158,65 @@
    "peso": 16.4,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 61.83,
-     "posicao": 20,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 17.49
-    },
-    {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 72.16,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 21.2
-    },
-    {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 64.83,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 8.5
-    },
-    {
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 68.35,
-     "posicao": 8,
+     "nota": 71.08,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 15.8
     },
     {
-     "id": "BRML3",
-     "nome": "BRML3",
-     "grupo": "Comércio (varejo)",
-     "nota": 65.66,
-     "posicao": 11,
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 55.2,
+     "posicao": 23,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 19.9
+     "preco": 8.5
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 69.53,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 21.2
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 61.83,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 17.49
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 70.74,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 13.4
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -254,5 +254,18 @@
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "BRML3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "GOAU4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

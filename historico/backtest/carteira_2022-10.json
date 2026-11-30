@@ -236,26 +236,26 @@
      "preco": 91.4
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 64.25,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 91.15
-    },
-    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 76.44,
+     "nota": 77.88,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 108.5
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 71.46,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 89.35
     },
     {
      "id": "HSML11",
@@ -414,6 +414,12 @@
   {
    "segmento": "FIIs",
    "tipo": "sai",
+   "ativo": "MCCI11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
    "ativo": "HGRU11",
    "motivo": "caiu para #29 (fora do top 10)"
   },
@@ -422,6 +428,12 @@
    "tipo": "sai",
    "ativo": "BCFF11",
    "motivo": "caiu para #17 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "RECR11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "FIIs",

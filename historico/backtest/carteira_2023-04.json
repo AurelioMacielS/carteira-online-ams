@@ -172,7 +172,7 @@
      "grupo": "Transporte",
      "nota": 81.04,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 18.26
@@ -183,7 +183,7 @@
      "grupo": "Construção Civil",
      "nota": 72.18,
      "posicao": 9,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 3.7
@@ -217,23 +217,10 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.82,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 75.87
-    },
-    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 73.48,
+     "nota": 75.49,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,
@@ -241,26 +228,28 @@
      "preco": 93.23
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 69.03,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 77.25
+    },
+    {
      "id": "VILG11",
      "nome": "VILG11",
      "grupo": "Logística",
-     "nota": 61.44,
+     "nota": 63.45,
      "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 88.65
-    },
-    {
-     "id": "HGRU11",
-     "nome": "HGRU11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 65.35,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 115.22
     },
     {
      "id": "BCFF11",
@@ -272,6 +261,19 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 61.83
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 68.06,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 80.46
     }
    ]
   },
@@ -400,32 +402,8 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "FESA4",
-   "motivo": "caiu para #20 (fora do top 11)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
    "ativo": "SYNE3",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "ALUP11",
-   "motivo": "caiu para #30 (fora do top 11)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "TGMA3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "JHSF3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
@@ -447,8 +425,20 @@
   },
   {
    "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "MALL11",
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "BCFF11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "IRDM11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

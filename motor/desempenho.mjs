@@ -24,7 +24,11 @@ const lerPrecos = (mes) => {
 };
 const fimDoMes = (m) => { const [a, b] = m.split("-").map(Number); return new Date(Date.UTC(a, b, 0)).toISOString().slice(0, 10); };
 const EVENTOS = eventosSocietarios();
-const PROV = ajustarProventos(lerProventos(), EVENTOS);
+// proventos na base da época (os preços de historico/precos são os do COTAHIST, sem ajuste); só um evento DENTRO do mês
+// converte os proventos anteriores a ele para a base nova, junto com o preço inicial (fatorEventos)
+const PROV_BRUTO = lerProventos();
+const provMes = (t, mes) => { const ev = (EVENTOS[t] || []).filter(([d]) => d.slice(0, 6) === mes.replace("-", ""));
+  return (PROV_BRUTO[t] || []).map(([dt, v]) => [dt, ev.reduce((x, [d, f]) => (dt.replace(/-/g, "") < d ? x * f : x), v)]); };
 // desdobramento/grupamento dentro do mês: converte o preço inicial para a base nova
 const fatorEventos = (t, mes) => (EVENTOS[t] || []).reduce((f, [d, x]) => (d.slice(0, 6) === mes.replace("-", "") ? f * x : f), 1);
 const mesAnterior = (m) => { const [a, b] = m.split("-").map(Number); const d = new Date(Date.UTC(a, b - 2, 1)); return d.toISOString().slice(0, 7); };
@@ -89,9 +93,9 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
       const x0 = p0[a.id] * (a.id in p0 ? fatorEventos(a.id, mes) : 1), x1 = p1[a.id];
       if (!(x0 > 0 && x1 > 0)) continue;
       // FIIs: rendimentos da B3 (valor por cota, data com no mês) quando houver; senão, o DY do informe da CVM
-      const temProvFii = (PROV[a.id] || []).some(([dt]) => dt >= fimDoMes(mesAnterior(mesAnterior(mes))));
-      const r = k === "fiis" ? (temProvFii ? retornoTotal(x0, x1, PROV[a.id], fimDoMes(mesAnterior(mes)), fimDoMes(mes)) : x1 / x0 - 1 + (dyFii[a.id] || 0))
-        : ["acoes", "bancos", "small"].includes(k) ? retornoTotal(x0, x1, PROV[a.id], fimDoMes(mesAnterior(mes)), fimDoMes(mes))
+      const PA = provMes(a.id, mes), temProvFii = PA.some(([dt]) => dt >= fimDoMes(mesAnterior(mesAnterior(mes))));
+      const r = k === "fiis" ? (temProvFii ? retornoTotal(x0, x1, PA, fimDoMes(mesAnterior(mes)), fimDoMes(mes)) : x1 / x0 - 1 + (dyFii[a.id] || 0))
+        : ["acoes", "bancos", "small"].includes(k) ? retornoTotal(x0, x1, PA, fimDoMes(mesAnterior(mes)), fimDoMes(mes))
         : x1 / x0 - 1;
       sr += a.peso * r; sw += a.peso;
     }

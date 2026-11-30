@@ -204,15 +204,15 @@
      "preco": 20.37
     },
     {
-     "id": "AGRO3",
-     "nome": "AGRO3",
-     "grupo": "Agropecuária",
-     "nota": 80.89,
-     "posicao": 2,
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 65.43,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 25.26
+     "preco": 12.9
     }
    ]
   },
@@ -224,41 +224,30 @@
      "id": "KNIP11",
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
-     "nota": 67.73,
-     "posicao": 2,
+     "nota": 63.2,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 102.59
     },
     {
-     "id": "LVBI11",
-     "nome": "LVBI11",
-     "grupo": "Logística",
-     "nota": 65.76,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 98
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 63.15,
-     "posicao": 8,
+     "nota": 76.01,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 97.95
+     "preco": 100.33
     },
     {
      "id": "HSML11",
      "nome": "HSML11",
      "grupo": "Shoppings",
      "nota": 66.78,
-     "posicao": 3,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [
@@ -267,11 +256,22 @@
      "preco": 77.34
     },
     {
+     "id": "LVBI11",
+     "nome": "LVBI11",
+     "grupo": "Logística",
+     "nota": 62.41,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 98
+    },
+    {
      "id": "HGRU11",
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
      "nota": 57.82,
-     "posicao": 13,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],

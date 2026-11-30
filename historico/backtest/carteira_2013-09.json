@@ -32,17 +32,6 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "PETR4",
-     "nome": "PETR4",
-     "grupo": "Petróleo e Gás",
-     "nota": 58.58,
-     "posicao": 19,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 16.8
-    },
-    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -52,6 +41,17 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 91.15
+    },
+    {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 58.58,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 16.8
     },
     {
      "id": "FLRY3",
@@ -65,28 +65,26 @@
      "preco": 18.45
     },
     {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 66.8,
-     "posicao": 5,
+     "id": "VALE3",
+     "nome": "VALE3",
+     "grupo": "Mineração",
+     "nota": 61.22,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 12.466667
+     "preco": 34.42
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 66.78,
-     "posicao": 6,
+     "id": "BRML3",
+     "nome": "BRML3",
+     "grupo": "Comércio (varejo)",
+     "nota": 73.97,
+     "posicao": 3,
      "situacao": "vaga",
      "peso": 2.8,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 18.6
+     "alertas": [],
+     "preco": 18.1
     }
    ]
   },
@@ -98,18 +96,40 @@
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 73.33,
-     "posicao": 2,
+     "nota": 37.14,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
      "preco": 12.855
     },
     {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 58.57,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 8.36
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 38.57,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 29.205
+    },
+    {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
-     "nota": 100,
+     "nota": 96.43,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
@@ -120,34 +140,12 @@
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 68.75,
-     "posicao": 3,
+     "nota": 78.57,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
      "preco": 14.28
-    },
-    {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 38.75,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 8.36
-    },
-    {
-     "id": "SULA11",
-     "nome": "SULA11",
-     "grupo": "Previdência e Seguros",
-     "nota": 66.67,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 14
     }
    ]
   },
@@ -159,8 +157,8 @@
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 71.28,
-     "posicao": 6,
+     "nota": 71.79,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -170,7 +168,7 @@
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 77.14,
+     "nota": 79.44,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
@@ -178,33 +176,33 @@
      "preco": 23
     },
     {
-     "id": "SCAR3",
-     "nome": "SCAR3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 56.54,
-     "posicao": 25,
+     "id": "LIGT3",
+     "nome": "LIGT3",
+     "grupo": "Energia Elétrica",
+     "nota": 52.11,
+     "posicao": 19,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 38.25
+     "preco": 18
     },
     {
-     "id": "BRML3",
-     "nome": "BRML3",
-     "grupo": "Comércio (varejo)",
-     "nota": 75.67,
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 74.4,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 18.1
+     "preco": 12.466667
     },
     {
      "id": "UCAS3",
      "nome": "UCAS3",
      "grupo": "Utilidades Domésticas",
-     "nota": 72.13,
-     "posicao": 3,
+     "nota": 70.66,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 4.5,
      "alertas": [],
@@ -214,7 +212,7 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -236,7 +234,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },
@@ -250,7 +248,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "CMIG4",
+   "ativo": "BRML3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

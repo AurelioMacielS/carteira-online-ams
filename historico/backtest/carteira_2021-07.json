@@ -219,59 +219,61 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "KNIP11",
-     "nome": "KNIP11",
-     "grupo": "Papel (CRI)",
-     "nota": 76.17,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 106.85
-    },
-    {
-     "id": "BRCO11",
-     "nome": "BRCO11",
+     "id": "XPIN11",
+     "nome": "XPIN11",
      "grupo": "Logística",
      "nota": 64.57,
-     "posicao": 5,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 100.24
+     "preco": 100.57
     },
     {
      "id": "BCFF11",
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
      "nota": 75.78,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [],
      "preco": 77.85
     },
     {
-     "id": "XPIN11",
-     "nome": "XPIN11",
-     "grupo": "Logística",
-     "nota": 67.57,
-     "posicao": 3,
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 74.28,
+     "posicao": 2,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [],
-     "preco": 100.57
+     "preco": 106.85
     },
     {
      "id": "RBRF11",
      "nome": "RBRF11",
      "grupo": "Fundo de fundos",
-     "nota": 66.7,
+     "nota": 68.83,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 82.1
+    },
+    {
+     "id": "MCCI11",
+     "nome": "MCCI11",
+     "grupo": "Papel (CRI)",
+     "nota": 68.01,
      "posicao": 4,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [],
-     "preco": 82.1
+     "preco": 101.45
     }
    ]
   },
@@ -285,7 +287,7 @@
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 28.5,
      "alertas": [],
      "preco": null
@@ -382,8 +384,8 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "TASA4",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "ativo": "SHUL4",
+   "motivo": "caiu para #17 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -394,20 +396,26 @@
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "HSML11",
-   "motivo": "caiu para #27 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
    "ativo": "BRCR11",
    "motivo": "caiu para #12 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "RECT11",
-   "motivo": "caiu para #23 (fora do top 10)"
+   "ativo": "RBVA11",
+   "motivo": "caiu para #17 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "MXRF11",
+   "motivo": "caiu para #11 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "CPTS11",
+   "motivo": "caiu para #15 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
@@ -418,13 +426,31 @@
   {
    "segmento": "FIIs",
    "tipo": "entra",
-   "ativo": "XPIN11",
+   "ativo": "KNIP11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RBRF11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "MCCI11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "Tesouro Selic 2023",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "Tesouro Selic 2024",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

@@ -156,65 +156,67 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 64.86,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 20.18
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
      "nota": 66.33,
-     "posicao": 9,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 16.4
     },
     {
-     "id": "CGAS5",
-     "nome": "CGAS5",
-     "grupo": "Gás",
-     "nota": 78.32,
-     "posicao": 1,
-     "situacao": "vaga",
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 63.29,
+     "posicao": 11,
+     "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 48.85
+     "preco": 12.166667
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 71.3,
-     "posicao": 3,
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 70.24,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 3.3,
-     "alertas": [],
-     "preco": 8.03
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 11
     },
     {
      "id": "KEPL3",
      "nome": "KEPL3",
      "grupo": "Máquinas e Equipamentos",
-     "nota": 68.26,
+     "nota": 67.04,
      "posicao": 6,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
      "preco": 4.625
-    },
-    {
-     "id": "PCAR4",
-     "nome": "PCAR4",
-     "grupo": "Comércio e Distribuição",
-     "nota": 65.5,
-     "posicao": 10,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 95.75
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -292,18 +294,6 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "EZTC3",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "VIVT4",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
    "ativo": "SEER3",
    "motivo": "saiu do ranking"
   },
@@ -311,30 +301,18 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "LEVE3",
-   "motivo": "caiu para #22 (fora do top 10)"
+   "motivo": "caiu para #13 (fora do top 11)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "CGAS5",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "MRVE3",
+   "ativo": "BRKM5",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "KEPL3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "PCAR4",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

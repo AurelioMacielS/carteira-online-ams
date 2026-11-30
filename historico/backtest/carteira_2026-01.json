@@ -384,8 +384,8 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "SBSP3",
-   "motivo": "caiu para #31 (fora do top 10)"
+   "ativo": "KEPL3",
+   "motivo": "caiu para #20 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -414,14 +414,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "KEPL3",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "ativo": "VULC3",
+   "motivo": "caiu para #20 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "VULC3",
-   "motivo": "caiu para #20 (fora do top 10)"
+   "ativo": "DIRR3",
+   "motivo": "caiu para #47 (fora do top 10)"
   },
   {
    "segmento": "Small caps",

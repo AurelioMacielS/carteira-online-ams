@@ -169,19 +169,6 @@
      "preco": 17.7
     },
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 63.99,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 52.91
-    },
-    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -191,6 +178,17 @@
      "peso": 3.3,
      "alertas": [],
      "preco": 17.81
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 62.87,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.436667
     },
     {
      "id": "SEER3",
@@ -218,7 +216,7 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {

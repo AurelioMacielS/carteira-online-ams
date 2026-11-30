@@ -76,15 +76,15 @@
      "preco": 8.06
     },
     {
-     "id": "SOJA3",
-     "nome": "SOJA3",
-     "grupo": "Agropecuária",
-     "nota": 76.86,
-     "posicao": 4,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 76.41,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 11.24
+     "preco": 22.21
     }
    ]
   },
@@ -202,15 +202,15 @@
      "preco": 18.45
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 71.02,
-     "posicao": 5,
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 70.21,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 22.21
+     "preco": 30.6
     }
    ]
   },

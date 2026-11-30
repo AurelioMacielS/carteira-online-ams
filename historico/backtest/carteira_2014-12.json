@@ -158,15 +158,26 @@
    "peso": 16.4,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 61.03,
-     "posicao": 17,
+     "id": "STBP11",
+     "nome": "STBP11",
+     "grupo": "Transporte",
+     "nota": 65.56,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 17.25
+     "preco": 16.7
+    },
+    {
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 47.07,
+     "posicao": 37,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 9.3
     },
     {
      "id": "EZTC3",
@@ -180,45 +191,32 @@
      "preco": 22.95
     },
     {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 51.58,
-     "posicao": 44,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 61.03,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 9.3
+     "preco": 17.25
     },
     {
-     "id": "STBP11",
-     "nome": "STBP11",
-     "grupo": "Transporte",
-     "nota": 63.39,
-     "posicao": 12,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 65.93,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 16.7
-    },
-    {
-     "id": "BRML3",
-     "nome": "BRML3",
-     "grupo": "Comércio (varejo)",
-     "nota": 56.73,
-     "posicao": 26,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 18.45
+     "preco": 12.99
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {

@@ -29,19 +29,8 @@
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 56.18,
-     "posicao": 23,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 34.85
-    },
     {
      "id": "SAPR4",
      "nome": "SAPR4",
@@ -49,9 +38,22 @@
      "nota": 85.96,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 10.44
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 67.93,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 48.84
     },
     {
      "id": "TRPL4",
@@ -60,7 +62,7 @@
      "nota": 78.04,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "P/L < 3: lucro possivelmente não recorrente"
      ],
@@ -73,7 +75,7 @@
      "nota": 76.69,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 27.24
     },
@@ -84,7 +86,7 @@
      "nota": 68.74,
      "posicao": 10,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 37.51
     }
@@ -92,7 +94,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "BBSE3",
@@ -101,7 +103,7 @@
      "nota": 73,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 27.72
     },
@@ -112,7 +114,7 @@
      "nota": 64,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 17.98
     },
@@ -123,7 +125,7 @@
      "nota": 70.83,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -136,7 +138,7 @@
      "nota": 65,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 16.92
     },
@@ -147,7 +149,7 @@
      "nota": 70,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 17.375
     }
@@ -155,75 +157,120 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.4,
+   "peso": 12.9,
    "ativos": [
     {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 78.86,
-     "posicao": 2,
+     "nota": 79.11,
+     "posicao": 1,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 29.19
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 63.11,
-     "posicao": 16,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 13.49
-    },
-    {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 71.25,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 48.84
-    },
-    {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 83.5,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 49.1
-    },
-    {
-     "id": "EGIE3",
-     "nome": "EGIE3",
+     "id": "ALUP11",
+     "nome": "ALUP11",
      "grupo": "Energia Elétrica",
-     "nota": 76.86,
-     "posicao": 3,
+     "nota": 61.94,
+     "posicao": 11,
      "situacao": "mantido",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
-     "preco": 36.1
+     "preco": 18.7
+    },
+    {
+     "id": "ALPA4",
+     "nome": "ALPA4",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 64.7,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.8
+    },
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 72.74,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 31.7
+    },
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 71.17,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 3.75
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
-   "ativos": []
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "HGRE11",
+     "nome": "HGRE11",
+     "grupo": "Lajes corporativas",
+     "nota": 5.02,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [],
+     "preco": 1472
+    },
+    {
+     "id": "KNRI11",
+     "nome": "KNRI11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 34.8,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [],
+     "preco": 151.5
+    },
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 50,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [],
+     "preco": 104.07
+    },
+    {
+     "id": "HGBS11",
+     "nome": "HGBS11",
+     "grupo": "Shoppings",
+     "nota": 45,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [
+      "inadimplência > 5%"
+     ],
+     "preco": 2200
+    }
+   ]
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.2,
+   "peso": 28.5,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2021",
@@ -232,7 +279,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 36.2,
+     "peso": 28.5,
      "alertas": [],
      "preco": null
     }
@@ -240,7 +287,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 27.3,
+   "peso": 21.5,
    "ativos": [
     {
      "id": "IVVB11",
@@ -249,12 +296,37 @@
      "nota": 50,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.3,
+     "peso": 21.5,
      "alertas": [],
      "preco": 81.35
     }
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "QUAL3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "SMTO3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "FLRY3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "FESA4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

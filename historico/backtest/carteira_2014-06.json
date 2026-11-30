@@ -168,8 +168,8 @@
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 62.41,
-     "posicao": 14,
+     "nota": 65.59,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [
@@ -178,11 +178,22 @@
      "preco": 20.64
     },
     {
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 70.47,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 10.04
+    },
+    {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
-     "nota": 70.67,
-     "posicao": 5,
+     "nota": 68.39,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -193,28 +204,17 @@
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
      "nota": 65.33,
-     "posicao": 12,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 22.75
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 75.55,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 15.58
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -236,22 +236,9 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },
- "mudancas": [
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "SCAR3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "CMIG4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

@@ -225,7 +225,7 @@
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
      "nota": 63.66,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [
@@ -234,22 +234,24 @@
      "preco": 97.6
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 80.18,
-     "posicao": 1,
+     "nota": 60.48,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 87.88
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 97.46
     },
     {
      "id": "HGRU11",
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
      "nota": 68.49,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
@@ -259,8 +261,8 @@
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 67.48,
-     "posicao": 3,
+     "nota": 69.15,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],

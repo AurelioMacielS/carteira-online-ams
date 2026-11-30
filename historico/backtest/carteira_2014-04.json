@@ -158,7 +158,7 @@
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
      "nota": 70.04,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -168,8 +168,8 @@
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 70.45,
-     "posicao": 4,
+     "nota": 75.65,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [
@@ -178,22 +178,22 @@
      "preco": 16.75
     },
     {
-     "id": "SCAR3",
-     "nome": "SCAR3",
+     "id": "LPSB3",
+     "nome": "LPSB3",
      "grupo": "Exploração de Imóveis",
-     "nota": 74.17,
-     "posicao": 1,
+     "nota": 68.08,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 33
+     "preco": 12.9
     },
     {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
      "nota": 68.45,
-     "posicao": 9,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -204,7 +204,7 @@
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
      "nota": 68.79,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "vaga",
      "peso": 4.5,
      "alertas": [],
@@ -214,7 +214,7 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -236,7 +236,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },
@@ -250,6 +250,12 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
+   "ativo": "BRML3",
+   "motivo": "caiu para #33 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
    "ativo": "CMIG4",
    "motivo": "saiu do ranking"
   },
@@ -258,12 +264,6 @@
    "tipo": "sai",
    "ativo": "VIVT4",
    "motivo": "caiu para #18 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "EVEN3",
-   "motivo": "caiu para #13 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -316,8 +316,8 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "BRML3",
-   "motivo": "caiu para #43 (fora do top 10)"
+   "ativo": "TOTS3",
+   "motivo": "caiu para #19 (fora do top 10)"
   },
   {
    "segmento": "Small caps",

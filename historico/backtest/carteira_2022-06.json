@@ -43,6 +43,17 @@
      "preco": 20.07
     },
     {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 67.03,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 54.85
+    },
+    {
      "id": "LOGG3",
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
@@ -74,19 +85,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 23.82
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 64.87,
-     "posicao": 21,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 7.37
     }
    ]
   },
@@ -207,7 +205,7 @@
      "grupo": "Tecnologia",
      "nota": 80.54,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 14.08
@@ -232,15 +230,17 @@
      "preco": 103
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 65.02,
-     "posicao": 5,
+     "nota": 66.19,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 93.85
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 97.82
     },
     {
      "id": "HSML11",
@@ -270,7 +270,7 @@
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 73.22,
+     "nota": 74.65,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
@@ -284,12 +284,12 @@
    "peso": 28.5,
    "ativos": [
     {
-     "id": "TD:Tesouro Selic 2025",
-     "nome": "Tesouro Selic 2025",
+     "id": "TD:Tesouro Selic 2024",
+     "nome": "Tesouro Selic 2024",
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 28.5,
      "alertas": [],
      "preco": null
@@ -348,30 +348,6 @@
   }
  },
  "mudancas": [
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "SLCE3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "BMOB3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Renda fixa (Tesouro e fundos)",
-   "tipo": "sai",
-   "ativo": "Tesouro Selic 2024",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Renda fixa (Tesouro e fundos)",
-   "tipo": "entra",
-   "ativo": "Tesouro Selic 2025",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
   {
    "segmento": "Internacionais (ETFs)",
    "tipo": "sai",

@@ -69,7 +69,7 @@
      "nome": "VALE3",
      "grupo": "Mineração",
      "nota": 69.47,
-     "posicao": 9,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -185,8 +185,8 @@
      "id": "ALUP11",
      "nome": "ALUP11",
      "grupo": "Energia Elétrica",
-     "nota": 77.14,
-     "posicao": 1,
+     "nota": 70.69,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -204,15 +204,15 @@
      "preco": 21.29
     },
     {
-     "id": "AGRO3",
-     "nome": "AGRO3",
-     "grupo": "Agropecuária",
-     "nota": 70.43,
-     "posicao": 8,
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 72.49,
+     "posicao": 7,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
-     "preco": 30.45
+     "preco": 16.6
     }
    ]
   },
@@ -224,41 +224,30 @@
      "id": "KNIP11",
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
-     "nota": 66.7,
-     "posicao": 6,
+     "nota": 62.17,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 104.02
     },
     {
-     "id": "LVBI11",
-     "nome": "LVBI11",
-     "grupo": "Logística",
-     "nota": 70.77,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 101.48
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 69.81,
-     "posicao": 2,
-     "situacao": "vaga",
+     "nota": 66.31,
+     "posicao": 4,
+     "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 98.1
+     "preco": 102.03
     },
     {
      "id": "HSML11",
      "nome": "HSML11",
      "grupo": "Shoppings",
      "nota": 69.29,
-     "posicao": 4,
+     "posicao": 1,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [
@@ -267,11 +256,22 @@
      "preco": 79.99
     },
     {
+     "id": "LVBI11",
+     "nome": "LVBI11",
+     "grupo": "Logística",
+     "nota": 67.43,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 101.48
+    },
+    {
      "id": "HGRU11",
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
-     "nota": 66.77,
-     "posicao": 5,
+     "nota": 63.91,
+     "posicao": 7,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [],
@@ -362,8 +362,8 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "ODPV3",
-   "motivo": "caiu para #53 (fora do top 10)"
+   "ativo": "MOSI3",
+   "motivo": "caiu para #32 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -375,13 +375,13 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "GRND3",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "motivo": "caiu para #19 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "LOGG3",
-   "motivo": "caiu para #23 (fora do top 10)"
+   "motivo": "caiu para #24 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -392,20 +392,8 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "AGRO3",
+   "ativo": "BMOB3",
    "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BRCO11",
-   "motivo": "caiu para #18 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BCFF11",
-   "motivo": "caiu para #22 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
@@ -416,25 +404,25 @@
   {
    "segmento": "FIIs",
    "tipo": "sai",
+   "ativo": "BCFF11",
+   "motivo": "caiu para #16 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
    "ativo": "RBRF11",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "LVBI11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "CPTS11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HSML11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "LVBI11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

@@ -160,11 +160,22 @@
      "nome": "JHSF3",
      "grupo": "Construção Civil",
      "nota": 72.86,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 6.83
+    },
+    {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 73.02,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 77.63
     },
     {
      "id": "RAPT4",
@@ -178,41 +189,28 @@
      "preco": 13.91
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 73.02,
+     "id": "SHUL4",
+     "nome": "SHUL4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 73.29,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 77.63
+     "preco": 5.49
     },
     {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 69.61,
-     "posicao": 9,
+     "nota": 70.07,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
      "preco": 8.17
-    },
-    {
-     "id": "TASA4",
-     "nome": "TASA4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 63.07,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 25.75
     }
    ]
   },
@@ -221,59 +219,59 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 77.58,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 89.85
-    },
-    {
      "id": "BRCR11",
      "nome": "BRCR11",
      "grupo": "Lajes corporativas",
-     "nota": 72.57,
-     "posicao": 2,
+     "nota": 61.43,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 85.46
     },
     {
-     "id": "RECT11",
-     "nome": "RECT11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 70.06,
-     "posicao": 3,
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 67.5,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 81.54
+     "preco": 110.02
     },
     {
-     "id": "KNIP11",
-     "nome": "KNIP11",
-     "grupo": "Papel (CRI)",
-     "nota": 69.45,
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 65.36,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 113
+     "preco": 109.05
     },
     {
-     "id": "BRCO11",
-     "nome": "BRCO11",
-     "grupo": "Logística",
-     "nota": 65.67,
-     "posicao": 6,
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 60.76,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 110.79
+     "preco": 10.66
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.55,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 102
     }
    ]
   },

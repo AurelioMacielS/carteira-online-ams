@@ -43,17 +43,6 @@
      "preco": 25.9
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 74.07,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 17.8
-    },
-    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
@@ -65,17 +54,6 @@
      "preco": 42.77
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 72.26,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 21.5
-    },
-    {
      "id": "TIMP3",
      "nome": "TIMP3",
      "grupo": "Telecomunicações",
@@ -85,6 +63,28 @@
      "peso": 2,
      "alertas": [],
      "preco": 8.31
+    },
+    {
+     "id": "BRFS3",
+     "nome": "BRFS3",
+     "grupo": "Alimentos Processados",
+     "nota": 60,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 54.3
+    },
+    {
+     "id": "ALPA4",
+     "nome": "ALPA4",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 57.37,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.5
     }
    ]
   },
@@ -154,6 +154,17 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 75.48,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 17.8
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -187,32 +198,21 @@
      "preco": 14.38
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 67.26,
-     "posicao": 10,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 69.81,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 13.55
-    },
-    {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 72.93,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 5.88
+     "preco": 21.5
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {

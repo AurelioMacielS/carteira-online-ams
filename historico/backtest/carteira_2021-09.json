@@ -65,28 +65,26 @@
      "preco": 37.91
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 56.27,
-     "posicao": 48,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 12.55
-    },
-    {
      "id": "VALE3",
      "nome": "VALE3",
      "grupo": "Mineração",
      "nota": 70.25,
-     "posicao": 8,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 98.68
+    },
+    {
+     "id": "MOSI3",
+     "nome": "MOSI3",
+     "grupo": "Tecnologia",
+     "nota": 65.24,
+     "posicao": 23,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 12.6
     }
    ]
   },
@@ -164,7 +162,7 @@
      "nome": "JHSF3",
      "grupo": "Construção Civil",
      "nota": 71.57,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -174,7 +172,7 @@
      "id": "UNIP6",
      "nome": "UNIP6",
      "grupo": "Químicos",
-     "nota": 78.63,
+     "nota": 75.81,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
@@ -185,7 +183,7 @@
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 66.32,
+     "nota": 66.06,
      "posicao": 13,
      "situacao": "mantido",
      "peso": 2.6,
@@ -199,7 +197,7 @@
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
      "nota": 61.92,
-     "posicao": 20,
+     "posicao": 22,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -223,26 +221,15 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "KNIP11",
-     "nome": "KNIP11",
-     "grupo": "Papel (CRI)",
-     "nota": 65.48,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 107.44
-    },
-    {
-     "id": "BRCO11",
-     "nome": "BRCO11",
+     "id": "XPIN11",
+     "nome": "XPIN11",
      "grupo": "Logística",
-     "nota": 47.28,
-     "posicao": 26,
+     "nota": 66.14,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 102
+     "preco": 95.31
     },
     {
      "id": "BCFF11",
@@ -256,26 +243,39 @@
      "preco": 73.9
     },
     {
-     "id": "XPIN11",
-     "nome": "XPIN11",
-     "grupo": "Logística",
-     "nota": 60.41,
-     "posicao": 9,
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 60.53,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 95.31
+     "preco": 107.44
     },
     {
      "id": "RBRF11",
      "nome": "RBRF11",
      "grupo": "Fundo de fundos",
-     "nota": 54.32,
-     "posicao": 18,
+     "nota": 49.32,
+     "posicao": 24,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 80.04
+    },
+    {
+     "id": "MCCI11",
+     "nome": "MCCI11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.74,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 80.04
+     "preco": 102.95
     }
    ]
   },

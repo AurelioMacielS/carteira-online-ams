@@ -156,65 +156,65 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 71.21,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 19.15
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
      "nota": 64.85,
-     "posicao": 10,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 17.51
     },
     {
-     "id": "CGAS5",
-     "nome": "CGAS5",
-     "grupo": "Gás",
-     "nota": 73.54,
-     "posicao": 3,
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 63.29,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 52.47
-    },
-    {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 69.17,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 8.25
+     "preco": 11.603333
     },
     {
      "id": "KEPL3",
      "nome": "KEPL3",
      "grupo": "Máquinas e Equipamentos",
-     "nota": 69.57,
-     "posicao": 6,
+     "nota": 68.52,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 5.435
     },
     {
-     "id": "PCAR4",
-     "nome": "PCAR4",
-     "grupo": "Comércio e Distribuição",
-     "nota": 65.5,
-     "posicao": 9,
-     "situacao": "mantido",
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 75.43,
+     "posicao": 1,
+     "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
-     "preco": 102
+     "preco": 14.75
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -263,6 +263,18 @@
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "BRSR6",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "BRKM5",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "SEER3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

@@ -168,8 +168,8 @@
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 68.24,
-     "posicao": 8,
+     "nota": 72.89,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [
@@ -178,22 +178,22 @@
      "preco": 17.87
     },
     {
-     "id": "SCAR3",
-     "nome": "SCAR3",
+     "id": "LPSB3",
+     "nome": "LPSB3",
      "grupo": "Exploração de Imóveis",
-     "nota": 75.72,
-     "posicao": 1,
+     "nota": 62.12,
+     "posicao": 18,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 35
+     "preco": 11.15
     },
     {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
      "nota": 71.91,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -214,7 +214,7 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -236,7 +236,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },

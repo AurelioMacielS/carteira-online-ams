@@ -139,7 +139,7 @@ for (const [k, S] of Object.entries(SEG)) {
 const somaSeg = Object.entries(REGRAS.pesos_segmento).filter(([k]) => carteira[k]?.length).reduce((s, [, w]) => s + w, 0);
 const out = { data_ranking: R.gerado_em, revisao_completa: revisao, regras: REGRAS, segmentos: {}, mudancas };
 for (const [k, lst] of Object.entries(carteira)) {
-  const ws = REGRAS.pesos_segmento[k] / somaSeg;
+  const ws = lst.length ? REGRAS.pesos_segmento[k] / somaSeg : 0;     // segmento vazio não leva peso
   out.segmentos[k] = { nome: SEG[k].nome, peso: Math.round(ws * 1000) / 10, ativos: lst.map((r) => ({
     id: r._id, nome: nomeAtivo(r), grupo: SEG[k].grupo(r), nota: r.nota, posicao: r._pos, situacao: r._motivo,
     peso: Math.round(ws / lst.length * 1000) / 10, alertas: r.alertas || [],

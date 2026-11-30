@@ -43,17 +43,6 @@
      "preco": 20.98
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 68.79,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 15.22
-    },
-    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
@@ -65,17 +54,17 @@
      "preco": 43.99
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 67.26,
-     "posicao": 9,
-     "situacao": "mantido",
+     "id": "SAPR4",
+     "nome": "SAPR4",
+     "grupo": "Água e Saneamento",
+     "nota": 79.73,
+     "posicao": 1,
+     "situacao": "vaga",
      "peso": 2,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 19.18
+     "preco": 8.57
     },
     {
      "id": "GRND3",
@@ -87,6 +76,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 17.87
+    },
+    {
+     "id": "WEGE3",
+     "nome": "WEGE3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 66.81,
+     "posicao": 10,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 8.83
     }
    ]
   },
@@ -156,6 +156,17 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 72.97,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 15.22
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -170,51 +181,42 @@
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 70.69,
-     "posicao": 4,
+     "nota": 77.04,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 23.2
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 69,
-     "posicao": 7,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 64.75,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 3.3,
-     "alertas": [],
-     "preco": 11.94
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 19.18
     },
     {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 67.01,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 24.47
-    },
-    {
-     "id": "WEGE3",
-     "nome": "WEGE3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 66.02,
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 61.51,
      "posicao": 10,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
-     "preco": 8.83
+     "preco": 10.126667
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -261,32 +263,44 @@
   },
   {
    "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "BRFS3",
+   "motivo": "caiu para #18 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ALPA4",
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "SAPR4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
    "tipo": "entra",
    "ativo": "GRND3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "WEGE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "ENBR3",
-   "motivo": "caiu para #15 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "SAPR4",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "caiu para #11 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "LREN3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "WEGE3",
+   "ativo": "TOTS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

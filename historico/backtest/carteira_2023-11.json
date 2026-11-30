@@ -202,15 +202,15 @@
      "preco": 22.34
     },
     {
-     "id": "VULC3",
-     "nome": "VULC3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 70.08,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 70.88,
      "posicao": 10,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 17.91
+     "preco": 36.76
     }
    ]
   },
@@ -219,11 +219,33 @@
    "peso": 21.5,
    "ativos": [
     {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 63.86,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 122.1
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 62.41,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 84.83
+    },
+    {
      "id": "MALL11",
      "nome": "MALL11",
      "grupo": "Shoppings",
      "nota": 53.29,
-     "posicao": 18,
+     "posicao": 19,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
@@ -241,17 +263,6 @@
      "preco": 102.39
     },
     {
-     "id": "IRDM11",
-     "nome": "IRDM11",
-     "grupo": "Papel (CRI)",
-     "nota": 65.26,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 78.77
-    },
-    {
      "id": "RBRL11",
      "nome": "RBRL11",
      "grupo": "Logística",
@@ -261,17 +272,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 85.71
-    },
-    {
-     "id": "XPML11",
-     "nome": "XPML11",
-     "grupo": "Shoppings",
-     "nota": 71.78,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 109.1
     }
    ]
   },

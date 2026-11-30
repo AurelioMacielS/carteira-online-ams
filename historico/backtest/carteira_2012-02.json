@@ -47,7 +47,7 @@
      "nome": "RAPT4",
      "grupo": "Material de Transporte",
      "nota": 71,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
@@ -57,7 +57,7 @@
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
-     "nota": 77.13,
+     "nota": 76.54,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
@@ -76,15 +76,15 @@
      "preco": 24.57
     },
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 67.92,
+     "id": "CPLE6",
+     "nome": "CPLE6",
+     "grupo": "Energia Elétrica",
+     "nota": 66.26,
      "posicao": 7,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 30.72
+     "preco": 4.055
     }
    ]
   },
@@ -137,15 +137,15 @@
      "preco": 11.44
     },
     {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 57.14,
-     "posicao": 3,
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 44.29,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 20.12
+     "preco": 26.025
     }
    ]
   },
@@ -154,65 +154,65 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "VALE3",
-     "nome": "VALE3",
-     "grupo": "Mineração",
-     "nota": 80.44,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 44.7
-    },
-    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 72.34,
-     "posicao": 4,
+     "nota": 73.03,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 5.67
     },
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 61.16,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 21
+    },
+    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 71.89,
-     "posicao": 5,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 46.28
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 66.45,
-     "posicao": 10,
+     "id": "SSBR3",
+     "nome": "SSBR3",
+     "grupo": "Comércio (varejo)",
+     "nota": 66.9,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 35.37
+     "preco": 23.89
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 69.23,
-     "posicao": 8,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 60.83,
+     "posicao": 17,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 18.71
+     "preco": 42
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -234,7 +234,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },
@@ -248,7 +248,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "MPLU3",
+   "ativo": "CPLE6",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

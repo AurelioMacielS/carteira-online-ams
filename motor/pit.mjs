@@ -97,6 +97,12 @@ export function lerCotahist() {     // usado por coleta/proventos.mjs (sem paine
   return out;
 }
 const ymd = (iso) => iso.replace(/-/g, "");
+// soma meses a uma data ISO sem estourar o fim do mês (31/03 − 1 mês = 28/02, não 03/03)
+export function addMeses(D, m) {
+  const [a, b, d] = D.split("-").map(Number), t = new Date(Date.UTC(a, b - 1 + m, 1));
+  const ult = new Date(Date.UTC(t.getUTCFullYear(), t.getUTCMonth() + 1, 0)).getUTCDate();
+  t.setUTCDate(Math.min(d, ult)); return t.toISOString().slice(0, 10);
+}
 // último fechamento até D (inclusive)
 export function precoEm(serie, D) {
   if (!serie) return NaN;
@@ -106,8 +112,7 @@ export function precoEm(serie, D) {
 }
 // negociação numa janela [D - meses, D]: presença, volume médio diário (R$), preço médio, desvio-padrão anualizado
 export function negociacao(painel, D, meses = 3) {
-  const fim = ymd(D), d0 = new Date(D + "T00:00:00Z"); d0.setUTCMonth(d0.getUTCMonth() - meses);
-  const ini = ymd(d0.toISOString().slice(0, 10));
+  const fim = ymd(D), ini = ymd(addMeses(D, -meses));
   const pregoes = new Set();
   for (const t of ["BOVA11", "PETR4", "VALE3", "ITUB4"]) for (const r of painel[t] || []) if (r[0] > ini && r[0] <= fim) pregoes.add(r[0]);
   const n = pregoes.size || 1, out = {};
@@ -119,8 +124,7 @@ export function negociacao(painel, D, meses = 3) {
   return out;
 }
 export function volatilidade(serie, D, meses = 12) {
-  const fim = ymd(D), d0 = new Date(D + "T00:00:00Z"); d0.setUTCMonth(d0.getUTCMonth() - meses);
-  const ini = ymd(d0.toISOString().slice(0, 10)), r = [];
+  const fim = ymd(D), ini = ymd(addMeses(D, -meses)), r = [];
   let ant = null;
   for (const x of serie || []) { if (x[0] <= ini || x[0] > fim) continue; if (ant) r.push(Math.log(x[1] / ant)); ant = x[1]; }
   if (r.length < 40) return NaN;

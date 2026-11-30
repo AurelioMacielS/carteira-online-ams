@@ -29,7 +29,7 @@
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "UNIP6",
@@ -38,7 +38,7 @@
      "nota": 74.16,
      "posicao": 2,
      "situacao": "vaga",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 24
     },
@@ -49,7 +49,7 @@
      "nota": 73.12,
      "posicao": 3,
      "situacao": "vaga",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -62,7 +62,7 @@
      "nota": 72.32,
      "posicao": 4,
      "situacao": "vaga",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "P/L < 3: lucro possivelmente não recorrente"
      ],
@@ -75,7 +75,7 @@
      "nota": 70.87,
      "posicao": 6,
      "situacao": "vaga",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
@@ -88,7 +88,7 @@
      "nota": 70.46,
      "posicao": 7,
      "situacao": "vaga",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 19.22
     }
@@ -96,7 +96,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 10,
+   "peso": 7.9,
    "ativos": [
     {
      "id": "ITSA4",
@@ -105,7 +105,7 @@
      "nota": 63.57,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
@@ -118,7 +118,7 @@
      "nota": 57.5,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
@@ -131,7 +131,7 @@
      "nota": 69,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 22.46
     },
@@ -142,7 +142,7 @@
      "nota": 58.57,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 3.61
     },
@@ -153,7 +153,7 @@
      "nota": 86.43,
      "posicao": 1,
      "situacao": "destaque",
-     "peso": 2,
+     "peso": 1.6,
      "alertas": [],
      "preco": 11.93
     }
@@ -161,7 +161,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.4,
+   "peso": 12.9,
    "ativos": [
     {
      "id": "TOTS3",
@@ -170,7 +170,7 @@
      "nota": 79.58,
      "posicao": 1,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 15.56
     },
@@ -181,7 +181,7 @@
      "nota": 68.64,
      "posicao": 2,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 11.1
     },
@@ -192,7 +192,7 @@
      "nota": 67.89,
      "posicao": 4,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 7.97
     },
@@ -203,7 +203,7 @@
      "nota": 67.61,
      "posicao": 5,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 3.5
     },
@@ -214,7 +214,7 @@
      "nota": 65,
      "posicao": 7,
      "situacao": "vaga",
-     "peso": 3.3,
+     "peso": 2.6,
      "alertas": [],
      "preco": 22.5
     }
@@ -222,12 +222,72 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
-   "ativos": []
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.86,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 89.97
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 62.55,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 89.31
+    },
+    {
+     "id": "JSRE11",
+     "nome": "JSRE11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 63.69,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 93
+    },
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 63.89,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 105.9
+    },
+    {
+     "id": "XPLG11",
+     "nome": "XPLG11",
+     "grupo": "Logística",
+     "nota": 86.91,
+     "posicao": 1,
+     "situacao": "destaque",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 104.6
+    }
+   ]
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.2,
+   "peso": 28.5,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2023",
@@ -236,7 +296,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 36.2,
+     "peso": 28.5,
      "alertas": [],
      "preco": null
     }
@@ -244,7 +304,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 27.3,
+   "peso": 21.5,
    "ativos": [
     {
      "id": "IVVB11",
@@ -253,7 +313,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.3,
+     "peso": 21.5,
      "alertas": [],
      "preco": 144.62
     }
@@ -354,14 +414,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "SLCE3",
-   "motivo": "caiu para #33 (fora do top 10)"
+   "ativo": "FESA4",
+   "motivo": "caiu para #31 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "FESA4",
-   "motivo": "caiu para #31 (fora do top 10)"
+   "ativo": "SLCE3",
+   "motivo": "caiu para #33 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -392,6 +452,18 @@
    "tipo": "entra",
    "ativo": "ALUP11",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "BCFF11",
+   "motivo": "substituído por XPLG11 (nota 86.91 vs 60.16)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "XPLG11",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

@@ -224,8 +224,8 @@
      "id": "KNIP11",
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
-     "nota": 71.35,
-     "posicao": 2,
+     "nota": 71.58,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [
@@ -234,22 +234,24 @@
      "preco": 93.6
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
+     "id": "MCCI11",
+     "nome": "MCCI11",
      "grupo": "Papel (CRI)",
-     "nota": 69.56,
-     "posicao": 4,
+     "nota": 46.49,
+     "posicao": 24,
      "situacao": "mantido",
      "peso": 4.3,
-     "alertas": [],
-     "preco": 89.18
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 97.47
     },
     {
      "id": "HGRU11",
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
      "nota": 44.98,
-     "posicao": 27,
+     "posicao": 26,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [
@@ -261,7 +263,7 @@
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 76.25,
+     "nota": 77.93,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
@@ -273,7 +275,7 @@
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
      "nota": 58.7,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],

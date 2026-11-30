@@ -54,15 +54,15 @@
      "preco": 17.62
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
+     "id": "MRVE3",
+     "nome": "MRVE3",
      "grupo": "Construção Civil",
-     "nota": 88.76,
-     "posicao": 1,
+     "nota": 62.26,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 13.1
+     "preco": 8.26
     },
     {
      "id": "ANIM3",
@@ -156,6 +156,17 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 76.26,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 13.1
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -170,8 +181,8 @@
      "id": "FESA4",
      "nome": "FESA4",
      "grupo": "Siderurgia e Metalurgia",
-     "nota": 64,
-     "posicao": 13,
+     "nota": 65.05,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -181,8 +192,8 @@
      "id": "EQTL3",
      "nome": "EQTL3",
      "grupo": "Energia Elétrica",
-     "nota": 65.2,
-     "posicao": 10,
+     "nota": 64.3,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -192,29 +203,18 @@
      "id": "VLID3",
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
-     "nota": 60.31,
-     "posicao": 20,
+     "nota": 62.91,
+     "posicao": 16,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 43
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 66.33,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 17.05
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {

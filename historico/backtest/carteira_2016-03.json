@@ -76,15 +76,15 @@
      "preco": 12.76
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 71.21,
-     "posicao": 2,
-     "situacao": "vaga",
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 59.67,
+     "posicao": 12,
+     "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 13.24
+     "preco": 10.5
     }
    ]
   },
@@ -156,6 +156,17 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 79.68,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 13.4
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -170,8 +181,8 @@
      "id": "CGAS5",
      "nome": "CGAS5",
      "grupo": "Gás",
-     "nota": 72.25,
-     "posicao": 4,
+     "nota": 58.19,
+     "posicao": 17,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [
@@ -180,45 +191,32 @@
      "preco": 35.35
     },
     {
-     "id": "MULT3",
-     "nome": "MULT3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 49.59,
-     "posicao": 33,
+     "id": "CVCB3",
+     "nome": "CVCB3",
+     "grupo": "Viagens e Lazer",
+     "nota": 57.51,
+     "posicao": 18,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 47.01
+     "preco": 13.19
     },
     {
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 69.01,
-     "posicao": 7,
+     "nota": 73.75,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 24.9
-    },
-    {
-     "id": "BRKM5",
-     "nome": "BRKM5",
-     "grupo": "Químicos",
-     "nota": 70.15,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 25.5
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -257,18 +255,6 @@
   }
  },
  "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "EZTC3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "HGTX3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
   {
    "segmento": "Bancos e seguros",
    "tipo": "sai",

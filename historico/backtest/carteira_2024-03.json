@@ -54,15 +54,15 @@
      "preco": 12.45
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 84.54,
-     "posicao": 1,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 72.68,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 19.66
+     "preco": 18.55
     },
     {
      "id": "CMIG4",
@@ -189,6 +189,17 @@
      "preco": 23
     },
     {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 75.09,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 19.66
+    },
+    {
      "id": "ALOS3",
      "nome": "ALOS3",
      "grupo": "Exploração de Imóveis",
@@ -198,17 +209,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 24.69
-    },
-    {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 72.29,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 9.1
     }
    ]
   },
@@ -352,18 +352,6 @@
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "SAPR11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "AURE3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "RANI3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

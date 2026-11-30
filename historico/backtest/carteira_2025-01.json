@@ -65,26 +65,26 @@
      "preco": 7.49
     },
     {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 78.78,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 20.05
+    },
+    {
      "id": "SOJA3",
      "nome": "SOJA3",
      "grupo": "Agropecuária",
      "nota": 76.86,
      "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.4
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 72.63,
-     "posicao": 6,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 24.3
+     "preco": 10.4
     }
    ]
   },
@@ -178,17 +178,6 @@
      "preco": 16.58
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 71.02,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 20.05
-    },
-    {
      "id": "CSMG3",
      "nome": "CSMG3",
      "grupo": "Água e Saneamento",
@@ -198,6 +187,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 20.82
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 71.42,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 24.3
     },
     {
      "id": "HYPE3",
@@ -384,7 +384,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "VLID3",
+   "ativo": "SOJA3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -401,8 +401,20 @@
   },
   {
    "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "TGMA3",
+   "motivo": "caiu para #15 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "CSMG3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "VLID3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

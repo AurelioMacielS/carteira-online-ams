@@ -221,48 +221,37 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.94,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 81.05
-    },
-    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 57.4,
-     "posicao": 9,
+     "nota": 59.41,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 113
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.44,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 87.03
+    },
+    {
      "id": "VILG11",
      "nome": "VILG11",
      "grupo": "Logística",
-     "nota": 54.6,
-     "posicao": 14,
+     "nota": 56.61,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 97.72
-    },
-    {
-     "id": "HGRU11",
-     "nome": "HGRU11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 54.65,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 125.3
     },
     {
      "id": "BCFF11",
@@ -274,6 +263,17 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 67.5
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.9,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 85.5
     }
    ]
   },
@@ -305,7 +305,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 5.4,
+     "peso": 4.3,
      "alertas": [],
      "preco": 233.25
     },
@@ -313,10 +313,10 @@
      "id": "XINA11",
      "nome": "XINA11",
      "grupo": "Bloomberg China Large & Mid Cap Net Return Index (CNN Index)",
-     "nota": 8.3,
-     "posicao": 5,
+     "nota": 13.2,
+     "posicao": 6,
      "situacao": "mantido",
-     "peso": 5.4,
+     "peso": 4.3,
      "alertas": [],
      "preco": 5.43
     },
@@ -324,10 +324,10 @@
      "id": "NASD11",
      "nome": "NASD11",
      "grupo": "Nasdaq-100",
-     "nota": 48.3,
+     "nota": 45.2,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 5.4,
+     "peso": 4.3,
      "alertas": [],
      "preco": 10.09
     },
@@ -335,12 +335,23 @@
      "id": "UTEC11",
      "nome": "UTEC11",
      "grupo": "Bloomberg US 3000 Technology Index",
-     "nota": 26.8,
-     "posicao": 4,
+     "nota": 28,
+     "posicao": 5,
      "situacao": "mantido",
-     "peso": 5.4,
+     "peso": 4.3,
      "alertas": [],
      "preco": 12.51
+    },
+    {
+     "id": "WRLD11",
+     "nome": "WRLD11",
+     "grupo": "Global",
+     "nota": 40.2,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 81.88
     }
    ]
   }
@@ -369,12 +380,6 @@
    "tipo": "entra",
    "ativo": "BRSR6",
    "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Internacionais (ETFs)",
-   "tipo": "sai",
-   "ativo": "WRLD11",
-   "motivo": "saiu do ranking"
   }
  ]
 }

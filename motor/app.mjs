@@ -30,10 +30,11 @@ const pesquisa = [
   { id: "intl", nome: "Exterior (ETFs)", itens: (E["ações exterior"]?.top || []).slice(0, 10).map((x) => ({ t: x.ticker, n: r1(x.nota), g: x.indice, a: 0,
     k: [["Taxa", x.taxa, "%"], ["Liq. mi", x.liq], ["12m", x.ret12, "%"]] })) },
   { id: "rf", nome: "Renda fixa", itens: Object.values(R.tesouro || {}).map((x) => ({ t: x.nome, n: null, g: "Tesouro Direto", a: 0,
-    k: [["Taxa", x.taxa_aa, "%"], ["12m", x.ret12 == null ? null : x.ret12 * 100, "%"]] })) },
+    k: [[x.id?.includes("Selic") ? "Selic +" : "Taxa", x.taxa_aa, "%"], ["12m", x.ret12 == null ? null : x.ret12 * 100, "%"], ["Vence", x.vencimento ? x.vencimento.slice(0, 4) : null]] })) },
 ];
 // gráfico: simulação + meses reais
-const meses = [...(BT ? BT.meses.map((m) => ({ ...m, simulado: true })) : []), ...REAL.meses.filter((m) => !BT || m.mes > BT.fim)]
+const reais = new Set(REAL.meses.map((m) => m.mes));          // mês real substitui o simulado de mesmo nome
+const meses = [...(BT ? BT.meses.filter((m) => !reais.has(m.mes)).map((m) => ({ ...m, simulado: true })) : []), ...REAL.meses].sort((a, b) => a.mes.localeCompare(b.mes))
   .map((m) => ({ m: m.mes, s: m.simulado ? 1 : 0, c: r4(m.carteira), r: r4(m.referencia), i: r4(m.ibov_bova11), f: r4(m.ifix_xfix11), d: r4(m.cdi) }));
 const app = { gerado_em: new Date().toISOString().slice(0, 10), base: R.gerado_em, revisao_completa: C.revisao_completa !== false,
   mudancas: (C.mudancas || []).map((x) => ({ seg: x.segmento, tipo: x.tipo, ativo: x.ativo, motivo: x.motivo })),
@@ -46,7 +47,7 @@ const versao = new Date().toISOString().replace(/\D/g, "").slice(0, 12);
 fs.writeFileSync("docs/app.html", fs.readFileSync("motor/app_template.html", "utf8").replaceAll("{{VERSAO}}", versao));
 fs.writeFileSync("docs/manifest.webmanifest", JSON.stringify({
   name: "Carteira modelo", short_name: "Carteira", description: "Triagem mensal por dados públicos (B3, CVM, Banco Central). Estudo, não recomendação.",
-  start_url: "./app.html", scope: "./", display: "standalone", orientation: "portrait", background_color: "#f6f7f5", theme_color: "#0f6b4f", lang: "pt-BR",
+  start_url: "./app.html", scope: "./", display: "standalone", orientation: "portrait", background_color: "#f6f7f5", theme_color: "#0b3d2e", lang: "pt-BR",
   icons: [{ src: "icon-192.png", sizes: "192x192", type: "image/png" }, { src: "icon-512.png", sizes: "512x512", type: "image/png" },
     { src: "icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" }] }, null, 1));
 fs.writeFileSync("docs/sw.js", `// offline: guarda o app; os dados (app.json) vêm da rede quando há conexão e do cache quando não há

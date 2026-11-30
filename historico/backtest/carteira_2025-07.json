@@ -76,15 +76,15 @@
      "preco": 12.46
     },
     {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 70.54,
-     "posicao": 8,
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 73.27,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 35.12
+     "preco": 8.14
     }
    ]
   },
@@ -176,6 +176,17 @@
      "preco": 15.7
     },
     {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 72.15,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 25.61
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -196,17 +207,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 7.96
-    },
-    {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 73.43,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 8.14
     }
    ]
   },
@@ -376,14 +376,14 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "VLID3",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "ativo": "VBBR3",
+   "motivo": "caiu para #24 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "VBBR3",
-   "motivo": "caiu para #24 (fora do top 10)"
+   "ativo": "JHSF3",
+   "motivo": "caiu para #12 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -394,7 +394,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "TGMA3",
+   "ativo": "KEPL3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

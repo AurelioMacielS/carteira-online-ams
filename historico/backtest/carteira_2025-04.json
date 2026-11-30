@@ -32,17 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 74.27,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 23.38
-    },
-    {
      "id": "ISAE4",
      "nome": "ISAE4",
      "grupo": "Energia Elétrica",
@@ -85,6 +74,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 5.5
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 70.08,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 4.18
     }
    ]
   },
@@ -176,6 +176,17 @@
      "preco": 17.91
     },
     {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 73.66,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 23.38
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -196,19 +207,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 6.12
-    },
-    {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 73.38,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 7.67
     }
    ]
   },
@@ -396,6 +394,12 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
+   "ativo": "MDIA3",
+   "motivo": "caiu para #52 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
    "ativo": "FLRY3",
    "motivo": "caiu para #26 (fora do top 10)"
   },
@@ -424,10 +428,10 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "MDIA3",
-   "motivo": "caiu para #58 (fora do top 10)"
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "JHSF3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
@@ -451,12 +455,6 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "POMO4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "KEPL3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

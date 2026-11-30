@@ -65,15 +65,15 @@
      "preco": 13.1
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 87.18,
-     "posicao": 1,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 75.04,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 19.1
+     "preco": 18.82
     },
     {
      "id": "CMIG4",
@@ -189,17 +189,15 @@
      "preco": 23.05
     },
     {
-     "id": "AURE3",
-     "nome": "AURE3",
-     "grupo": "Energia Elétrica",
-     "nota": 72.94,
-     "posicao": 9,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 76.5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 13.18
+     "alertas": [],
+     "preco": 19.1
     },
     {
      "id": "ALOS3",
@@ -223,7 +221,7 @@
      "nome": "MALL11",
      "grupo": "Shoppings",
      "nota": 29.94,
-     "posicao": 37,
+     "posicao": 36,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],

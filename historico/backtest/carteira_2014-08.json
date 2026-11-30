@@ -154,22 +154,33 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 74.29,
-     "posicao": 2,
+     "id": "STBP11",
+     "nome": "STBP11",
+     "grupo": "Transporte",
+     "nota": 70.3,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 13.25
+     "preco": 14.9
+    },
+    {
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 70.92,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 9.7
     },
     {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
-     "nota": 70.42,
-     "posicao": 5,
+     "nota": 67.89,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -179,40 +190,29 @@
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 62.94,
-     "posicao": 14,
+     "nota": 66.26,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 22.02
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 74.55,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 75.08,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 18.47
-    },
-    {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 72.25,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 9.7
+     "preco": 16.14
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -234,7 +234,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },

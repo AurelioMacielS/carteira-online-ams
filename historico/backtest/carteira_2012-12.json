@@ -54,22 +54,22 @@
      "preco": 37.6
     },
     {
-     "id": "PETR4",
-     "nome": "PETR4",
-     "grupo": "Petróleo e Gás",
-     "nota": 73.78,
-     "posicao": 4,
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 77.16,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 18.66
+     "preco": 39
     },
     {
      "id": "CSMG3",
      "nome": "CSMG3",
      "grupo": "Água e Saneamento",
      "nota": 49.3,
-     "posicao": 31,
+     "posicao": 32,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
@@ -96,8 +96,8 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 75,
-     "posicao": 3,
+     "nota": 40,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
@@ -107,7 +107,7 @@
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 65,
+     "nota": 41.43,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
@@ -118,8 +118,8 @@
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 38.75,
-     "posicao": 6,
+     "nota": 58.57,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
@@ -129,7 +129,7 @@
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 75,
+     "nota": 82.14,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
@@ -140,7 +140,7 @@
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
-     "nota": 100,
+     "nota": 96.43,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
@@ -154,46 +154,22 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 67.28,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 25.67
-    },
-    {
      "id": "ETER3",
      "nome": "ETER3",
      "grupo": "Construção e Engenharia",
-     "nota": 77.15,
-     "posicao": 2,
+     "nota": 78.08,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 3.955
     },
     {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 72.42,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 39
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 72.28,
-     "posicao": 5,
+     "nota": 71.82,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -203,20 +179,42 @@
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
-     "nota": 71.09,
-     "posicao": 6,
+     "nota": 77.9,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [
       "liquidez corrente < 1"
      ],
      "preco": 27
+    },
+    {
+     "id": "SSBR3",
+     "nome": "SSBR3",
+     "grupo": "Comércio (varejo)",
+     "nota": 64.9,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 30.5
+    },
+    {
+     "id": "DASA3",
+     "nome": "DASA3",
+     "grupo": "Saúde",
+     "nota": 54.65,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 6.21
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -238,7 +236,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 37.6,
+   "peso": 0,
    "ativos": []
   }
  },

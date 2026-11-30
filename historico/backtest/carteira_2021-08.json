@@ -65,28 +65,26 @@
      "preco": 38
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 52.34,
-     "posicao": 63,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 13
-    },
-    {
      "id": "VALE3",
      "nome": "VALE3",
      "grupo": "Mineração",
      "nota": 72.04,
-     "posicao": 8,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 108.76
+    },
+    {
+     "id": "MOSI3",
+     "nome": "MOSI3",
+     "grupo": "Tecnologia",
+     "nota": 71.23,
+     "posicao": 8,
+     "situacao": "vaga",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 13.28
     }
    ]
   },
@@ -162,7 +160,7 @@
      "nome": "JHSF3",
      "grupo": "Construção Civil",
      "nota": 69.54,
-     "posicao": 9,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -184,7 +182,7 @@
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
      "nota": 70.07,
-     "posicao": 8,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -221,59 +219,61 @@
    "peso": 21.5,
    "ativos": [
     {
-     "id": "KNIP11",
-     "nome": "KNIP11",
-     "grupo": "Papel (CRI)",
-     "nota": 67.97,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 109.98
-    },
-    {
-     "id": "BRCO11",
-     "nome": "BRCO11",
-     "grupo": "Logística",
-     "nota": 56.34,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 106.53
-    },
-    {
-     "id": "BCFF11",
-     "nome": "BCFF11",
-     "grupo": "Fundo de fundos",
-     "nota": 50.65,
-     "posicao": 23,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 79.59
-    },
-    {
      "id": "XPIN11",
      "nome": "XPIN11",
      "grupo": "Logística",
-     "nota": 62.54,
-     "posicao": 7,
+     "nota": 66.45,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 100.11
     },
     {
-     "id": "RBRF11",
-     "nome": "RBRF11",
+     "id": "BCFF11",
+     "nome": "BCFF11",
      "grupo": "Fundo de fundos",
-     "nota": 59.28,
-     "posicao": 10,
+     "nota": 50.65,
+     "posicao": 24,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
+     "preco": 79.59
+    },
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 61.15,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 109.98
+    },
+    {
+     "id": "RBRF11",
+     "nome": "RBRF11",
+     "grupo": "Fundo de fundos",
+     "nota": 54.28,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
      "preco": 81.85
+    },
+    {
+     "id": "MCCI11",
+     "nome": "MCCI11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.17,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 104.04
     }
    ]
   },
@@ -356,5 +356,18 @@
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ODPV3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "MOSI3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

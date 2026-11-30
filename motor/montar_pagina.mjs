@@ -22,7 +22,9 @@ const HIST = arqs.map((f, i) => { const c = JSON.parse(ler("historico/" + f));
 // rentabilidade: simulação (backtest) até o último mês simulado + meses reais do sistema depois disso
 const REAL = fs.existsSync("historico/desempenho.json") ? JSON.parse(ler("historico/desempenho.json")) : { meses: [], notas: [] };
 const BT = fs.existsSync("historico/backtest.json") ? JSON.parse(ler("historico/backtest.json")) : null;
-const mesesDes = [...(BT ? BT.meses.map((x) => ({ ...x, simulado: true })) : []), ...REAL.meses.filter((x) => !BT || x.mes > BT.fim)];
+// um mês real substitui o simulado de mesmo nome (o último mês do backtest costuma ser parcial)
+const mesesReais = new Set(REAL.meses.map((x) => x.mes));
+const mesesDes = [...(BT ? BT.meses.filter((x) => !mesesReais.has(x.mes)).map((x) => ({ ...x, simulado: true })) : []), ...REAL.meses].sort((a, b) => a.mes.localeCompare(b.mes));
 const MET = metricas(mesesDes);
 const DES = { meses: mesesDes, metricas: MET, acumulado: Object.fromEntries(["carteira", "referencia", "ibov_bova11", "ifix_xfix11", "cdi"].map((k) => [k, MET[k].acumulado])),
   simulacao: BT ? { inicio: BT.inicio, fim: BT.fim, ultimo_pregao: BT.ultimo_pregao } : null, segmentos: BT?.segmentos_resumo || null,

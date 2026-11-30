@@ -162,7 +162,7 @@
      "nome": "BMOB3",
      "grupo": "Tecnologia",
      "nota": 73.63,
-     "posicao": 9,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -173,24 +173,13 @@
      "nome": "UNIP6",
      "grupo": "Químicos",
      "nota": 65.06,
-     "posicao": 15,
+     "posicao": 17,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
      "preco": 79.29
-    },
-    {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 60.8,
-     "posicao": 22,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 14.3625
     },
     {
      "id": "SYNE3",
@@ -206,15 +195,26 @@
      "preco": 3.99
     },
     {
-     "id": "ALUP11",
-     "nome": "ALUP11",
-     "grupo": "Energia Elétrica",
-     "nota": 77.47,
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 75.6,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 17.48
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 75.66,
      "posicao": 4,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
-     "preco": 27.15
+     "preco": 4.23
     }
    ]
   },
@@ -227,30 +227,17 @@
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
      "nota": 62.68,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 91
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 64.97,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 78.83
-    },
-    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
-     "nota": 74.98,
+     "nota": 76.99,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
@@ -258,26 +245,37 @@
      "preco": 93.26
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.46,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 84.4
+    },
+    {
      "id": "VILG11",
      "nome": "VILG11",
      "grupo": "Logística",
-     "nota": 61.95,
-     "posicao": 8,
+     "nota": 63.95,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
      "preco": 87
     },
     {
-     "id": "HGRU11",
-     "nome": "HGRU11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 68.91,
-     "posicao": 3,
+     "id": "MALL11",
+     "nome": "MALL11",
+     "grupo": "Shoppings",
+     "nota": 70.06,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 114.3
+     "preco": 98.19
     }
    ]
   },
@@ -394,7 +392,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "ALUP11",
+   "ativo": "JHSF3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

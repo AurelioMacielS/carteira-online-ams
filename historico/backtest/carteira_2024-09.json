@@ -171,7 +171,7 @@
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
      "nota": 75.69,
-     "posicao": 4,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -184,7 +184,7 @@
      "nome": "RECV3",
      "grupo": "Petróleo e Gás",
      "nota": 71.33,
-     "posicao": 7,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -204,15 +204,15 @@
      "preco": 19.47
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 77.23,
-     "posicao": 3,
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 71.88,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
-     "preco": 27.16
+     "preco": 26.25
     }
    ]
   },
@@ -225,7 +225,7 @@
      "nome": "KNCR11",
      "grupo": "Papel (CRI)",
      "nota": 62.32,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
@@ -247,7 +247,7 @@
      "nome": "RVBI11",
      "grupo": "Fundo de fundos",
      "nota": 62.57,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
@@ -258,7 +258,7 @@
      "nome": "MXRF11",
      "grupo": "Papel (CRI)",
      "nota": 62.66,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
@@ -378,7 +378,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "MDIA3",
+   "ativo": "TGMA3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

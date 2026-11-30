@@ -11,3 +11,13 @@ test("fator de desdobramentos posteriores a D", () => {
   assert.equal(fatorPosterior(ctx, "HFOF11", "2025-01-31"), 0.5);
   assert.equal(fatorPosterior(ctx, "XPTO3", "2020-01-31"), 1);
 });
+
+import { addMeses } from "../motor/pit.mjs";
+test("soma de meses não estoura o fim do mês", () => {
+  assert.equal(addMeses("2025-03-31", -1), "2025-02-28");
+  assert.equal(addMeses("2024-02-29", -12), "2023-02-28");
+  assert.equal(addMeses("2025-08-31", -6), "2025-02-28");
+  assert.equal(addMeses("2024-03-31", -1), "2024-02-29");
+  assert.equal(addMeses("2025-01-15", 3), "2025-04-15");
+  assert.equal(addMeses("2025-12-31", 2), "2026-02-28");
+});

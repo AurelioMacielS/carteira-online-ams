@@ -65,15 +65,15 @@
      "preco": 8.6
     },
     {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 73.75,
-     "posicao": 5,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 50.9,
+     "posicao": 44,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 25.72
+     "preco": 22.46
     },
     {
      "id": "FLRY3",
@@ -178,17 +178,6 @@
      "preco": 16.6
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 49.72,
-     "posicao": 50,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 22.46
-    },
-    {
      "id": "CSMG3",
      "nome": "CSMG3",
      "grupo": "Água e Saneamento",
@@ -198,6 +187,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 23.27
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 71.81,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 25.72
     },
     {
      "id": "HYPE3",

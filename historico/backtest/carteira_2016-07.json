@@ -45,17 +45,6 @@
      "preco": 19.2
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 76.04,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 16
-    },
-    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
@@ -67,17 +56,6 @@
      "preco": 36.15
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 72.26,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 18.61
-    },
-    {
      "id": "TIMP3",
      "nome": "TIMP3",
      "grupo": "Telecomunicações",
@@ -87,6 +65,28 @@
      "peso": 2,
      "alertas": [],
      "preco": 6.84
+    },
+    {
+     "id": "BRFS3",
+     "nome": "BRFS3",
+     "grupo": "Alimentos Processados",
+     "nota": 63.15,
+     "posicao": 10,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 45.13
+    },
+    {
+     "id": "ALPA4",
+     "nome": "ALPA4",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 62.62,
+     "posicao": 11,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 10.46
     }
    ]
   },
@@ -156,11 +156,22 @@
    "peso": 16.4,
    "ativos": [
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 76.83,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 16
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 70.24,
-     "posicao": 4,
+     "nota": 74.62,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -170,8 +181,8 @@
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 67.16,
-     "posicao": 9,
+     "nota": 70.12,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -181,40 +192,29 @@
      "id": "ENBR3",
      "nome": "ENBR3",
      "grupo": "Energia Elétrica",
-     "nota": 73.49,
-     "posicao": 3,
+     "nota": 76.73,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 13.62
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 65.8,
-     "posicao": 10,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 69.75,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 10.81
-    },
-    {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 74.07,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 5.3
+     "preco": 18.61
     }
    ]
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 27.3,
+   "peso": 0,
    "ativos": []
   },
   "fundos": {
@@ -257,7 +257,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "ESTC3",
-   "motivo": "caiu para #33 (fora do top 10)"
+   "motivo": "caiu para #33 (fora do top 11)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "BRKM5",
+   "motivo": "caiu para #13 (fora do top 11)"
   },
   {
    "segmento": "Ações",
@@ -268,13 +274,19 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "QUAL3",
+   "ativo": "TIMP3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "TIMP3",
+   "ativo": "BRFS3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ALPA4",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -288,18 +300,6 @@
    "tipo": "entra",
    "ativo": "BBAS3",
    "motivo": "destaque: nota 10+ pontos acima"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "BRKM5",
-   "motivo": "caiu para #20 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SAPR4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]
 }
