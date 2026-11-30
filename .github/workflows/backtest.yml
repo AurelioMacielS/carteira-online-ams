@@ -6,7 +6,7 @@ on:
     inputs:
       inicio:
         description: "Mês inicial (AAAA-MM)"
-        default: "2025-01"
+        default: "2012-01"
 
 permissions:
   contents: write
@@ -47,6 +47,7 @@ jobs:
           node motor/ranking_v2.mjs dados saida/resultado.json dados/smll.txt
           node motor/etf_v2.mjs dados/etfs.csv saida/etf.json
           node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "$ULT"
+          node motor/app.mjs saida/resultado.json saida/etf.json "$ULT"
       - name: Salvar
         run: |
           git config user.name "github-actions[bot]"

@@ -1,0 +1,349 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 63.8,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 16.6775
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 76.57,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 28.41
+    },
+    {
+     "id": "VALE3",
+     "nome": "VALE3",
+     "grupo": "Mineração",
+     "nota": 62.36,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 45.05
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.51,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 34.43
+    },
+    {
+     "id": "PRIO3",
+     "nome": "PRIO3",
+     "grupo": "Petróleo e Gás",
+     "nota": 74.94,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 1.45
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 48.75,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 29.1
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 45,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 22.895
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 82.5,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 13.12
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 62.5,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 50.38
+    },
+    {
+     "id": "IRBR3",
+     "nome": "IRBR3",
+     "grupo": "Previdência e Seguros",
+     "nota": 60,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 38.7
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.4,
+   "ativos": [
+    {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 76.79,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 31
+    },
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 74.27,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5.8875
+    },
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 75.26,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 34.72
+    },
+    {
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 71.86,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 10.05
+    },
+    {
+     "id": "PTBL3",
+     "nome": "PTBL3",
+     "grupo": "Construção e Engenharia",
+     "nota": 67.3,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5.71
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 27.3,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 36.2,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2021",
+     "nome": "Tesouro Selic 2021",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 36.2,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 27.3,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 27.3,
+     "alertas": [],
+     "preco": 92.6
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "SAPR4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "PRIO3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BRSR6",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "ABCB4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "CIEL3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ITSA4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ITUB4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "IRBR3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "VIVT4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "MDIA3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "EGIE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "SLCE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "ECOR3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "PTBL3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

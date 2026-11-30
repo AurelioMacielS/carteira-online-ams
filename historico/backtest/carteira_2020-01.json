@@ -1,0 +1,291 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": true,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 86.46,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 37.1
+    },
+    {
+     "id": "MGLU3",
+     "nome": "MGLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 70.07,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 119.25
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 68.65,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 22.58
+    },
+    {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 71.61,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 30.19
+    },
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 74.38,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 38.28
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 69.38,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 14.09
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 8.37
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 71.88,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 26.41
+    },
+    {
+     "id": "ABCB4",
+     "nome": "ABCB4",
+     "grupo": "Bancos",
+     "nota": 62.5,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 20.19
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 93.13,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 37.7
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.4,
+   "ativos": [
+    {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 77.23,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 27.75
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 72.51,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 28.8
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 66.3,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 31.18
+    },
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 71.72,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 24.8
+    },
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 70.33,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 5.0025
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 27.3,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 36.2,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 36.2,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 27.3,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 27.3,
+     "alertas": [],
+     "preco": 138.71
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "SAPR11",
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "BRAP4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "IRBR3",
+   "motivo": "caiu para #12 (fora do top 10)"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BBSE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "TUPY3",
+   "motivo": "caiu para #15 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "FESA4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

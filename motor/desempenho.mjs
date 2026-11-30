@@ -88,7 +88,9 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
       pesoTot += a.peso;
       const x0 = p0[a.id] * (a.id in p0 ? fatorEventos(a.id, mes) : 1), x1 = p1[a.id];
       if (!(x0 > 0 && x1 > 0)) continue;
-      const r = k === "fiis" ? x1 / x0 - 1 + (dyFii[a.id] || 0)
+      // FIIs: rendimentos da B3 (valor por cota, data com no mês) quando houver; senão, o DY do informe da CVM
+      const temProvFii = (PROV[a.id] || []).some(([dt]) => dt >= fimDoMes(mesAnterior(mesAnterior(mes))));
+      const r = k === "fiis" ? (temProvFii ? retornoTotal(x0, x1, PROV[a.id], fimDoMes(mesAnterior(mes)), fimDoMes(mes)) : x1 / x0 - 1 + (dyFii[a.id] || 0))
         : ["acoes", "bancos", "small"].includes(k) ? retornoTotal(x0, x1, PROV[a.id], fimDoMes(mesAnterior(mes)), fimDoMes(mes))
         : x1 / x0 - 1;
       sr += a.peso * r; sw += a.peso;

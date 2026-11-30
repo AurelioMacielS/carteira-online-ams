@@ -1,0 +1,260 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 67.44,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 23.35
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.79,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 26
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 77.29,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 17.99
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 73.73,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 19.05
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 75.82,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 27
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 52.5,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 26.06
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 58,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 11.23
+    },
+    {
+     "id": "IRBR3",
+     "nome": "IRBR3",
+     "grupo": "Previdência e Seguros",
+     "nota": 22.5,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 48.22
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 82,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 16.41
+    },
+    {
+     "id": "ABCB4",
+     "nome": "ABCB4",
+     "grupo": "Bancos",
+     "nota": 53,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 16.4
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.4,
+   "ativos": [
+    {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 77.03,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 17.29
+    },
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 84.96,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 45.3
+    },
+    {
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 68.11,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 7.9
+    },
+    {
+     "id": "PTBL3",
+     "nome": "PTBL3",
+     "grupo": "Construção e Engenharia",
+     "nota": 59.41,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 4.12
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 66.1,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 13.96
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 27.3,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 36.2,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2021",
+     "nome": "Tesouro Selic 2021",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 36.2,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 27.3,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 27.3,
+     "alertas": [],
+     "preco": 107.37
+    }
+   ]
+  }
+ },
+ "mudancas": []
+}

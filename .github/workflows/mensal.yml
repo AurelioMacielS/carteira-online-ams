@@ -74,6 +74,7 @@ jobs:
           node motor/desempenho.mjs
           node --max-old-space-size=8192 motor/fichas.mjs saida/resultado.json "historico/carteira_${MES}.json"
           node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
+          node motor/app.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
           node motor/resumo_issue.mjs "historico/carteira_${MES}.json" "$PAINEL"
 
       - name: Salvar no repositório (publica no GitHub Pages)

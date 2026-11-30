@@ -28,7 +28,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     if (k === "fundos") { if (!id.startsWith("TD:") && deps.ultimaCotaFundo && deps.ultimaCotaFundo(ctx, id) < F.slice(0, 8) + "01") return NaN;
       const a = cotaFundoEm(ctx, id, D), b = cotaFundoEm(ctx, id, F); return a > 0 && b > 0 ? b / a - 1 : NaN; }
     const p0 = precoEm(ctx.painel[id], D), p1 = precoEm(ctx.painel[id], F);
-    if (k === "fiis") return p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, id, F.slice(0, 7)) : NaN;
+    if (k === "fiis") return p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, id, D.slice(0, 7), p0) : NaN;
     return retornoTotal(p0, p1, ctx.prov[id], D, F);
   };
   let pos = {};                      // id -> {k, valor, base}

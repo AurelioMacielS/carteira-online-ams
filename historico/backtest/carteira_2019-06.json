@@ -1,0 +1,262 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 64.03,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 19.5
+    },
+    {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 81.3,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 36.8
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 85.83,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 48.05
+    },
+    {
+     "id": "TUPY3",
+     "nome": "TUPY3",
+     "grupo": "Material de Transporte",
+     "nota": 71.58,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 19.64
+    },
+    {
+     "id": "SAPR11",
+     "nome": "SAPR11",
+     "grupo": "Água e Saneamento",
+     "nota": 83.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 24.04
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 52.5,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 29.84
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 92.14,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.39
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 95,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 6.7
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 60,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 25.925
+    },
+    {
+     "id": "ABCB4",
+     "nome": "ABCB4",
+     "grupo": "Bancos",
+     "nota": 70,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 18.08
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.4,
+   "ativos": [
+    {
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 63.48,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 9.46
+    },
+    {
+     "id": "HAPV3",
+     "nome": "HAPV3",
+     "grupo": "Saúde",
+     "nota": 70.9,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 110.34
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 74.92,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 22.6
+    },
+    {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 67.39,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 20.43
+    },
+    {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 77.03,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 22.83
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 27.3,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 36.2,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2021",
+     "nome": "Tesouro Selic 2021",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 36.2,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 27.3,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 27.3,
+     "alertas": [],
+     "preco": 115.05
+    }
+   ]
+  }
+ },
+ "mudancas": []
+}

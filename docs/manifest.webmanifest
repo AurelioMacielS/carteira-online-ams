@@ -1,0 +1,30 @@
+{
+ "name": "Carteira modelo",
+ "short_name": "Carteira",
+ "description": "Triagem mensal por dados públicos (B3, CVM, Banco Central). Estudo, não recomendação.",
+ "start_url": "./app.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f6f7f5",
+ "theme_color": "#0f6b4f",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

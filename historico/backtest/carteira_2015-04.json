@@ -1,0 +1,341 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": true,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 73.06,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 86.11
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 71.25,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 20.94
+    },
+    {
+     "id": "VVAR11",
+     "nome": "VVAR11",
+     "grupo": "Comércio (varejo)",
+     "nota": 65.38,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 16.39
+    },
+    {
+     "id": "ANIM3",
+     "nome": "ANIM3",
+     "grupo": "Diversos",
+     "nota": 81.66,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 5.073333
+    },
+    {
+     "id": "DIRR3",
+     "nome": "DIRR3",
+     "grupo": "Construção Civil",
+     "nota": 73.41,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 2.08
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 68.75,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 17.875
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 56,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 9.98
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 66.25,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 32.8
+    },
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 63.75,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 14.21
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 85,
+     "posicao": 1,
+     "situacao": "destaque",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.455
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 16.4,
+   "ativos": [
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 66.33,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 16.4
+    },
+    {
+     "id": "CGAS5",
+     "nome": "CGAS5",
+     "grupo": "Gás",
+     "nota": 78.32,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 48.85
+    },
+    {
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 71.3,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 8.03
+    },
+    {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 68.26,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 4.625
+    },
+    {
+     "id": "PCAR4",
+     "nome": "PCAR4",
+     "grupo": "Comércio e Distribuição",
+     "nota": 65.5,
+     "posicao": 10,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 95.75
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 27.3,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 36.2,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2017",
+     "nome": "Tesouro Selic 2017",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 36.2,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 27.3,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 50,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 27.3,
+     "alertas": [],
+     "preco": 66.94
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ECOR3",
+   "motivo": "caiu para #24 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ODPV3",
+   "motivo": "caiu para #15 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ANIM3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "DIRR3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "ITUB4",
+   "motivo": "substituído por BBAS3 (nota 85 vs 40)"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BBAS3",
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "EZTC3",
+   "motivo": "caiu para #11 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "VIVT4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "SEER3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "LEVE3",
+   "motivo": "caiu para #22 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "CGAS5",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "MRVE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "KEPL3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "PCAR4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

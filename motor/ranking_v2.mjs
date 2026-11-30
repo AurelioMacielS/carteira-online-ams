@@ -142,7 +142,11 @@ function notaAcoes(d, small = false) {
 const linhaAcao = (r) => ({ papel: r.papel, setor: r.grupo, base: r.base, nota: r2(r.nota), cot: r.cot, pl: r2(r.pl), pvp: r2(r.pvp),
   dy: r2(r.dy), roe: r2(r.roe), roic: r2(r.roic), mliq: r2(r.mliq), divliq_pl: r2(r.divliq_pl), cresc5a: r2(r.cresc5a),
   liq_mi: r2(r.liq2m_mil / 1e3), mcap_bi: r2(r.mcap_bi), fscore: ok(r.fscore) ? `${r.fscore}/${r.fmax}` : null,
-  altman: r2(r.altman), dle: r2(r.dle), presenca: ok(r.presenca) ? Math.round(r.presenca * 100) : null, sub: Object.fromEntries(Object.entries(r.sub).map(([k, v]) => [k, Math.round(v)])), alertas: r.alertas });
+  altman: r2(r.altman), dle: r2(r.dle), presenca: ok(r.presenca) ? Math.round(r.presenca * 100) : null,
+  // informativo (não entra na nota): selos do "estilo Sardinha" e preço-teto pelo método Bazin (proventos médios de 3 anos ÷ 6%)
+  selos: { estatal: ESTATAIS.has(r.papel), lucro_5_anos: ok(r.anos_lucro) ? r.anos_lucro >= 4.99 : null, div_ebitda_menor_3: r.fin ? null : ok(r.dle) ? r.dle < 3 : null },
+  teto_bazin: ok(r.dpa3) && r.dpa3 > 0 ? r2(r.dpa3 / 0.06) : null,
+  margem_bazin: ok(r.dpa3) && r.dpa3 > 0 && r.cot > 0 ? r2((r.dpa3 / 0.06 / r.cot - 1) * 100) : null, sub: Object.fromEntries(Object.entries(r.sub).map(([k, v]) => [k, Math.round(v)])), alertas: r.alertas });
 
 const acoesRaw = readCsv("acoes.csv");
 const { d: acoes, excl } = prepAcoes(acoesRaw, 5e6); // liquidez mínima R$ 5 mi/dia para o top geral

@@ -12,9 +12,13 @@ const SELECAO = [
   ["bazin", "Estilo Bazin: ações e bancos com dividendo ≥ 6%", { FILTRO_BAZIN: "1" }],
   ["tres", "Menos ativos: 3 por segmento", { MAX_SEG: "3" }],
 ];
+// mesmo início do backtest oficial; períodos: até o corte (calibração) e depois dele (validação)
+const INICIO = JSON.parse(fs.readFileSync("historico/backtest.json", "utf8")).inicio || "2025-01";
+const CORTE = INICIO < "2020" ? "2020" : "2026";
+const ROT = [INICIO < "2020" ? `${INICIO.slice(0, 4)}–2019` : "2025", INICIO < "2020" ? "2020–2026" : "2026"];
 for (const [id, , env] of SELECAO.slice(1)) {
   console.log("rodando", id, "…");
-  execFileSync(process.execPath, ["--max-old-space-size=12288", "backtest/rodar.mjs", "2025-01"],
+  execFileSync(process.execPath, ["--max-old-space-size=14336", "backtest/rodar.mjs", INICIO],
     { env: { ...process.env, ...env, REUSAR: "1", BT_DIR: `saida/var_${id}`, BT_JSON: `saida/var_${id}.json` }, stdio: ["ignore", "ignore", "inherit"] });
 }
 const de = await import("./dados_em.mjs");
@@ -23,8 +27,8 @@ const deps = { dyFiiNoMes: de.dyFiiNoMes, cotaFundoEm: de.cotaFundoEm, ultimaCot
 const perfis = JSON.parse(fs.readFileSync("config/perfis.json", "utf8")).perfis;
 const mod = perfis.moderado.pesos_segmento, arr = perfis.arrojado.pesos_segmento;
 const resumo = (meses) => { const r = (f) => metricas(meses.filter(f)).carteira.acumulado;
-  return { r2025: r((m) => m.mes < "2026"), r2026: r((m) => m.mes >= "2026"), total: metricas(meses).carteira }; };
-const out = { gerado_em: new Date().toISOString().slice(0, 10), capital: 100000, aporte: 2000, selecao: [], alocacao: [] };
+  return { r2025: r((m) => m.mes < CORTE), r2026: r((m) => m.mes >= CORTE), total: metricas(meses).carteira }; };
+const out = { gerado_em: new Date().toISOString().slice(0, 10), capital: 100000, aporte: 2000, periodos: ROT, inicio: INICIO, selecao: [], alocacao: [] };
 // 1) variantes de seleção: backtest (antes de custos) + simulação com custos, IR, trimestral, perfil Moderado, aportes de R$ 2 mil
 for (const [id, nome] of SELECAO) {
   const dir = id === "oficial" ? "historico/backtest" : `saida/var_${id}`, arq = id === "oficial" ? "historico/backtest.json" : `saida/var_${id}.json`;
@@ -48,7 +52,7 @@ for (const [id, nome, op] of [
 ]) {
   const sim = simular(ctx, oficial, { ...op, deps, aporte: 2000 });
   const m = sim.metricas.carteira;
-  out.alocacao.push({ id, nome, r2025: metricas(sim.serie.filter((x) => x.mes < "2026")).carteira.acumulado, r2026: metricas(sim.serie.filter((x) => x.mes >= "2026")).carteira.acumulado,
+  out.alocacao.push({ id, nome, r2025: metricas(sim.serie.filter((x) => x.mes < CORTE)).carteira.acumulado, r2026: metricas(sim.serie.filter((x) => x.mes >= CORTE)).carteira.acumulado,
     acumulado: m.acumulado, volatilidade: m.volatilidade, maior_queda: m.maior_queda, final_liquido: sim.final_liquido, aportado: sim.aportado,
     giro_anual: sim.giro_anual, ir_pago: sim.ir_pago, custos: sim.custos });
 }

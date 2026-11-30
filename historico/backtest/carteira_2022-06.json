@@ -1,0 +1,382 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 7.9,
+   "ativos": [
+    {
+     "id": "SAPR11",
+     "nome": "SAPR11",
+     "grupo": "Água e Saneamento",
+     "nota": 91.68,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 20.07
+    },
+    {
+     "id": "LOGG3",
+     "nome": "LOGG3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 60.14,
+     "posicao": 28,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 22.5
+    },
+    {
+     "id": "TIMS3",
+     "nome": "TIMS3",
+     "grupo": "Telecomunicações",
+     "nota": 83.77,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 14.4
+    },
+    {
+     "id": "BLAU3",
+     "nome": "BLAU3",
+     "grupo": "Comércio e Distribuição",
+     "nota": 76.64,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 23.82
+    },
+    {
+     "id": "CPLE6",
+     "nome": "CPLE6",
+     "grupo": "Energia Elétrica",
+     "nota": 64.87,
+     "posicao": 21,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 7.37
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 7.9,
+   "ativos": [
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 53.75,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 26.88
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 69.38,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 9.59
+    },
+    {
+     "id": "WIZS3",
+     "nome": "WIZS3",
+     "grupo": "Previdência e Seguros",
+     "nota": 76.25,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 8.79
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 70.63,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 10.31
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 57.5,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 20.74
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 12.9,
+   "ativos": [
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 74.88,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 7.05
+    },
+    {
+     "id": "ALUP11",
+     "nome": "ALUP11",
+     "grupo": "Energia Elétrica",
+     "nota": 90.67,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 26.75
+    },
+    {
+     "id": "TASA4",
+     "nome": "TASA4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 75.77,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 19.83
+    },
+    {
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 83.57,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 4.17
+    },
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 80.54,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 14.08
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 64.82,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 103
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.02,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 93.85
+    },
+    {
+     "id": "HSML11",
+     "nome": "HSML11",
+     "grupo": "Shoppings",
+     "nota": 44.21,
+     "posicao": 29,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "inadimplência > 5%"
+     ],
+     "preco": 80.51
+    },
+    {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 64.2,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 118.4
+    },
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 73.22,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 99.86
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 28.5,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2025",
+     "nome": "Tesouro Selic 2025",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 28.5,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 21.5,
+   "ativos": [
+    {
+     "id": "IVVB11",
+     "nome": "IVVB11",
+     "grupo": "S&P 500",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [],
+     "preco": 214.5
+    },
+    {
+     "id": "XINA11",
+     "nome": "XINA11",
+     "grupo": "Bloomberg China Large & Mid Cap Net Return Index (CNN Index)",
+     "nota": 16.5,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [],
+     "preco": 6.01
+    },
+    {
+     "id": "NASD11",
+     "nome": "NASD11",
+     "grupo": "Nasdaq-100",
+     "nota": 33.5,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [],
+     "preco": 8.38
+    },
+    {
+     "id": "ACWI11",
+     "nome": "ACWI11",
+     "grupo": "Global",
+     "nota": 25,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 5.4,
+     "alertas": [],
+     "preco": 8.94
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "SLCE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "BMOB3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "Tesouro Selic 2024",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "Tesouro Selic 2025",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Internacionais (ETFs)",
+   "tipo": "sai",
+   "ativo": "TECK11",
+   "motivo": "saiu do ranking"
+  }
+ ]
+}

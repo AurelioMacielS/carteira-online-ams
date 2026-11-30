@@ -1,0 +1,255 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 13.8,
+   "ativos": [
+    {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 66.46,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 20.09
+    },
+    {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 84.14,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 89
+    },
+    {
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 70.46,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 32.85
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 65.59,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 8.7675
+    },
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 71.48,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 19.1
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 13.8,
+   "ativos": [
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 87.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 12.555
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 42.5,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 26.54
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 12.565
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 63.75,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 17.1
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 38.75,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 9.98
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 22.6,
+   "ativos": [
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.14,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 22.82
+    },
+    {
+     "id": "STBP11",
+     "nome": "STBP11",
+     "grupo": "Transporte",
+     "nota": 84.01,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 31.65
+    },
+    {
+     "id": "UGPA3",
+     "nome": "UGPA3",
+     "grupo": "Petróleo e Gás",
+     "nota": 55.13,
+     "posicao": 31,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 26.655
+    },
+    {
+     "id": "SCAR3",
+     "nome": "SCAR3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 71.46,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 46.5
+    },
+    {
+     "id": "VALE3",
+     "nome": "VALE3",
+     "grupo": "Mineração",
+     "nota": 66.42,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 34.25
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 37.6,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 49.9,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2015",
+     "nome": "Tesouro Selic 2015",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 49.9,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 37.6,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "SULA11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ITSA4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

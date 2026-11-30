@@ -86,6 +86,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
   <header style="display:grid;gap:8px">
     <span class="meta">B3 · CVM · ANBIMA · BANCO CENTRAL · DADOS DE {{DATA}}</span>
     <h1>Ranking e carteira modelo</h1>
+    <p class="meta"><a href="app.html">Abrir a versão app (celular): carteira, pesquisa e gráfico, instalável na tela inicial</a></p>
     <p class="meta">Atualização automática mensal · {{STATUS}}</p>
     <p class="meta" id="macro"></p>
     <p class="lead">Triagem por números públicos, com critérios revisados a partir das metodologias oficiais da B3, da CVM e de autores de referência. Cada lista mostra os 10 primeiros pela nota de 0 a 100, calculada dentro de grupos comparáveis.</p>
@@ -104,7 +105,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
   <section id="carteira">
     <h2>Carteira modelo</h2>
     <p class="lead">Resultado mecânico do ranking: até 5 ativos por segmento, escolhidos pela ordem da nota e por regras fixas de diversificação. Não leva em conta objetivo, prazo, perfil de risco nem situação fiscal de ninguém.</p>
-    <p class="note">A divisão entre segmentos começa pelo perfil Moderado, calculado com dados de 2019 a 2026 (paridade de risco com volatilidade-alvo de 8% a.a.). Os perfis são referências por nível de risco: quanto colocar em cada classe depende do objetivo, do prazo e da tolerância a perdas de cada investidor (análise de suitability, Resolução CVM 30), e isso esta página não faz.</p>
+    <p class="note">A divisão entre segmentos começa pelo perfil Moderado, calculado com dados de 2011 a 2026 (paridade de risco com volatilidade-alvo de 8% a.a.). Os perfis são referências por nível de risco: quanto colocar em cada classe depende do objetivo, do prazo e da tolerância a perdas de cada investidor (análise de suitability, Resolução CVM 30), e isso esta página não faz.</p>
     <div class="tabs" id="perfbtn" role="group" aria-label="Perfil de referência"></div>
     <div class="sliders" id="sliders"></div>
     <div class="tbl"><table id="ctb"></table></div>
@@ -117,7 +118,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
         <li>Um ativo aparece em um só segmento. Se já está em Ações, a lista de small caps passa para o próximo.</li>
       </ul></div>
       <div><h3>Regras da revisão</h3><ul>
-        <li><strong>Revisão completa a cada trimestre</strong> (janeiro, abril, julho e outubro). Com custos e IR, trocar a cada 3 meses rendeu mais do que todo mês na simulação de 2025–2026. Nos outros meses, só sai quem passa a ter 2+ alertas ou deixa de ser negociado.</li>
+        <li><strong>Revisão completa a cada trimestre</strong> (janeiro, abril, julho e outubro). Com custos e IR, trocar a cada 3 meses rendeu quase o mesmo que todo mês na simulação desde 2012, com menos giro e menos custo. Nos outros meses, só sai quem passa a ter 2+ alertas ou deixa de ser negociado.</li>
         <li><strong>Fica</strong> enquanto continuar no top 10 do segmento e sem alertas excessivos.</li>
         <li><strong>Sai</strong> quando cai para fora do top 10, some do ranking ou passa a ter 2+ alertas.</li>
         <li><strong>Troca por destaque</strong> só quando um novo ativo tem nota pelo menos 10 pontos acima do mais fraco da carteira. A margem evita trocas por oscilação pequena.</li>
@@ -130,7 +131,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
 
   <section id="perfis">
     <h2>Perfis de referência</h2>
-    <p class="lead">Divisão entre classes calculada com dados de 2019 a 2026: paridade de risco entre ações, small caps, FIIs e exterior (cada classe contribui com o mesmo risco, até 30% cada), misturada com renda fixa até a volatilidade-alvo. Os números mostram o que teria acontecido com essa divisão usando os índices de cada classe.</p>
+    <p class="lead">Divisão entre classes calculada com dados de 2011 a 2026: paridade de risco entre ações, small caps, FIIs e exterior (cada classe contribui com o mesmo risco, até 30% cada), misturada com renda fixa até a volatilidade-alvo. Os números mostram o que teria acontecido com essa divisão usando os índices de cada classe.</p>
     <div class="tbl"><table id="ptab"></table></div>
     <p class="meta" id="pnota"></p>
   </section>
@@ -165,14 +166,14 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
 
   <section id="custos">
     <h2>Custos, impostos e frequência de troca</h2>
-    <p class="lead">Simulação com R$ 100 mil seguindo as carteiras de 2025–2026, com custos de negociação estimados e IR sobre ganho de capital (isenção de vendas de ações até R$ 20 mil/mês; FIIs 20%; ETFs e fundos 15%). Estimativa para comparar cenários, não orientação tributária.</p>
+    <p class="lead">Simulação com R$ 100 mil seguindo as carteiras mês a mês desde jan/2012, com custos de negociação estimados e IR sobre ganho de capital (isenção de vendas de ações até R$ 20 mil/mês; FIIs 20%; ETFs e fundos 15%). Estimativa para comparar cenários, não orientação tributária.</p>
     <div class="tbl"><table id="stab2"></table></div>
-    <p class="meta">Para comparar: o CDI acumulou cerca de +28,8% no período antes do IR; com IR de 15%, cerca de +24,5%.</p>
+    <p class="meta">Para comparar: o CDI acumulou cerca de +304% no período (jan/2012 a nov/2026) antes do IR; com IR de 15% no resgate, cerca de +259%.</p>
   </section>
 
   <section id="evidencia">
     <h2>Evidência de cada critério</h2>
-    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados só com 2025 e testados em 2026.</p>
+    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados com 2025. No histórico longo, o período antes de 2020 serve de teste fora da amostra: ali a nota ajudou pouco (IC perto de zero) e o valuation quase não funcionou; depois de 2020, todos os grupos principais ajudaram.</p>
     <div class="tabs" id="evbtn" role="group" aria-label="Grupo de ativos"></div>
     <div class="tbl"><table id="evtab"></table></div>
     <p class="meta" id="evnota"></p>
@@ -194,10 +195,10 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
       <tr><td class="l">Leitura de cenário</td><td class="l">EQI e Primo Rico ajustam pela conjuntura</td><td class="l">Não ajusta (regras fixas, para manter a imparcialidade); macro só informativo</td><td class="l"><span class="chip">diferente, de propósito</span></td></tr>
       <tr><td class="l">Método</td><td class="l">Rico (RICO11): 100% dados, ranking mensal, testado no histórico</td><td class="l">Regras e dados públicos, ranking mensal, revisão trimestral, backtest</td><td class="l"><span class="chip">alinhado</span></td></tr>
     </table></div>
-    <h3>Variantes testadas (jan/2025–nov/2026)</h3>
+    <h3 id="vtit">Variantes testadas</h3>
     <div class="tbl"><table id="vsel"></table></div>
     <div class="tbl"><table id="valoc"></table></div>
-    <p class="crit">Resultado: só a regra ARCA (mínimo de 15% em renda fixa) melhorou retorno e risco ao mesmo tempo, e foi adotada nos perfis. O rebalanceamento pelos aportes (AUVP) rendeu igual e pagou menos IR: é uma opção válida para quem faz aportes mensais. As demais não melhoraram depois de custos e IR, e a diferença é pequena demais para concluir com 23 meses.</p>
+    <p class="crit">Resultado (jan/2012 a nov/2026, 179 meses): a regra ARCA (mínimo de 15% em renda fixa) segue adotada nos perfis. O rebalanceamento pelos aportes (AUVP) rendeu mais e pagou cerca de metade do IR: é uma opção válida para quem faz aportes mensais. Ter 3 ativos por segmento em vez de 5 rendeu mais nos dois períodos, com um pouco mais de risco; ainda não foi adotado, porque menos ativos concentra mais e o resultado precisa ser confirmado. Os filtros estilo Sardinha e Bazin não melhoraram depois de custos e IR.</p>
     <p class="meta">Fontes: InfoMoney (método ARCA, 2021 e entrevista 2022), resumo do livro Me Poupe! (Voitto), AUVP (nosso processo), entrevista de Raul Sena (resumo de terceiros), Suno (guia de carteiras, preço-teto, Bazin), Rico (RICO11, carteira de dividendos), EQI (alocação recomendada out/2024). Cada pessoa ou casa pode ter critérios adicionais não públicos.</p>
   </section>
 
@@ -206,12 +207,23 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
     <div class="tbl"><table id="htab"></table></div>
   </section>
 
+  <section id="reserva">
+    <h2>Antes de tudo: reserva de emergência</h2>
+    <p class="lead">A carteira acima pressupõe que a reserva de emergência já está pronta, separada dos investimentos: pelo menos 6 meses do custo de vida, em aplicação de resgate imediato e baixo risco (Tesouro Selic, ou CDB/conta com liquidez diária rendendo perto de 100% do CDI). Referência pública: livro "Me Poupe!", de Nathalia Arcuri.</p>
+    <div class="simctl">
+      <label for="custo">Custo de vida mensal (R$)<input type="number" id="custo" min="0" step="100" inputmode="decimal" placeholder="ex.: 5000"></label>
+      <label for="meses">Meses de reserva<input type="number" id="meses" min="3" max="24" step="1" value="6"></label>
+    </div>
+    <p class="crit" id="rsum">Informe o custo de vida para ver o valor da reserva.</p>
+  </section>
+
   <section id="simulador">
     <h2>Simulador de aporte e rebalanceamento</h2>
     <p class="lead">Conta mecânica: distribui um valor pelos pesos escolhidos acima e, se você informar quantas cotas já tem de cada ativo, mostra quanto falta ou sobra em relação aos pesos. Os números ficam só neste navegador.</p>
     <div class="simctl">
       <label for="aporte">Valor a aplicar (R$)<input type="number" id="aporte" min="0" step="100" value="10000" inputmode="decimal"></label>
       <label class="chk"><input type="checkbox" id="usarpos"> Considerar o que já tenho (preencha a coluna "Tenho")</label>
+      <label for="modo">Como rebalancear<select id="modo"><option value="rebal">Comprar e vender até os pesos</option><option value="aportes">Só com o aporte, sem vender (estilo AUVP)</option></select></label>
     </div>
     <div class="tbl"><table id="stab"></table></div>
     <p class="meta" id="ssum"></p>
@@ -283,10 +295,13 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
 
 <script>
 const D = __DATA__;
+// selos informativos (não entram na nota): ✓ passa / ✗ não passa no critério público do Investidor Sardinha
+const selosHtml = (s) => !s ? "–" : [[!s.estatal, "privada"], [s.lucro_5_anos, "lucro 5 anos"], [s.div_ebitda_menor_3, "Dív/EBITDA<3"]]
+  .filter(([v]) => v !== null && v !== undefined).map(([v, n]) => `<span class="chip" style="${v ? "" : "background:var(--warn-soft);color:var(--warn)"}">${v ? "✓" : "✗"} ${n}</span>`).join(" ");
 const E = __ETF__;
 const fmt = (v, d = 2) => v === null || v === undefined || Number.isNaN(v) ? "–" : (typeof v === "number" ? v.toLocaleString("pt-BR", { maximumFractionDigits: d }) : v);
 const notaCell = (n) => `<td class="n"><span class="bar" style="width:${Math.max(2, n * 0.5)}px"></span>${fmt(n, 1)}</td>`;
-const colsAcao = [["Ticker","papel","tk"],["Nota","nota","nota"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["F-Score","fscore"],["Altman Z''","altman"],["Dív.líq/EBITDA","dle"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
+const colsAcao = [["Ticker","papel","tk"],["Nota","nota","nota"],["Setor","setor","l"],["Selos (estilo Sardinha)","selos","selos"],["Teto Bazin","teto_bazin"],["Margem Bazin %","margem_bazin"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["F-Score","fscore"],["Altman Z''","altman"],["Dív.líq/EBITDA","dle"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
 const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","segmento","l"],["P/VP","pvp"],["DY 12m %","dy12"],["Vacância %","vacancia"],["Inadimpl. %","inadimplencia"],["Liq. R$ mi/dia","liq_mi"],["PL R$ mi","pl_mi"],["Vol. %","vol"],["Taxa % a.a.","taxa"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
 const colsFundo = [["Fundo","nome","l"],["Nota","nota","nota"],["Gestor","gestor","l"],["CNPJ","cnpj","l"],["Ret. 12m %","ret12"],["% CDI","pct_cdi"],["Vol. %","vol"],["Queda máx. %","mdd"],["Sharpe","sharpe"],["PL R$ mi","pl_mi"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
 const colsEtf = [["Ticker","ticker","tk"],["Nota","nota","nota"],["Índice","indice","l"],["Gestora","gestora","l"],["Taxa % a.a.","taxa"],["PL R$ mi","pl"],["Neg. R$ mi/dia","liq"],["Ret. 12m %","ret12"]];
@@ -296,6 +311,7 @@ function table(cols, rows) {
     const v = r[k];
     if (c === "nota") return notaCell(v);
     if (c === "al") return `<td class="al">${(v || []).join("; ")}</td>`;
+    if (c === "selos") return `<td class="l">${selosHtml(v)}</td>`;
     if (c === "tk") return `<td class="tk l"><button type="button" class="tkb" data-id="${v}">${v}</button></td>`;
     if (c === "l") return `<td class="l">${v ?? "–"}</td>`;
     return `<td>${fmt(v)}</td>`;
@@ -452,7 +468,7 @@ function renderEv() {
   document.querySelectorAll("#evbtn button").forEach((b) => b.setAttribute("aria-selected", b.dataset.u === uAtual));
   const ks = FT.universos[uAtual] || {}, cfg = UNIV[uAtual][1], pa = PS?.atual?.[cfg] || {}, pv = PS?.v1?.[cfg] || {};
   const f3 = (x) => (x == null ? "–" : (x >= 0 ? "+" : "") + x.toFixed(3).replace(".", ","));
-  document.getElementById("evtab").innerHTML = `<tr><th class="l">Critério</th><th>IC médio (todo o período)</th><th>t</th><th>Meses positivos</th><th>2025 (calibração)</th><th>2026 (validação)</th><th>Peso antes</th><th>Peso agora</th></tr>` +
+  document.getElementById("evtab").innerHTML = `<tr><th class="l">Critério</th><th>IC médio (todo o período)</th><th>t</th><th>Meses positivos</th><th>${FT.corte === "2026" ? "2025" : FT.datas[0].slice(0, 4) + "–" + (FT.corte - 1)} (calibração)</th><th>${FT.corte}–${FT.datas[1].slice(0, 4)} (validação)</th><th>Peso antes</th><th>Peso agora</th></tr>` +
     Object.entries(ks).filter(([, r]) => r.total.meses).sort((a, b) => (b[1].total.media ?? -9) - (a[1].total.media ?? -9)).map(([k, r]) => {
       const tw = (o) => Object.values(o).filter((x) => typeof x === "number").reduce((s, x) => s + x, 0) || 1;
       const peso = (o) => (typeof o[k] === "number" && o[k] ? fmt(o[k] / tw(o) * 100, 0) + "%" : "–");
@@ -489,6 +505,7 @@ async function abrirFicha(id) {
   corpo.innerHTML = `<h2 id="fichaTit">${f.id} ${f.na_carteira ? '<span class="chip">na carteira</span>' : ""}</h2>
     <p class="crit">${f.nome || ""}${f.atual?.setor ? " · " + f.atual.setor : ""}${f.atual ? ` · nota atual <b>${fmt(f.atual.nota, 1)}</b>` : ""}</p>
     ${f.atual?.alertas?.length ? `<p class="note">${f.atual.alertas.join(" · ")}</p>` : ""}
+    ${f.atual?.selos ? `<p class="crit">Critérios públicos (só informação): ${selosHtml(f.atual.selos)}${f.atual.teto_bazin ? ` · preço-teto Bazin R$ ${fmt(f.atual.teto_bazin, 2)} (preço atual ${f.atual.margem_bazin >= 0 ? "abaixo" : "acima"} do teto: margem ${fmt(f.atual.margem_bazin, 1)}%)` : " · sem proventos em 3 anos para o preço-teto Bazin"}</p>` : ""}
     <div class="fgrid">
       <div><h3>Preço (fim de cada mês, ajustado)</h3><div class="spark">${linhaSvg(f.precos)}</div></div>
       <div><h3>Nota no ranking, mês a mês</h3><div class="spark">${linhaSvg(f.notas.map((n) => [n[0], n[1]]), "var(--warn)")}</div></div>
@@ -508,10 +525,10 @@ document.getElementById("ficha").addEventListener("click", (e) => { if (e.target
 const VR = __VARIANTES__;
 if (VR) {
   const brl0 = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
-  document.getElementById("vsel").innerHTML = `<tr><th class="l">Seleção de ativos</th><th>2025</th><th>2026</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>Com custos, IR e aportes</th><th>Ativos</th></tr>` +
+  document.getElementById("vsel").innerHTML = `<tr><th class="l">Seleção de ativos</th><th>${(VR.periodos || ["2025", "2026"])[0]}</th><th>${(VR.periodos || ["2025", "2026"])[1]}</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>Com custos, IR e aportes</th><th>Ativos</th></tr>` +
     VR.selecao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.total.acumulado)}">${pctf(v.total.acumulado, 1)}</td>
       <td>${pctf(v.total.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.total.maior_queda, 1)}</td><td class="${cls(v.com_custos_ir.acumulado)}">${pctf(v.com_custos_ir.acumulado, 1)}</td><td>${v.n_ativos}</td></tr>`).join("");
-  document.getElementById("valoc").innerHTML = `<tr><th class="l">Divisão e rebalanceamento (com custos, IR e aportes de ${brl0(VR.aporte)}/mês)</th><th>2025</th><th>2026</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>IR pago</th></tr>` +
+  document.getElementById("valoc").innerHTML = `<tr><th class="l">Divisão e rebalanceamento (com custos, IR e aportes de ${brl0(VR.aporte)}/mês)</th><th>${(VR.periodos || ["2025", "2026"])[0]}</th><th>${(VR.periodos || ["2025", "2026"])[1]}</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>IR pago</th></tr>` +
     VR.alocacao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.acumulado)}">${pctf(v.acumulado, 1)}</td>
       <td>${pctf(v.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.maior_queda, 1)}</td><td>${brl0(v.ir_pago)}</td></tr>`).join("");
 }
@@ -535,9 +552,14 @@ function renderSim() {
     for (const a of s.ativos) { const q = Number(posicao[a.id]) || 0; const fundo = k === "fundos";
       lin.push({ a, fundo, w: ws / s.ativos.length, atual: usar ? (fundo ? q : q * (a.preco || 0)) : 0, q }); } }
   const total = lin.reduce((s, l) => s + l.atual, 0) + aporte;
+  // modo "só com aportes": ninguém é vendido; o aporte vai para quem está abaixo da meta, proporcional ao que falta
+  const soAportes = document.getElementById("modo").value === "aportes" && usar;
+  if (soAportes) { const def = lin.map((l) => Math.max(0, total * l.w - l.atual)), sd = def.reduce((s, x) => s + x, 0);
+    lin.forEach((l, i) => { l.compra = sd > 0 ? def[i] * Math.min(1, aporte / sd) : 0; });
+    const resto = aporte - lin.reduce((s, l) => s + l.compra, 0); if (resto > 1) lin.forEach((l) => { l.compra += resto * l.w; }); }
   let sobra = aporte, h = `<tr><th class="l">Ativo</th><th>Peso %</th><th>Preço</th><th>Tenho</th><th>Valor atual</th><th>Alvo</th><th class="l">Movimento</th></tr>`;
   for (const l of lin) {
-    const alvo = total * l.w, dif = alvo - l.atual;
+    const alvo = total * l.w, dif = soAportes ? l.compra : alvo - l.atual;
     let mov;
     if (l.fundo) { mov = dif >= 0 ? `aplicar ${brl(dif)}` : `resgatar ${brl(-dif)}`; sobra -= dif; }
     else if (!l.a.preco) mov = "sem preço";
@@ -552,9 +574,21 @@ function renderSim() {
     posicao[e.target.dataset.id] = e.target.value; try { localStorage.setItem("posicao", JSON.stringify(posicao)); } catch (err) {} renderSim(); });
   document.getElementById("ssum").textContent = `Total considerado: ${brl(total)} · sobra por arredondamento de cotas: ${brl(sobra)} · preços do último fechamento usado no ranking; confira a cotação na hora de operar. Ações compradas em quantidade fora do lote de 100 são negociadas no mercado fracionário (ticker com F).`;
 }
-["aporte", "usarpos"].forEach((id) => document.getElementById(id).addEventListener("input", () => {
-  try { localStorage.setItem("aporte", document.getElementById("aporte").value); localStorage.setItem("usarpos", document.getElementById("usarpos").checked ? "1" : "0"); } catch (e) {}
+["aporte", "usarpos", "modo"].forEach((id) => document.getElementById(id).addEventListener("input", () => {
+  try { localStorage.setItem("aporte", document.getElementById("aporte").value); localStorage.setItem("usarpos", document.getElementById("usarpos").checked ? "1" : "0");
+    localStorage.setItem("modo", document.getElementById("modo").value); } catch (e) {}
   renderSim(); }));
+try { const md = localStorage.getItem("modo"); if (md) document.getElementById("modo").value = md; } catch (e) {}
+// reserva de emergência
+function renderReserva() {
+  const c = Number(document.getElementById("custo").value) || 0, m = Number(document.getElementById("meses").value) || 6;
+  try { localStorage.setItem("custo", document.getElementById("custo").value); localStorage.setItem("meses", m); } catch (e) {}
+  document.getElementById("rsum").textContent = c > 0 ? `Reserva de referência: ${brl(c * m)} (${m} meses × ${brl(c)}). Só o que passar disso vai para a carteira; até completar a reserva, os aportes podem ir para ela.`
+    : "Informe o custo de vida para ver o valor da reserva.";
+}
+try { const c = localStorage.getItem("custo"), m = localStorage.getItem("meses"); if (c) document.getElementById("custo").value = c; if (m) document.getElementById("meses").value = m; } catch (e) {}
+["custo", "meses"].forEach((id) => document.getElementById(id).addEventListener("input", renderReserva));
+renderReserva();
 simPronto = true;
 renderSim();
 </script>

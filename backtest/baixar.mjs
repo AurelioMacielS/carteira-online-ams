@@ -43,7 +43,10 @@ for (let a = anoIni - 1; a <= anoAtual; a++) tarefas.push([`${B3}/COTAHIST_A${a}
 // demonstrações: DFP de 6 anos antes (crescimento de 5 anos) e ITR desde o ano anterior ao início
 for (let a = anoIni - 6; a < anoAtual; a++) tarefas.push([`${CVM}/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_${a}.zip`, `dfp_${a}.zip`, a === anoAtual - 1]);
 for (let a = anoIni - 1; a <= anoAtual; a++) tarefas.push([`${CVM}/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_${a}.zip`, `itr_${a}.zip`, a === anoAtual]);
-tarefas.push([`${CVM}/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_${anoAtual}.zip`, `fca_${anoAtual}.zip`, true]);
+// cadastro (FCA) de todos os anos: liga tickers antigos (empresas que saíram da bolsa) ao CNPJ
+for (let a = Math.max(2010, anoIni - 1); a <= anoAtual; a++) tarefas.push([`${CVM}/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_${a}.zip`, `fca_${a}.zip`, a === anoAtual]);
+// Formulário de Referência (capital social): quantidade de ações antes de 2020, quando ITR/DFP ainda não traziam a composição do capital
+for (let a = Math.max(2010, anoIni - 6); a <= Math.min(anoAtual, 2021); a++) tarefas.push([`${CVM}/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_${a}.zip`, `fre_${a}.zip`, false]);
 // FIIs: informes mensal e trimestral
 for (let a = anoIni - 1; a <= anoAtual; a++) {
   tarefas.push([`${CVM}/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_${a}.zip`, `fii_mensal_${a}.zip`, a === anoAtual]);

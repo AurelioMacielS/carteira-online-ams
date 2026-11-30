@@ -1,0 +1,279 @@
+{
+ "data_ranking": "2026-11-30",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 13.8,
+   "ativos": [
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 77.61,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 36.21
+    },
+    {
+     "id": "RAPT4",
+     "nome": "RAPT4",
+     "grupo": "Material de Transporte",
+     "nota": 64.85,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 10.87
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 68.65,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 19.99
+    },
+    {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 71.43,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 24.31
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 67.27,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 34.59
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 13.8,
+   "ativos": [
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 56.25,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 18.9
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 53.75,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 10.75
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 88.75,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 12
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 38.75,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 30.7
+    },
+    {
+     "id": "BVMF3",
+     "nome": "BVMF3",
+     "grupo": "Serviços Financeiros",
+     "nota": 12.5,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 11.49
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 22.6,
+   "ativos": [
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 71.27,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 6.15
+    },
+    {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 70.73,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 49.19
+    },
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 66.45,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 39.37
+    },
+    {
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 61.4,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 20.245
+    },
+    {
+     "id": "ETER3",
+     "nome": "ETER3",
+     "grupo": "Construção e Engenharia",
+     "nota": 72.14,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 4.635
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 37.6,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 49.9,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2014",
+     "nome": "Tesouro Selic 2014",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 49.9,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "intl": {
+   "nome": "Internacionais (ETFs)",
+   "peso": 37.6,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BBAS3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BRSR6",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "CIEL3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BVMF3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "VALE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "ETER3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

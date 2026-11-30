@@ -1,5 +1,5 @@
 {
- "data": "2026-11-29",
+ "data": "2026-11-30",
  "ok": true,
  "criticos": [],
  "avisos": [
@@ -12,7 +12,7 @@
  ],
  "checks": {
   "acoes.linhas": 339,
-  "fiis.linhas": 344,
+  "fiis.linhas": 347,
   "negociacao.linhas": 1040,
   "fundamentos.linhas": 326,
   "acoes.pvp": {
@@ -47,12 +47,12 @@
    ]
   },
   "fiis.pvp": {
-   "avaliados": 107,
+   "avaliados": 108,
    "fora": 0,
    "exemplos": []
   },
   "fiis.dy12": {
-   "avaliados": 107,
+   "avaliados": 108,
    "fora": 1,
    "exemplos": [
     "CRAA11=-4.8332"
@@ -64,7 +64,7 @@
    "exemplos": []
   },
   "fii_cvm.vacancia": {
-   "avaliados": 179,
+   "avaliados": 184,
    "fora": 0,
    "exemplos": []
   },

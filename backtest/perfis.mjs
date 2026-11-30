@@ -48,21 +48,23 @@ async function historicoAntigo() {
 const fimDeMes = (serie) => { const m = {}; for (const [d, f] of serie) m[d.slice(0, 6)] = f; return m; };
 
 if (process.argv[1]?.endsWith("perfis.mjs")) {
-  const antigo = await historicoAntigo();
   const painel = await painelPrecos();
+  // com o COTAHIST longo no cache (desde 2011), usa tudo direto do painel; senão, baixa 2019–2023 à parte
+  const antigo = (painel.BOVA11?.[0]?.[0] || "9") < "20130101"
+    ? Object.fromEntries([...Object.values(TICKERS), ...CESTA_FII].map((t) => [t, []])) : await historicoAntigo();
   const series = {};
   for (const [k, t] of Object.entries(TICKERS)) {
     const s = [...antigo[t], ...(painel[t] || []).filter((x) => x[0] > (antigo[t].at(-1)?.[0] || ""))].sort((a, b) => (a[0] < b[0] ? -1 : 1));
     series[k] = s;
   }
   ajustarEventos({ ...Object.fromEntries(Object.entries(series).map(([k, s]) => [TICKERS[k], s])) });   // desdobramentos de ETFs (ex.: SPXI11)
-  const cdiJ = await (await fetch("https://api.bcb.gov.br/dados/serie/bcdata.sgs.4391/dados?formato=json&dataInicial=01/01/2019&dataFinal=" +
+  const cdiJ = await (await fetch("https://api.bcb.gov.br/dados/serie/bcdata.sgs.4391/dados?formato=json&dataInicial=01/01/2010&dataFinal=" +
     new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }))).json();
   const cdi = Object.fromEntries(cdiJ.map((x) => [x.data.slice(6) + x.data.slice(3, 5), Number(x.valor) / 100]));
   // retornos mensais (meses completos)
   const fm = Object.fromEntries(Object.entries(series).map(([k, s]) => [k, fimDeMes(s)]));
   const meses = Object.keys(fm.acoes).sort().slice(0, -1);   // o último mês pode estar incompleto
-  const fmCesta = CESTA_FII.map((t) => fimDeMes(antigo[t] || []));
+  const fmCesta = CESTA_FII.map((t) => fimDeMes([...(antigo[t] || []), ...(painel[t] || [])].sort((a, b) => (a[0] < b[0] ? -1 : 1))));
   const R = [];
   for (let i = 1; i < meses.length; i++) {
     const a = meses[i - 1], b = meses[i], r = { mes: b.slice(0, 4) + "-" + b.slice(4) };
@@ -103,7 +105,8 @@ if (process.argv[1]?.endsWith("perfis.mjs")) {
   // 3) perfis por volatilidade-alvo
   const perfis = {};
   const histPerfil = (pc) => R.map((r) => ({ mes: r.mes, carteira: classes.reduce((s, k) => s + (pc[k] || 0) * (Number.isFinite(r[k]) ? r[k] : r.rf), 0), cdi: r.rf, ibov_bova11: r.acoes }));
-  const episodios = { "Covid (fev–mar/2020)": ["2020-02", "2020-03"], "Alta de juros (jul–nov/2021)": ["2021-07", "2021-11"],
+  const episodios = { "Recessão e impeachment (2015)": ["2015-01", "2015-12"], "Joesley Day (mai/2017)": ["2017-05", "2017-05"],
+    "Greve dos caminhoneiros (mai–jun/2018)": ["2018-05", "2018-06"], "Covid (fev–mar/2020)": ["2020-02", "2020-03"], "Alta de juros (jul–nov/2021)": ["2021-07", "2021-11"],
     "Eleição e juros (ago–out/2022)": ["2022-08", "2022-10"], "Queda de out/2026": ["2026-10", "2026-10"] };
   const resumo = (pc) => { const h = histPerfil(pc), m = metricas(h);
     return { volatilidade_hist: m.carteira.volatilidade, retorno_aa: m.carteira.anualizado, maior_queda: m.carteira.maior_queda, pior_mes: Math.min(...h.map((x) => x.carteira)),

@@ -24,6 +24,8 @@ export function resumoIC(ics) {
 
 if (process.argv[1]?.endsWith("fatores.mjs")) {
   const inicio = process.argv[2] || "2025-01";
+  const CORTE = process.env.CORTE || (inicio < "2020" ? "2020" : "2026");
+  const SAIDA = process.env.FATORES_JSON || "historico/fatores.json";
   const ctx = await contexto();
   const ult = ctx.painel.BOVA11.at(-1)[0].replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3");
   const fimMes = (a, m) => new Date(Date.UTC(a, m, 0)).toISOString().slice(0, 10);
@@ -45,7 +47,7 @@ if (process.argv[1]?.endsWith("fatores.mjs")) {
       .forEach((r, i) => { if (!notasMes[r.papel] || g !== "small") notasMes[r.papel] = [r.nota, i + 1, g]; });
     notasHist[F.slice(0, 7)] = notasMes;
     const ret = (t, fii) => { const p0 = precoEm(ctx.painel[t], D), p1 = precoEm(ctx.painel[t], F);
-      return fii ? (p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, t, mes) : NaN) : retornoTotal(p0, p1, ctx.prov[t], D, F); };
+      return fii ? (p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, t, D.slice(0, 7), p0) : NaN) : retornoTotal(p0, p1, ctx.prov[t], D, F); };
     const grupos = { acoes: R.acoes.filter((r) => !r.fin), fin: R.acoes.filter((r) => r.fin), small: R.small,
       fii_papel: R.fiis.filter((r) => r.papelOuFof), fii_tijolo: R.fiis.filter((r) => !r.papelOuFof) };
     for (const u of UNIV) {
@@ -58,18 +60,19 @@ if (process.argv[1]?.endsWith("fatores.mjs")) {
     process.stdout.write(".");
   }
   console.log();
-  const out = { gerado_em: new Date().toISOString().slice(0, 10), datas: [datas[0], datas.at(-1)], universos: {} };
+  const out = { gerado_em: new Date().toISOString().slice(0, 10), datas: [datas[0], datas.at(-1)], corte: CORTE, universos: {} };
   for (const [u, ks] of Object.entries(ic)) {
     out.universos[u] = {};
-    for (const [k, l] of Object.entries(ks)) out.universos[u][k] = { calibracao_2025: resumoIC(l.filter((x) => x.mes < "2026").map((x) => x.ic)),
-      validacao_2026: resumoIC(l.filter((x) => x.mes >= "2026").map((x) => x.ic)), total: resumoIC(l.map((x) => x.ic)), meses: l };
+    // CORTE (AAAA): meses antes do corte = calibração; a partir dele = validação (padrão 2026; no histórico longo, 2020)
+    for (const [k, l] of Object.entries(ks)) out.universos[u][k] = { calibracao_2025: resumoIC(l.filter((x) => x.mes < CORTE).map((x) => x.ic)),
+      validacao_2026: resumoIC(l.filter((x) => x.mes >= CORTE).map((x) => x.ic)), total: resumoIC(l.map((x) => x.ic)), meses: l };
   }
-  fs.writeFileSync("historico/fatores.json", JSON.stringify(out, null, 1));
+  fs.writeFileSync(SAIDA, JSON.stringify(out, null, 1));
   const ant = fs.existsSync("historico/notas.json") ? JSON.parse(fs.readFileSync("historico/notas.json", "utf8")) : {};
   fs.writeFileSync("historico/notas.json", JSON.stringify({ ...ant, ...notasHist }));
   const f = (x) => (x == null ? "   –  " : (x >= 0 ? "+" : "") + x.toFixed(3));
   for (const [u, ks] of Object.entries(out.universos)) {
-    console.log(`\n== ${u}   (IC médio · t · meses positivos)          2025 (calibração)        2026 (validação)`);
+    console.log(`\n== ${u}   (IC médio · t · meses positivos)   antes de ${CORTE} (calibração)   desde ${CORTE} (validação)`);
     for (const [k, r] of Object.entries(ks).sort((a, b) => (b[1].total.media ?? -9) - (a[1].total.media ?? -9)))
       console.log(`  ${k.padEnd(14)} total ${f(r.total.media)} t=${f(r.total.t)} ${String(r.total.positivos).padStart(2)}/${r.total.meses}   |  ${f(r.calibracao_2025.media)} (${r.calibracao_2025.positivos}/${r.calibracao_2025.meses})   |  ${f(r.validacao_2026.media)} (${r.validacao_2026.positivos}/${r.validacao_2026.meses})`);
   }

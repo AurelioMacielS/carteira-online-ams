@@ -24,10 +24,12 @@ const anos = () => fs.readdirSync(CACHE).filter((f) => /^fii_mensal_\d{4}$/.test
 export async function contexto() {
   console.log("carregando preços…"); const painel = await painelPrecos();
   console.log("carregando demonstrações…"); const docs = await demonstracoes();
-  const prov = ajustarProventos(lerProventos(), eventosSocietarios());   // mesma base dos preços ajustados
+  const eventos = eventosSocietarios(), prov = ajustarProventos(lerProventos(), eventos);   // mesma base dos preços ajustados
   // ticker -> CNPJ (FCA, inclusive tickers encerrados para reduzir viés de sobrevivência)
-  const fcaDir = fs.readdirSync(CACHE).filter((f) => /^fca_\d{4}$/.test(f)).sort().at(-1);
-  const vm = await lerCsv(path.join(CACHE, fcaDir, `fca_cia_aberta_valor_mobiliario_${fcaDir.slice(-4)}.csv`), (o) => o.Codigo_Negociacao && o.Mercado === "Bolsa");
+  // todos os anos do cadastro, do mais antigo ao mais recente (o mais recente prevalece)
+  const vm = [];
+  for (const fcaDir of fs.readdirSync(CACHE).filter((f) => /^fca_\d{4}$/.test(f)).sort())
+    vm.push(...await lerCsv(path.join(CACHE, fcaDir, `fca_cia_aberta_valor_mobiliario_${fcaDir.slice(-4)}.csv`), (o) => o.Codigo_Negociacao && o.Mercado === "Bolsa"));
   const cnpjDe = {}, acoesPorUnit = {};
   for (const o of vm) {
     const t = o.Codigo_Negociacao.trim().toUpperCase(); cnpjDe[t] = o.CNPJ_Companhia;
@@ -41,14 +43,35 @@ export async function contexto() {
   const setorDe = {}, setorEmp = {};
   const arqSetor = fs.existsSync("dados/externo/acoes_fundamentus.csv") ? "dados/externo/acoes_fundamentus.csv" : "dados/acoes.csv";
   for (const l of fs.readFileSync(arqSetor, "utf8").trim().split(/\r?\n/).slice(1)) { const [t, s] = l.split(";"); if (+s > 0) { setorDe[t] = +s; setorEmp[t.slice(0, 4)] = +s; } }
+  // empresas que saíram da bolsa não estão na classificação atual: setor pelo cadastro da CVM (inclui canceladas),
+  // convertido para os mesmos códigos de setor do ranking (reduz o viés de sobrevivência no backtest longo)
+  const cadArq = path.join(CACHE, "cad", "cad_cia_aberta.csv");
+  if (!fs.existsSync(cadArq)) { fs.mkdirSync(path.dirname(cadArq), { recursive: true });
+    const r = await fetch("https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv"); fs.writeFileSync(cadArq, Buffer.from(await r.arrayBuffer())); }
+  const SETOR_CVM = { "Máquinas, Equipamentos, Veículos e Peças": 22, "Máqs., Equip., Veíc. e Peças": 22, "Construção Civil, Mat. Constr. e Decoração": 10,
+    "Const. Civil, Mat. Const. e Decoração": 10, "Emp. Adm. Participações": 18, "Sem Setor Principal": 18, "Serviços Transporte e Logística": 41,
+    "Securitização de Recebíveis": 35, "Metalurgia e Siderurgia": 38, "Têxtil e Vestuário": 39, "Energia Elétrica": 14, "Bancos": 20,
+    "Comércio (Atacado e Varejo)": 7, "Alimentos": 3, "Petroquímicos e Borracha": 34, "Telecomunicações": 40, "Arrendamento Mercantil": 37,
+    "Extração Mineral": 27, "Agricultura (Açúcar, Álcool e Cana)": 1, "Saneamento, Serv. Água e Gás": 2, "Comunicação e Informática": 33,
+    "Hospedagem e Turismo": 43, "Petróleo e Gás": 30, "Serviços Médicos": 4, "Serviços médicos": 4, "Farmacêutico e Higiene": 25, "Bebidas e Fumo": 6,
+    "Seguradoras e Corretoras": 31, "Papel e Celulose": 21, "Serviços Diversos": 36, "Serviços em Geral": 36, "Outras Atividades Industriais": 23,
+    "Intermediação Financeira": 37, "Gráficas e Editoras": 26, "Brinquedos e Lazer": 43, "Educação": 12, "Embalagens": 13, "Crédito Imobiliário": 37,
+    "Reflorestamento": 21, "Bolsas de Valores/Mercadorias e Futuros": 37, "Comércio Exterior": 8, "Pesca": 3, "Factoring": 37 };
+  const setorCnpj = {};
+  { const L = fs.readFileSync(cadArq, "latin1").trim().split(/\r?\n/), h = L[0].split(";"), iC = h.indexOf("CNPJ_CIA"), iS = h.indexOf("SETOR_ATIV");
+    for (const l of L.slice(1)) { const v = l.split(";"); const s = (v[iS] || "").replace(/^Emp\. Adm\. Part\.\s*-?\s*/, "").trim(); if (SETOR_CVM[s]) setorCnpj[v[iC]] = SETOR_CVM[s]; } }
+  for (const [t, cnpj] of Object.entries(cnpjDe)) if (!setorDe[t] && !setorEmp[t.slice(0, 4)] && setorCnpj[cnpj]) setorDe[t] = setorCnpj[cnpj];
   console.log("carregando FIIs…"); const fii = await carregarFiis();
   console.log("carregando fundos…"); const fundos = await carregarFundos();
   const cdi = await carregarCdi();
   const tesouro = carregarTesouro(path.join(CACHE, "tesouro", "precos.csv"));
-  return { painel, docs, prov, cnpjDe, acoesPorUnit, setorDe, setorEmp, fii, fundos, cdi, tesouro };
+  return { painel, eventos, docs, prov, cnpjDe, acoesPorUnit, setorDe, setorEmp, fii, fundos, cdi, tesouro };
 }
 
 // ------------------------------------------------------------------ AÇÕES EM D
+// preços do painel são ajustados por desdobramentos/grupamentos; valores por ação/cota da época (VP, rendimento, nº de ações)
+// precisam do preço da época: divide pelo fator dos eventos posteriores a D
+export const fatorPosterior = (ctx, t, D) => (ctx.eventos?.[t] || []).reduce((p, [d, f]) => (d > D.replace(/-/g, "") ? p * f : p), 1);
 export function acoesEm(ctx, D) {
   const { painel, docs, prov, cnpjDe, setorDe, setorEmp, acoesPorUnit = {} } = ctx;
   const neg2 = negociacao(painel, D, 2), neg3 = negociacao(painel, D, 3);
@@ -60,12 +83,14 @@ export function acoesEm(ctx, D) {
     if (!ie || !ie.acoes) continue;
     const cot = precoEm(painel[t], D); if (!(cot > 0)) continue;
     const { ttm, b } = ie;
+    // valor de mercado com o preço da época: desfaz os ajustes de desdobramentos/grupamentos posteriores a D
+    const cotEpoca = cot / fatorPosterior(ctx, t, D);
     const pl = b.PLc ?? b.PL ?? b["2.03"];                                  // patrimônio dos controladores
     // algumas companhias informam a quantidade de ações em milhares: P/VP < 0,02 é impossível na prática
     let qtd = ie.acoes;
-    if (pl > 0 && ((cot / (acoesPorUnit[t] || 1)) * qtd / 1000) / pl < 0.02) qtd *= 1000;
+    if (pl > 0 && ((cotEpoca / (acoesPorUnit[t] || 1)) * qtd / 1000) / pl < 0.02) qtd *= 1000;
     // unit = pacote de n ações: o valor de mercado usa o preço por ação (preço da unit ÷ n)
-    const mcap = (cot / (acoesPorUnit[t] || 1)) * qtd / 1000;                // R$ mil
+    const mcap = (cotEpoca / (acoesPorUnit[t] || 1)) * qtd / 1000;                // R$ mil
     const divida = (b["2.01.04"] || 0) + (b["2.02.01"] || 0), caixa = (b["1.01.01"] || 0) + (b["1.01.02"] || 0);
     const ev = mcap + divida - caixa;
     // DY: 12 meses e, para a nota, mediana de 3 janelas de 12 meses (metodologia do IDIV)
@@ -79,7 +104,8 @@ export function acoesEm(ctx, D) {
       lcorr: b["1.01"] / b["2.01"], roic: ttm["3.05"] * 0.66 / (pl + divida) * 100, roe: ttm.LLc / pl * 100,
       liq2m_mil: neg2[t].vol_dia / 1e3, pl_mil: pl, divliq_pl: (divida - caixa) / pl, cresc5a: ie.cresc,
       mom: momento(painel[t], D), vol12: volatilidade(painel[t], D),
-      anos_lucro: ie.consist?.anos_lucro, roe_dp: ie.consist?.roe_dp, lucro_cresc: ie.consist?.lucro_cresc });
+      anos_lucro: ie.consist?.anos_lucro, roe_dp: ie.consist?.roe_dp, lucro_cresc: ie.consist?.lucro_cresc,
+      dpa3: somaProventos(prov[t], addMeses(D, -36), D) / 3 });           // proventos médios por ação/ano em 3 anos (preço-teto Bazin)
     if (ie.anual) fund.push({ ticker: t, cnpj, exercicio: ie.dfp.ref.slice(0, 4), ...ie.anual });
     empresas[t.slice(0, 4)] = Math.max(empresas[t.slice(0, 4)] || 0, mcap);
   }
@@ -101,7 +127,7 @@ async function carregarFiis() {
     for (const o of await lerCsv(path.join(dir, `inf_mensal_fii_geral_${a}.csv`))) {
       const t = isin(o.Codigo_ISIN); if (t) tk[o.CNPJ_Fundo_Classe] = t;
       const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia;
-      if (!entrega[k] || +o.Versao > entrega[k].v) entrega[k] = { v: +o.Versao, d: o.Data_Entrega };
+      if (!entrega[k] || +o.Versao > entrega[k].v) entrega[k] = { v: +o.Versao, d: o.Data_Entrega, cotas: num(o.Quantidade_Cotas_Emitidas) };
     }
     for (const o of await lerCsv(path.join(dir, `inf_mensal_fii_complemento_${a}.csv`))) {
       const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia;
@@ -111,7 +137,7 @@ async function carregarFiis() {
     }
     for (const o of await lerCsv(path.join(dir, `inf_mensal_fii_ativo_passivo_${a}.csv`))) {
       const k = o.CNPJ_Fundo_Classe + "|" + o.Data_Referencia, n = (x) => num(o[x]) || 0, tot = n("Total_Investido");
-      if (tot > 0 && (!atv[k] || +o.Versao >= atv[k].v)) atv[k] = { v: +o.Versao, imov: (n("Direitos_Bens_Imoveis") + n("Acoes_Sociedades_Atividades_FII") + n("Cotas_Sociedades_Atividades_FII")) / tot,
+      if (tot > 0 && (!atv[k] || +o.Versao >= atv[k].v)) atv[k] = { v: +o.Versao, rend: n("Rendimentos_Distribuir"), imov: (n("Direitos_Bens_Imoveis") + n("Acoes_Sociedades_Atividades_FII") + n("Cotas_Sociedades_Atividades_FII")) / tot,
         rec: (n("CRI") + n("CRI_CRA") + n("LCI") + n("LCI_LCA") + n("Letras_Hipotecarias") + n("LIG")) / tot, fii: n("FII") / tot };
     }
     const dt = path.join(CACHE, `fii_trim_${a}`);
@@ -130,9 +156,19 @@ async function carregarFiis() {
   const porFundo = {};
   for (const [k, c] of Object.entries(comp)) {
     const [cnpj, ref] = k.split("|"); const t = tk[cnpj]; if (!t) continue;
-    (porFundo[t] ||= []).push({ ref, entrega: entrega[k]?.d || ref, ...c, ...(atv[k] ? { imov: atv[k].imov, rec: atv[k].rec, fii: atv[k].fii } : {}) });
+    const rc = atv[k]?.rend > 0 && entrega[k]?.cotas > 0 ? atv[k].rend / entrega[k].cotas : null;
+    (porFundo[t] ||= []).push({ ref, entrega: entrega[k]?.d || ref, ...c, rc, ...(atv[k] ? { imov: atv[k].imov, rec: atv[k].rec, fii: atv[k].fii } : {}) });
   }
-  for (const l of Object.values(porFundo)) l.sort((a, b) => (a.ref < b.ref ? -1 : 1));
+  for (const [t, l] of Object.entries(porFundo)) {
+    l.sort((a, b) => (a.ref < b.ref ? -1 : 1));
+    // um ticker pode ter 2 CNPJs (fundo e classe, CVM 175): fica um registro por mês, o de maior patrimônio
+    const porMes = {}; for (const m of l) { const k = m.ref.slice(0, 7); if (!porMes[k] || (m.pl || 0) > (porMes[k].pl || 0)) porMes[k] = m; }
+    const u = Object.values(porMes).sort((a, b) => (a.ref < b.ref ? -1 : 1));
+    // rendimento acumulado num mês (2 meses sem pagar, p. ex.) não pode inflar: limite de 2x a mediana dos 12 meses anteriores
+    u.forEach((m, i) => { const ant = u.slice(Math.max(0, i - 12), i).map((x) => x.rc).filter((x) => x > 0).sort((a, b) => a - b);
+      if (m.rc > 0 && ant.length >= 6) m.rc = Math.min(m.rc, 2 * ant[Math.floor(ant.length / 2)]); });
+    porFundo[t] = u;
+  }
   const triPor = {};
   for (const r of Object.values(tri)) { const t = tk[r.cnpj]; if (t && r.n) (triPor[t] ||= []).push(r); }
   return { porFundo, triPor };
@@ -148,9 +184,10 @@ export function fiisEm(ctx, D) {
     if (!neg2[t]) continue;
     const disp = meses.filter((m) => m.entrega <= D); if (!disp.length) continue;
     const u = disp.at(-1), ult12 = disp.slice(-12);
-    const cot = precoEm(painel[t], D); if (!(cot > 0) || !(u.vp > 0)) continue;
+    const cot = precoEm(painel[t], D) / fatorPosterior(ctx, t, D); if (!(cot > 0) || !(u.vp > 0)) continue;
     if (cot / u.vp > 5 || cot / u.vp < 0.15) continue;                     // cota patrimonial em escala diferente do preço: sem P/VP confiável
-    const dy12 = ult12.reduce((s, m) => s + (m.dy || 0), 0) * 100;
+    const comRc = ult12.filter((m) => m.rc > 0);
+    const dy12 = comRc.length >= 6 ? comRc.reduce((s, m) => s + m.rc, 0) / comRc.length * 12 / cot * 100 : ult12.reduce((s, m) => s + (m.dy || 0), 0) * 100;
     const tx12 = ult12.length ? ult12.reduce((s, m) => s + (m.tx || 0), 0) / ult12.length * 12 * 100 : NaN;
     const triD = (fii.triPor[t] || []).filter((r) => (r.entrega || r.ref) <= D).sort((a, b) => (a.ref < b.ref ? -1 : a.ref > b.ref ? 1 : a.v - b.v)).at(-1);
     const vac = triD ? (triD.w > 0 ? triD.vac / triD.w : triD.sv / triD.n) : NaN, inad = triD ? (triD.w > 0 ? triD.inad / triD.w : triD.si / triD.n) : NaN;
@@ -163,7 +200,13 @@ export function fiisEm(ctx, D) {
   return { fiis, cvm };
 }
 // rendimento do FII no mês de referência (para o retorno total)
-export function dyFiiNoMes(ctx, t, mesRef) { return ctx.fii.porFundo[t]?.find((m) => m.ref.slice(0, 7) === mesRef)?.dy || 0; }
+// rendimento do FII no período: o declarado no mês de referência (pago no mês seguinte, com data com no início dele) ÷ preço inicial.
+// Usar o mês de D (início do período). Sem o valor por cota, cai para o DY% informado à CVM.
+export function dyFiiNoMes(ctx, t, mesRef, p0) {
+  const m = ctx.fii.porFundo[t]?.find((x) => x.ref.slice(0, 7) === mesRef);
+  if (m?.rc > 0 && p0 > 0) return m.rc / (p0 / fatorPosterior(ctx, t, mesRef + "-31"));
+  return m?.dy || 0;
+}
 
 // ------------------------------------------------------------------ FUNDOS (porte em Node do ranking de fundos)
 const EXT = /S&P|SP 500|GLOBA|BDR|AMERICAN|NASDAQ|EXTERIOR|\bIE\b|DÓLAR|USD|WORLD|MUNDO|INTERNACIONAL|ASI[ÁA]T|EUROP|JAP[ÃA]O|CHINA/i;
@@ -216,8 +259,11 @@ async function carregarCdi() {
   const arq = path.join(CACHE, "cdi.json");
   if (fs.existsSync(arq) && Date.now() - fs.statSync(arq).mtimeMs < 20 * 3600e3) return JSON.parse(fs.readFileSync(arq, "utf8"));
   const hoje = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
-  const r = await fetch(`https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=01/01/2023&dataFinal=${hoje}`);
-  const cdi = Object.fromEntries((await r.json()).map((x) => [x.data.split("/").reverse().join("-"), Number(x.valor) / 100]));
+  const cdi = {};
+  for (const [ini, fim] of [["01/01/2010", "31/12/2018"], ["01/01/2019", hoje]]) {
+    const r = await fetch(`https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=${ini}&dataFinal=${fim}`);
+    for (const x of await r.json()) cdi[x.data.split("/").reverse().join("-")] = Number(x.valor) / 100;
+  }
   fs.writeFileSync(arq, JSON.stringify(cdi));
   return cdi;
 }
@@ -270,7 +316,7 @@ const csvTxt = (cols, rows) => [cols.join(";"), ...rows.map((r) => cols.map((c) 
 export function gravarDados(ctx, D, dir) {
   fs.mkdirSync(dir, { recursive: true });
   const a = acoesEm(ctx, D);
-  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a", "mom", "vol12", "anos_lucro", "roe_dp", "lucro_cresc"], a.linhas));
+  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a", "mom", "vol12", "anos_lucro", "roe_dp", "lucro_cresc", "dpa3"], a.linhas));
   fs.writeFileSync(path.join(dir, "fundamentos.csv"), csvTxt(["ticker", "cnpj", "exercicio", "fscore", "fscore_max", "altman_z", "divliq_ebitda", "roa"], a.fund));
   fs.writeFileSync(path.join(dir, "negociacao.csv"), csvTxt(["ticker", "presenca", "vol_medio_mi", "preco_medio", "fech_ultimo"], a.negs));
   fs.writeFileSync(path.join(dir, "smll.txt"), a.smll.join("\n") + "\n");

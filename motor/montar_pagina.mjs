@@ -49,7 +49,7 @@ csv("ranking_fiis.csv", R.fiis.lista || R.fiis.top);
 const lerOpc = (f) => (fs.existsSync(f) ? JSON.parse(ler(f)) : null);
 const PERF = lerOpc("config/perfis.json"), RISCO = lerOpc("historico/risco.json"), SIMS = lerOpc("historico/simulacoes.json");
 const FAT = lerOpc("historico/fatores.json");
-const FATR = FAT ? { datas: FAT.datas, universos: Object.fromEntries(Object.entries(FAT.universos).map(([u, ks]) => [u,
+const FATR = FAT ? { datas: FAT.datas, corte: FAT.corte || "2026", universos: Object.fromEntries(Object.entries(FAT.universos).map(([u, ks]) => [u,
   Object.fromEntries(Object.entries(ks).map(([k, r]) => [k, { total: r.total, c25: r.calibracao_2025.media, v26: r.validacao_2026.media }]))])) } : null;
 const PESOS = lerOpc("config/pesos.json"), PESOS_V1 = lerOpc("config/pesos_v1_fase1.json");
 const SIMR = SIMS ? { capital: SIMS.capital, cenarios: SIMS.cenarios.map(({ serie, ...c }) => c) } : null;

@@ -85,6 +85,24 @@ async function coletar(e) {
 }
 const todas = []; let falhas = [];
 for (const e of empresas) { const r = await coletar(e); todas.push(...r.out); if (r.falhou) falhas.push(e); await espera(300); }
+// FIIs: rendimentos dos últimos ~12 meses pela API de fundos da B3 (valor por cota e data com). Junta com o histórico já guardado.
+const fiis = [...new Set([...tickers].filter((t) => /11$/.test(t)))];
+const fiiTickers = new Set();
+{ const { painelPrecos } = await import("../motor/pit.mjs"); const pn = await painelPrecos();
+  const lim = new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+  for (const [cod, s] of Object.entries(pn)) if (/^[A-Z]{4}11$/.test(cod) && s.at(-1)?.[0] >= lim) fiiTickers.add(cod); }
+let nFii = 0;
+for (const t of fiiTickers) {
+  try {
+    const j = await get(`https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/${q({ identifierFund: t.slice(0, 4), typeFund: 7 })}`);
+    for (const r of j?.cashDividends || []) {
+      const data = (r.lastDatePrior || "").split("/").reverse().join("-"), valor = Number(String(r.rate).replace(/\./g, "").replace(",", "."));
+      if (data && valor > 0 && /RENDIMENTO|AMORTIZA/i.test(r.label || "RENDIMENTO")) { todas.push([t, data, valor, (r.label || "RENDIMENTO").trim()].join(";")); nFii++; }
+    }
+  } catch { /* fundo sem dados na B3 */ }
+  await espera(250);
+}
+console.log(`FIIs: ${nFii} rendimentos de ${fiiTickers.size} fundos (B3, ~12 meses)`);
 // segunda rodada, mais devagar, para quem falhou por limite de requisições
 if (falhas.length) {
   console.log(`repetindo ${falhas.length} empresa(s) com falha…`); await espera(20000);

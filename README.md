@@ -47,6 +47,12 @@ Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no top
 - `coleta/macro.mjs`: Selic, IPCA, dólar e Boletim Focus (informativo) → `dados/macro.json`.
 - `motor/fichas.mjs`: ficha de cada ativo (clique no ticker na página) → `docs/fichas.json`.
 
+## App no celular (PWA)
+
+`motor/app.mjs` gera `docs/app.html` (enxuto: carteira, respostas da pesquisa e gráfico comparativo), `docs/app.json`,
+manifesto, ícones e `sw.js` (funciona sem internet com os últimos dados). No celular: abra
+https://aureliomaciels.github.io/carteira-online-ams/app.html e use "Adicionar à tela inicial" (iPhone: Compartilhar → Adicionar à Tela de Início).
+
 ## Pastas
 
 | Pasta | Conteúdo |

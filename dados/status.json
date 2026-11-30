@@ -46,18 +46,18 @@
   "tickers": 424
  },
  "proventos": {
-  "ok": true,
-  "data": "2026-11-29",
-  "registros": 11613,
-  "empresas": 203,
-  "sem_resposta": 21
+  "ok": false,
+  "data": "2026-11-30",
+  "registros": 14068,
+  "empresas": 222,
+  "sem_resposta": 108
  },
  "motor_pit": {
   "ok": true,
-  "data": "2026-11-29",
+  "data": "2026-11-30",
   "data_base": "2026-11-27",
   "acoes": 339,
-  "fiis": 344,
+  "fiis": 347,
   "smll": 283
  }
 }

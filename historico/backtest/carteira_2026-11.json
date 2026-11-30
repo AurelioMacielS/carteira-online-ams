@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-29",
+ "data_ranking": "2026-11-30",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -18,30 +18,19 @@
    10
   ],
   "pesos_segmento": {
-   "acoes": 0.07304364053430196,
-   "bancos": 0.07304364053430196,
-   "small": 0.10826547859537636,
-   "fiis": 0.1907645697479852,
-   "intl": 0.1907645697479852,
-   "fundos": 0.36411810084004936
+   "acoes": 0.07852216707694783,
+   "bancos": 0.07852216707694783,
+   "small": 0.1291103872602338,
+   "fiis": 0.21461604106059706,
+   "intl": 0.21461604106059706,
+   "fundos": 0.2846131964646764
   }
  },
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 7.3,
+   "peso": 7.9,
    "ativos": [
-    {
-     "id": "RDOR3",
-     "nome": "RDOR3",
-     "grupo": "Saúde",
-     "nota": 65.78,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 1.5,
-     "alertas": [],
-     "preco": 31.68
-    },
     {
      "id": "GMAT3",
      "nome": "GMAT3",
@@ -49,9 +38,22 @@
      "nota": 75.07,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 3.5
+    },
+    {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 70.65,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 52.71
     },
     {
      "id": "BMOB3",
@@ -60,7 +62,7 @@
      "nota": 72.26,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 23.51
     },
@@ -71,7 +73,7 @@
      "nota": 73.17,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 24.76
     },
@@ -82,7 +84,7 @@
      "nota": 70.34,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 30.26
     }
@@ -90,19 +92,8 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 7.3,
+   "peso": 7.9,
    "ativos": [
-    {
-     "id": "PSSA3",
-     "nome": "PSSA3",
-     "grupo": "Previdência e Seguros",
-     "nota": 57.5,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 1.5,
-     "alertas": [],
-     "preco": 44.75
-    },
     {
      "id": "BBSE3",
      "nome": "BBSE3",
@@ -110,7 +101,7 @@
      "nota": 72.5,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 41.32
     },
@@ -121,7 +112,7 @@
      "nota": 53.33,
      "posicao": 9,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 22.17
     },
@@ -132,9 +123,20 @@
      "nota": 79.44,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 12.36
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 57.5,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 44.75
     },
     {
      "id": "PINE4",
@@ -143,7 +145,7 @@
      "nota": 80.56,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 1.5,
+     "peso": 1.6,
      "alertas": [],
      "preco": 9.99
     }
@@ -151,7 +153,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 10.8,
+   "peso": 12.9,
    "ativos": [
     {
      "id": "CSED3",
@@ -160,7 +162,7 @@
      "nota": 67.51,
      "posicao": 7,
      "situacao": "mantido",
-     "peso": 2.2,
+     "peso": 2.6,
      "alertas": [],
      "preco": 4.44
     },
@@ -171,7 +173,7 @@
      "nota": 67.94,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 2.2,
+     "peso": 2.6,
      "alertas": [],
      "preco": 5.28
     },
@@ -182,7 +184,7 @@
      "nota": 60.05,
      "posicao": 27,
      "situacao": "mantido",
-     "peso": 2.2,
+     "peso": 2.6,
      "alertas": [],
      "preco": 20.47
     },
@@ -193,7 +195,7 @@
      "nota": 71.96,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 2.2,
+     "peso": 2.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
@@ -206,7 +208,7 @@
      "nota": 64.36,
      "posicao": 15,
      "situacao": "mantido",
-     "peso": 2.2,
+     "peso": 2.6,
      "alertas": [],
      "preco": 6.27
     }
@@ -214,49 +216,27 @@
   },
   "fiis": {
    "nome": "FIIs",
-   "peso": 19.1,
+   "peso": 21.5,
    "ativos": [
-    {
-     "id": "MXRF11",
-     "nome": "MXRF11",
-     "grupo": "Papel (CRI)",
-     "nota": 68.36,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 3.8,
-     "alertas": [],
-     "preco": 8.88
-    },
     {
      "id": "CPTS11",
      "nome": "CPTS11",
      "grupo": "Papel (CRI)",
-     "nota": 64.03,
-     "posicao": 8,
+     "nota": 58.71,
+     "posicao": 11,
      "situacao": "mantido",
-     "peso": 3.8,
+     "peso": 4.3,
      "alertas": [],
      "preco": 7
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 67.55,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.8,
-     "alertas": [],
-     "preco": 8.12
     },
     {
      "id": "JSAF11",
      "nome": "JSAF11",
      "grupo": "Fundo de fundos",
      "nota": 71.97,
-     "posicao": 3,
+     "posicao": 2,
      "situacao": "mantido",
-     "peso": 3.8,
+     "peso": 4.3,
      "alertas": [],
      "preco": 6.77
     },
@@ -264,18 +244,42 @@
      "id": "GGRC11",
      "nome": "GGRC11",
      "grupo": "Logística",
-     "nota": 74.14,
+     "nota": 84.17,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 3.8,
+     "peso": 4.3,
      "alertas": [],
      "preco": 8.48
+    },
+    {
+     "id": "HSLG11",
+     "nome": "HSLG11",
+     "grupo": "Logística",
+     "nota": 63.57,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "desconto > 30%: investigar motivo"
+     ],
+     "preco": 71.8
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 67.55,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 8.12
     }
    ]
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.4,
+   "peso": 28.5,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2029",
@@ -284,7 +288,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 18.2,
+     "peso": 14.2,
      "alertas": [],
      "preco": null
     },
@@ -295,7 +299,7 @@
      "nota": 90.4,
      "posicao": 2,
      "situacao": "vaga",
-     "peso": 18.2,
+     "peso": 14.2,
      "alertas": [],
      "preco": null
     }
@@ -303,7 +307,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 19.1,
+   "peso": 21.5,
    "ativos": [
     {
      "id": "IVVB11",
@@ -312,31 +316,9 @@
      "nota": 85.7,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 3.8,
+     "peso": 4.3,
      "alertas": [],
      "preco": 466.5
-    },
-    {
-     "id": "TECK11",
-     "nome": "TECK11",
-     "grupo": "NYSE FANG+ Index",
-     "nota": 70.9,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 3.8,
-     "alertas": [],
-     "preco": 123.71
-    },
-    {
-     "id": "WRLD11",
-     "nome": "WRLD11",
-     "grupo": "Global",
-     "nota": 57.6,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 3.8,
-     "alertas": [],
-     "preco": 153.29
     },
     {
      "id": "NASD11",
@@ -345,7 +327,7 @@
      "nota": 52.3,
      "posicao": 9,
      "situacao": "mantido",
-     "peso": 3.8,
+     "peso": 4.3,
      "alertas": [],
      "preco": 21.48
     },
@@ -356,14 +338,48 @@
      "nota": 29.5,
      "posicao": 11,
      "situacao": "mantido",
-     "peso": 3.8,
+     "peso": 4.3,
      "alertas": [],
      "preco": 30.15
+    },
+    {
+     "id": "TECK11",
+     "nome": "TECK11",
+     "grupo": "NYSE FANG+ Index",
+     "nota": 70.9,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 123.71
+    },
+    {
+     "id": "WRLD11",
+     "nome": "WRLD11",
+     "grupo": "Global",
+     "nota": 57.6,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 153.29
     }
    ]
   }
  },
  "mudancas": [
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "TRXF11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "RBVA11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",

@@ -136,12 +136,12 @@ const RE_LL = /^Lucro( ou |\/)Preju[íi]zo L[íi]quido( Consolidado)? do Per[íi
 // Documentos por CNPJ: [{tipo, ref:"YYYY-MM-DD", versao, receb:"YYYY-MM-DD", ult:{conta:valor}, pen:{...}, acoes, escala}]
 export async function demonstracoes() {
   const arq = path.join(CACHE, "demonstracoes.json");
-  const pastas = fs.existsSync(CACHE) ? fs.readdirSync(CACHE).filter((f) => /^(itr|dfp)_\d{4}$/.test(f)) : [];
+  const pastas = fs.existsSync(CACHE) ? fs.readdirSync(CACHE).filter((f) => /^(itr|dfp|fre)_\d{4}$/.test(f)) : [];
   const assinatura = pastas.map((p) => p + ":" + fs.statSync(path.join(CACHE, p, ".ok")).mtimeMs).sort().join("|");
   if (fs.existsSync(arq)) { const j = JSON.parse(fs.readFileSync(arq, "utf8")); if (j.assinatura === assinatura) return j.docs; }
   const docs = {};                                   // chave: cnpj|tipo|ref|versao
   const get = (cnpj, tipo, ref, versao) => (docs[`${cnpj}|${tipo}|${ref}|${versao}`] ||= { cnpj, tipo, ref, versao: Number(versao), ult: {}, pen: {}, receb: null });
-  for (const pasta of pastas.sort()) {
+  for (const pasta of pastas.filter((p) => !p.startsWith("fre")).sort()) {
     const tipo = pasta.slice(0, 3).toUpperCase(), ano = pasta.slice(4), dir = path.join(CACHE, pasta), pre = `${tipo.toLowerCase()}_cia_aberta`;
     // índice: data de entrega de cada versão
     for await (const l of linhas(path.join(dir, `${pre}_${ano}.csv`))) {
@@ -180,6 +180,23 @@ export async function demonstracoes() {
         }
       }
     }
+  }
+  // antes de 2020 o ITR/DFP não traz a composição do capital: usa o capital integralizado do Formulário de Referência,
+  // pela data de aprovação (o ato societário é público), a última aprovada até a data de referência do documento
+  const fre = {};
+  for (const pasta of fs.readdirSync(CACHE).filter((f) => /^fre_\d{4}$/.test(f)).sort()) {
+    const f = path.join(CACHE, pasta, `fre_cia_aberta_capital_social_${pasta.slice(4)}.csv`); if (!fs.existsSync(f)) continue;
+    let h = null;
+    for await (const l of linhas(f)) {
+      const v = l.split(";"); if (!h) { h = Object.fromEntries(v.map((c, i) => [c, i])); continue; }
+      if (!/^Capital Integralizado$/i.test(v[h.Tipo_Capital]) || !v[h.Data_Autorizacao_Aprovacao]) continue;
+      const q = Number(v[h.Quantidade_Total_Acoes]); if (q > 0) (fre[v[h.CNPJ_Companhia]] ||= {})[v[h.Data_Autorizacao_Aprovacao]] = q;
+    }
+  }
+  for (const d of Object.values(docs)) {
+    if (d.acoes || !fre[d.cnpj]) continue;
+    const ds = Object.keys(fre[d.cnpj]).filter((x) => x <= d.ref).sort();
+    if (ds.length) { d.acoes = fre[d.cnpj][ds.at(-1)]; d.acoes_fonte = "FRE"; }
   }
   const porCnpj = {};
   for (const d of Object.values(docs)) if (d.receb) (porCnpj[d.cnpj] ||= []).push(d);

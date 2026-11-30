@@ -58,7 +58,7 @@ for (let i = 0; i < datas.length; i++) {
       else {
         const p0 = precoEm(ctx.painel[a.id], D), p1 = precoEm(ctx.painel[a.id], F);
         if (!(p0 > 0 && p1 > 0)) r = NaN;
-        else if (k === "fiis") r = p1 / p0 - 1 + dyFiiNoMes(ctx, a.id, F.slice(0, 7));
+        else if (k === "fiis") r = p1 / p0 - 1 + dyFiiNoMes(ctx, a.id, D.slice(0, 7), p0);
         else r = retornoTotal(p0, p1, ctx.prov[a.id], D, F);
       }
       if (!Number.isFinite(r)) continue;

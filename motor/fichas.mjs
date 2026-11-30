@@ -49,7 +49,7 @@ try {
 
 const fichas = {};
 for (const [id, { tipo, linha }] of alvo) {
-  const f = { id, tipo, nome: empresas[id]?.nome || "", atual: linha ? { nota: linha.nota, sub: linha.sub, alertas: linha.alertas, setor: linha.setor || linha.segmento } : null };
+  const f = { id, tipo, nome: empresas[id]?.nome || "", atual: linha ? { nota: linha.nota, sub: linha.sub, alertas: linha.alertas, setor: linha.setor || linha.segmento, selos: linha.selos, teto_bazin: linha.teto_bazin, margem_bazin: linha.margem_bazin } : null };
   // preço: último fechamento de cada mês, 24 meses
   const s = painel[id] || [], mensal = {};
   for (const [d, p] of s) mensal[d.slice(0, 6)] = p;

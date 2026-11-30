@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carteira modelo</title>
+<meta name="description" content="Triagem mensal por dados públicos (B3, CVM, Banco Central). Estudo, não recomendação.">
+<meta name="theme-color" content="#0f6b4f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Carteira">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* App: coluna única para celular; cabeçalho fixo, menu de abas embaixo, cartões no lugar de tabelas */
+:root{--bg:#f6f7f5;--surface:#fff;--fg:#17201b;--muted:#5d6a62;--line:#dde3de;--accent:#0f6b4f;--accent-soft:#e2f0ea;--warn:#9a5b00;--warn-soft:#fbefdc;
+  --display:"Fraunces",Georgia,serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#111613;--surface:#18201b;--fg:#e6ece8;--muted:#9aa89f;--line:#2b352f;--accent:#5cc79f;--accent-soft:#1d3329;--warn:#f0b35a;--warn-soft:#3a2c17;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.45;-webkit-tap-highlight-color:transparent}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(env(safe-area-inset-top,0px) + 12px) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+header h1{font-family:var(--display);font-size:22px;margin:0}
+.sub{font-size:12px;color:var(--muted);font-family:var(--mono)}
+main{max-width:560px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-left,0px)) calc(env(safe-area-inset-bottom,0px) + 86px)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(4,1fr);background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button,nav a{font:500 12px var(--body);color:var(--muted);background:none;border:0;padding:10px 4px 9px;display:grid;justify-items:center;gap:3px;text-decoration:none;cursor:pointer}
+nav [aria-current="true"]{color:var(--accent)}
+nav svg{width:22px;height:22px}
+h2{font-family:var(--display);font-size:20px;margin:6px 0 10px}
+h3{font-size:14px;margin:16px 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:10px;scrollbar-width:none}
+.chips button{flex:0 0 auto;font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:8px 12px;border-radius:999px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.tk{font-family:var(--mono);font-weight:500}
+.muted{color:var(--muted);font-size:12.5px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.bar{height:6px;border-radius:3px;background:var(--accent-soft);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--accent)}
+.kpis{display:flex;gap:14px;margin-top:6px;font-size:12.5px;color:var(--muted)}
+.kpis b{color:var(--fg);font-family:var(--mono);font-weight:500}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+summary{list-style:none;padding:12px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary b{font-family:var(--mono)}
+.lin{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-top:1px solid var(--line);font-size:14px}
+.stack{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:6px 0 12px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px}
+.tile span{font-size:12px;color:var(--muted)} .tile b{display:block;font-family:var(--mono);font-size:19px;font-weight:500}
+.pos{color:var(--accent)} .neg{color:var(--warn)}
+.leg{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+.leg button{font:500 12px var(--body);display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 10px;cursor:pointer}
+.leg button[aria-pressed="false"]{opacity:.45}
+.leg i{width:14px;height:3px;border-radius:2px;display:inline-block}
+svg.ch{width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.note{font-size:12px;color:var(--muted);margin:14px 0}
+.alert{background:var(--warn-soft);color:var(--fg);border-radius:8px;padding:8px 10px;font-size:13px;margin-bottom:10px}
+.inst{display:none;width:100%;font:600 14px var(--body);background:var(--accent);color:var(--surface);border:0;border-radius:10px;padding:11px;margin-bottom:10px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><h1 id="tit">Carteira modelo</h1><div class="sub" id="base">carregando…</div></header>
+<main>
+  <button class="inst" id="instalar" type="button">Instalar o app neste celular</button>
+  <section id="v-carteira"></section>
+  <section id="v-pesquisa" hidden></section>
+  <section id="v-grafico" hidden></section>
+  <p class="note">Triagem mecânica por números públicos (B3, CVM, Banco Central), para estudo. Não é recomendação de investimento. A carteira pressupõe a reserva de emergência já montada.</p>
+</main>
+<nav aria-label="Seções">
+  <button type="button" data-v="carteira" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Carteira</button>
+  <button type="button" data-v="pesquisa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Pesquisa</button>
+  <button type="button" data-v="grafico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Gráfico</button>
+  <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Painel</a>
+</nav>
+<script>
+const $ = (s) => document.querySelector(s);
+const fmt = (v, d = 1) => (v == null || Number.isNaN(v) ? "–" : Number(v).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }));
+const pct = (x, d = 1) => (x == null ? "–" : (x >= 0 ? "+" : "") + fmt(x * 100, d) + "%");
+const cls = (x) => (x == null ? "" : x >= 0 ? "pos" : "neg");
+const dataBR = (s) => (s ? s.split("-").reverse().join("/") : "–");
+const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const lido = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const CORES = { acoes: "#0f6b4f", bancos: "#3d8f72", small: "#7bb89c", fiis: "#c08a2a", intl: "#5b7fa6", fundos: "#9aa89f" };
+let A = null, perfil = lido("perfil"), classe = lido("classe") || "acoes", periodo = lido("periodo") || "tudo";
+let series = { c: true, r: true, i: true, f: false, d: true };
+try { series = { ...series, ...JSON.parse(lido("series") || "{}") }; } catch (e) {}
+
+// ---------------- carteira
+function viewCarteira() {
+  const p = A.perfis?.[perfil] ? A.perfis[perfil].pesos : null;
+  const tot = A.carteira.reduce((s, g) => s + (g.ativos.length ? (p ? p[g.k] || 0 : g.peso) : 0), 0) || 1;
+  const segs = A.carteira.map((g) => ({ ...g, w: g.ativos.length ? (p ? p[g.k] || 0 : g.peso) / tot : 0 })).filter((g) => g.w > 0);
+  const pf = A.perfis ? `<div class="chips" role="group" aria-label="Perfil">${Object.entries(A.perfis).map(([k, x]) =>
+    `<button type="button" data-p="${k}" aria-pressed="${k === perfil}">${x.nome}</button>`).join("")}</div>` : "";
+  const info = A.perfis?.[perfil] ? `<p class="muted">Perfil ${A.perfis[perfil].nome}: volatilidade histórica ${fmt(A.perfis[perfil].vol * 100)}% a.a. · maior queda ${fmt(A.perfis[perfil].queda * 100)}% (${(A.perfis_periodo || []).map((x) => x.replace("-", "/")).join(" a ")}, índices de cada classe).</p>` : "";
+  $("#v-carteira").innerHTML = `<h2>Carteira de hoje</h2>${pf}${info}
+    <div class="stack">${segs.map((g) => `<i style="width:${g.w * 100}%;background:${CORES[g.k] || "#888"}" title="${g.nome}"></i>`).join("")}</div>
+    ${segs.map((g) => `<details${g.k === "acoes" ? " open" : ""}><summary><span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${CORES[g.k] || "#888"};margin-right:8px"></span>${g.nome}</span><b>${fmt(g.w * 100)}%</b></summary>
+      ${g.ativos.map((a) => `<div class="lin"><span><span class="tk">${a.nome.length > 26 ? a.nome.slice(0, 26) + "…" : a.nome}</span><br><span class="muted">${a.grupo || ""}</span></span><span class="num">${fmt(g.w / g.ativos.length * 100)}%</span></div>`).join("")}</details>`).join("")}
+    ${A.mudancas.length ? `<h3>Trocas desta revisão</h3>${A.mudancas.map((m) => `<div class="card"><div class="row"><span class="tk">${m.tipo === "entra" ? "＋" : "－"} ${m.ativo.length > 28 ? m.ativo.slice(0, 28) + "…" : m.ativo}</span><span class="muted">${m.seg}</span></div><div class="muted">${m.motivo}</div></div>`).join("")}`
+      : `<p class="muted">Nenhuma troca nesta revisão.</p>`}
+    <p class="muted">${A.revisao_completa ? "Revisão completa (trimestral)." : "Mês de acompanhamento: a revisão completa é trimestral (jan, abr, jul, out)."} Pesos iguais dentro de cada segmento.</p>`;
+  document.querySelectorAll("#v-carteira [data-p]").forEach((b) => b.onclick = () => { perfil = b.dataset.p; guardar("perfil", perfil); viewCarteira(); });
+}
+// ---------------- respostas da pesquisa
+function viewPesquisa() {
+  const c = A.pesquisa.find((x) => x.id === classe) || A.pesquisa[0];
+  $("#v-pesquisa").innerHTML = `<h2>Respostas da pesquisa</h2>
+    <div class="chips" role="group" aria-label="Classe">${A.pesquisa.map((x) => `<button type="button" data-c="${x.id}" aria-pressed="${x.id === c.id}">${x.nome}</button>`).join("")}</div>
+    ${c.itens.map((x, i) => `<div class="card"><div class="row"><span><span class="muted num">${i + 1}.</span> <span class="tk">${x.t}</span></span>${x.n != null ? `<span class="num">${fmt(x.n)}</span>` : ""}</div>
+      <div class="muted">${x.g || ""}${x.a ? ` · <span class="neg">${x.a} alerta${x.a > 1 ? "s" : ""}</span>` : ""}</div>
+      ${x.n != null ? `<div class="bar"><i style="width:${Math.max(2, x.n)}%"></i></div>` : ""}
+      <div class="kpis">${x.k.map(([n, v, u]) => `<span>${n} <b>${v == null ? "–" : fmt(v, 2) + (u || "")}</b></span>`).join("")}</div></div>`).join("")}
+    <p class="muted">${c.id === "rf" ? "Títulos de referência do Tesouro Direto (12 meses, já descontada a custódia). Na carteira, o Tesouro Selic entra sempre; fundos só se renderam mais." : "Os 10 primeiros pela nota (0–100) comparando com os pares. Notas e critérios completos no painel."}</p>`;
+  document.querySelectorAll("#v-pesquisa [data-c]").forEach((b) => b.onclick = () => { classe = b.dataset.c; guardar("classe", classe); viewPesquisa(); });
+}
+// ---------------- gráfico comparativo
+const SER = [["c", "Carteira", "var(--accent)", ""], ["r", "Referência", "var(--accent)", "3 3"], ["i", "Ibovespa", "var(--fg)", "6 4"], ["f", "IFIX", "var(--warn)", "2 3"], ["d", "CDI", "var(--muted)", "8 3 2 3"]];
+function estat(v) {
+  const x = v.filter((a) => a != null); if (!x.length) return null;
+  let p = 1, pico = 1, dd = 0; for (const r of x) { p *= 1 + r; pico = Math.max(pico, p); dd = Math.min(dd, p / pico - 1); }
+  const m = x.reduce((a, b) => a + b, 0) / x.length, sd = x.length > 1 ? Math.sqrt(x.reduce((a, b) => a + (b - m) ** 2, 0) / (x.length - 1)) * Math.sqrt(12) : null;
+  return { acum: p - 1, aa: p ** (12 / x.length) - 1, vol: sd, dd };
+}
+function viewGrafico() {
+  let M = A.meses;
+  if (periodo === "5a") M = M.slice(-60); else if (periodo === "12m") M = M.slice(-12);
+  const n = M.length, pts = {};
+  for (const [k] of SER) { let v = 100; pts[k] = [100]; for (const m of M) { v *= 1 + (m[k] ?? 0); pts[k].push(v); } }
+  const vis = SER.filter(([k]) => series[k]), all = vis.flatMap(([k]) => pts[k]), lo = Math.min(...all), hi = Math.max(...all), pad = (hi - lo) * 0.08 || 1;
+  const W = 360, H = 230, L = 38, R = 10, T = 10, B = 24;
+  const x = (i) => L + (W - L - R) * (n ? i / n : 0), y = (v) => T + (H - T - B) * (1 - (v - lo + pad) / (hi - lo + 2 * pad));
+  const ticks = [lo, (lo + hi) / 2, hi].map((v) => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L - 4}" y="${y(v) + 4}" text-anchor="end" font-size="10" fill="var(--muted)">${Math.round(v)}</text>`).join("");
+  const rot = [0, Math.floor(n / 2), n].map((i) => `<text x="${x(i)}" y="${H - 6}" text-anchor="${i === 0 ? "start" : i === n ? "end" : "middle"}" font-size="10" fill="var(--muted)">${i === 0 ? (M[0] ? (M[0].m.slice(5) + "/" + M[0].m.slice(2, 4)) : "") : (M[i - 1].m.slice(5) + "/" + M[i - 1].m.slice(2, 4))}</text>`).join("");
+  const iniSim = M.findIndex((m) => !m.s);
+  const real = iniSim > 0 ? `<rect x="${x(iniSim)}" y="${T}" width="${x(n) - x(iniSim)}" height="${H - T - B}" fill="var(--accent-soft)" opacity=".5"/><text x="${x(iniSim) + 3}" y="${T + 11}" font-size="9" fill="var(--muted)">real</text>` : "";
+  const linhas = vis.map(([k, , cor, dash]) => `<polyline fill="none" stroke="${cor}" stroke-width="${k === "c" ? 2.4 : 1.5}" ${dash ? `stroke-dasharray="${dash}"` : ""} points="${pts[k].map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/>`).join("");
+  const st = Object.fromEntries(SER.map(([k]) => [k, estat(M.map((m) => m[k]))]));
+  $("#v-grafico").innerHTML = `<h2>Carteira x Ibovespa</h2>
+    <div class="chips" role="group" aria-label="Período">${[["tudo", "Desde " + (A.meses[0]?.m.slice(0, 4) || "")], ["5a", "5 anos"], ["12m", "12 meses"]].map(([k, t]) => `<button type="button" data-per="${k}" aria-pressed="${k === periodo}">${t}</button>`).join("")}</div>
+    <div class="tiles">${[["c", "Carteira"], ["i", "Ibovespa"], ["r", "Referência equivalente"], ["d", "CDI"]].map(([k, t]) => `<div class="tile"><span>${t}</span><b class="${cls(st[k]?.acum)}">${pct(st[k]?.acum)}</b><span>${st[k] ? fmt(st[k].aa * 100) + "% ao ano" : ""}</span></div>`).join("")}</div>
+    <div class="leg">${SER.map(([k, t, cor, dash]) => `<button type="button" data-s="${k}" aria-pressed="${series[k]}"><svg width="16" height="4"><line x1="0" x2="16" y1="2" y2="2" stroke="${cor}" stroke-width="3" ${dash ? `stroke-dasharray="${dash}"` : ""}/></svg>${t}</button>`).join("")}</div>
+    <svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="Rentabilidade acumulada, base 100">${real}${ticks}${rot}${linhas}</svg>
+    <h3>Risco e retorno no período</h3>
+    ${[["c", "Carteira"], ["r", "Referência equivalente"], ["i", "Ibovespa"], ["f", "IFIX"], ["d", "CDI"]].filter(([k]) => st[k]).map(([k, t]) => `<div class="card"><div class="row"><b>${t}</b><span class="num ${cls(st[k].acum)}">${pct(st[k].acum)}</span></div>
+      <div class="kpis"><span>ao ano <b>${fmt(st[k].aa * 100)}%</b></span><span>volat. <b>${st[k].vol == null ? "–" : fmt(st[k].vol * 100) + "%"}</b></span><span>maior queda <b>${fmt(st[k].dd * 100)}%</b></span></div></div>`).join("")}
+    <p class="muted">Até ${A.fim_simulacao ? A.fim_simulacao.split("-").reverse().join("/") : "–"}: simulação das regras atuais com os dados de cada época (retorno total, sem custos e IR). Depois: carteira real do sistema. Referência equivalente: os mesmos pesos aplicados aos índices de cada classe. Ibovespa e IFIX pelos ETFs BOVA11 e XFIX11.</p>`;
+  document.querySelectorAll("#v-grafico [data-per]").forEach((b) => b.onclick = () => { periodo = b.dataset.per; guardar("periodo", periodo); viewGrafico(); });
+  document.querySelectorAll("#v-grafico [data-s]").forEach((b) => b.onclick = () => { series[b.dataset.s] = !series[b.dataset.s]; if (!Object.values(series).some(Boolean)) series.c = true; guardar("series", JSON.stringify(series)); viewGrafico(); });
+}
+// ---------------- navegação
+function ir(v) {
+  for (const s of ["carteira", "pesquisa", "grafico"]) $("#v-" + s).hidden = s !== v;
+  document.querySelectorAll("nav [data-v]").forEach((b) => b.setAttribute("aria-current", b.dataset.v === v));
+  guardar("aba", v); window.scrollTo(0, 0);
+}
+document.querySelectorAll("nav [data-v]").forEach((b) => b.onclick = () => ir(b.dataset.v));
+fetch("app.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {
+  A = j; if (!A.perfis?.[perfil]) perfil = A.padrao;
+  $("#base").textContent = `dados de ${dataBR(A.base)} · atualização automática mensal`;
+  viewCarteira(); viewPesquisa(); viewGrafico(); ir(lido("aba") || "carteira");
+}).catch(() => { $("#base").textContent = "sem conexão e sem dados guardados ainda"; });
+// ---------------- instalação (PWA)
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202611300353").catch(() => {});
+let pedido = null;
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); pedido = e; $("#instalar").style.display = "block"; });
+$("#instalar").onclick = async () => { if (!pedido) return; pedido.prompt(); await pedido.userChoice; pedido = null; $("#instalar").style.display = "none"; };
+</script>
+</body>
+</html>
