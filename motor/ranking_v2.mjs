@@ -53,7 +53,9 @@ const ESTATAIS = new Set(fs.existsSync(process.env.ESTATAIS || path.join(RAIZ, "
   ? fs.readFileSync(process.env.ESTATAIS || path.join(RAIZ, "dados", "estatais.txt"), "utf8").split(/\r?\n/).filter((l) => l && !l.startsWith("#")) : []);
 const passaSardinha = (r) => process.env.FILTRO_SARDINHA !== "1" ||
   (!ESTATAIS.has(r.papel) && r.anos_lucro >= 4.99 && (r.fin || (Number.isFinite(r.dle) && r.dle < 3)));
-const passaBazin = (r) => process.env.FILTRO_BAZIN !== "1" || r.dy >= 6;      // lista todos os ativos com subnotas (para a calibração)
+const passaBazin = (r) => process.env.FILTRO_BAZIN !== "1" || r.dy >= 6;
+//  FILTRO_RENDA=1    -> estudo de renda mensal: só ações que pagaram proventos em 4+ dos últimos 12 meses e DY 12m >= 4%
+const passaRenda = (r) => process.env.FILTRO_RENDA !== "1" || (r.meses_prov12 >= 4 && r.dy >= 4);      // lista todos os ativos com subnotas (para a calibração)
 const optCsv = (arq) => (fs.existsSync(path.join(dir, arq)) ? readCsv(arq) : []);
 const NEG = Object.fromEntries(optCsv("negociacao.csv").map((r) => [r.ticker, r]));      // COTAHIST B3, 3 meses
 const FUND = Object.fromEntries(optCsv("fundamentos.csv").map((r) => [r.ticker, r]));    // DFP CVM
@@ -152,8 +154,8 @@ const linhaAcao = (r) => ({ papel: r.papel, setor: r.grupo, base: r.base, nota: 
 const acoesRaw = readCsv("acoes.csv");
 const { d: acoes, excl } = prepAcoes(acoesRaw, 5e6); // liquidez mínima R$ 5 mi/dia para o top geral
 notaAcoes(acoes);
-const listaFin = acoes.filter((r) => r.fin && passaSardinha(r) && passaBazin(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
-const listaAcoes = acoes.filter((r) => !r.fin && passaSardinha(r) && passaBazin(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
+const listaFin = acoes.filter((r) => r.fin && passaSardinha(r) && passaBazin(r) && passaRenda(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
+const listaAcoes = acoes.filter((r) => !r.fin && passaSardinha(r) && passaBazin(r) && passaRenda(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
 const topFin = listaFin.slice(0, 10), topAcoes = listaAcoes.slice(0, 10);
 
 // SMALL CAPS: carteira SMLL (B3) se fornecida; senão, valor de mercado < R$ 10 bi
@@ -162,7 +164,7 @@ if (smllFile && fs.existsSync(smllFile)) smll = new Set(fs.readFileSync(smllFile
 const { d: scBase } = prepAcoes(acoesRaw, 1e6);    // small caps: liquidez mínima R$ 1 mi/dia
 const sc = scBase.filter((r) => smll ? smll.has(r.papel) : r.mcap_bi < 10);
 notaAcoes(sc, true);
-const listaSmall = sc.filter((r) => !r.fin && passaSardinha(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
+const listaSmall = sc.filter((r) => !r.fin && passaSardinha(r) && passaRenda(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
 const topSmall = listaSmall.slice(0, 10);
 
 // BDRs (ações estrangeiras na B3, balanços da SEC): mesma nota das ações, comparadas entre si por setor; liquidez mínima R$ 1 mi/dia

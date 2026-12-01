@@ -109,7 +109,9 @@ export function acoesEm(ctx, D) {
       liq2m_mil: neg2[t].vol_dia / 1e3, pl_mil: pl, divliq_pl: (divida - caixa) / pl, cresc5a: ie.cresc,
       mom: momento(painel[t], D), vol12: volatilidade(painel[t], D),
       anos_lucro: ie.consist?.anos_lucro, roe_dp: ie.consist?.roe_dp, lucro_cresc: ie.consist?.lucro_cresc,
-      dpa3: somaProventos(prov[t], addMeses(D, -36), D) / 3 });           // proventos médios por ação/ano em 3 anos (preço-teto Bazin)
+      dpa3: somaProventos(prov[t], addMeses(D, -36), D) / 3,
+      // em quantos dos últimos 12 meses houve provento com data com (para o estudo de renda mensal)
+      meses_prov12: new Set((prov[t] || []).filter(([d]) => d > addMeses(D, -12) && d <= D).map(([d]) => d.slice(0, 7))).size });           // proventos médios por ação/ano em 3 anos (preço-teto Bazin)
     if (ie.anual) fund.push({ ticker: t, cnpj, exercicio: ie.dfp.ref.slice(0, 4), ...ie.anual });
     empresas[t.slice(0, 4)] = Math.max(empresas[t.slice(0, 4)] || 0, mcap);
   }
@@ -338,7 +340,7 @@ const csvTxt = (cols, rows) => [cols.join(";"), ...rows.map((r) => cols.map((c) 
 export function gravarDados(ctx, D, dir) {
   fs.mkdirSync(dir, { recursive: true });
   const a = acoesEm(ctx, D);
-  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a", "mom", "vol12", "anos_lucro", "roe_dp", "lucro_cresc", "dpa3"], a.linhas));
+  fs.writeFileSync(path.join(dir, "acoes.csv"), csvTxt(["papel", "setor", "cot", "pl", "pvp", "dy", "dy_idiv", "evebit", "evebitda", "mebit", "mliq", "lcorr", "roic", "roe", "liq2m_mil", "pl_mil", "divliq_pl", "cresc5a", "mom", "vol12", "anos_lucro", "roe_dp", "lucro_cresc", "dpa3", "meses_prov12"], a.linhas));
   fs.writeFileSync(path.join(dir, "fundamentos.csv"), csvTxt(["ticker", "cnpj", "exercicio", "fscore", "fscore_max", "altman_z", "divliq_ebitda", "roa"], a.fund));
   fs.writeFileSync(path.join(dir, "negociacao.csv"), csvTxt(["ticker", "presenca", "vol_medio_mi", "preco_medio", "fech_ultimo"], a.negs));
   fs.writeFileSync(path.join(dir, "smll.txt"), a.smll.join("\n") + "\n");

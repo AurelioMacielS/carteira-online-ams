@@ -11,9 +11,9 @@
 //  - proventos reinvestidos no próprio ativo; JCP com IR retido na fonte de 15% (17,5% desde 2026, LC 224/2025);
 //    dividendos isentos (a retenção de 10% acima de R$ 50 mil por mês por empresa, de 2026, não se aplica a estes valores)
 import fs from "node:fs";
-import { precoEm, retornoTotal } from "../motor/pit.mjs";
+import { precoEm, retornoTotal, somaProventos } from "../motor/pit.mjs";
 import { metricas } from "../motor/metricas.mjs";
-import { retornoBdr } from "./bdr_em.mjs";
+import { retornoBdr, rendaBdr } from "./bdr_em.mjs";
 
 const CUSTO = { acoes: 0.0003 + 0.0005, bancos: 0.0003 + 0.0005, small: 0.0003 + 0.0015, fiis: 0.0003 + 0.0010, intl: 0.0003 + 0.0005, bdrs: 0.0003 + 0.0010, fundos: 0 };
 // BDR: 15% sobre o ganho, sem a isenção de R$ 20 mil (como ETF); dividendos já líquidos dos 30% retidos nos EUA
@@ -46,6 +46,15 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     if (k === "bdrs") return retornoBdr(ctx, id, D, F);
     return retornoTotal(p0, p1, ctx.prov[id], D, F);
   };
+  // renda do período (proventos que caem no caixa, em fração do valor no início): ações (dividendos e JCP líquido), FIIs (rendimento),
+  // BDRs (dividendos líquidos da retenção dos EUA). Fundos, Tesouro e ETFs não distribuem (o rendimento fica na cota).
+  const renda = (k, id, D, F) => {
+    if (k === "fundos" || k === "intl") return 0;
+    const p0 = precoEm(ctx.painel[id], D); if (!(p0 > 0)) return 0;
+    if (k === "fiis") return dyFiiNoMes(ctx, id, D.slice(0, 7), p0);
+    if (k === "bdrs") return rendaBdr(ctx, id, D, F);
+    return somaProventos(ctx.prov[id], diaAntes(D), diaAntes(F)) / p0 - (ir ? irJcp(ctx.prov[id], D, F, p0) : 0);
+  };
   let pos = {};                      // id -> {k, valor, base}
   let caixa = capital;
   const prejuizo = { acoes: 0, etf: 0, fii: 0, fundo: 0 };
@@ -70,7 +79,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     const vAntes = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0) || capital;   // valor antes de operar (custos e IR entram no mês)
     // 1) rebalanceia no início do período (D) se for mês de revisão
     // mês sem BDRs na carteira (antes de nov/2020 ou sem BDR elegível): a parte dos BDRs volta para os ETFs, como em motor/carteira.mjs
-    const pesoPerfil = (k, seg) => k === "intl" && !seg.bdrs?.ativos.length ? (pesosSeg.intl ?? 0) + (pesosSeg.bdrs ?? 0) : pesosSeg[k] ?? 0;
+    const pesoPerfil = (k, seg) => pesosSeg._semEtf ? pesosSeg[k] ?? 0 : k === "intl" && !seg.bdrs?.ativos.length ? (pesosSeg.intl ?? 0) + (pesosSeg.bdrs ?? 0) : pesosSeg[k] ?? 0;
     if (i % freq === 0) {
       const total = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
       const seg = m.cart.segmentos;
@@ -108,9 +117,11 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     } else alocarPorDeficit();        // meses sem revisão: o aporte vai para o que está abaixo da meta (nos dois modos)
     // 2) rende até F
     const v0 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+    let rendaMes = 0;
     // ativo sem dado no período (ex.: cotas de fundos ainda não publicadas pela CVM): rende o CDI do mês
     for (const [id, p] of Object.entries(pos)) {
       const r = ret(p.k, id, m.de, m.ate), v0p = p.valor;
+      if (Number.isFinite(r)) rendaMes += v0p * renda(p.k, id, m.de, m.ate);
       p.valor *= 1 + (Number.isFinite(r) ? r : m.cdi || 0);
       // JCP: o retorno total usa o valor bruto; o IR retido na fonte sai do valor reinvestido
       if (ir && Number.isFinite(r) && CATEGORIA_IR[p.k] === "acoes") {
@@ -124,7 +135,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     }
     caixa *= 1 + (m.cdi || 0);                         // sobra de caixa rende CDI
     const v1 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
-    serie.push({ mes: m.mes, carteira: v1 / vAntes - 1, cdi: m.cdi, ibov_bova11: m.ibov_bova11, ifix_xfix11: m.ifix_xfix11, referencia: m.referencia });
+    serie.push({ mes: m.mes, renda: rendaMes, renda_pct: rendaMes / v0, carteira: v1 / vAntes - 1, cdi: m.cdi, ibov_bova11: m.ibov_bova11, ifix_xfix11: m.ifix_xfix11, referencia: m.referencia });
   }
   const final = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
   // valor líquido se resgatasse tudo no fim (IR sobre ganhos não realizados, sem isenção)

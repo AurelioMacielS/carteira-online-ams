@@ -141,6 +141,11 @@ function saldoNaData(f, grupo, e, D) {
 }
 const momentoBdr = (s, D) => { const a = precoEm(s, addMeses(D, -12)), b = precoEm(s, addMeses(D, -1)); return a > 0 && b > 0 ? (b / a - 1) * 100 : NaN; };
 
+// dividendos do BDR de D a F em fração do preço (líquidos da retenção dos EUA): a parte "renda" do retorno
+export function rendaBdr(ctx, t, D, F) {
+  const m = ctx.bdr?.mapa?.[t], u = m && ctx.bdr.us[m.ticker_us]; if (!u) return 0;
+  const pu = precoEua(u, D).ajustado; return pu > 0 ? divsEntre(u, D, F) / pu * (1 - RETENCAO_EUA) : 0;
+}
 // retorno total do BDR de D a F: preço na B3 + dividendos de lá (data ex no período) ÷ preço de lá, líquidos da retenção dos EUA
 export function retornoBdr(ctx, t, D, F) {
   const p0 = precoEm(ctx.painel[t], D), p1 = precoEm(ctx.painel[t], F);
