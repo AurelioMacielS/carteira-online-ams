@@ -292,7 +292,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "11.447.124/0001-36",
+     "nome": "SAFRA VITESSE FIF CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIVADO RE",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 86.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "26.759.909/0001-11",
+     "nome": "SPARTA DEB INC FIC DE FUNDOS INCENTIVADOS DE INVEST FINANCEIRO EM INFR",
+     "grupo": "RF crédito privado",
+     "nota": 79.6,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }
@@ -316,5 +338,12 @@
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SPARTA DEB INC FIC DE FUNDOS INCENTIVADOS DE INVEST FINANCEIRO EM INFR",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

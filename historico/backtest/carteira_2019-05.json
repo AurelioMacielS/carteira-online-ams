@@ -294,7 +294,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "26.759.909/0001-11",
+     "nome": "SPARTA DEB INC FIC DE FUNDOS INCENTIVADOS DE INVEST FINANCEIRO EM INFR",
+     "grupo": "RF crédito privado",
+     "nota": 73.3,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "21.185.984/0001-00",
+     "nome": "BNP PARIBAS RUBI CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 84.8,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }
@@ -329,6 +351,12 @@
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "SAPR11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "BNP PARIBAS RUBI CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

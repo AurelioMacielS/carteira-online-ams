@@ -322,6 +322,18 @@
    "tipo": "entra",
    "ativo": "ODPV3",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BRADESCO FIF - CLASSE DE INVESTIMENTO RF CRÉDITO PRIVADO LP PERFORMANC",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
   }
  ]
 }

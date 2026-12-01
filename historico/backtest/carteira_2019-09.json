@@ -290,7 +290,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "21.185.984/0001-00",
+     "nome": "BNP PARIBAS RUBI CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 83.2,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "24.572.219/0001-23",
+     "nome": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+     "grupo": "RF crédito privado",
+     "nota": 82.8,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }

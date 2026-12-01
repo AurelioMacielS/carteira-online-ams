@@ -277,7 +277,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "03.399.411/0001-90",
+     "nome": "BRADESCO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADA DI P",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 85.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.615.411/0001-33",
+     "nome": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+     "grupo": "RF crédito privado",
+     "nota": 81.7,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }
@@ -396,6 +418,18 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "CGAS5",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

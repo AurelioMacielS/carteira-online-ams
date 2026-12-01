@@ -230,7 +230,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 48.9,
+     "peso": 16.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "06.077.638/0001-07",
+     "nome": "BRADESCO FIF - CLASSE DE INVESTIMENTO RF CRÉDITO PRIVADO LP PERFORMANC",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 87.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 16.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "00.280.302/0001-60",
+     "nome": "BRADESCO H FIF - CLASSE DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO PR",
+     "grupo": "RF crédito privado",
+     "nota": 70,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 16.3,
      "alertas": [],
      "preco": null
     }

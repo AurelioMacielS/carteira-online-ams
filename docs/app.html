@@ -293,7 +293,7 @@ fetch("app.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {
   viewHero(); viewCarteira(); viewPesquisa(); viewGrafico(); ir(lido("aba") || "carteira");
 }).catch(() => { $("#hero").innerHTML = '<div class="lbl">Sem conexão e sem dados guardados ainda.</div>'; });
 // ---------------- instalação (PWA)
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612010059").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612010127").catch(() => {});
 let pedido = null;
 window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); pedido = e; $("#instalar").style.display = "block"; });
 $("#instalar").onclick = async () => { if (!pedido) return; pedido.prompt(); await pedido.userChoice; pedido = null; $("#instalar").style.display = "none"; };

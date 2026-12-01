@@ -230,7 +230,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 48.9,
+     "peso": 24.5,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "10.646.888/0001-98",
+     "nome": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+     "grupo": "RF crédito privado",
+     "nota": 74.6,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 24.5,
      "alertas": [],
      "preco": null
     }
@@ -265,6 +276,24 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "TRPL4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BRADESCO FIF - CLASSE DE INVESTIMENTO RF CRÉDITO PRIVADO LP PERFORMANC",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BRADESCO H FIF - CLASSE DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO PR",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

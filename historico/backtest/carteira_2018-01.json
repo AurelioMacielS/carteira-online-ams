@@ -290,7 +290,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 13.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.823.084/0001-05",
+     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "grupo": "RF crédito privado",
+     "nota": 85.2,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 13.8,
      "alertas": [],
      "preco": null
     }
@@ -350,6 +361,12 @@
    "tipo": "entra",
    "ativo": "QUAL3",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BRADESCO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADA DI P",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
   }
  ]
 }

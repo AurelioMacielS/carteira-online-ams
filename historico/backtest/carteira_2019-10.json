@@ -280,13 +280,35 @@
    "peso": 27.7,
    "ativos": [
     {
+     "id": "24.572.219/0001-23",
+     "nome": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+     "grupo": "RF crédito privado",
+     "nota": 82.9,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
      "id": "TD:Tesouro Selic 2023",
      "nome": "Tesouro Selic 2023",
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
      "situacao": "vaga",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "30.910.553/0001-42",
+     "nome": "ARX VINSON FIC DE FI FINANCEIRO RENDA FIXA CRÉDITO PRIVADO - RESPONSAB",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 85.8,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }
@@ -379,8 +401,20 @@
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BNP PARIBAS RUBI CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",
    "ativo": "Tesouro Selic 2023",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "ARX VINSON FIC DE FI FINANCEIRO RENDA FIXA CRÉDITO PRIVADO - RESPONSAB",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

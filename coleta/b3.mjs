@@ -55,7 +55,7 @@ async function cotahist(ano, mes) {
   }
   return reg;
 }
-const mesesAtras = (k) => { const d = new Date(); d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() - k); return [d.getUTCFullYear(), d.getUTCMonth() + 1]; };
+const mesesAtras = (k) => { const d = new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }) + "T12:00:00Z"); d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() - k); return [d.getUTCFullYear(), d.getUTCMonth() + 1]; };
 
 let ultimoMes = null;
 await tentar("negociacao", async () => {

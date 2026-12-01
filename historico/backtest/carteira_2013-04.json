@@ -228,7 +228,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 48.9,
+     "peso": 24.5,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "02.887.434/0001-80",
+     "nome": "ITAÚ HIGH YIELD RENDA FIXA CRÉD PRIV LONGO PRAZO FIF CIC RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 78,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 24.5,
      "alertas": [],
      "preco": null
     }
@@ -299,6 +310,18 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "LIGT3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "ITAÚ HIGH YIELD RENDA FIXA CRÉD PRIV LONGO PRAZO FIF CIC RESP LIMITADA",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

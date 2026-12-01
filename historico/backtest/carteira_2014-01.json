@@ -274,6 +274,12 @@
    "tipo": "entra",
    "ativo": "LEVE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
   }
  ]
 }

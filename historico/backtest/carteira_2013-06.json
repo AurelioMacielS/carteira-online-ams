@@ -226,7 +226,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 48.9,
+     "peso": 24.5,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "02.887.434/0001-80",
+     "nome": "ITAÚ HIGH YIELD RENDA FIXA CRÉD PRIV LONGO PRAZO FIF CIC RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 79.3,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 24.5,
      "alertas": [],
      "preco": null
     }

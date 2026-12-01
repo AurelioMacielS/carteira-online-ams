@@ -288,7 +288,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "03.399.411/0001-90",
+     "nome": "BRADESCO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADA DI P",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 87.4,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.615.411/0001-33",
+     "nome": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+     "grupo": "RF crédito privado",
+     "nota": 77.6,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }

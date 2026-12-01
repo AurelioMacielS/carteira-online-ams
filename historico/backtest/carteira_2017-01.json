@@ -228,7 +228,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 35.4,
+     "peso": 11.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.322.725/0001-07",
+     "nome": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+     "grupo": "RF crédito privado",
+     "nota": 82.4,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 11.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "03.399.411/0001-90",
+     "nome": "BRADESCO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADA DI P",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 87.7,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 11.8,
      "alertas": [],
      "preco": null
     }
@@ -311,6 +333,18 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "TOTS3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BNP PARIBAS MATCH CLASSE DE INVESTIMENTO DE RENDA FIXA REFERENCIADA DI",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "BRADESCO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADA DI P",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

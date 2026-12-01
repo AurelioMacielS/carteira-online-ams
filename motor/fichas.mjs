@@ -35,7 +35,7 @@ const cartArqs = [...(fs.existsSync("historico/backtest") ? fs.readdirSync("hist
 // documentos recentes da CVM (IPE) por CNPJ
 const ipe = {};
 try {
-  const ano = new Date().getUTCFullYear(), tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ipe-"));
+  const ano = new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }) + "T12:00:00Z").getUTCFullYear(), tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ipe-"));
   const r = await fetch(`https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_${ano}.zip`);
   fs.writeFileSync(path.join(tmp, "i.zip"), Buffer.from(await r.arrayBuffer()));
   execFileSync("unzip", ["-o", "-q", path.join(tmp, "i.zip"), "-d", tmp]);

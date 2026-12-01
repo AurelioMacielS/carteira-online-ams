@@ -14,7 +14,7 @@ const tickers = new Set(["acoes", "bancos", "small"].flatMap((k) => C.segmentos[
 const cnpjDe = {};
 for (const l of fs.readFileSync("dados/empresas.csv", "utf8").trim().split(/\r?\n/).slice(1)) { const [t, cnpj] = l.split(";"); if (tickers.has(t)) cnpjDe[cnpj] = t; }
 
-const ano = new Date().getUTCFullYear();
+const ano = new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }) + "T12:00:00Z").getUTCFullYear();
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ipe-"));
 const r = await fetch(`https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_${ano}.zip`);
 if (!r.ok) { console.log("IPE indisponível: HTTP", r.status); process.exit(0); }

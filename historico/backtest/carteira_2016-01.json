@@ -234,7 +234,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 35.4,
+     "peso": 17.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.615.411/0001-33",
+     "nome": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+     "grupo": "RF crédito privado",
+     "nota": 81.2,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 17.7,
      "alertas": [],
      "preco": null
     }
@@ -329,6 +340,18 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "ODPV3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

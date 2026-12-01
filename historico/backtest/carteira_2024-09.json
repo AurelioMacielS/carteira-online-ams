@@ -286,7 +286,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "01.615.744/0001-83",
+     "nome": "SANTANDER EQUILIBRIO ADVANCED RENDA FIXA REFERENCIADO DI CRÉDITO PRIVA",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 85.9,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "36.318.479/0001-56",
+     "nome": "COMPASS YIELD 30 FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+     "grupo": "RF crédito privado",
+     "nota": 92,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }

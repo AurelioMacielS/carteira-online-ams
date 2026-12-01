@@ -286,6 +286,12 @@
    "tipo": "entra",
    "ativo": "ETER3",
    "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "ITAÚ HIGH YIELD RENDA FIXA CRÉD PRIV LONGO PRAZO FIF CIC RESP LIMITADA",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
   }
  ]
 }

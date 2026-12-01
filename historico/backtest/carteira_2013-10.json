@@ -226,7 +226,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "vaga",
-     "peso": 48.9,
+     "peso": 24.5,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.615.411/0001-33",
+     "nome": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+     "grupo": "RF crédito privado",
+     "nota": 74.7,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 24.5,
      "alertas": [],
      "preco": null
     }
@@ -273,6 +284,12 @@
    "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",
    "ativo": "Tesouro Selic 2017",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

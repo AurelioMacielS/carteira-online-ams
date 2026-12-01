@@ -303,7 +303,7 @@
      "id": "35.505.971/0001-78",
      "nome": "SPX SEAHAWK FIF CIC RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO RESP LIMITA",
      "grupo": "RF crédito privado",
-     "nota": 84.5,
+     "nota": 84.7,
      "posicao": 3,
      "situacao": "vaga",
      "peso": 9.2,
@@ -456,7 +456,7 @@
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "sai",
-   "ativo": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+   "ativo": "BRADESCO SOLARO FI FINANCEIRO - CIC RF CRED PRIV LP - RESP LIMITADA",
    "motivo": "rendeu menos que o Tesouro equivalente + margem"
   },
   {

@@ -228,7 +228,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 35.4,
+     "peso": 17.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.615.411/0001-33",
+     "nome": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+     "grupo": "RF crédito privado",
+     "nota": 81.1,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 17.7,
      "alertas": [],
      "preco": null
     }

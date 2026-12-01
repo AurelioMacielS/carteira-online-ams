@@ -286,7 +286,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.254.044/0001-40",
+     "nome": "SAFRA CAPITAL MARKET PREMIUM FIF CIC RENDA FIXA REFERENCIADA DI CRÉDIT",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 91.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "24.572.219/0001-23",
+     "nome": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+     "grupo": "RF crédito privado",
+     "nota": 74.3,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }

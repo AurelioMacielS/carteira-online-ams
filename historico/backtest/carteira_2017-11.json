@@ -286,7 +286,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "03.399.411/0001-90",
+     "nome": "BRADESCO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADA DI P",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 87.3,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.823.084/0001-05",
+     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "grupo": "RF crédito privado",
+     "nota": 83.4,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }
@@ -315,6 +337,12 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "BRCR11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

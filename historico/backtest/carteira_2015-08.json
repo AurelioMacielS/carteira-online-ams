@@ -232,7 +232,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 35.4,
+     "peso": 17.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.322.725/0001-07",
+     "nome": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+     "grupo": "RF crédito privado",
+     "nota": 89.7,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 17.7,
      "alertas": [],
      "preco": null
     }

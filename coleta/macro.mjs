@@ -10,7 +10,7 @@ try {
   out.ipca_12m = await sgs(13522);            // % acumulado em 12 meses
   out.dolar_ptax = await sgs(1);              // R$/US$
   out.cdi_12m = null;
-  const ano = new Date().getUTCFullYear();
+  const ano = new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }) + "T12:00:00Z").getUTCFullYear();
   const url = "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?%24top=60&%24orderby=Data%20desc" +
     "&%24filter=(Indicador%20eq%20'IPCA'%20or%20Indicador%20eq%20'Selic'%20or%20Indicador%20eq%20'PIB%20Total'%20or%20Indicador%20eq%20'C%C3%A2mbio')%20and%20baseCalculo%20eq%200" +
     "&%24format=json&%24select=Indicador,Data,DataReferencia,Mediana";

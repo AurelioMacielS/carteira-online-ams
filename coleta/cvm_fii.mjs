@@ -26,7 +26,7 @@ function csv(f) {
 
 try {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cvmfii-"));
-  const ano = new Date().getUTCFullYear();
+  const ano = new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }) + "T12:00:00Z").getUTCFullYear();
   await baixar(ano, tmp);
   try { await baixar(ano - 1, tmp); } catch { /* ano anterior é opcional */ }
   const geral = [ano - 1, ano].flatMap((a) => csv(path.join(tmp, `inf_mensal_fii_geral_${a}.csv`)));

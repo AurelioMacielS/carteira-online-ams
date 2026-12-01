@@ -286,7 +286,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "07.907.396/0001-02",
+     "nome": "SANTANDER RENDA FIXA REFERENCIADO DI - CIC FIF RESP LIMITADA",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 91,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "32.388.012/0001-21",
+     "nome": "BRADESCO DEBÊNTURES INCENTIVADAS CDI INFRA FIF - CIC INCENTIVADA DE IN",
+     "grupo": "RF crédito privado",
+     "nota": 87.5,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }
@@ -405,6 +427,24 @@
    "tipo": "entra",
    "ativo": "CPTS11",
    "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "XP CRÉDITO ESTRUTURADO 15 FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO -",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SANTANDER RENDA FIXA REFERENCIADO DI - CIC FIF RESP LIMITADA",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "BRADESCO DEBÊNTURES INCENTIVADAS CDI INFRA FIF - CIC INCENTIVADA DE IN",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]
 }

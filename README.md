@@ -25,16 +25,16 @@ Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no top
   F-Score, Altman Z'' e Dív.líq/EBITDA calculados a partir dos balanços da CVM (ITR/DFP, só documentos entregues até a data),
   preços do COTAHIST da B3 ajustados por desdobramentos/grupamentos e proventos da B3. Patrimônio e lucro dos controladores;
   units convertidas pela composição do cadastro da CVM. Fundamentus/Funds Explorer viram conferência (`dados/externo/`).
-- **Backtest** (`backtest/rodar.mjs`): as mesmas regras aplicadas mês a mês desde jan/2025, com retorno total e
+- **Backtest** (`backtest/rodar.mjs`): as mesmas regras aplicadas mês a mês desde jan/2012 (179 meses), com retorno total e
   comparação com uma referência equivalente (mesmos pesos nos índices de cada segmento). Refazer: Actions → Backtest.
 - **Testes** (`testes/`, `node --test "testes/*.test.mjs"`) e **verificação de dados** (`motor/validar.mjs`): rodam em toda
   atualização; erro crítico impede a publicação e abre uma issue.
 
 ## Fase 2 (calibração, perfis, risco e custos)
 
-- `backtest/fatores.mjs`: poder de previsão (IC) de cada critério, calibração em 2025 e validação em 2026 → `historico/fatores.json`.
+- `backtest/fatores.mjs`: poder de previsão (IC) de cada critério; no histórico longo, antes de 2020 x desde 2020 → `historico/fatores.json`. `backtest/calibrar.mjs` refaz os pesos pela regra da Fase 2 para qualquer período.
 - `config/pesos.json`: pesos calibrados (os da Fase 1 ficam em `config/pesos_v1_fase1.json`).
-- `backtest/perfis.mjs`: perfis por paridade de risco + volatilidade-alvo (dados desde 2019) → `config/perfis.json`; padrão: Moderado.
+- `backtest/perfis.mjs`: perfis por paridade de risco + volatilidade-alvo (índices desde 2011; FIIs pelo IFIX oficial) → `config/perfis.json`; padrão: Moderado.
 - `motor/carteira.mjs`: revisão completa trimestral (jan/abr/jul/out); nos outros meses só saem ativos com 2+ alertas.
 - `backtest/simular.mjs`: custos, IR e frequência de troca → `historico/simulacoes.json`.
 - `motor/risco.mjs`: risco da carteira atual (volatilidade, perda num mês ruim, contribuição por segmento, crises) → `historico/risco.json`.

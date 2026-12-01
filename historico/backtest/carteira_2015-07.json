@@ -230,7 +230,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 35.4,
+     "peso": 17.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.322.725/0001-07",
+     "nome": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+     "grupo": "RF crédito privado",
+     "nota": 87.2,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 17.7,
      "alertas": [],
      "preco": null
     }
@@ -289,6 +300,18 @@
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "VIVT4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

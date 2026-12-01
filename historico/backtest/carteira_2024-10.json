@@ -288,7 +288,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "01.615.744/0001-83",
+     "nome": "SANTANDER EQUILIBRIO ADVANCED RENDA FIXA REFERENCIADO DI CRÉDITO PRIVA",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 85.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "49.647.466/0001-72",
+     "nome": "BRADESCO SOLARO FI FINANCEIRO - CIC RF CRED PRIV LP - RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 86.1,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }
@@ -415,6 +437,18 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RBVA11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "COMPASS YIELD 30 FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "BRADESCO SOLARO FI FINANCEIRO - CIC RF CRED PRIV LP - RESP LIMITADA",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

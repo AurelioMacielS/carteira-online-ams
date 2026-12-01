@@ -54,9 +54,9 @@ if (mesUlt) {
       execFileSync("unzip", ["-o", "-q", path.join(tmp, "i.zip"), "-d", tmp]);
       const txt = fs.readdirSync(tmp).find((f) => /\.csv$/i.test(f));
       const [h, ...rows] = fs.readFileSync(path.join(tmp, txt), "latin1").trim().split(/\r?\n/);
-      const c = h.split(";"), iC = c.indexOf("CNPJ_FUNDO_CLASSE"), iS = c.indexOf("ID_SUBCLASSE"), iD = c.indexOf("DT_COMPTC"), iQ = c.indexOf("VL_QUOTA");
+      const c = h.split(";"), iC = c.includes("CNPJ_FUNDO_CLASSE") ? c.indexOf("CNPJ_FUNDO_CLASSE") : c.indexOf("CNPJ_FUNDO"), iS = c.indexOf("ID_SUBCLASSE"), iD = c.indexOf("DT_COMPTC"), iQ = c.indexOf("VL_QUOTA");
       const ult = {};
-      for (const l of rows) { const v = l.split(";"); if (!faltam.includes(v[iC]) || v[iS]) continue;
+      for (const l of rows) { const v = l.split(";"); if (!faltam.includes(v[iC]) || (iS >= 0 && v[iS])) continue;
         if (!ult[v[iC]] || v[iD] > ult[v[iC]].d) ult[v[iC]] = { d: v[iD], q: Number(v[iQ]) }; }
       const linhas = Object.entries(ult).map(([k, x]) => `${k};${x.q}`);
       fs.appendFileSync(path.join(PREC, `${mesUlt}.csv`), linhas.join("\n") + (linhas.length ? "\n" : ""));

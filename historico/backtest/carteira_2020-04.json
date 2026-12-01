@@ -296,7 +296,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 13.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "29.813.596/0001-20",
+     "nome": "XP CRÉDITO ESTRUTURADO 15 FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO -",
+     "grupo": "RF crédito privado",
+     "nota": 86.3,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 13.8,
      "alertas": [],
      "preco": null
     }
@@ -452,6 +463,18 @@
    "tipo": "entra",
    "ativo": "XPLG11",
    "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "XP DEB INCENT IMAB CRÉD PRIV FUNDO INCENTIVADO DE INV FINANCEIRO EM IN",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "XP CRÉDITO ESTRUTURADO 15 FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO -",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]
 }

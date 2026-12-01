@@ -34,7 +34,7 @@ const CONTAS = new Set(["1", "1.01", "1.01.01", "1.01.02", "2.01", "2.01.04", "2
 
 try {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cvmcia-"));
-  const anoAtual = new Date().getUTCFullYear();
+  const anoAtual = new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }) + "T12:00:00Z").getUTCFullYear();
   // DFP mais recente disponível (a do ano anterior sai até março/abril)
   let ano = anoAtual - 1;
   try { await baixarZip(`${CVM}/DFP/DADOS/dfp_cia_aberta_${ano}.zip`, tmp); }

@@ -9,7 +9,7 @@
    "de": "2011-12-31",
    "ate": "2012-01-31",
    "parcial": false,
-   "carteira": 0.052176149954454625,
+   "carteira": 0.05222323894862219,
    "cobertura": 1,
    "ibov_bova11": 0.11057520543051091,
    "ifix_xfix11": 0.030332420671364657,
@@ -32,16 +32,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008995233964973925,
+     "retorno": 0.009091434180052463,
      "referencia": 0.008853011335214322
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 287,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 221
    },
    "referencia": 0.05419875763983998
   },
@@ -50,7 +49,7 @@
    "de": "2012-01-31",
    "ate": "2012-02-29",
    "parcial": false,
-   "carteira": 0.04188833290668314,
+   "carteira": 0.04196960534632381,
    "cobertura": 1,
    "ibov_bova11": 0.04133826604471591,
    "ifix_xfix11": 0.04648334346859029,
@@ -73,16 +72,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.007343245213328631,
+     "retorno": 0.007509280320079211,
      "referencia": 0.007415946132578899
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 284,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 263
    },
    "referencia": 0.035368245102336215
   },
@@ -91,7 +89,7 @@
    "de": "2012-02-29",
    "ate": "2012-03-31",
    "parcial": false,
-   "carteira": 0.004095926805589269,
+   "carteira": 0.003863688159187001,
    "cobertura": 1,
    "ibov_bova11": -0.01853568118628357,
    "ifix_xfix11": 0.0406533835364542,
@@ -114,16 +112,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009057992582390373,
+     "retorno": 0.008583541850783286,
      "referencia": 0.008082997820865412
     }
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
+    "acoes": 276,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 257
    },
    "referencia": 0.004307072475209426
   },
@@ -132,7 +129,7 @@
    "de": "2012-03-31",
    "ate": "2012-04-30",
    "parcial": false,
-   "carteira": 0.010879875577667583,
+   "carteira": 0.011013992252902404,
    "cobertura": 1,
    "ibov_bova11": -0.041548630783758256,
    "ifix_xfix11": 0.014342538055534204,
@@ -155,16 +152,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.007529952774492755,
+     "retorno": 0.007803945736782299,
      "referencia": 0.006999081703227716
     }
    },
-   "trocas": 14,
+   "trocas": 16,
    "universo": {
-    "acoes": 0,
+    "acoes": 278,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 213
    },
    "referencia": -0.008932674397309277
   },
@@ -173,7 +169,7 @@
    "de": "2012-04-30",
    "ate": "2012-05-31",
    "parcial": false,
-   "carteira": -0.005631992798873649,
+   "carteira": -0.005380811299038964,
    "cobertura": 1,
    "ibov_bova11": -0.11986863711001638,
    "ifix_xfix11": 0.03512688058519675,
@@ -196,16 +192,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0072518169105837416,
+     "retorno": 0.007764966845828834,
      "referencia": 0.007324825465300666
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 287,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 216
    },
    "referencia": -0.0650761242606683
   },
@@ -214,7 +209,7 @@
    "de": "2012-05-31",
    "ate": "2012-06-30",
    "parcial": false,
-   "carteira": 0.004201824411263737,
+   "carteira": 0.004373731361859961,
    "cobertura": 1,
    "ibov_bova11": -0.0033582089552238736,
    "ifix_xfix11": 0.03967565913611093,
@@ -237,16 +232,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0062100675207328315,
+     "retorno": 0.006561263929006096,
      "referencia": 0.006385819851558061
     }
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 297,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 223
    },
    "referencia": 0.015346046780062584
   },
@@ -282,12 +276,11 @@
      "referencia": 0.006754136133780175
     }
    },
-   "trocas": 14,
+   "trocas": 16,
    "universo": {
-    "acoes": 0,
+    "acoes": 292,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 220
    },
    "referencia": 0.016948050502197182
   },
@@ -296,7 +289,7 @@
    "de": "2012-07-31",
    "ate": "2012-08-31",
    "parcial": false,
-   "carteira": 0.02781107052155978,
+   "carteira": 0.02792693092620945,
    "cobertura": 1,
    "ibov_bova11": 0.019056261343012748,
    "ifix_xfix11": -0.004259400112437639,
@@ -319,16 +312,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.006513417865558591,
+     "retorno": 0.006750114275057598,
      "referencia": 0.006865562605562481
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 284,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 216
    },
    "referencia": 0.026726225000030825
   },
@@ -337,7 +329,7 @@
    "de": "2012-08-31",
    "ate": "2012-09-30",
    "parcial": false,
-   "carteira": 0.015933097138904846,
+   "carteira": 0.016170276010363163,
    "cobertura": 1,
    "ibov_bova11": 0.0356188780053428,
    "ifix_xfix11": 0.017595366354258735,
@@ -360,16 +352,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004987580017178805,
+     "retorno": 0.005472123355802235,
      "referencia": 0.005371841472767924
     }
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 296,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 220
    },
    "referencia": 0.019239719781974154
   },
@@ -378,7 +369,7 @@
    "de": "2012-09-30",
    "ate": "2012-10-31",
    "parcial": false,
-   "carteira": -0.007000270198098313,
+   "carteira": -0.006903744471624186,
    "cobertura": 1,
    "ibov_bova11": -0.036285468615649186,
    "ifix_xfix11": -0.020515665796344673,
@@ -401,16 +392,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0059699138434654575,
+     "retorno": 0.0061404353586339555,
      "referencia": 0.006072902289131266
     }
    },
-   "trocas": 4,
+   "trocas": 7,
    "universo": {
-    "acoes": 0,
+    "acoes": 292,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 221
    },
    "referencia": -0.008607575537353538
   },
@@ -419,7 +409,7 @@
    "de": "2012-10-31",
    "ate": "2012-11-30",
    "parcial": false,
-   "carteira": -0.0039274545876947795,
+   "carteira": -0.0037643963703380147,
    "cobertura": 1,
    "ibov_bova11": 0.008208422555317618,
    "ifix_xfix11": 0.0039651599059025155,
@@ -442,16 +432,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005338311550069141,
+     "retorno": 0.005652173695414042,
      "referencia": 0.0054449227496455865
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 289,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 218
    },
    "referencia": 0.0034826154384171868
   },
@@ -460,7 +449,7 @@
    "de": "2012-11-30",
    "ate": "2012-12-31",
    "parcial": false,
-   "carteira": 0.03393748462945794,
+   "carteira": 0.034074021712519005,
    "cobertura": 1,
    "ibov_bova11": 0.05646017699115036,
    "ifix_xfix11": 0.044353875155988653,
@@ -483,16 +472,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005062670813847259,
+     "retorno": 0.005400246113595575,
      "referencia": 0.005342390061951363
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 289,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 217
    },
    "referencia": 0.03323884192124307
   },
@@ -528,12 +516,11 @@
      "referencia": 0.005866372510562767
     }
    },
-   "trocas": 6,
+   "trocas": 7,
    "universo": {
-    "acoes": 0,
+    "acoes": 293,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 222
    },
    "referencia": -0.0011836954372615824
   },
@@ -571,10 +558,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
+    "acoes": 298,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 272
    },
    "referencia": -0.009394783492014539
   },
@@ -583,7 +569,7 @@
    "de": "2013-02-28",
    "ate": "2013-03-31",
    "parcial": false,
-   "carteira": 0.005820366119377932,
+   "carteira": 0.005653699813567362,
    "cobertura": 1,
    "ibov_bova11": -0.018525115781973578,
    "ifix_xfix11": -0.011615390392269886,
@@ -606,16 +592,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005732860824970487,
+     "retorno": 0.005392904089223216,
      "referencia": 0.005377055735255043
     }
    },
-   "trocas": 8,
+   "trocas": 9,
    "universo": {
-    "acoes": 0,
+    "acoes": 298,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 272
    },
    "referencia": -0.011635866805113845
   },
@@ -624,7 +609,7 @@
    "de": "2013-03-31",
    "ate": "2013-04-30",
    "parcial": false,
-   "carteira": 0.022822329972740682,
+   "carteira": 0.02271099349329476,
    "cobertura": 1,
    "ibov_bova11": -0.011796733212341204,
    "ifix_xfix11": -0.019198135906592695,
@@ -647,16 +632,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.006337467930457529,
+     "retorno": 0.006143893201062345,
      "referencia": 0.006008402637849075
     }
    },
-   "trocas": 10,
+   "trocas": 12,
    "universo": {
-    "acoes": 0,
+    "acoes": 288,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 218
    },
    "referencia": -0.0008393265788382527
   },
@@ -665,7 +649,7 @@
    "de": "2013-04-30",
    "ate": "2013-05-31",
    "parcial": false,
-   "carteira": -0.0037520612848660696,
+   "carteira": -0.003841978715085689,
    "cobertura": 1,
    "ibov_bova11": -0.03673094582185488,
    "ifix_xfix11": 0.00023240800516455273,
@@ -688,16 +672,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00577870192291563,
+     "retorno": 0.005575746426125017,
      "referencia": 0.00584866710955434
     }
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 296,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 226
    },
    "referencia": -0.011833419301174682
   },
@@ -706,7 +689,7 @@
    "de": "2013-05-31",
    "ate": "2013-06-30",
    "parcial": false,
-   "carteira": -0.04568161351985753,
+   "carteira": -0.04571173671380263,
    "cobertura": 1,
    "ibov_bova11": -0.11344137273593902,
    "ifix_xfix11": -0.07202974131254192,
@@ -729,16 +712,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0058702901133880206,
+     "retorno": 0.005703606240779147,
      "referencia": 0.005919379792715729
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 298,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 224
    },
    "referencia": -0.05159165931795991
   },
@@ -774,12 +756,11 @@
      "referencia": 0.00708798623698681
     }
    },
-   "trocas": 8,
+   "trocas": 9,
    "universo": {
-    "acoes": 0,
+    "acoes": 297,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 224
    },
    "referencia": 0.00844788295419444
   },
@@ -817,10 +798,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 295,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 224
    },
    "referencia": 0.013525330279170515
   },
@@ -858,10 +838,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 295,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 223
    },
    "referencia": 0.024793657116536826
   },
@@ -870,7 +849,7 @@
    "de": "2013-09-30",
    "ate": "2013-10-31",
    "parcial": false,
-   "carteira": 0.0024008115566225073,
+   "carteira": 0.002500329883330892,
    "cobertura": 1,
    "ibov_bova11": 0.027490738935465053,
    "ifix_xfix11": 0.015825201830212743,
@@ -893,16 +872,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.007589665461579464,
+     "retorno": 0.007782174589749724,
      "referencia": 0.008033685199359653
     }
    },
-   "trocas": 6,
+   "trocas": 7,
    "universo": {
-    "acoes": 0,
+    "acoes": 298,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 226
    },
    "referencia": 0.009356640588493994
   },
@@ -911,7 +889,7 @@
    "de": "2013-10-31",
    "ate": "2013-11-30",
    "parcial": false,
-   "carteira": -0.020186211656681056,
+   "carteira": -0.020226994329063164,
    "cobertura": 1,
    "ibov_bova11": -0.026944971537001927,
    "ifix_xfix11": -0.008031761647108282,
@@ -934,16 +912,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.007023723374767865,
+     "retorno": 0.006884962951474893,
      "referencia": 0.007105239649528361
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 302,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 233
    },
    "referencia": -0.006308093484042671
   },
@@ -952,7 +929,7 @@
    "de": "2013-11-30",
    "ate": "2013-12-31",
    "parcial": false,
-   "carteira": -0.016187501379196143,
+   "carteira": -0.01607869372048135,
    "cobertura": 1,
    "ibov_bova11": -0.020280811232449292,
    "ifix_xfix11": -0.026188840168027916,
@@ -975,16 +952,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.007743516503677661,
+     "retorno": 0.007916734138028514,
      "referencia": 0.0078038536153630655
     }
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 301,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 232
    },
    "referencia": -0.005882509743959425
   },
@@ -1020,12 +996,11 @@
      "referencia": 0.008397794696763494
     }
    },
-   "trocas": 6,
+   "trocas": 7,
    "universo": {
-    "acoes": 0,
+    "acoes": 299,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 228
    },
    "referencia": -0.036169165991708635
   },
@@ -1063,10 +1038,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 297,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 269
    },
    "referencia": -0.001200760898426435
   },
@@ -1104,10 +1078,9 @@
    },
    "trocas": 12,
    "universo": {
-    "acoes": 0,
+    "acoes": 303,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 276
    },
    "referencia": 0.031890037838155354
   },
@@ -1145,10 +1118,9 @@
    },
    "trocas": 10,
    "universo": {
-    "acoes": 0,
+    "acoes": 306,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 280
    },
    "referencia": 0.008906022300934898
   },
@@ -1186,10 +1158,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 305,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 283
    },
    "referencia": 0.004733326999857639
   },
@@ -1227,10 +1198,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 312,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 289
    },
    "referencia": 0.01931782182184396
   },
@@ -1268,10 +1238,9 @@
    },
    "trocas": 10,
    "universo": {
-    "acoes": 0,
+    "acoes": 302,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 232
    },
    "referencia": 0.011442476715342466
   },
@@ -1309,10 +1278,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 306,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 242
    },
    "referencia": 0.04880373485404305
   },
@@ -1321,7 +1289,7 @@
    "de": "2014-08-31",
    "ate": "2014-09-30",
    "parcial": false,
-   "carteira": -0.04423887098871375,
+   "carteira": -0.04409366410990368,
    "cobertura": 1,
    "ibov_bova11": -0.11811023622047245,
    "ifix_xfix11": 0.005901917769443266,
@@ -1344,16 +1312,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008679900012642738,
+     "retorno": 0.008868243089803385,
      "referencia": 0.009005823511426536
     }
    },
-   "trocas": 0,
+   "trocas": 1,
    "universo": {
-    "acoes": 0,
+    "acoes": 309,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 295
    },
    "referencia": -0.0501795935814016
   },
@@ -1362,7 +1329,7 @@
    "de": "2014-09-30",
    "ate": "2014-10-31",
    "parcial": false,
-   "carteira": 0.010702689710813174,
+   "carteira": 0.010714806495594762,
    "cobertura": 1,
    "ibov_bova11": 0.006458966565349389,
    "ifix_xfix11": -0.013352656461053547,
@@ -1385,7 +1352,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009353464433333292,
+     "retorno": 0.00938755572610861,
      "referencia": 0.009448030786096018
     },
     "intl": {
@@ -1396,10 +1363,9 @@
    },
    "trocas": 15,
    "universo": {
-    "acoes": 0,
+    "acoes": 307,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 295
    },
    "referencia": 0.010454097093919562
   },
@@ -1408,7 +1374,7 @@
    "de": "2014-10-31",
    "ate": "2014-11-30",
    "parcial": false,
-   "carteira": 0.03574966552635607,
+   "carteira": 0.03583524364863302,
    "cobertura": 1,
    "ibov_bova11": 0.0032087580218951306,
    "ifix_xfix11": -0.029198693723885172,
@@ -1431,7 +1397,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008284351897133169,
+     "retorno": 0.008525131020827637,
      "referencia": 0.008378554598101662
     },
     "intl": {
@@ -1442,10 +1408,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
+    "acoes": 300,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 237
    },
    "referencia": 0.022730988859027024
   },
@@ -1454,7 +1419,7 @@
    "de": "2014-11-30",
    "ate": "2014-12-31",
    "parcial": false,
-   "carteira": -0.024312369830832754,
+   "carteira": -0.0242561281425961,
    "cobertura": 1,
    "ibov_bova11": -0.08673565380997172,
    "ifix_xfix11": -0.01820772524623393,
@@ -1477,7 +1442,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009448789377533906,
+     "retorno": 0.009607028703759068,
      "referencia": 0.009558455495306095
     },
     "intl": {
@@ -1488,10 +1453,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 298,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 237
    },
    "referencia": -0.01884708977117742
   },
@@ -1500,7 +1464,7 @@
    "de": "2014-12-31",
    "ate": "2015-01-31",
    "parcial": false,
-   "carteira": -0.03468351364729389,
+   "carteira": -0.03454356780497897,
    "cobertura": 1,
    "ibov_bova11": -0.060362587556654246,
    "ifix_xfix11": 0.02643784786641934,
@@ -1523,7 +1487,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009187262649673622,
+     "retorno": 0.009581008578898653,
      "referencia": 0.009293490253520886
     },
     "intl": {
@@ -1534,10 +1498,9 @@
    },
    "trocas": 10,
    "universo": {
-    "acoes": 0,
+    "acoes": 303,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 238
    },
    "referencia": -0.03213982851837121
   },
@@ -1546,7 +1509,7 @@
    "de": "2015-01-31",
    "ate": "2015-02-28",
    "parcial": false,
-   "carteira": 0.0497404718395859,
+   "carteira": 0.04986428193186532,
    "cobertura": 1,
    "ibov_bova11": 0.09647007235255423,
    "ifix_xfix11": -0.00192411410579707,
@@ -1569,7 +1532,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00809057757292142,
+     "retorno": 0.00843892461221607,
      "referencia": 0.0081852915698577
     },
     "intl": {
@@ -1580,10 +1543,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 303,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 283
    },
    "referencia": 0.06418400883493529
   },
@@ -1592,7 +1554,7 @@
    "de": "2015-02-28",
    "ate": "2015-03-31",
    "parcial": false,
-   "carteira": 0.036082160004226455,
+   "carteira": 0.03616834349749193,
    "cobertura": 1,
    "ibov_bova11": -0.010197960407918427,
    "ifix_xfix11": -0.015911845890961063,
@@ -1615,7 +1577,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010432283716479196,
+     "retorno": 0.010674766087361731,
      "referencia": 0.010361244114270196
     },
     "intl": {
@@ -1626,10 +1588,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
+    "acoes": 303,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 287
    },
    "referencia": 0.029804496613250072
   },
@@ -1638,7 +1599,7 @@
    "de": "2015-03-31",
    "ate": "2015-04-30",
    "parcial": false,
-   "carteira": 0.018008748553366385,
+   "carteira": 0.018139180031473946,
    "cobertura": 1,
    "ibov_bova11": 0.10343434343434343,
    "ifix_xfix11": 0.03667920720078932,
@@ -1661,7 +1622,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009350405584683363,
+     "retorno": 0.009717382285799549,
      "referencia": 0.009482741535211003
     },
     "intl": {
@@ -1672,10 +1633,9 @@
    },
    "trocas": 12,
    "universo": {
-    "acoes": 0,
+    "acoes": 308,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 247
    },
    "referencia": 0.016517363576371718
   },
@@ -1684,7 +1644,7 @@
    "de": "2015-04-30",
    "ate": "2015-05-31",
    "parcial": false,
-   "carteira": 0.007836920901310562,
+   "carteira": 0.0079644721046153,
    "cobertura": 1,
    "ibov_bova11": -0.059868180153789696,
    "ifix_xfix11": 0.014659356076331731,
@@ -1707,7 +1667,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009695922746682184,
+     "retorno": 0.010054795623776869,
      "referencia": 0.0098383851613566
     },
     "intl": {
@@ -1718,10 +1678,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
+    "acoes": 321,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 262
    },
    "referencia": 0.007660186906198342
   },
@@ -1730,7 +1689,7 @@
    "de": "2015-05-31",
    "ate": "2015-06-30",
    "parcial": false,
-   "carteira": -0.009596976039626488,
+   "carteira": -0.009496404523929082,
    "cobertura": 1,
    "ibov_bova11": 0.0021421616358325846,
    "ifix_xfix11": 0.030277805211845976,
@@ -1753,7 +1712,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010501268129554653,
+     "retorno": 0.01078423205507617,
      "referencia": 0.010658271946613729
     },
     "intl": {
@@ -1764,10 +1723,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 316,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 255
    },
    "referencia": -0.010143480985506206
   },
@@ -1776,7 +1734,7 @@
    "de": "2015-06-30",
    "ate": "2015-07-31",
    "parcial": false,
-   "carteira": 0.023869021256885187,
+   "carteira": 0.02398083753426302,
    "cobertura": 1,
    "ibov_bova11": -0.0406140691799457,
    "ifix_xfix11": 0.007032031003930239,
@@ -1799,7 +1757,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011610749058145853,
+     "retorno": 0.011925350787717393,
      "referencia": 0.01177313530540025
     },
     "intl": {
@@ -1808,12 +1766,11 @@
      "referencia": 0.12152671755725186
     }
    },
-   "trocas": 6,
+   "trocas": 8,
    "universo": {
-    "acoes": 0,
+    "acoes": 320,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 258
    },
    "referencia": 0.023421202489974532
   },
@@ -1822,7 +1779,7 @@
    "de": "2015-07-31",
    "ate": "2015-08-31",
    "parcial": false,
-   "carteira": -0.03583425506501902,
+   "carteira": -0.03570315980289166,
    "cobertura": 1,
    "ibov_bova11": -0.08162851934373094,
    "ifix_xfix11": -0.008573973468957719,
@@ -1845,7 +1802,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010935432696099978,
+     "retorno": 0.011304276992932905,
      "referencia": 0.011074797767651967
     },
     "intl": {
@@ -1856,10 +1813,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 319,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 258
    },
    "referencia": -0.028672297501857392
   },
@@ -1868,7 +1824,7 @@
    "de": "2015-08-31",
    "ate": "2015-09-30",
    "parcial": false,
-   "carteira": -0.005488417962034151,
+   "carteira": -0.005402903596741968,
    "cobertura": 1,
    "ibov_bova11": -0.042126157917953266,
    "ifix_xfix11": -0.039571503031300415,
@@ -1891,7 +1847,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010940385459093926,
+     "retorno": 0.011180985198729567,
      "referencia": 0.011074797767651967
     },
     "intl": {
@@ -1902,10 +1858,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 314,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 293
    },
    "referencia": 0.009024533029687146
   },
@@ -1914,7 +1869,7 @@
    "de": "2015-09-30",
    "ate": "2015-10-31",
    "parcial": false,
-   "carteira": 0.048675523789177805,
+   "carteira": 0.048877601676251534,
    "cobertura": 1,
    "ibov_bova11": 0.02233479161869667,
    "ifix_xfix11": 0.021243626911926494,
@@ -1937,7 +1892,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010934342382302065,
+     "retorno": 0.011502900505255265,
      "referencia": 0.01107727360465649
     },
     "intl": {
@@ -1948,10 +1903,9 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 0,
+    "acoes": 323,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 301
    },
    "referencia": 0.03318284504053457
   },
@@ -1960,7 +1914,7 @@
    "de": "2015-10-31",
    "ate": "2015-11-30",
    "parcial": false,
-   "carteira": -0.005603541800342267,
+   "carteira": -0.00558668730934896,
    "cobertura": 1,
    "ibov_bova11": -0.015765765765765716,
    "ifix_xfix11": 0.015725403273736616,
@@ -1983,7 +1937,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010409168882979714,
+     "retorno": 0.01045658999323207,
      "referencia": 0.010551726062739464
     },
     "intl": {
@@ -1994,10 +1948,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 322,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 298
    },
    "referencia": 0.0006146760209393728
   },
@@ -2006,7 +1959,7 @@
    "de": "2015-11-30",
    "ate": "2015-12-31",
    "parcial": false,
-   "carteira": 0.0025882146368397126,
+   "carteira": 0.002685281893669063,
    "cobertura": 1,
    "ibov_bova11": -0.035926773455377536,
    "ifix_xfix11": -0.030048325141464716,
@@ -2029,7 +1982,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011466751081673943,
+     "retorno": 0.01173985556699042,
      "referencia": 0.01161300302184487
     },
     "intl": {
@@ -2040,10 +1993,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 322,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 262
    },
    "referencia": -0.009733148461793975
   },
@@ -2052,7 +2004,7 @@
    "de": "2015-12-31",
    "ate": "2016-01-31",
    "parcial": false,
-   "carteira": -0.021048764030569683,
+   "carteira": -0.02099585531917989,
    "cobertura": 1,
    "ibov_bova11": -0.06978400189888456,
    "ifix_xfix11": -0.061078345788887156,
@@ -2075,7 +2027,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010402242109766258,
+     "retorno": 0.010551103907913806,
      "referencia": 0.010549251512649294
     },
     "intl": {
@@ -2084,12 +2036,11 @@
      "referencia": -0.0544152744630072
     }
    },
-   "trocas": 12,
+   "trocas": 14,
    "universo": {
-    "acoes": 0,
+    "acoes": 318,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 259
    },
    "referencia": -0.04074467124159431
   },
@@ -2098,7 +2049,7 @@
    "de": "2016-01-31",
    "ate": "2016-02-29",
    "parcial": false,
-   "carteira": 0.025768862999531413,
+   "carteira": 0.025813298665614978,
    "cobertura": 1,
    "ibov_bova11": 0.05766777239091625,
    "ifix_xfix11": 0.028799274348992654,
@@ -2121,7 +2072,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009884338297551754,
+     "retorno": 0.01000936068009195,
      "referencia": 0.010014792075630607
     },
     "intl": {
@@ -2132,10 +2083,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 322,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 257
    },
    "referencia": 0.02648717663806736
   },
@@ -2144,7 +2094,7 @@
    "de": "2016-02-29",
    "ate": "2016-03-31",
    "parcial": false,
-   "carteira": 0.03114883042033688,
+   "carteira": 0.03111814824525522,
    "cobertura": 1,
    "ibov_bova11": 0.17346200241254506,
    "ifix_xfix11": 0.09162044010139225,
@@ -2167,7 +2117,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011559832386082824,
+     "retorno": 0.011473506266361566,
      "referencia": 0.011605217717308935
     },
     "intl": {
@@ -2178,10 +2128,9 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 0,
+    "acoes": 318,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 254
    },
    "referencia": 0.045054612282834916
   },
@@ -2190,7 +2139,7 @@
    "de": "2016-03-31",
    "ate": "2016-04-30",
    "parcial": false,
-   "carteira": 0.00992438924526175,
+   "carteira": 0.010026112014870933,
    "cobertura": 1,
    "ibov_bova11": 0.07216282894736836,
    "ifix_xfix11": 0.04605081608615191,
@@ -2213,7 +2162,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010441845580968279,
+     "retorno": 0.0107280486276653,
      "referencia": 0.010544655935701419
     },
     "intl": {
@@ -2222,12 +2171,11 @@
      "referencia": -0.040446487196323155
     }
    },
-   "trocas": 12,
+   "trocas": 14,
    "universo": {
-    "acoes": 0,
+    "acoes": 330,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 319
    },
    "referencia": 0.01612553806379748
   },
@@ -2236,7 +2184,7 @@
    "de": "2016-04-30",
    "ate": "2016-05-31",
    "parcial": false,
-   "carteira": 0.010662288646678708,
+   "carteira": 0.010821246650059329,
    "cobertura": 1,
    "ibov_bova11": -0.09837008628954924,
    "ifix_xfix11": 0.03744120656041483,
@@ -2259,7 +2207,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010491115968961795,
+     "retorno": 0.010938353741185238,
      "referencia": 0.011074797767651967
     },
     "intl": {
@@ -2270,10 +2218,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 326,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 265
    },
    "referencia": -0.005202392103982708
   },
@@ -2282,7 +2229,7 @@
    "de": "2016-05-31",
    "ate": "2016-06-30",
    "parcial": false,
-   "carteira": 0.0034102204978200875,
+   "carteira": 0.0034516945327712142,
    "cobertura": 1,
    "ibov_bova11": 0.06125053168864314,
    "ifix_xfix11": 0.01600138926790562,
@@ -2305,7 +2252,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01151684066005565,
+     "retorno": 0.011633530317714748,
      "referencia": 0.011605217717308935
     },
     "intl": {
@@ -2316,10 +2263,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
+    "acoes": 327,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 262
    },
    "referencia": 0.0014666696052651692
   },
@@ -2328,7 +2274,7 @@
    "de": "2016-06-30",
    "ate": "2016-07-31",
    "parcial": false,
-   "carteira": 0.08176094388556805,
+   "carteira": 0.08180618773778921,
    "cobertura": 1,
    "ibov_bova11": 0.1158316633266534,
    "ifix_xfix11": 0.05971944132441265,
@@ -2351,7 +2297,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010976558300174855,
+     "retorno": 0.011103854562356408,
      "referencia": 0.011074797767651967
     },
     "intl": {
@@ -2362,10 +2308,9 @@
    },
    "trocas": 10,
    "universo": {
-    "acoes": 0,
+    "acoes": 327,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 264
    },
    "referencia": 0.06457454892124494
   },
@@ -2374,7 +2319,7 @@
    "de": "2016-07-31",
    "ate": "2016-08-31",
    "parcial": false,
-   "carteira": 0.006396350139050217,
+   "carteira": 0.00643124432250486,
    "cobertura": 1,
    "ibov_bova11": 0.004489942528735691,
    "ifix_xfix11": 0.017926370543609016,
@@ -2397,7 +2342,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01204375773014621,
+     "retorno": 0.012141934585289782,
      "referencia": 0.012135915930575614
     },
     "intl": {
@@ -2408,10 +2353,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 325,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 324
    },
    "referencia": 0.004446016619356328
   },
@@ -2420,7 +2364,7 @@
    "de": "2016-08-31",
    "ate": "2016-09-30",
    "parcial": false,
-   "carteira": 0.00662579406362813,
+   "carteira": 0.006728146076417962,
    "cobertura": 1,
    "ibov_bova11": 0.01126408010012514,
    "ifix_xfix11": 0.027694936930921177,
@@ -2443,7 +2387,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01054013591519376,
+     "retorno": 0.010828109374907524,
      "referencia": 0.011074797767651967
     },
     "intl": {
@@ -2454,10 +2398,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
+    "acoes": 323,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 263
    },
    "referencia": 0.006900168819602965
   },
@@ -2466,8 +2409,8 @@
    "de": "2016-09-30",
    "ate": "2016-10-31",
    "parcial": false,
-   "carteira": 0.02767442458430472,
-   "cobertura": 1,
+   "carteira": 0.027745718299679308,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.11209335219236194,
    "ifix_xfix11": 0.03847361030808627,
    "cdi": 0.010474361045558434,
@@ -2489,7 +2432,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010391764256818536,
+     "retorno": 0.010592353354313152,
      "referencia": 0.010474361045558434
     },
     "intl": {
@@ -2498,12 +2441,11 @@
      "referencia": -0.032613182881519265
     }
    },
-   "trocas": 8,
+   "trocas": 9,
    "universo": {
-    "acoes": 0,
+    "acoes": 319,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 260
    },
    "referencia": 0.029053791650686382
   },
@@ -2512,7 +2454,7 @@
    "de": "2016-10-31",
    "ate": "2016-11-30",
    "parcial": false,
-   "carteira": -0.04466674290709406,
+   "carteira": -0.044531335692532925,
    "cobertura": 1,
    "ibov_bova11": -0.04610492845786962,
    "ifix_xfix11": -0.025870662594383642,
@@ -2535,16 +2477,15 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010279612716640685,
+     "retorno": 0.010556242179517117,
      "referencia": 0.010368927878631196
     }
    },
    "trocas": 1,
    "universo": {
-    "acoes": 0,
+    "acoes": 314,
     "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "smll": 256
    },
    "referencia": -0.02525919141015626
   },
@@ -2553,8 +2494,8 @@
    "de": "2016-11-30",
    "ate": "2016-12-31",
    "parcial": false,
-   "carteira": -0.008578254495114707,
-   "cobertura": 1,
+   "carteira": -0.008443820127469923,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.029333333333333322,
    "ifix_xfix11": 0.014958114014794743,
    "cdi": 0.011217581886066474,
@@ -2576,7 +2517,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010723707018517104,
+     "retorno": 0.011101946086805812,
      "referencia": 0.011217581886066474
     },
     "intl": {
@@ -2587,10 +2528,9 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 317,
+    "fiis": 22,
+    "smll": 259
    },
    "referencia": -0.009693292851923765
   },
@@ -2599,8 +2539,8 @@
    "de": "2016-12-31",
    "ate": "2017-01-31",
    "parcial": false,
-   "carteira": 0.0337361011211401,
-   "cobertura": 1,
+   "carteira": 0.03373761343001485,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.07125686813186816,
    "ifix_xfix11": 0.03758426695126604,
    "cdi": 0.010845645344202737,
@@ -2622,7 +2562,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01079531051778293,
+     "retorno": 0.010799565488515276,
      "referencia": 0.010845645344202737
     },
     "intl": {
@@ -2631,12 +2571,11 @@
      "referencia": -0.021063717746182098
     }
    },
-   "trocas": 10,
+   "trocas": 12,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 319,
+    "fiis": 29,
+    "smll": 261
    },
    "referencia": 0.03206837231935604
   },
@@ -2645,8 +2584,8 @@
    "de": "2017-01-31",
    "ate": "2017-02-28",
    "parcial": false,
-   "carteira": 0.025539520494815435,
-   "cobertura": 1,
+   "carteira": 0.025587790855725073,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03381952235935248,
    "ifix_xfix11": 0.04867446464291425,
    "cdi": 0.008638119199916305,
@@ -2668,7 +2607,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00858814842905975,
+     "retorno": 0.008723959952974997,
      "referencia": 0.008638119199916305
     },
     "intl": {
@@ -2679,10 +2618,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 325,
+    "fiis": 30,
+    "smll": 264
    },
    "referencia": 0.026756242368853773
   },
@@ -2691,7 +2629,7 @@
    "de": "2017-02-28",
    "ate": "2017-03-31",
    "parcial": false,
-   "carteira": 0.002863427520198471,
+   "carteira": 0.0028941197273946373,
    "cobertura": 1,
    "ibov_bova11": -0.026666666666666616,
    "ifix_xfix11": 0.0019469061443373459,
@@ -2719,7 +2657,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01043198833573511,
+     "retorno": 0.010570503103142743,
      "referencia": 0.010504070439588453
     },
     "intl": {
@@ -2730,10 +2668,9 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 324,
+    "fiis": 56,
+    "smll": 259
    },
    "referencia": -0.0028408913357104914
   },
@@ -2742,7 +2679,7 @@
    "de": "2017-03-31",
    "ate": "2017-04-30",
    "parcial": false,
-   "carteira": 0.020854467848640725,
+   "carteira": 0.020973457132419843,
    "cobertura": 1,
    "ibov_bova11": 0.006530742274609702,
    "ifix_xfix11": 0.0014954668660622783,
@@ -2770,7 +2707,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0078002496328823945,
+     "retorno": 0.008183641213605522,
      "referencia": 0.00785293106814855
     },
     "intl": {
@@ -2779,12 +2716,11 @@
      "referencia": 0.031372549019607954
     }
    },
-   "trocas": 16,
+   "trocas": 18,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 338,
+    "fiis": 55,
+    "smll": 273
    },
    "referencia": 0.014765587217921426
   },
@@ -2793,7 +2729,7 @@
    "de": "2017-04-30",
    "ate": "2017-05-31",
    "parcial": false,
-   "carteira": 0.015103257025839366,
+   "carteira": 0.015045613175485884,
    "cobertura": 1,
    "ibov_bova11": -0.041620509574299636,
    "ifix_xfix11": 0.010265982267848806,
@@ -2821,7 +2757,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009554689065424558,
+     "retorno": 0.009325939882585642,
      "referencia": 0.00925556088908075
     },
     "intl": {
@@ -2832,10 +2768,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 340,
+    "fiis": 56,
+    "smll": 272
    },
    "referencia": 0.003943588596605123
   },
@@ -2844,8 +2779,8 @@
    "de": "2017-05-31",
    "ate": "2017-06-30",
    "parcial": false,
-   "carteira": 0.010540761317108915,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.010476270991790082,
+   "cobertura": 1,
    "ibov_bova11": 0.006109643328930048,
    "ifix_xfix11": 0.008455086908958354,
    "cdi": 0.008081074457169546,
@@ -2872,7 +2807,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008761633035084149,
+     "retorno": 0.008521993640336973,
      "referencia": 0.008081074457169546
     },
     "intl": {
@@ -2883,10 +2818,9 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 344,
+    "fiis": 65,
+    "smll": 274
    },
    "referencia": 0.011926006272348882
   },
@@ -2932,12 +2866,11 @@
      "referencia": -0.03992848629320633
     }
    },
-   "trocas": 4,
+   "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 343,
+    "fiis": 71,
+    "smll": 274
    },
    "referencia": 0.010691594166902805
   },
@@ -2985,10 +2918,9 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 340,
+    "fiis": 72,
+    "smll": 270
    },
    "referencia": 0.029180176622265703
   },
@@ -2997,7 +2929,7 @@
    "de": "2017-08-31",
    "ate": "2017-09-30",
    "parcial": false,
-   "carteira": 0.031957396107701916,
+   "carteira": 0.03203607423581193,
    "cobertura": 1,
    "ibov_bova11": 0.04633825464113439,
    "ifix_xfix11": 0.06576295585412684,
@@ -3025,7 +2957,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.006296532682531497,
+     "retorno": 0.006488339155563128,
      "referencia": 0.006377195761535948
     },
     "intl": {
@@ -3034,12 +2966,11 @@
      "referencia": 0.02581438229870936
     }
    },
-   "trocas": 2,
+   "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 73,
+    "smll": 275
    },
    "referencia": 0.03345276550629112
   },
@@ -3048,7 +2979,7 @@
    "de": "2017-09-30",
    "ate": "2017-10-31",
    "parcial": false,
-   "carteira": 0.009382991153552579,
+   "carteira": 0.009362259968085408,
    "cobertura": 1,
    "ibov_bova11": 0.002654372729812726,
    "ifix_xfix11": 0.0023412350014631045,
@@ -3076,7 +3007,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0066700282004033,
+     "retorno": 0.006585160746653829,
      "referencia": 0.006431483845478869
     },
     "intl": {
@@ -3087,10 +3018,9 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 348,
+    "fiis": 72,
+    "smll": 276
    },
    "referencia": 0.01305150543175947
   },
@@ -3099,8 +3029,8 @@
    "de": "2017-10-31",
    "ate": "2017-11-30",
    "parcial": false,
-   "carteira": -0.005073151731366528,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.005098534910569936,
+   "cobertura": 1,
    "ibov_bova11": -0.033022154103385715,
    "ifix_xfix11": -0.005915777653003995,
    "cdi": 0.0056744384671512105,
@@ -3127,7 +3057,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00554955063668694,
+     "retorno": 0.005496254584234232,
      "referencia": 0.0056744384671512105
     },
     "intl": {
@@ -3136,12 +3066,11 @@
      "referencia": 0.02770838064955705
     }
    },
-   "trocas": 1,
+   "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 72,
+    "smll": 275
    },
    "referencia": -0.0025639528378972086
   },
@@ -3150,8 +3079,8 @@
    "de": "2017-11-30",
    "ate": "2017-12-31",
    "parcial": false,
-   "carteira": 0.03964635133123038,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.039697912925962794,
+   "cobertura": 1,
    "ibov_bova11": 0.06368876080691632,
    "ifix_xfix11": 0.006045872720371603,
    "cdi": 0.0053765626815935885,
@@ -3178,7 +3107,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0052632910731365,
+     "retorno": 0.005325158505327998,
      "referencia": 0.0053765626815935885
     },
     "intl": {
@@ -3189,10 +3118,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 349,
+    "fiis": 74,
+    "smll": 275
    },
    "referencia": 0.03009179255743358
   },
@@ -3201,8 +3129,8 @@
    "de": "2017-12-31",
    "ate": "2018-01-31",
    "parcial": false,
-   "carteira": 0.029454029536070937,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.029512574883939997,
+   "cobertura": 1,
    "ibov_bova11": 0.11081007856949343,
    "ifix_xfix11": 0.02639616251807797,
    "cdi": 0.00583386199996716,
@@ -3229,7 +3157,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005707327764259196,
+     "retorno": 0.005832985573684946,
      "referencia": 0.00583386199996716
     },
     "intl": {
@@ -3238,12 +3166,11 @@
      "referencia": 0.00801710315339399
     }
    },
-   "trocas": 6,
+   "trocas": 7,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 75,
+    "smll": 272
    },
    "referencia": 0.03184276475847274
   },
@@ -3252,8 +3179,8 @@
    "de": "2018-01-31",
    "ate": "2018-02-28",
    "parcial": false,
-   "carteira": -0.0016754899206168836,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.001731132505364349,
+   "cobertura": 1,
    "ibov_bova11": 0.0060975609756097615,
    "ifix_xfix11": 0.011456177277560542,
    "cdi": 0.004649326857776526,
@@ -3280,7 +3207,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00483934838524136,
+     "retorno": 0.004661752511067041,
      "referencia": 0.004649326857776526
     },
     "intl": {
@@ -3291,10 +3218,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 341,
+    "fiis": 77,
+    "smll": 275
    },
    "referencia": -0.0000239069429164018
   },
@@ -3303,8 +3229,8 @@
    "de": "2018-02-28",
    "ate": "2018-03-31",
    "parcial": false,
-   "carteira": -0.017581605553273264,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.017539499467339587,
+   "cobertura": 1,
    "ibov_bova11": -0.0008484848484847651,
    "ifix_xfix11": 0.019957515109824797,
    "cdi": 0.005315638694022962,
@@ -3331,7 +3257,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005187392716762495,
+     "retorno": 0.005422142253109774,
      "referencia": 0.005315638694022962
     },
     "intl": {
@@ -3342,10 +3268,9 @@
    },
    "trocas": 10,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 349,
+    "fiis": 79,
+    "smll": 280
    },
    "referencia": 0.0036253791388890415
   },
@@ -3354,8 +3279,8 @@
    "de": "2018-03-31",
    "ate": "2018-04-30",
    "parcial": false,
-   "carteira": 0.022531700429790864,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.022446353138437576,
+   "cobertura": 1,
    "ibov_bova11": 0.009098629139876246,
    "ifix_xfix11": -0.008606428735037364,
    "cdi": 0.0051751405821482965,
@@ -3382,7 +3307,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0050433860591414525,
+     "retorno": 0.004671411743412346,
      "referencia": 0.0051751405821482965
     },
     "intl": {
@@ -3393,10 +3318,9 @@
    },
    "trocas": 16,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 354,
+    "fiis": 82,
+    "smll": 284
    },
    "referencia": 0.017909108781698782
   },
@@ -3405,7 +3329,7 @@
    "de": "2018-04-30",
    "ate": "2018-05-31",
    "parcial": false,
-   "carteira": -0.008065084501767142,
+   "carteira": -0.008102548384167695,
    "cobertura": 1,
    "ibov_bova11": -0.10952151959605694,
    "ifix_xfix11": -0.052685848753877385,
@@ -3433,7 +3357,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0047617900065832774,
+     "retorno": 0.0046726612239390555,
      "referencia": 0.0051751405821482965
     },
     "intl": {
@@ -3444,10 +3368,9 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 357,
+    "fiis": 79,
+    "smll": 286
    },
    "referencia": -0.02014059626368436
   },
@@ -3456,8 +3379,8 @@
    "de": "2018-05-31",
    "ate": "2018-06-30",
    "parcial": false,
-   "carteira": -0.009964236020160182,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.009866748949963209,
+   "cobertura": 1,
    "ibov_bova11": -0.05022276225192379,
    "ifix_xfix11": -0.040147056830961536,
    "cdi": 0.0051751405821482965,
@@ -3484,7 +3407,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00505084641835607,
+     "retorno": 0.005457756485367283,
      "referencia": 0.0051751405821482965
     },
     "intl": {
@@ -3495,10 +3418,9 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 351,
+    "fiis": 84,
+    "smll": 280
    },
    "referencia": -0.01267934003356483
   },
@@ -3544,12 +3466,11 @@
      "referencia": 0.005225225225225172
     }
    },
-   "trocas": 6,
+   "trocas": 7,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 338,
+    "fiis": 88,
+    "smll": 267
    },
    "referencia": 0.026095225134682466
   },
@@ -3597,10 +3518,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 343,
+    "fiis": 91,
+    "smll": 275
    },
    "referencia": 0.016340951797548024
   },
@@ -3609,8 +3529,8 @@
    "de": "2018-08-31",
    "ate": "2018-09-30",
    "parcial": false,
-   "carteira": 0.0036116047002654954,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.0037585221625967015,
+   "cobertura": 1,
    "ibov_bova11": 0.033594171613599455,
    "ifix_xfix11": -0.0021454613443021575,
    "cdi": 0.00468111834822138,
@@ -3637,7 +3557,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004552923622573646,
+     "retorno": 0.005087579225214411,
      "referencia": 0.00468111834822138
     },
     "intl": {
@@ -3646,12 +3566,11 @@
      "referencia": -0.00878594249201281
     }
    },
-   "trocas": 0,
+   "trocas": 1,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 95,
+    "smll": 277
    },
    "referencia": 0.0019444057709676675
   },
@@ -3660,8 +3579,8 @@
    "de": "2018-09-30",
    "ate": "2018-10-31",
    "parcial": false,
-   "carteira": -0.005081627049602645,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.004959465537531159,
+   "cobertura": 1,
    "ibov_bova11": 0.09750685289126748,
    "ifix_xfix11": 0.05042134897250805,
    "cdi": 0.0054304249443855035,
@@ -3688,7 +3607,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005527010275545585,
+     "retorno": 0.006007176313127082,
      "referencia": 0.0054304249443855035
     },
     "intl": {
@@ -3699,10 +3618,9 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 349,
+    "fiis": 97,
+    "smll": 280
    },
    "referencia": 0.01401537372736452
   },
@@ -3711,8 +3629,8 @@
    "de": "2018-10-31",
    "ate": "2018-11-30",
    "parcial": false,
-   "carteira": 0.024270390703258215,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.024380668520788403,
+   "cobertura": 1,
    "ibov_bova11": 0.027235965746907675,
    "ifix_xfix11": 0.025877945996566343,
    "cdi": 0.004935533773950285,
@@ -3739,7 +3657,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004794608003448442,
+     "retorno": 0.005122801768648877,
      "referencia": 0.004935533773950285
     },
     "intl": {
@@ -3750,10 +3668,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 362,
+    "fiis": 98,
+    "smll": 290
    },
    "referencia": 0.030550917600551054
   },
@@ -3762,8 +3679,8 @@
    "de": "2018-11-30",
    "ate": "2018-12-31",
    "parcial": false,
-   "carteira": -0.017736633603933887,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.017558163725595714,
+   "cobertura": 1,
    "ibov_bova11": -0.020493226814866428,
    "ifix_xfix11": 0.022217102517735565,
    "cdi": 0.004935533773950285,
@@ -3790,7 +3707,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004539742533746116,
+     "retorno": 0.005265790775482282,
      "referencia": 0.004935533773950285
     },
     "intl": {
@@ -3799,12 +3716,11 @@
      "referencia": -0.09034543844109832
     }
    },
-   "trocas": 0,
+   "trocas": 1,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 351,
+    "fiis": 101,
+    "smll": 276
    },
    "referencia": -0.015067191147891576
   },
@@ -3813,8 +3729,8 @@
    "de": "2018-12-31",
    "ate": "2019-01-31",
    "parcial": false,
-   "carteira": 0.04886227228280124,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.049028437421804856,
+   "cobertura": 1,
    "ibov_bova11": 0.11111111111111116,
    "ifix_xfix11": 0.024706687815478023,
    "cdi": 0.0054304249443855035,
@@ -3841,7 +3757,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005535561826919055,
+     "retorno": 0.005979424501809365,
      "referencia": 0.0054304249443855035
     },
     "intl": {
@@ -3852,10 +3768,9 @@
    },
    "trocas": 10,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 105,
+    "smll": 276
    },
    "referencia": 0.040627837435431746
   },
@@ -3864,8 +3779,8 @@
    "de": "2019-01-31",
    "ate": "2019-02-28",
    "parcial": false,
-   "carteira": 0.014600442917037356,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.01485597480289944,
+   "cobertura": 1,
    "ibov_bova11": -0.02287234042553199,
    "ifix_xfix11": 0.010320829650287022,
    "cdi": 0.004935533773950285,
@@ -3892,7 +3807,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00480466452324646,
+     "retorno": 0.005693161058378952,
      "referencia": 0.004935533773950285
     },
     "intl": {
@@ -3903,10 +3818,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 352,
+    "fiis": 108,
+    "smll": 277
    },
    "referencia": 0.011344079602484427
   },
@@ -3915,8 +3829,8 @@
    "de": "2019-02-28",
    "ate": "2019-03-31",
    "parcial": false,
-   "carteira": 0.004482533513496949,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.0046366806780577564,
+   "cobertura": 1,
    "ibov_bova11": -0.0004354926510614643,
    "ifix_xfix11": 0.01986806650893791,
    "cdi": 0.004688179544146465,
@@ -3943,7 +3857,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004732629418642942,
+     "retorno": 0.005290922774211171,
      "referencia": 0.004688179544146465
     },
     "intl": {
@@ -3952,12 +3866,11 @@
      "referencia": 0.06202247191011234
     }
    },
-   "trocas": 4,
+   "trocas": 5,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 362,
+    "fiis": 105,
+    "smll": 285
    },
    "referencia": 0.019465069053284583
   },
@@ -3966,8 +3879,8 @@
    "de": "2019-03-31",
    "ate": "2019-04-30",
    "parcial": false,
-   "carteira": 0.014755392988259645,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.014748498730846193,
+   "cobertura": 1,
    "ibov_bova11": 0.011654503866681099,
    "ifix_xfix11": 0.010278179409004773,
    "cdi": 0.005182948902365592,
@@ -3994,7 +3907,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005218811355448549,
+     "retorno": 0.005159329288305647,
      "referencia": 0.005182948902365592
     },
     "intl": {
@@ -4005,10 +3918,9 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 356,
+    "fiis": 105,
+    "smll": 284
    },
    "referencia": 0.016042817744129766
   },
@@ -4017,8 +3929,8 @@
    "de": "2019-04-30",
    "ate": "2019-05-31",
    "parcial": false,
-   "carteira": 0.0007362660715812038,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.0008289083978216834,
+   "cobertura": 1,
    "ibov_bova11": 0.007644272179156086,
    "ifix_xfix11": 0.017636389005162734,
    "cdi": 0.0054304249443855035,
@@ -4045,7 +3957,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005267798872222285,
+     "retorno": 0.005619206750441993,
      "referencia": 0.0054304249443855035
     },
     "intl": {
@@ -4054,12 +3966,11 @@
      "referencia": -0.06349206349206349
     }
    },
-   "trocas": 2,
+   "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 353,
+    "fiis": 106,
+    "smll": 280
    },
    "referencia": -0.004850031564013346
   },
@@ -4068,8 +3979,8 @@
    "de": "2019-05-31",
    "ate": "2019-06-30",
    "parcial": false,
-   "carteira": 0.02730215637950648,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.027484599036875872,
+   "cobertura": 1,
    "ibov_bova11": 0.037610855860668924,
    "ifix_xfix11": 0.028757898530569648,
    "cdi": 0.004688179544146465,
@@ -4096,7 +4007,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004531617914345087,
+     "retorno": 0.005108818036046126,
      "referencia": 0.004688179544146465
     },
     "intl": {
@@ -4105,12 +4016,11 @@
      "referencia": 0.04041720990873543
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 349,
+    "fiis": 112,
+    "smll": 277
    },
    "referencia": 0.031415786682684806
   },
@@ -4119,8 +4029,8 @@
    "de": "2019-06-30",
    "ate": "2019-07-31",
    "parcial": false,
-   "carteira": 0.011118401205698257,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.011199783531402073,
+   "cobertura": 1,
    "ibov_bova11": 0.008958912573370448,
    "ifix_xfix11": 0.012737519515631623,
    "cdi": 0.005677961915006913,
@@ -4147,7 +4057,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0055165163843471365,
+     "retorno": 0.005790493472140816,
      "referencia": 0.005677961915006913
     },
     "intl": {
@@ -4158,10 +4068,9 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 113,
+    "smll": 276
    },
    "referencia": 0.016669750067480785
   },
@@ -4170,8 +4079,8 @@
    "de": "2019-07-31",
    "ate": "2019-08-31",
    "parcial": false,
-   "carteira": 0.01716155481105491,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.01721390690912401,
+   "cobertura": 1,
    "ibov_bova11": -0.003776280873647675,
    "ifix_xfix11": -0.0010753698934030664,
    "cdi": 0.005017194899630484,
@@ -4198,7 +4107,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00487413621983812,
+     "retorno": 0.005018918738974865,
      "referencia": 0.005017194899630484
     },
     "intl": {
@@ -4209,10 +4118,9 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 350,
+    "fiis": 116,
+    "smll": 273
    },
    "referencia": 0.016330332249731176
   },
@@ -4221,8 +4129,8 @@
    "de": "2019-08-31",
    "ate": "2019-09-30",
    "parcial": false,
-   "carteira": 0.013150708851847182,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.013256992999891375,
+   "cobertura": 1,
    "ibov_bova11": 0.03483249667042321,
    "ifix_xfix11": 0.010377575102853642,
    "cdi": 0.004637599908109413,
@@ -4249,7 +4157,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004499737212795729,
+     "retorno": 0.004852710430582145,
      "referencia": 0.004637599908109413
     },
     "intl": {
@@ -4260,10 +4168,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 355,
+    "fiis": 119,
+    "smll": 273
    },
    "referencia": 0.01601865182866003
   },
@@ -4272,8 +4179,8 @@
    "de": "2019-09-30",
    "ate": "2019-10-31",
    "parcial": false,
-   "carteira": 0.010263311901307087,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.009922811037794648,
+   "cobertura": 1,
    "ibov_bova11": 0.0219780219780219,
    "ifix_xfix11": 0.04013024073673921,
    "cdi": 0.004792640983502183,
@@ -4300,7 +4207,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00465987949670521,
+     "retorno": 0.0034083458221036977,
      "referencia": 0.004792640983502183
     },
     "intl": {
@@ -4309,12 +4216,11 @@
      "referencia": -0.017533252720677073
     }
    },
-   "trocas": 12,
+   "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 348,
+    "fiis": 124,
+    "smll": 268
    },
    "referencia": 0.012908920231199059
   },
@@ -4323,8 +4229,8 @@
    "de": "2019-10-31",
    "ate": "2019-11-30",
    "parcial": false,
-   "carteira": 0.04423746579524823,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.04397277236711605,
+   "cobertura": 1,
    "ibov_bova11": 0.010849559236655981,
    "ifix_xfix11": 0.03520082522081114,
    "cdi": 0.0038038559813271533,
@@ -4351,7 +4257,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0036543054376028117,
+     "retorno": 0.0025501489099449826,
      "referencia": 0.0038038559813271533
     },
     "intl": {
@@ -4360,12 +4266,11 @@
      "referencia": 0.10461538461538455
     }
    },
-   "trocas": 6,
+   "trocas": 7,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 123,
+    "smll": 266
    },
    "referencia": 0.03948045483571192
   },
@@ -4374,8 +4279,8 @@
    "de": "2019-11-30",
    "ate": "2019-12-31",
    "parcial": false,
-   "carteira": 0.057992663225516224,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.05814819863924125,
+   "cobertura": 1,
    "ibov_bova11": 0.06593195975083854,
    "ifix_xfix11": 0.1063295343671502,
    "cdi": 0.0037470387078872847,
@@ -4402,7 +4307,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0034405319185637495,
+     "retorno": 0.0038052863083848365,
      "referencia": 0.0037470387078872847
     },
     "intl": {
@@ -4413,10 +4318,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 350,
+    "fiis": 131,
+    "smll": 266
    },
    "referencia": 0.04352926756175023
   },
@@ -4425,8 +4329,8 @@
    "de": "2019-12-31",
    "ate": "2020-01-31",
    "parcial": false,
-   "carteira": 0.013069020282309052,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.013833246187394337,
+   "cobertura": 1,
    "ibov_bova11": -0.020947586082891267,
    "ifix_xfix11": -0.03762220179010367,
    "cdi": 0.0037663336752904453,
@@ -4453,7 +4357,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.003785932107531309,
+     "retorno": 0.006515694299923824,
      "referencia": 0.0037663336752904453
     },
     "intl": {
@@ -4462,12 +4366,11 @@
      "referencia": 0.06769519140653157
     }
    },
-   "trocas": 12,
+   "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 349,
+    "fiis": 136,
+    "smll": 261
    },
    "referencia": 0.004711922385877768
   },
@@ -4476,8 +4379,8 @@
    "de": "2020-01-31",
    "ate": "2020-02-29",
    "parcial": false,
-   "carteira": -0.03887161701783112,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.038569099467990746,
+   "cobertura": 1,
    "ibov_bova11": -0.07621671258034901,
    "ifix_xfix11": -0.03687347267716956,
    "cdi": 0.00293728631555501,
@@ -4504,7 +4407,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0025019163533048783,
+     "retorno": 0.0037457063826955572,
      "referencia": 0.00293728631555501
     },
     "intl": {
@@ -4515,10 +4418,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 351,
+    "fiis": 143,
+    "smll": 263
    },
    "referencia": -0.03930635459448178
   },
@@ -4527,8 +4429,8 @@
    "de": "2020-02-29",
    "ate": "2020-03-31",
    "parcial": false,
-   "carteira": -0.12173855829548251,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.12857471997730077,
+   "cobertura": 1,
    "ibov_bova11": -0.31063618290258455,
    "ifix_xfix11": -0.1584818190099906,
    "cdi": 0.0033836914846629984,
@@ -4555,7 +4457,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.003259546177601713,
+     "retorno": -0.02100672648175167,
      "referencia": 0.0033836914846629984
     },
     "intl": {
@@ -4566,10 +4468,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 341,
+    "fiis": 145,
+    "smll": 257
    },
    "referencia": -0.12669652103402024
   },
@@ -4578,8 +4479,8 @@
    "de": "2020-03-31",
    "ate": "2020-04-30",
    "parcial": false,
-   "carteira": 0.09929555663718806,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.09948632633358699,
+   "cobertura": 1,
    "ibov_bova11": 0.11333813987022356,
    "ifix_xfix11": 0.04391163145022259,
    "cdi": 0.0028492490278402283,
@@ -4606,7 +4507,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0024244707228180395,
+     "retorno": 0.002763300690541759,
      "referencia": 0.0028492490278402283
     },
     "intl": {
@@ -4615,12 +4516,11 @@
      "referencia": 0.1789517355829069
     }
    },
-   "trocas": 22,
+   "trocas": 24,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 342,
+    "fiis": 151,
+    "smll": 258
    },
    "referencia": 0.08648512130418619
   },
@@ -4629,8 +4529,8 @@
    "de": "2020-04-30",
    "ate": "2020-05-31",
    "parcial": false,
-   "carteira": 0.013078210347575092,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.013146597712359879,
+   "cobertura": 1,
    "ibov_bova11": 0.0898847299572596,
    "ifix_xfix11": 0.020763398652645204,
    "cdi": 0.0023580961930711464,
@@ -4657,7 +4557,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0023009370607207646,
+     "retorno": 0.002509173715678603,
      "referencia": 0.0023580961930711464
     },
     "intl": {
@@ -4668,10 +4568,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 341,
+    "fiis": 158,
+    "smll": 258
    },
    "referencia": 0.03202883088259599
   },
@@ -4680,8 +4579,8 @@
    "de": "2020-05-31",
    "ate": "2020-06-30",
    "parcial": false,
-   "carteira": 0.06463830778356953,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.06477190433047501,
+   "cobertura": 1,
    "ibov_bova11": 0.08877005347593592,
    "ifix_xfix11": 0.05591342825321344,
    "cdi": 0.0021233217736713605,
@@ -4708,7 +4607,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0020009690375171196,
+     "retorno": 0.0022570995268852423,
      "referencia": 0.0021233217736713605
     },
     "intl": {
@@ -4719,10 +4618,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 337,
+    "fiis": 160,
+    "smll": 255
    },
    "referencia": 0.05235962730198076
   },
@@ -4731,8 +4629,8 @@
    "de": "2020-06-30",
    "ate": "2020-07-31",
    "parcial": false,
-   "carteira": 0.024433102656374234,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.024545104093291508,
+   "cobertura": 1,
    "ibov_bova11": 0.08371534599432451,
    "ifix_xfix11": -0.026070099918753753,
    "cdi": 0.0019434641302638056,
@@ -4759,7 +4657,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0018142032486432313,
+     "retorno": 0.002137241417613178,
      "referencia": 0.0019434641302638056
     },
     "intl": {
@@ -4770,10 +4668,9 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 344,
+    "fiis": 160,
+    "smll": 263
    },
    "referencia": 0.022772005023007427
   },
@@ -4782,8 +4679,8 @@
    "de": "2020-07-31",
    "ate": "2020-08-31",
    "parcial": false,
-   "carteira": 0.011415618145652093,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.011541594867495116,
+   "cobertura": 1,
    "ibov_bova11": -0.03615671265988518,
    "ifix_xfix11": 0.017920910900362852,
    "cdi": 0.001598895978929482,
@@ -4810,7 +4707,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0014577731798681715,
+     "retorno": 0.0018772185546274134,
      "referencia": 0.001598895978929482
     },
     "intl": {
@@ -4821,10 +4718,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 354,
+    "fiis": 169,
+    "smll": 267
    },
    "referencia": 0.02416726392860291
   },
@@ -4833,8 +4729,8 @@
    "de": "2020-08-31",
    "ate": "2020-09-30",
    "parcial": false,
-   "carteira": -0.016196096062213918,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.01565686199280667,
+   "cobertura": 1,
    "ibov_bova11": -0.048589341692790056,
    "ifix_xfix11": 0.004593652277056881,
    "cdi": 0.0015696620595304633,
@@ -4861,7 +4757,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": -0.0008381665652122949,
+     "retorno": 0.0011673172419088276,
      "referencia": 0.0015696620595304633
     },
     "intl": {
@@ -4872,10 +4768,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 360,
+    "fiis": 173,
+    "smll": 268
    },
    "referencia": -0.015914041413788625
   },
@@ -4884,8 +4779,8 @@
    "de": "2020-09-30",
    "ate": "2020-10-31",
    "parcial": false,
-   "carteira": -0.006926570046189565,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.006742824903163404,
+   "cobertura": 1,
    "ibov_bova11": -0.004283360790774293,
    "ifix_xfix11": -0.010061254866040703,
    "cdi": 0.0015696620595304633,
@@ -4912,7 +4807,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0010937557679437937,
+     "retorno": 0.0017872267047345236,
      "referencia": 0.0015696620595304633
     },
     "intl": {
@@ -4923,10 +4818,9 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 371,
+    "fiis": 172,
+    "smll": 277
    },
    "referencia": -0.006904334294907969
   },
@@ -4935,8 +4829,8 @@
    "de": "2020-10-31",
    "ate": "2020-11-30",
    "parcial": false,
-   "carteira": 0.0520932722531478,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.052286155679662265,
+   "cobertura": 1,
    "ibov_bova11": 0.15817339510258122,
    "ifix_xfix11": 0.015107924070031364,
    "cdi": 0.0014948604084066286,
@@ -4963,7 +4857,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.001200540538380368,
+     "retorno": 0.0017136018715204762,
      "referencia": 0.0014948604084066286
     },
     "intl": {
@@ -4974,10 +4868,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 371,
+    "fiis": 176,
+    "smll": 283
    },
    "referencia": 0.05946152408648797
   },
@@ -4986,8 +4879,8 @@
    "de": "2020-11-30",
    "ate": "2020-12-31",
    "parcial": false,
-   "carteira": 0.03179526523863221,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.0318989425765592,
+   "cobertura": 1,
    "ibov_bova11": 0.09190476190476193,
    "ifix_xfix11": 0.021929387301677705,
    "cdi": 0.0016444692975896569,
@@ -5014,7 +4907,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.002461778518733304,
+     "retorno": 0.002730389013411716,
      "referencia": 0.0016444692975896569
     },
     "intl": {
@@ -5025,10 +4918,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 372,
+    "fiis": 181,
+    "smll": 282
    },
    "referencia": 0.02862910354359784
   },
@@ -5037,8 +4929,8 @@
    "de": "2020-12-31",
    "ate": "2021-01-31",
    "parcial": false,
-   "carteira": -0.005769256843804403,
-   "cobertura": 1.0000000000000002,
+   "carteira": -0.005432624593253704,
+   "cobertura": 1,
    "ibov_bova11": -0.03567378979502833,
    "ifix_xfix11": 0.0032402487674858538,
    "cdi": 0.0014948604084066286,
@@ -5065,7 +4957,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0018157234721920545,
+     "retorno": 0.003060447988009418,
      "referencia": 0.0014948604084066286
     },
     "intl": {
@@ -5076,10 +4968,9 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 374,
+    "fiis": 187,
+    "smll": 286
    },
    "referencia": 0.0006790833162480065
   },
@@ -5088,8 +4979,8 @@
    "de": "2021-01-31",
    "ate": "2021-02-28",
    "parcial": false,
-   "carteira": 0.002155993076412712,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.0023426422030752856,
+   "cobertura": 1,
    "ibov_bova11": -0.044952966714905895,
    "ifix_xfix11": 0.0024588028963865582,
    "cdi": 0.0013452738652959262,
@@ -5116,7 +5007,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0003906661975812131,
+     "retorno": 0.0010585062425223501,
      "referencia": 0.0013452738652959262
     },
     "intl": {
@@ -5127,10 +5018,9 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 375,
+    "fiis": 194,
+    "smll": 288
    },
    "referencia": 0.001815447796043775
   },
@@ -5139,8 +5029,8 @@
    "de": "2021-02-28",
    "ate": "2021-03-31",
    "parcial": false,
-   "carteira": 0.01924223024970889,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.019448327472983883,
+   "cobertura": 1,
    "ibov_bova11": 0.06089591817406936,
    "ifix_xfix11": -0.013774324188558618,
    "cdi": 0.0020107988327939808,
@@ -5167,7 +5057,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.002085798512447612,
+     "retorno": 0.002768126410519711,
      "referencia": 0.0020107988327939808
     },
     "intl": {
@@ -5178,10 +5068,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 384,
+    "fiis": 204,
+    "smll": 297
    },
    "referencia": 0.025822061251671632
   },
@@ -5190,8 +5079,8 @@
    "de": "2021-03-31",
    "ate": "2021-04-30",
    "parcial": false,
-   "carteira": 0.01183925426305446,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.011890865223917933,
+   "cobertura": 1,
    "ibov_bova11": 0.021246206034636783,
    "ifix_xfix11": 0.005051338885825096,
    "cdi": 0.0020778480243350828,
@@ -5218,7 +5107,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.001964737390715454,
+     "retorno": 0.0021153954019782852,
      "referencia": 0.0020778480243350828
     },
     "intl": {
@@ -5227,12 +5116,11 @@
      "referencia": 0.015625
     }
    },
-   "trocas": 14,
+   "trocas": 17,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 380,
+    "fiis": 208,
+    "smll": 292
    },
    "referencia": 0.014587376819635801
   },
@@ -5241,8 +5129,8 @@
    "de": "2021-04-30",
    "ate": "2021-05-31",
    "parcial": false,
-   "carteira": 0.015341717723073063,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.015656650489399678,
+   "cobertura": 1,
    "ibov_bova11": 0.059877622377622286,
    "ifix_xfix11": -0.015619593520088126,
    "cdi": 0.0027032626398217907,
@@ -5269,7 +5157,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.002675526025735619,
+     "retorno": 0.0037672715921497346,
      "referencia": 0.0027032626398217907
     },
     "intl": {
@@ -5278,12 +5166,11 @@
      "referencia": -0.036437246963562764
     }
    },
-   "trocas": 2,
+   "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 388,
+    "fiis": 214,
+    "smll": 293
    },
    "referencia": 0.007118116587213209
   },
@@ -5292,8 +5179,8 @@
    "de": "2021-05-31",
    "ate": "2021-06-30",
    "parcial": false,
-   "carteira": 0.010875476266914177,
-   "cobertura": 1.0000000000000002,
+   "carteira": 0.011206761435071667,
+   "cobertura": 0.9999999999999999,
    "ibov_bova11": 0.00461855670103084,
    "ifix_xfix11": -0.021860775583533942,
    "cdi": 0.003077789683316512,
@@ -5320,7 +5207,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0030715344567482372,
+     "retorno": 0.004239966959802036,
      "referencia": 0.003077789683316512
     },
     "intl": {
@@ -5331,10 +5218,9 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 394,
+    "fiis": 217,
+    "smll": 294
    },
    "referencia": -0.007626797895724205
   },
@@ -5343,7 +5229,7 @@
    "de": "2021-06-30",
    "ate": "2021-07-31",
    "parcial": false,
-   "carteira": 0.003536409883118226,
+   "carteira": 0.0037428558974594846,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.03858468106066826,
    "ifix_xfix11": 0.025129859994409864,
@@ -5371,7 +5257,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004766189631728146,
+     "retorno": 0.005515646189816926,
      "referencia": 0.003556161780191802
     },
     "intl": {
@@ -5380,12 +5266,11 @@
      "referencia": 0.07677419354838699
     }
    },
-   "trocas": 20,
+   "trocas": 22,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 401,
+    "fiis": 221,
+    "smll": 303
    },
    "referencia": 0.009905095252900698
   },
@@ -5394,7 +5279,7 @@
    "de": "2021-07-31",
    "ate": "2021-08-31",
    "parcial": false,
-   "carteira": -0.005070403387841766,
+   "carteira": -0.004903595545381425,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02587311075057641,
    "ifix_xfix11": -0.026301998498647228,
@@ -5422,7 +5307,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004835795522874831,
+     "retorno": 0.005473646283748801,
      "referencia": 0.004279524773424859
     },
     "intl": {
@@ -5433,10 +5318,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 411,
+    "fiis": 227,
+    "smll": 312
    },
    "referencia": -0.010471567247789207
   },
@@ -5445,7 +5329,7 @@
    "de": "2021-08-31",
    "ate": "2021-09-30",
    "parcial": false,
-   "carteira": -0.02331130634804274,
+   "carteira": -0.02315297531061831,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.06653225806451613,
    "ifix_xfix11": -0.012426177523055859,
@@ -5473,7 +5357,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004965598353585232,
+     "retorno": 0.005639419433209743,
      "referencia": 0.0044199933223521
     },
     "intl": {
@@ -5484,10 +5368,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 412,
+    "fiis": 229,
+    "smll": 313
    },
    "referencia": -0.01966494050213643
   },
@@ -5496,7 +5379,7 @@
    "de": "2021-09-30",
    "ate": "2021-10-31",
    "parcial": false,
-   "carteira": 0.0049622112068462695,
+   "carteira": 0.0054166182322354876,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.06394966663536472,
    "ifix_xfix11": -0.014725647814351595,
@@ -5524,7 +5407,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0057874017625325624,
+     "retorno": 0.007430208240225852,
      "referencia": 0.004859961025168724
     },
     "intl": {
@@ -5533,12 +5416,11 @@
      "referencia": 0.1098039215686275
     }
    },
-   "trocas": 12,
+   "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 411,
+    "fiis": 232,
+    "smll": 312
    },
    "referencia": -0.004661126090726713
   },
@@ -5547,7 +5429,7 @@
    "de": "2021-10-31",
    "ate": "2021-11-30",
    "parcial": false,
-   "carteira": -0.013810435134345609,
+   "carteira": -0.013638798493548855,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.013342696629213613,
    "ifix_xfix11": -0.03635711295820121,
@@ -5575,7 +5457,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.006090844848174903,
+     "retorno": 0.006782335334465077,
      "referencia": 0.005867490939004627
     },
     "intl": {
@@ -5586,10 +5468,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 410,
+    "fiis": 234,
+    "smll": 314
    },
    "referencia": -0.01306979168473652
   },
@@ -5598,7 +5479,7 @@
    "de": "2021-11-30",
    "ate": "2021-12-31",
    "parcial": false,
-   "carteira": 0.044189854505161365,
+   "carteira": 0.04437624403509641,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.02491103202846978,
    "ifix_xfix11": 0.08780251318647214,
@@ -5626,7 +5507,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.007279244086833447,
+     "retorno": 0.0078181330774022,
      "referencia": 0.007690830818633421
     },
     "intl": {
@@ -5635,12 +5516,11 @@
      "referencia": 0.04637319550882202
     }
    },
-   "trocas": 4,
+   "trocas": 5,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 409,
+    "fiis": 241,
+    "smll": 308
    },
    "referencia": 0.040599870089522136
   },
@@ -5649,7 +5529,7 @@
    "de": "2021-12-31",
    "ate": "2022-01-31",
    "parcial": false,
-   "carteira": -0.004521113385886226,
+   "carteira": -0.004598888736256756,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0712301587301587,
    "ifix_xfix11": -0.009936572791545806,
@@ -5677,7 +5557,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008434440642250518,
+     "retorno": 0.00820071348666751,
      "referencia": 0.007322703246089635
     },
     "intl": {
@@ -5686,12 +5566,11 @@
      "referencia": -0.11295816868783226
     }
    },
-   "trocas": 8,
+   "trocas": 9,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 408,
+    "fiis": 243,
+    "smll": 305
    },
    "referencia": -0.009149187926218126
   },
@@ -5700,7 +5579,7 @@
    "de": "2022-01-31",
    "ate": "2022-02-28",
    "parcial": false,
-   "carteira": -0.021814929134182745,
+   "carteira": -0.021760112207675854,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.008520096314132308,
    "ifix_xfix11": -0.012881177707676161,
@@ -5728,7 +5607,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008211987067979543,
+     "retorno": 0.008518597846976025,
      "referencia": 0.007550409870388908
     },
     "intl": {
@@ -5739,10 +5618,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 407,
+    "fiis": 243,
+    "smll": 310
    },
    "referencia": -0.01841488058030427
   },
@@ -5751,7 +5629,7 @@
    "de": "2022-02-28",
    "ate": "2022-03-31",
    "parcial": false,
-   "carteira": 0.03227772358107944,
+   "carteira": 0.03252297281617927,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06152433425160697,
    "ifix_xfix11": 0.014161939332032025,
@@ -5779,7 +5657,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009342365231981953,
+     "retorno": 0.010144295955932433,
      "referencia": 0.009270538628930902
     },
     "intl": {
@@ -5790,10 +5668,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 399,
+    "fiis": 248,
+    "smll": 303
    },
    "referencia": 0.018264089492337234
   },
@@ -5802,7 +5679,7 @@
    "de": "2022-03-31",
    "ate": "2022-04-30",
    "parcial": false,
-   "carteira": -0.022730325339974395,
+   "carteira": -0.022104130204299254,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.10553633217993075,
    "ifix_xfix11": 0.011903006147548467,
@@ -5830,7 +5707,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005866285888730838,
+     "retorno": 0.008229644462503108,
      "referencia": 0.00834320523721388
     },
     "intl": {
@@ -5839,12 +5716,11 @@
      "referencia": -0.04901336728198602
     }
    },
-   "trocas": 16,
+   "trocas": 18,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 402,
+    "fiis": 249,
+    "smll": 306
    },
    "referencia": -0.03356478807008721
   },
@@ -5853,7 +5729,7 @@
    "de": "2022-04-30",
    "ate": "2022-05-31",
    "parcial": false,
-   "carteira": -0.0023279568333638167,
+   "carteira": -0.0022723555417196255,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0365570599613152,
    "ifix_xfix11": 0.0026270324841985992,
@@ -5881,7 +5757,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010991425100466577,
+     "retorno": 0.011240331870073264,
      "referencia": 0.010345923015313563
     },
     "intl": {
@@ -5892,10 +5768,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 403,
+    "fiis": 249,
+    "smll": 307
    },
    "referencia": -0.0016135903922180786
   },
@@ -5904,8 +5779,8 @@
    "de": "2022-05-31",
    "ate": "2022-06-30",
    "parcial": false,
-   "carteira": -0.019657367331505093,
-   "cobertura": 1,
+   "carteira": -0.01950220723218273,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.1136406045904087,
    "ifix_xfix11": -0.008803559715648168,
    "cdi": 0.010153156089369508,
@@ -5932,7 +5807,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010448711351143556,
+     "retorno": 0.011118279096458942,
      "referencia": 0.010153156089369508
     },
     "intl": {
@@ -5943,10 +5818,9 @@
    },
    "trocas": 5,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 398,
+    "fiis": 250,
+    "smll": 306
    },
    "referencia": -0.0362370443034562
   },
@@ -5955,8 +5829,8 @@
    "de": "2022-06-30",
    "ate": "2022-07-31",
    "parcial": false,
-   "carteira": 0.03462809795280393,
-   "cobertura": 1,
+   "carteira": 0.034724452896979785,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.045263157894736894,
    "ifix_xfix11": 0.006610340461149944,
    "cdi": 0.010348424349291951,
@@ -5983,7 +5857,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010522267051330303,
+     "retorno": 0.010782991864525396,
      "referencia": 0.010348424349291951
     },
     "intl": {
@@ -5994,10 +5868,9 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 400,
+    "fiis": 257,
+    "smll": 310
    },
    "referencia": 0.03546177003521533
   },
@@ -6006,7 +5879,7 @@
    "de": "2022-07-31",
    "ate": "2022-08-31",
    "parcial": false,
-   "carteira": 0.030366399387443156,
+   "carteira": 0.03052209001517604,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06576032225579054,
    "ifix_xfix11": 0.05761344657261658,
@@ -6034,7 +5907,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.012010677213014187,
+     "retorno": 0.012506011064635633,
      "referencia": 0.011693612800063313
     },
     "intl": {
@@ -6045,10 +5918,9 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 394,
+    "fiis": 259,
+    "smll": 306
    },
    "referencia": 0.033453369346028154
   },
@@ -6057,7 +5929,7 @@
    "de": "2022-08-31",
    "ate": "2022-09-30",
    "parcial": false,
-   "carteira": -0.011396431239979935,
+   "carteira": -0.011224695785203728,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.005952943399792021,
    "ifix_xfix11": 0.00489545498835775,
@@ -6085,7 +5957,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01112194958244328,
+     "retorno": 0.01182327890773142,
      "referencia": 0.010719822473548524
     },
     "intl": {
@@ -6096,10 +5968,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 397,
+    "fiis": 261,
+    "smll": 308
    },
    "referencia": -0.008694067553731035
   },
@@ -6108,7 +5979,7 @@
    "de": "2022-09-30",
    "ate": "2022-10-31",
    "parcial": false,
-   "carteira": 0.013636602575807307,
+   "carteira": 0.013915752304258486,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.05344730415179422,
    "ifix_xfix11": 0.00021733315500860328,
@@ -6136,7 +6007,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01050983923207438,
+     "retorno": 0.011505876790746994,
      "referencia": 0.010206758664957682
     },
     "intl": {
@@ -6145,12 +6016,11 @@
      "referencia": 0.031569086651053846
     }
    },
-   "trocas": 10,
+   "trocas": 12,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 404,
+    "fiis": 266,
+    "smll": 316
    },
    "referencia": 0.02690097676036711
   },
@@ -6159,7 +6029,7 @@
    "de": "2022-10-31",
    "ate": "2022-11-30",
    "parcial": false,
-   "carteira": -0.009084791864275788,
+   "carteira": -0.008918252334167725,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.03183236736513606,
    "ifix_xfix11": -0.04153169867455575,
@@ -6187,7 +6057,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010104393179493298,
+     "retorno": 0.010774909690476639,
      "referencia": 0.010206758664957682
     },
     "intl": {
@@ -6198,10 +6068,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 403,
+    "fiis": 270,
+    "smll": 315
    },
    "referencia": -0.012876445532755165
   },
@@ -6210,7 +6079,7 @@
    "de": "2022-11-30",
    "ate": "2022-12-31",
    "parcial": false,
-   "carteira": -0.010380134652247266,
+   "carteira": -0.01014497902114079,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02422177196537112,
    "ifix_xfix11": -0.000027901688400944202,
@@ -6238,7 +6107,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010842825817939826,
+     "retorno": 0.011768325705810248,
      "referencia": 0.011233146856986398
     },
     "intl": {
@@ -6249,10 +6118,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 400,
+    "fiis": 269,
+    "smll": 314
    },
    "referencia": -0.012908562457496168
   },
@@ -6261,7 +6129,7 @@
    "de": "2022-12-31",
    "ate": "2023-01-31",
    "parcial": false,
-   "carteira": 0.018765991041826535,
+   "carteira": 0.016371658378087652,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03671543180745629,
    "ifix_xfix11": -0.016040430674577055,
@@ -6289,7 +6157,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.01177213573440583,
+     "retorno": 0.0031063778054516806,
      "referencia": 0.011233146856986398
     },
     "intl": {
@@ -6298,12 +6166,11 @@
      "referencia": 0.014222222222222136
     }
    },
-   "trocas": 10,
+   "trocas": 12,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 398,
+    "fiis": 269,
+    "smll": 312
    },
    "referencia": 0.012463395721725036
   },
@@ -6312,7 +6179,7 @@
    "de": "2023-01-31",
    "ate": "2023-02-28",
    "parcial": false,
-   "carteira": -0.017566553867833987,
+   "carteira": -0.018068632362759282,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.07911507647487248,
    "ifix_xfix11": -0.0045194495842106885,
@@ -6340,7 +6207,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009069226249648121,
+     "retorno": 0.007353884217662217,
      "referencia": 0.009181412243290277
     },
     "intl": {
@@ -6349,12 +6216,11 @@
      "referencia": 0.004820333041192004
     }
    },
-   "trocas": 2,
+   "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 396,
+    "fiis": 265,
+    "smll": 310
    },
    "referencia": -0.02440115699172346
   },
@@ -6363,7 +6229,7 @@
    "de": "2023-02-28",
    "ate": "2023-03-31",
    "parcial": false,
-   "carteira": -0.006132593095022043,
+   "carteira": -0.006518737481879996,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02629757785467135,
    "ifix_xfix11": -0.016888679991026834,
@@ -6391,7 +6257,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011715147449503194,
+     "retorno": 0.010386335606148137,
      "referencia": 0.01174673194761211
     },
     "intl": {
@@ -6402,10 +6268,9 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 389,
+    "fiis": 269,
+    "smll": 307
    },
    "referencia": -0.004939571503030386
   },
@@ -6414,7 +6279,7 @@
    "de": "2023-03-31",
    "ate": "2023-04-30",
    "parcial": false,
-   "carteira": 0.018027421344050693,
+   "carteira": 0.01815031690741043,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.024469489288252655,
    "ifix_xfix11": 0.035230499536393234,
@@ -6442,7 +6307,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008411847106352344,
+     "retorno": 0.008820500754426974,
      "referencia": 0.009181412243290277
     },
     "intl": {
@@ -6451,12 +6316,11 @@
      "referencia": 0
     }
    },
-   "trocas": 14,
+   "trocas": 17,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 391,
+    "fiis": 269,
+    "smll": 310
    },
    "referencia": 0.01581702064455225
   },
@@ -6465,7 +6329,7 @@
    "de": "2023-04-30",
    "ate": "2023-05-31",
    "parcial": false,
-   "carteira": 0.046533712148218734,
+   "carteira": 0.046516052862728606,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.039048562933597486,
    "ifix_xfix11": 0.054309835107741566,
@@ -6493,7 +6357,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.012307210574917349,
+     "retorno": 0.012119474524477258,
      "referencia": 0.011233146856986398
     },
     "intl": {
@@ -6502,12 +6366,11 @@
      "referencia": 0.015233949945593128
     }
    },
-   "trocas": 0,
+   "trocas": 1,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 392,
+    "fiis": 275,
+    "smll": 308
    },
    "referencia": 0.041211220008464486
   },
@@ -6516,7 +6379,7 @@
    "de": "2023-05-31",
    "ate": "2023-06-30",
    "parcial": false,
-   "carteira": 0.036516086502651854,
+   "carteira": 0.03667697919359133,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.08899275085845093,
    "ifix_xfix11": 0.047075454792829596,
@@ -6544,7 +6407,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010944886120838104,
+     "retorno": 0.011432849598352224,
      "referencia": 0.010719822473548524
     },
     "intl": {
@@ -6555,10 +6418,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 391,
+    "fiis": 274,
+    "smll": 303
    },
    "referencia": 0.04078886358225454
   },
@@ -6567,8 +6429,8 @@
    "de": "2023-06-30",
    "ate": "2023-07-31",
    "parcial": false,
-   "carteira": 0.02602164689122562,
-   "cobertura": 1,
+   "carteira": 0.026427824155960997,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.03310852237890871,
    "ifix_xfix11": 0.013266483272694973,
    "cdi": 0.010719822473548524,
@@ -6595,7 +6457,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010472183379486077,
+     "retorno": 0.011883086529592692,
      "referencia": 0.010719822473548524
     },
     "intl": {
@@ -6606,10 +6468,9 @@
    },
    "trocas": 7,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 395,
+    "fiis": 279,
+    "smll": 308
    },
    "referencia": 0.019350717530279886
   },
@@ -6618,7 +6479,7 @@
    "de": "2023-07-31",
    "ate": "2023-08-31",
    "parcial": false,
-   "carteira": 0.005676184857242543,
+   "carteira": 0.005851435485431322,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.04781687155574399,
    "ifix_xfix11": 0.0048886831520278395,
@@ -6646,7 +6507,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.012062226636805562,
+     "retorno": 0.012717790649325805,
      "referencia": 0.011374956476198017
     },
     "intl": {
@@ -6657,10 +6518,9 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 392,
+    "fiis": 284,
+    "smll": 304
    },
    "referencia": -0.006282417022756567
   },
@@ -6669,7 +6529,7 @@
    "de": "2023-08-31",
    "ate": "2023-09-30",
    "parcial": false,
-   "carteira": -0.005056111747078622,
+   "carteira": -0.004890610056484903,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0074792983705813665,
    "ifix_xfix11": 0.002013813453020985,
@@ -6697,7 +6557,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009955684893873329,
+     "retorno": 0.010607320692685995,
      "referencia": 0.009729017544111374
     },
     "intl": {
@@ -6708,10 +6568,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 386,
+    "fiis": 282,
+    "smll": 303
    },
    "referencia": -0.006650300235125485
   },
@@ -6720,7 +6579,7 @@
    "de": "2023-09-30",
    "ate": "2023-10-31",
    "parcial": false,
-   "carteira": -0.015267289175872995,
+   "carteira": -0.015059325968320873,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.031197525408749427,
    "ifix_xfix11": -0.019749757709798588,
@@ -6748,7 +6607,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009843702644389161,
+     "retorno": 0.010685160421715892,
      "referencia": 0.009975672238483169
     },
     "intl": {
@@ -6759,10 +6618,9 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 386,
+    "fiis": 288,
+    "smll": 304
    },
    "referencia": -0.020340828888755377
   },
@@ -6771,8 +6629,8 @@
    "de": "2023-10-31",
    "ate": "2023-11-30",
    "parcial": false,
-   "carteira": 0.044536459745085716,
-   "cobertura": 1,
+   "carteira": 0.044866904369990135,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.12725779967159268,
    "ifix_xfix11": 0.0066102607979212635,
    "cdi": 0.009159878255821985,
@@ -6799,7 +6657,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008733026191663162,
+     "retorno": 0.009796974950635176,
      "referencia": 0.009159878255821985
     },
     "intl": {
@@ -6810,10 +6668,9 @@
    },
    "trocas": 5,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 384,
+    "fiis": 289,
+    "smll": 305
    },
    "referencia": 0.055460823674766575
   },
@@ -6822,8 +6679,8 @@
    "de": "2023-11-30",
    "ate": "2023-12-31",
    "parcial": false,
-   "carteira": 0.042686963115542764,
-   "cobertura": 1,
+   "carteira": 0.04292727555782703,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.055191389495832244,
    "ifix_xfix11": 0.042457878963406914,
    "cdi": 0.008945247967375058,
@@ -6850,7 +6707,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008407659358768749,
+     "retorno": 0.009151544145727572,
      "referencia": 0.008945247967375058
     },
     "intl": {
@@ -6861,10 +6718,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 382,
+    "fiis": 288,
+    "smll": 304
    },
    "referencia": 0.03569455219097411
   },
@@ -6873,8 +6729,8 @@
    "de": "2023-12-31",
    "ate": "2024-01-31",
    "parcial": false,
-   "carteira": -0.008073699396625672,
-   "cobertura": 1,
+   "carteira": -0.007899416061715004,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.049390290666462056,
    "ifix_xfix11": 0.0066678142071552315,
    "cdi": 0.00966690174365814,
@@ -6901,7 +6757,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010124997352030318,
+     "retorno": 0.010820501633387547,
      "referencia": 0.00966690174365814
     },
     "intl": {
@@ -6912,10 +6768,9 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 383,
+    "fiis": 296,
+    "smll": 302
    },
    "referencia": -0.003936943956419158
   },
@@ -6924,8 +6779,8 @@
    "de": "2024-01-31",
    "ate": "2024-02-29",
    "parcial": false,
-   "carteira": 0.02526115411504036,
-   "cobertura": 1,
+   "carteira": 0.025521936049033064,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.010488100040338733,
    "ifix_xfix11": 0.007946578831321771,
    "cdi": 0.008002004357681836,
@@ -6952,7 +6807,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00789645872826239,
+     "retorno": 0.008775570658711448,
      "referencia": 0.008002004357681836
     },
     "intl": {
@@ -6963,10 +6818,9 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 381,
+    "fiis": 300,
+    "smll": 302
    },
    "referencia": 0.01755968409064423
   },
@@ -6975,8 +6829,8 @@
    "de": "2024-02-29",
    "ate": "2024-03-31",
    "parcial": false,
-   "carteira": 0.014275499084033808,
-   "cobertura": 1,
+   "carteira": 0.014488699246830933,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.007345309381237564,
    "ifix_xfix11": 0.014330357142857242,
    "cdi": 0.008316737660555074,
@@ -7003,7 +6857,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008203492211253716,
+     "retorno": 0.00895163915123905,
      "referencia": 0.008316737660555074
     },
     "intl": {
@@ -7014,10 +6868,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 387,
+    "fiis": 303,
+    "smll": 307
    },
    "referencia": 0.01619833009380732
   },
@@ -7026,8 +6879,8 @@
    "de": "2024-03-31",
    "ate": "2024-04-30",
    "parcial": false,
-   "carteira": -0.01339688496884469,
-   "cobertura": 1,
+   "carteira": -0.013250675797351966,
+   "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.015684066596959756,
    "ifix_xfix11": -0.007734401361442433,
    "cdi": 0.008874331113757794,
@@ -7054,7 +6907,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00902638254919208,
+     "retorno": 0.00963578041693225,
      "referencia": 0.008874331113757794
     },
     "intl": {
@@ -7063,12 +6916,11 @@
      "referencia": -0.005468215994531844
     }
    },
-   "trocas": 14,
+   "trocas": 18,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 385,
+    "fiis": 297,
+    "smll": 304
    },
    "referencia": -0.013035510959914143
   },
@@ -7077,7 +6929,7 @@
    "de": "2024-04-30",
    "ate": "2024-05-31",
    "parcial": false,
-   "carteira": 0.013403498965917618,
+   "carteira": 0.013538335411028876,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.030397123713024943,
    "ifix_xfix11": 0.0001626357639001874,
@@ -7105,7 +6957,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008195943385300719,
+     "retorno": 0.008663659123526068,
      "referencia": 0.008324420253383646
     },
     "intl": {
@@ -7116,10 +6968,9 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 384,
+    "fiis": 306,
+    "smll": 305
    },
    "referencia": 0.0056746799546786315
   },
@@ -7128,7 +6979,7 @@
    "de": "2024-05-31",
    "ate": "2024-06-30",
    "parcial": false,
-   "carteira": 0.02614336472478989,
+   "carteira": 0.026215036614763345,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.014495196359346041,
    "ifix_xfix11": -0.010350822211841582,
@@ -7156,7 +7007,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008284848106772547,
+     "retorno": 0.008478785374147702,
      "referencia": 0.007883369678362895
     },
     "intl": {
@@ -7167,10 +7018,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 375,
+    "fiis": 311,
+    "smll": 296
    },
    "referencia": 0.02395843393126733
   },
@@ -7179,7 +7029,7 @@
    "de": "2024-06-30",
    "ate": "2024-07-31",
    "parcial": false,
-   "carteira": 0.014693481923473974,
+   "carteira": 0.015154754599700396,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.030403721548430074,
    "ifix_xfix11": 0.005213110150478206,
@@ -7207,7 +7057,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008938086625126296,
+     "retorno": 0.010581826444775453,
      "referencia": 0.009071223424248709
     },
     "intl": {
@@ -7216,12 +7066,11 @@
      "referencia": 0.023158638142600774
     }
    },
-   "trocas": 14,
+   "trocas": 18,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 372,
+    "fiis": 315,
+    "smll": 293
    },
    "referencia": 0.016252528485025987
   },
@@ -7230,7 +7079,7 @@
    "de": "2024-07-31",
    "ate": "2024-08-31",
    "parcial": false,
-   "carteira": 0.018659016162222448,
+   "carteira": 0.01893791910105798,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06900999677523378,
    "ifix_xfix11": 0.00855033612895939,
@@ -7258,7 +7107,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009047692095923487,
+     "retorno": 0.010019344280756421,
      "referencia": 0.008675116705918473
     },
     "intl": {
@@ -7269,10 +7118,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 367,
+    "fiis": 324,
+    "smll": 290
    },
    "referencia": 0.025285151747074377
   },
@@ -7281,7 +7129,7 @@
    "de": "2024-08-31",
    "ate": "2024-09-30",
    "parcial": false,
-   "carteira": -0.017165349009992614,
+   "carteira": -0.017034496145672758,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.031447963800904866,
    "ifix_xfix11": -0.02580778241074988,
@@ -7309,7 +7157,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00828213780553888,
+     "retorno": 0.008846547007271166,
      "referencia": 0.00835157409379228
     },
     "intl": {
@@ -7320,10 +7168,9 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 368,
+    "fiis": 324,
+    "smll": 295
    },
    "referencia": -0.017445793563259347
   },
@@ -7332,7 +7179,7 @@
    "de": "2024-09-30",
    "ate": "2024-10-31",
    "parcial": false,
-   "carteira": 0.011459162550190687,
+   "carteira": 0.011409261136678422,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.016896363777933465,
    "ifix_xfix11": -0.030590114247860622,
@@ -7360,7 +7207,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009276939303565435,
+     "retorno": 0.009088953683620355,
      "referencia": 0.009279575755079428
     },
     "intl": {
@@ -7369,12 +7216,11 @@
      "referencia": 0.05368782161234975
     }
    },
-   "trocas": 10,
+   "trocas": 12,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 368,
+    "fiis": 330,
+    "smll": 296
    },
    "referencia": 0.00397477296347876
   },
@@ -7383,7 +7229,7 @@
    "de": "2024-10-31",
    "ate": "2024-11-30",
    "parcial": false,
-   "carteira": 0.01740325537990391,
+   "carteira": 0.01740174011533329,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.031205449073340774,
    "ifix_xfix11": -0.02106501416607387,
@@ -7411,7 +7257,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.008220550636269364,
+     "retorno": 0.00818181183824048,
      "referencia": 0.007929903920274706
     },
     "intl": {
@@ -7422,10 +7268,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 362,
+    "fiis": 326,
+    "smll": 290
    },
    "referencia": 0.007625494772819691
   },
@@ -7434,7 +7279,7 @@
    "de": "2024-11-30",
    "ate": "2024-12-31",
    "parcial": false,
-   "carteira": -0.0039348638653449175,
+   "carteira": -0.003889011917640871,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.04128515369522556,
    "ifix_xfix11": -0.006709526890699924,
@@ -7462,7 +7307,7 @@
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.006791146257828286,
+     "retorno": 0.0069566119821515855,
      "referencia": 0.0093143107189948
     },
     "intl": {
@@ -7471,12 +7316,11 @@
      "referencia": 0.012039220553555774
     }
    },
-   "trocas": 2,
+   "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 364,
+    "fiis": 340,
+    "smll": 289
    },
    "referencia": -0.013066336858679018
   },
@@ -7524,10 +7368,9 @@
    },
    "trocas": 16,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 367,
+    "fiis": 334,
+    "smll": 294
    },
    "referencia": 0.004902202928902513
   },
@@ -7575,10 +7418,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 367,
+    "fiis": 333,
+    "smll": 295
    },
    "referencia": -0.00006965889461617571
   },
@@ -7626,10 +7468,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 367,
+    "fiis": 336,
+    "smll": 296
    },
    "referencia": 0.015453025119066011
   },
@@ -7677,10 +7518,9 @@
    },
    "trocas": 18,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 362,
+    "fiis": 333,
+    "smll": 291
    },
    "referencia": 0.023459626636839162
   },
@@ -7728,10 +7568,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 363,
+    "fiis": 334,
+    "smll": 292
    },
    "referencia": 0.03198582595514492
   },
@@ -7779,10 +7618,9 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 368,
+    "fiis": 335,
+    "smll": 294
    },
    "referencia": 0.007743369264038198
   },
@@ -7830,10 +7668,9 @@
    },
    "trocas": 18,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 368,
+    "fiis": 345,
+    "smll": 299
    },
    "referencia": -0.003264302448954407
   },
@@ -7881,10 +7718,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 367,
+    "fiis": 346,
+    "smll": 298
    },
    "referencia": 0.021016652647510153
   },
@@ -7932,10 +7768,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 357,
+    "fiis": 339,
+    "smll": 286
    },
    "referencia": 0.021855940581905476
   },
@@ -7983,10 +7818,9 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 359,
+    "fiis": 338,
+    "smll": 289
    },
    "referencia": 0.015101806830953737
   },
@@ -8034,10 +7868,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 361,
+    "fiis": 368,
+    "smll": 293
    },
    "referencia": 0.023581349464793174
   },
@@ -8085,10 +7918,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 362,
+    "fiis": 368,
+    "smll": 292
    },
    "referencia": 0.014797042077328005
   },
@@ -8136,10 +7968,9 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 363,
+    "fiis": 363,
+    "smll": 294
    },
    "referencia": 0.034573932606675364
   },
@@ -8187,10 +8018,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 358,
+    "fiis": 365,
+    "smll": 292
    },
    "referencia": 0.007170352360743308
   },
@@ -8238,10 +8068,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 353,
+    "fiis": 360,
+    "smll": 292
    },
    "referencia": -0.015348482159817068
   },
@@ -8289,10 +8118,9 @@
    },
    "trocas": 20,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 350,
+    "fiis": 357,
+    "smll": 293
    },
    "referencia": 0.01436242019146639
   },
@@ -8340,10 +8168,9 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 358,
+    "smll": 290
    },
    "referencia": -0.0016855502674269847
   },
@@ -8391,10 +8218,9 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 346,
+    "fiis": 354,
+    "smll": 345
    },
    "referencia": -0.0019789717355634417
   },
@@ -8442,10 +8268,9 @@
    },
    "trocas": 12,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 347,
+    "fiis": 356,
+    "smll": 346
    },
    "referencia": 0.0037708260052593365
   },
@@ -8493,10 +8318,9 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 341,
+    "fiis": 358,
+    "smll": 340
    },
    "referencia": 0.008912826744108909
   },
@@ -8544,10 +8368,9 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 338,
+    "fiis": 351,
+    "smll": 282
    },
    "referencia": 0.017132257326343978
   },
@@ -8595,10 +8418,9 @@
    },
    "trocas": 10,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 336,
+    "fiis": 347,
+    "smll": 282
    },
    "referencia": -0.03306686847278671
   },
@@ -8646,10 +8468,9 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 0,
-    "fiis": 0,
-    "smll": 0,
-    "reutilizado": true
+    "acoes": 339,
+    "fiis": 353,
+    "smll": 287
    },
    "referencia": 0.03264777763115857
   }
@@ -8657,11 +8478,11 @@
  "metricas": {
   "meses": 179,
   "carteira": {
-   "acumulado": 4.494110950516548,
-   "anualizado": 0.12099083536608624,
-   "volatilidade": 0.08844706413706574,
-   "maior_queda": -0.15587800069894886,
-   "sharpe": 0.27517230043895935
+   "acumulado": 4.521618496566847,
+   "anualizado": 0.12136621652284663,
+   "volatilidade": 0.08914182854211733,
+   "maior_queda": -0.1621848082814178,
+   "sharpe": 0.2776116372329511
   },
   "referencia": {
    "acumulado": 3.31020465158585,
@@ -8691,9 +8512,9 @@
    "maior_queda": 0,
    "sharpe": null
   },
-  "meses_acima_referencia": 99,
+  "meses_acima_referencia": 100,
   "meses_acima_ibov": 96,
-  "meses_acima_cdi": 98
+  "meses_acima_cdi": 99
  },
  "notas": [
   "Simulação: regras atuais aplicadas ao passado, só com dados publicados até cada data (balanços pela data de entrega à CVM).",
@@ -8730,9 +8551,9 @@
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
    "referencia": "CDI",
-   "selecao": 3.022116078382994,
+   "selecao": 3.0875264103130817,
    "indice": 3.0457859497197814,
-   "meses_acima": 61,
+   "meses_acima": 124,
    "meses": 179
   },
   "intl": {

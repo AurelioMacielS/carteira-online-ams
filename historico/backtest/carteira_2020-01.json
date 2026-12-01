@@ -284,7 +284,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 13.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "19.657.463/0001-59",
+     "nome": "XP DEB INCENT IMAB CRÉD PRIV FUNDO INCENTIVADO DE INV FINANCEIRO EM IN",
+     "grupo": "RF crédito privado",
+     "nota": 77.9,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 13.8,
      "alertas": [],
      "preco": null
     }
@@ -379,6 +390,18 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "BCFF11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "XP DEB INCENT IMAB CRÉD PRIV FUNDO INCENTIVADO DE INV FINANCEIRO EM IN",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

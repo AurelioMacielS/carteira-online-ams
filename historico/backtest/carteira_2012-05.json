@@ -220,13 +220,35 @@
    "peso": 48.9,
    "ativos": [
     {
+     "id": "06.077.638/0001-07",
+     "nome": "BRADESCO FIF - CLASSE DE INVESTIMENTO RF CRÉDITO PRIVADO LP PERFORMANC",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 87.8,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 16.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
      "id": "TD:Tesouro Selic 2015",
      "nome": "Tesouro Selic 2015",
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 48.9,
+     "peso": 16.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "10.646.888/0001-98",
+     "nome": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+     "grupo": "RF crédito privado",
+     "nota": 73.1,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 16.3,
      "alertas": [],
      "preco": null
     }

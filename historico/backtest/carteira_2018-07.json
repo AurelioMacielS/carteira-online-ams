@@ -352,6 +352,12 @@
    "tipo": "entra",
    "ativo": "CAML3",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
   }
  ]
 }

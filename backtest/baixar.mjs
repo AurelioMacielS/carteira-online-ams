@@ -9,8 +9,9 @@ import { execFileSync } from "node:child_process";
 export const CACHE = "cache";
 const inicio = process.argv[2] || "2025-01";
 const anoIni = Number(inicio.slice(0, 4));
-const anoAtual = new Date().getUTCFullYear();
-const mesAtual = new Date().getUTCMonth() + 1;
+const hojeBR = new Date(new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }) + "T12:00:00Z");   // data de Brasília
+const anoAtual = hojeBR.getUTCFullYear();
+const mesAtual = hojeBR.getUTCMonth() + 1;
 
 async function baixar(url, destinoZip, { atual = false } = {}) {
   const pasta = path.join(CACHE, path.basename(destinoZip, ".zip"));
@@ -54,6 +55,8 @@ for (let a = anoIni - 1; a <= anoAtual; a++) {
 }
 // fundos: cadastro e cotas diárias (12 meses antes do início até o mês passado)
 tarefas.push([`${CVM}/FI/CAD/DADOS/registro_fundo_classe.zip`, `fi_cad.zip`, true]);
+// até 2020 a CVM guarda as cotas diárias em arquivos anuais (pasta HIST); os mensais só existem de 2021 em diante
+for (let a = anoIni - 1; a <= Math.min(2020, anoAtual); a++) tarefas.push([`${CVM}/FI/DOC/INF_DIARIO/DADOS/HIST/inf_diario_fi_${a}.zip`, `fi_hist_${a}.zip`, false]);
 // a métrica de 12 meses da 1ª formação (fim do mês anterior ao início) precisa de 13 meses antes do início
 for (let k = 13, a, m; ; k--) {
   const d = new Date(Date.UTC(anoIni, Number(inicio.slice(5)) - 1 - k, 1));
@@ -70,6 +73,17 @@ for (let k = 1; k <= 2; k++) {
 }
 
 let falhas = 0;
+// cadastro antigo de fundos (inclui os encerrados antes da Resolução CVM 175): CSV direto, sem zip
+if (anoIni < 2024) try {
+  const pasta = path.join(CACHE, "fi_cad_antigo"), marca = path.join(pasta, ".ok");
+  if (!fs.existsSync(marca) || Date.now() - fs.statSync(marca).mtimeMs > 30 * 864e5) {
+    const r = await fetch(`${CVM}/FI/CAD/DADOS/cad_fi.csv`); if (!r.ok) throw new Error("HTTP " + r.status);
+    fs.mkdirSync(pasta, { recursive: true });
+    fs.writeFileSync(path.join(pasta, "cad_fi.csv"), Buffer.from(await r.arrayBuffer()));
+    fs.writeFileSync(marca, new Date().toISOString());
+    console.log("  ok: cad_fi.csv");
+  }
+} catch (e) { falhas++; console.log("FALHA: cadastro antigo de fundos", String(e)); }
 try { const { baixarTesouro } = await import("../motor/tesouro.mjs"); await baixarTesouro(CACHE); console.log("  ok: Tesouro Direto (preços e taxas)"); }
 catch (e) { falhas++; console.log("FALHA: Tesouro", String(e)); }
 for (const [url, nome, atual] of tarefas) {

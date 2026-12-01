@@ -286,7 +286,18 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 13.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "19.657.463/0001-59",
+     "nome": "XP DEB INCENT IMAB CRÉD PRIV FUNDO INCENTIVADO DE INV FINANCEIRO EM IN",
+     "grupo": "RF crédito privado",
+     "nota": 75.6,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 13.8,
      "alertas": [],
      "preco": null
     }

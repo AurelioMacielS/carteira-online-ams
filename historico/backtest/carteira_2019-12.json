@@ -280,13 +280,24 @@
    "peso": 27.7,
    "ativos": [
     {
+     "id": "24.572.219/0001-23",
+     "nome": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+     "grupo": "RF crédito privado",
+     "nota": 78.3,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 13.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
      "id": "TD:Tesouro Selic 2023",
      "nome": "Tesouro Selic 2023",
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 13.8,
      "alertas": [],
      "preco": null
     }

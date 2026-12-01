@@ -290,13 +290,35 @@
    "peso": 27.7,
    "ativos": [
     {
+     "id": "13.823.084/0001-05",
+     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "grupo": "RF crédito privado",
+     "nota": 83.9,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
      "id": "TD:Tesouro Selic 2025",
      "nome": "Tesouro Selic 2025",
      "grupo": "Tesouro Selic",
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.7,
+     "peso": 9.2,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "41.888.492/0001-80",
+     "nome": "ARX VINSON ADVISORY FIC DE FI FINANCEIRO RENDA FIXA CRÉDITO PRIVADO - ",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 84.8,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.2,
      "alertas": [],
      "preco": null
     }

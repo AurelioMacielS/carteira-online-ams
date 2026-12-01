@@ -226,8 +226,10 @@ export function categoriaFundo(cl, anb = "", nome = "", bench = "") {
 }
 async function carregarFundos() {
   const arq = path.join(CACHE, "fundos.json");
-  const pastas = fs.readdirSync(CACHE).filter((f) => /^fi_diario_\d{6}$/.test(f)).sort();
-  const assinatura = pastas.join("|") + "|" + fs.statSync(path.join(CACHE, "fi_cad", ".ok")).mtimeMs;
+  // cotas diárias: arquivos mensais (2021+) e anuais do histórico da CVM (HIST, até 2020)
+  const pastas = fs.readdirSync(CACHE).filter((f) => /^fi_(diario_\d{6}|hist_\d{4})$/.test(f)).sort();
+  const okDe = (p) => (fs.existsSync(path.join(CACHE, p, ".ok")) ? fs.statSync(path.join(CACHE, p, ".ok")).mtimeMs : 0);
+  const assinatura = "fundos-v2|" + pastas.join("|") + "|" + okDe("fi_cad") + "|" + okDe("fi_cad_antigo");
   if (fs.existsSync(arq)) { const j = JSON.parse(fs.readFileSync(arq, "utf8")); if (j.assinatura === assinatura) return j; }
   const fmt = (c) => c.replace(/\D/g, "").padStart(14, "0").replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, "$1.$2.$3/$4-$5");
   const gestor = {};
@@ -241,18 +243,34 @@ async function carregarFundos() {
     cad[c] = { nome: o.Denominacao_Social, gestor: gestor[o.ID_Registro_Fundo] || "", anb: o.Classificacao_Anbima || "",
       cat: categoriaFundo(o.Classificacao, o.Classificacao_Anbima || "", o.Denominacao_Social || "", o.Indicador_Desempenho || "") };
   }
+  // fundos encerrados antes da Resolução CVM 175 (out/2023) não estão no cadastro novo: vêm do cadastro antigo (cad_fi.csv),
+  // com os mesmos filtros. Sem eles o histórico só teria os fundos que sobreviveram até hoje (viés de sobrevivência).
+  for (const o of await lerCsv(path.join(CACHE, "fi_cad_antigo", "cad_fi.csv"), (o) => ["FI", "FIF"].includes(o.TP_FUNDO) &&
+      o.CONDOM === "Aberto" && o.FUNDO_EXCLUSIVO !== "S" && !["Profissional", "Qualificado"].includes(o.PUBLICO_ALVO) &&
+      ["Renda Fixa", "Referenciado", "Ações", "Multimercado", "Cambial"].includes(o.CLASSE) && !(o.CLASSE_ANBIMA || "").startsWith("Previd") &&
+      !/Mono|FMP|Fechados/.test(o.CLASSE_ANBIMA || "") && !PJ.test(o.DENOM_SOCIAL || ""))) {
+    const c = fmt(o.CNPJ_FUNDO); if (cad[c]) continue;
+    const cl = o.CLASSE === "Referenciado" ? "Renda Fixa" : o.CLASSE;
+    cad[c] = { nome: o.DENOM_SOCIAL, gestor: o.GESTOR || "", anb: o.CLASSE_ANBIMA || "", cat: categoriaFundo(cl, o.CLASSE_ANBIMA || "", o.DENOM_SOCIAL || ""), antigo: true };
+  }
   const series = {};
-  for (const p of pastas) {
-    const f = fs.readdirSync(path.join(CACHE, p)).find((x) => /\.csv$/i.test(x));
+  for (const p of pastas) for (const f of fs.readdirSync(path.join(CACHE, p)).filter((x) => /\.csv$/i.test(x))) {
     let h = null;
     for await (const l of linhas(path.join(CACHE, p, f))) {
       const v = l.split(";"); if (!h) { h = Object.fromEntries(v.map((c, i) => [c, i])); continue; }
-      const c = v[h.CNPJ_FUNDO_CLASSE]; if (!cad[c] || v[h.ID_SUBCLASSE]) continue;
+      // a coluna do CNPJ mudou em out/2023 (CNPJ_FUNDO -> CNPJ_FUNDO_CLASSE); os arquivos antigos não têm ID_SUBCLASSE
+      const c = v[h.CNPJ_FUNDO_CLASSE ?? h.CNPJ_FUNDO]; if (!cad[c] || (h.ID_SUBCLASSE != null && v[h.ID_SUBCLASSE])) continue;
       const q = Number(v[h.VL_QUOTA]); if (!(q > 0)) continue;
       (series[c] ||= []).push([v[h.DT_COMPTC], q, Number(v[h.VL_PATRIM_LIQ]), Number(v[h.NR_COTST])]);
     }
   }
-  for (const s of Object.values(series)) s.sort((a, b) => (a[0] < b[0] ? -1 : 1));
+  // só fundos que algum dia tiveram o porte mínimo do ranking (PL R$ 100 mi e 100 cotistas): os outros nunca entram
+  for (const [c, s] of Object.entries(series)) {
+    if (!s.some((x) => x[2] >= 100e6 && x[3] >= 100)) { delete series[c]; continue; }
+    const vistos = new Set();
+    series[c] = s.sort((a, b) => (a[0] < b[0] ? -1 : 1)).filter((x) => !vistos.has(x[0]) && vistos.add(x[0]));
+  }
+  for (const c of Object.keys(cad)) if (cad[c].antigo && !series[c]) delete cad[c];
   const out = { assinatura, cad, series };
   fs.writeFileSync(arq, JSON.stringify(out));
   return out;

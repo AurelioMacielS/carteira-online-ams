@@ -230,7 +230,29 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 35.4,
+     "peso": 11.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.322.725/0001-07",
+     "nome": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+     "grupo": "RF crédito privado",
+     "nota": 81,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 11.8,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "09.636.393/0001-07",
+     "nome": "BNP PARIBAS MATCH CLASSE DE INVESTIMENTO DE RENDA FIXA REFERENCIADA DI",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 85.7,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 11.8,
      "alertas": [],
      "preco": null
     }
