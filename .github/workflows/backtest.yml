@@ -36,7 +36,7 @@ jobs:
         run: node --max-old-space-size=8192 backtest/perfis.mjs
       - name: Simulação mês a mês
         run: node --max-old-space-size=12288 backtest/rodar.mjs "${{ inputs.inicio }}"
-      - name: Evidência de cada critério (IC: calibração x validação)
+      - name: "Evidência de cada critério (IC, calibração x validação)"
         run: node --max-old-space-size=12288 backtest/fatores.mjs "${{ inputs.inicio }}"
       - name: Custos, IR e frequência de troca
         run: node --max-old-space-size=12288 backtest/simular.mjs
