@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 10.1,
    "ativos": [
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 71.15,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 37.73
-    },
-    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -52,6 +41,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 21.1
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 75.32,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 18.5
     },
     {
      "id": "EZTC3",
@@ -65,17 +65,15 @@
      "preco": 10.350153
     },
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 48.33,
-     "posicao": 29,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 73.61,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 40.39
+     "alertas": [],
+     "preco": 9.7
     },
     {
      "id": "CVCB3",
@@ -83,7 +81,7 @@
      "grupo": "Viagens e Lazer",
      "nota": 67.26,
      "posicao": 7,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 2,
      "alertas": [],
      "preco": 16.59
@@ -171,26 +169,37 @@
      "preco": 13.9
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 76.43,
-     "posicao": 1,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 70.18,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 18.5
+     "preco": 37.73
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 58.12,
-     "posicao": 20,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 62.3,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 9.140502
+     "preco": 21.5
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 64.45,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.566667
     },
     {
      "id": "MRVE3",
@@ -202,17 +211,6 @@
      "peso": 3.3,
      "alertas": [],
      "preco": 6.37
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 68.58,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 9.7
     }
    ]
   },
@@ -267,18 +265,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "CMIG4",
-   "motivo": "alertas: P/L < 3: lucro possivelmente não recorrente; DY > 15%: provável dividendo extraordinário"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "CVCB3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

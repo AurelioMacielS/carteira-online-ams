@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -136,6 +136,17 @@
    "peso": 40,
    "ativos": [
     {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.64,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 91.95
+    },
+    {
      "id": "BRCR11",
      "nome": "BRCR11",
      "grupo": "Lajes corporativas",
@@ -180,17 +191,6 @@
       "inadimplência > 5%"
      ],
      "preco": 88.74
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 54.89,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 120.65
     }
    ]
   },

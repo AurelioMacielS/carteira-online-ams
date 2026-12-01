@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -46,15 +46,26 @@
      "preco": 11.5
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 65.35,
-     "posicao": 11,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 68.72,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 11
+     "preco": 4.93
+    },
+    {
+     "id": "ALOS3",
+     "nome": "ALOS3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 68.43,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 28.35
     },
     {
      "id": "JHSF3",
@@ -66,17 +77,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 7.67
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 68.72,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 4.93
     },
     {
      "id": "ABEV3",
@@ -168,6 +168,17 @@
      "preco": 16.38
     },
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 65.64,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 11
+    },
+    {
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
@@ -199,23 +210,12 @@
      "grupo": "Tecidos e Vestuário",
      "nota": 68.07,
      "posicao": 6,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 1,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
      "preco": 20.4
-    },
-    {
-     "id": "SHUL4",
-     "nome": "SHUL4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 68.01,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 1,
-     "alertas": [],
-     "preco": 5.11
     }
    ]
   },
@@ -235,6 +235,28 @@
      "preco": 9.63
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 63.08,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 80.32
+    },
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 43.22,
+     "posicao": 31,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 117
+    },
+    {
      "id": "GGRC11",
      "nome": "GGRC11",
      "grupo": "Logística",
@@ -246,37 +268,15 @@
      "preco": 9.92
     },
     {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 65.9,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 7.52
-    },
-    {
      "id": "VGHF11",
      "nome": "VGHF11",
      "grupo": "Híbrido/renda urbana",
      "nota": 65.05,
      "posicao": 3,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 7.08
-    },
-    {
-     "id": "VILG11",
-     "nome": "VILG11",
-     "grupo": "Logística",
-     "nota": 63.31,
-     "posicao": 4,
      "situacao": "vaga",
      "peso": 8,
      "alertas": [],
-     "preco": 94.97
+     "preco": 7.08
     }
    ]
   },
@@ -324,17 +324,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 64.11,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 123
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -355,6 +344,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 71.36
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 64.11,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 123
     },
     {
      "id": "AIRB34",
@@ -409,7 +409,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "SHUL4",
+   "ativo": "VULC3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -421,7 +421,7 @@
   {
    "segmento": "FIIs",
    "tipo": "entra",
-   "ativo": "VILG11",
+   "ativo": "VGHF11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -65,15 +65,15 @@
      "preco": 8.701235
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 68.67,
-     "posicao": 10,
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 67.88,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 16.506464
+     "preco": 13.7
     },
     {
      "id": "SBSP3",
@@ -165,17 +165,6 @@
      "preco": 14.9
     },
     {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 66.26,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 22.02
-    },
-    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -187,6 +176,28 @@
      "preco": 21.12
     },
     {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 75.07,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 33.13
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 66.26,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 22.02
+    },
+    {
      "id": "GOAU4",
      "nome": "GOAU4",
      "grupo": "Siderurgia e Metalurgia",
@@ -196,17 +207,6 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 16.14
-    },
-    {
-     "id": "ESTC3",
-     "nome": "ESTC3",
-     "grupo": "Diversos",
-     "nota": 67.13,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 28.15
     }
    ]
   },

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "nome": "Ações",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 73.17,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.76
+    },
     {
      "id": "GMAT3",
      "nome": "GMAT3",
@@ -77,17 +88,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 31.68
-    },
-    {
-     "id": "ISAE4",
-     "nome": "ISAE4",
-     "grupo": "Energia Elétrica",
-     "nota": 73.17,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 24.76
     }
    ]
   },
@@ -157,15 +157,28 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "CSED3",
-     "nome": "CSED3",
-     "grupo": "Diversos",
-     "nota": 67.51,
-     "posicao": 7,
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 71.96,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 3.7
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 67.15,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 4.44
+     "preco": 11.03
     },
     {
      "id": "FIQE3",
@@ -190,19 +203,6 @@
      "preco": 20.47
     },
     {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 71.96,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 3.7
-    },
-    {
      "id": "KEPL3",
      "nome": "KEPL3",
      "grupo": "Máquinas e Equipamentos",
@@ -220,6 +220,17 @@
    "peso": 21.7,
    "ativos": [
     {
+     "id": "JSAF11",
+     "nome": "JSAF11",
+     "grupo": "Fundo de fundos",
+     "nota": 71.97,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 6.77
+    },
+    {
      "id": "CPTS11",
      "nome": "CPTS11",
      "grupo": "Papel (CRI)",
@@ -231,15 +242,15 @@
      "preco": 7
     },
     {
-     "id": "JSAF11",
-     "nome": "JSAF11",
-     "grupo": "Fundo de fundos",
-     "nota": 71.97,
-     "posicao": 2,
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 67.55,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 6.77
+     "preco": 8.12
     },
     {
      "id": "GGRC11",
@@ -253,28 +264,15 @@
      "preco": 8.48
     },
     {
-     "id": "HSLG11",
-     "nome": "HSLG11",
-     "grupo": "Logística",
-     "nota": 63.57,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "desconto > 30%: investigar motivo"
-     ],
-     "preco": 71.8
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 67.55,
-     "posicao": 3,
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 64.08,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 4.3,
      "alertas": [],
-     "preco": 8.12
+     "preco": 104.98
     }
    ]
   },
@@ -372,6 +370,17 @@
    "peso": 10.8,
    "ativos": [
     {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 61.49,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 23.33
+    },
+    {
      "id": "M1TA34",
      "nome": "M1TA34",
      "grupo": "Tecnologia",
@@ -383,15 +392,15 @@
      "preco": 119.78
     },
     {
-     "id": "NVDC34",
-     "nome": "NVDC34",
-     "grupo": "Tecnologia",
-     "nota": 61.49,
-     "posicao": 6,
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 43.75,
+     "posicao": 37,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
-     "preco": 23.33
+     "preco": 183.5
     },
     {
      "id": "BOAC34",
@@ -414,17 +423,6 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 161.19
-    },
-    {
-     "id": "FCXO34",
-     "nome": "FCXO34",
-     "grupo": "Mineração",
-     "nota": 74.79,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 113.51
     }
    ]
   }
@@ -439,25 +437,13 @@
   {
    "segmento": "FIIs",
    "tipo": "entra",
-   "ativo": "RBVA11",
+   "ativo": "KNCR11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",
    "ativo": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "sai",
-   "ativo": "N1EM34",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "entra",
-   "ativo": "FCXO34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

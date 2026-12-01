@@ -101,12 +101,16 @@ test("carteira: troca por destaque só com 10+ pontos de vantagem", () => {
   const c3 = carteira(resultado({ acoes: forte }), c1);
   assert.ok(nomes(c3, "acoes").includes("NOVO") && !nomes(c3, "acoes").includes("E1"));
 });
-test("carteira: ativo que cai para fora do top 10 sai", () => {
+test("carteira: faixa de tolerância — entre o 11º e o 30º fica; abaixo do 30º sai", () => {
   const c1 = carteira(resultado({ acoes: base() }));
-  const l = base().filter((a) => a.papel !== "C1"); l.push(ativo("C1", 1, "S3"));   // C1 vai para a 12ª posição
+  const l = base().filter((a) => a.papel !== "C1"); l.push(ativo("C1", 1, "S3"));   // C1 vai para a 12ª posição: continua
   const c2 = carteira(resultado({ acoes: l }), c1);
-  assert.ok(!nomes(c2, "acoes").includes("C1"));
-  assert.ok(c2.mudancas.some((m) => m.ativo === "C1" && m.motivo.includes("fora do top")));
+  // no 12º lugar ainda está dentro do top 30: não sai por posição (pode sair por "destaque", se outro tiver 10+ pontos a mais)
+  assert.ok(!c2.mudancas.some((m) => m.ativo === "C1" && m.motivo.includes("fora do top")), "não sai por posição");
+  const muitos = [...base().filter((a) => a.papel !== "C1"), ...Array.from({ length: 25 }, (_, i) => ativo("X" + i, 34 - i, "SX" + i)), ativo("C1", 1, "S3")];
+  const c3 = carteira(resultado({ acoes: muitos }), c1);                          // C1 vai para a 37ª posição: sai
+  assert.ok(!nomes(c3, "acoes").includes("C1"));
+  assert.ok(c3.mudancas.some((m) => m.ativo === "C1" && m.motivo.includes("fora do top 30")));
 });
 test("carteira: um ativo não aparece em dois segmentos e fica reservado ao segmento de origem", () => {
   const small = [ativo("A1", 99, "S1"), ativo("SM1", 80, "T1"), ativo("SM2", 70, "T2"), ativo("SM3", 60, "T3"), ativo("SM4", 50, "T4"), ativo("SM5", 40, "T5"), ativo("SM6", 30, "T6")];

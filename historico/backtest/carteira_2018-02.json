@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 77.42,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 35.2
+    },
+    {
      "id": "SAPR4",
      "nome": "SAPR4",
      "grupo": "Água e Saneamento",
@@ -45,37 +56,17 @@
      "preco": 3.536667
     },
     {
-     "id": "TRPL4",
-     "nome": "TRPL4",
-     "grupo": "Energia Elétrica",
-     "nota": 83.03,
-     "posicao": 2,
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 70.56,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [],
-     "preco": 16.8125
-    },
-    {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 77.42,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 35.2
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 71.54,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 29.25
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 53.85
     },
     {
      "id": "MDIA3",
@@ -87,6 +78,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 57.27
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 83.03,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 16.8125
     }
    ]
   },
@@ -94,17 +96,6 @@
    "nome": "Bancos e seguros",
    "peso": 7.9,
    "ativos": [
-    {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 48.75,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 31.11
-    },
     {
      "id": "BRSR6",
      "nome": "BRSR6",
@@ -148,6 +139,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 26.88
+    },
+    {
+     "id": "IRBR3",
+     "nome": "IRBR3",
+     "grupo": "Previdência e Seguros",
+     "nota": 67.5,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 12.516667
     }
    ]
   },
@@ -167,15 +169,26 @@
      "preco": 33.17
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 65.86,
-     "posicao": 9,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 67.08,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 20.15
+     "preco": 29.25
+    },
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 61.12,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 30
     },
     {
      "id": "FESA4",
@@ -189,28 +202,15 @@
      "preco": 5.8725
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 75.26,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/EBITDA > 3,5"
-     ],
-     "preco": 12.972185
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 66.64,
-     "posicao": 8,
+     "id": "ALUP11",
+     "nome": "ALUP11",
+     "grupo": "Energia Elétrica",
+     "nota": 57.09,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 30.59
+     "preco": 17.836538
     }
    ]
   },

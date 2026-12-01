@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,15 +33,41 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "ISAE4",
-     "nome": "ISAE4",
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 62.89,
+     "posicao": 21,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "F-Score ≤ 2: fundamentos piorando"
+     ],
+     "preco": 10.16
+    },
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 79.5,
-     "posicao": 1,
+     "nota": 65.74,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 10.95
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 77.1,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.99
+     "preco": 24.75
     },
     {
      "id": "VBBR3",
@@ -64,28 +90,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 21.26
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 75.84,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 5.56
-    },
-    {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 61.48,
-     "posicao": 23,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 5.13
     }
    ]
   },
@@ -155,37 +159,15 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 79.78,
-     "posicao": 1,
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 66.39,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 35.92
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 76.78,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 24.75
-    },
-    {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 64.65,
-     "posicao": 18,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 8.41
+     "preco": 35.66
     },
     {
      "id": "FIQE3",
@@ -197,6 +179,28 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 3.91
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 79.78,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 35.92
+    },
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 71.56,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 16.19
     },
     {
      "id": "POMO4",
@@ -377,26 +381,15 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 64.13,
-     "posicao": 3,
+     "id": "AMZO34",
+     "nome": "AMZO34",
+     "grupo": "Comércio (varejo)",
+     "nota": 53.66,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
-     "preco": 114.8
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 52.67,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 109.02
+     "preco": 52.36
     },
     {
      "id": "NVDC34",
@@ -430,6 +423,17 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 139.5
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 64.13,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 114.8
     }
    ]
   }

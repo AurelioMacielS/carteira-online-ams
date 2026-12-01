@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -161,15 +161,26 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 78.5,
-     "posicao": 3,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 57.2,
+     "posicao": 22,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 6.43
+     "preco": 17.84
+    },
+    {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 63.04,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 26.86
     },
     {
      "id": "HGTX3",
@@ -196,17 +207,6 @@
      "preco": 13.05
     },
     {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 64.33,
-     "posicao": 14,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 4.545
-    },
-    {
      "id": "MULT3",
      "nome": "MULT3",
      "grupo": "Exploração de Imóveis",
@@ -223,6 +223,17 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.64,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 91.95
+    },
     {
      "id": "BRCR11",
      "nome": "BRCR11",
@@ -268,17 +279,6 @@
       "inadimplência > 5%"
      ],
      "preco": 88.74
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 54.89,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 120.65
     }
    ]
   },

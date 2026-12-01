@@ -1,0 +1,119 @@
+{
+ "gerado_em": "2026-12-01",
+ "periodo": [
+  "2012-01",
+  "2026-11"
+ ],
+ "aleatorias": {
+  "n": 300,
+  "regra": "mesmos elegíveis, filtros, limites de diversificação, pesos e revisão trimestral; só a escolha dentro de cada segmento é sorteada",
+  "sem_custos": {
+   "oficial": 5.18890239899467,
+   "p5": 3.1939675744418157,
+   "p25": 3.6979721200866837,
+   "p50": 4.034545176120399,
+   "p75": 4.4730036975439855,
+   "p95": 5.354387516944725,
+   "media": 4.108806255160753,
+   "percentil": 0.94
+  },
+  "com_custos": {
+   "oficial": 4.137343957386529,
+   "p5": 2.2318125436828047,
+   "p25": 2.619229948558703,
+   "p50": 2.8263111678094397,
+   "p75": 3.1475935303529132,
+   "p95": 3.6909813504043294,
+   "media": 2.893997990226858,
+   "percentil": 0.99
+  }
+ },
+ "zonas": [
+  {
+   "id": "z10",
+   "nome": "Sai abaixo do top 10, revisão trimestral (regra anterior)",
+   "sem_custos": 4.925526273421238,
+   "acumulado": 3.7763109032460225,
+   "anualizado": 0.1105184036347171,
+   "volatilidade": 0.09003829016458297,
+   "maior_queda": -0.15855840810923494,
+   "final_liquido": 469636.20107402414,
+   "giro_anual": 1.4468331297187405,
+   "custos": 8822.609649384454,
+   "ir_pago": 73262.81447380561
+  },
+  {
+   "id": "z20",
+   "nome": "Sai só abaixo do top 20, revisão trimestral",
+   "sem_custos": 4.921977102950518,
+   "acumulado": 4.005466051575763,
+   "anualizado": 0.11401268335520442,
+   "volatilidade": 0.08792477103388562,
+   "maior_queda": -0.16448736528418273,
+   "final_liquido": 492328.3978936315,
+   "giro_anual": 1.3081551635918096,
+   "custos": 7728.718874898389,
+   "ir_pago": 75638.98991270956
+  },
+  {
+   "id": "z30",
+   "nome": "Sai só abaixo do top 30, revisão trimestral",
+   "sem_custos": 5.18890239899467,
+   "acumulado": 4.137343957386529,
+   "anualizado": 0.11595654433323688,
+   "volatilidade": 0.08731130360251298,
+   "maior_queda": -0.16447501456123415,
+   "final_liquido": 505951.13437106047,
+   "giro_anual": 1.2940070667226264,
+   "custos": 7580.5378216100435,
+   "ir_pago": 78367.76486591081
+  },
+  {
+   "id": "z20s",
+   "nome": "Sai só abaixo do top 20, revisão semestral (jan/jul)",
+   "sem_custos": 4.604961703527442,
+   "acumulado": 3.003688965907533,
+   "anualizado": 0.09745924685992757,
+   "volatilidade": 0.0886785918116511,
+   "maior_queda": -0.16657109702246642,
+   "final_liquido": 392657.06166451966,
+   "giro_anual": 0.8639694938707239,
+   "custos": 3959.7525499811723,
+   "ir_pago": 59077.347081793676
+  }
+ ],
+ "zona_escolhida": "z30",
+ "preguicosa": {
+  "regra": "perfil Moderado só com BOVA11 (ações e bancos), SMAL11, IFIX (−0,3% a.a.), IVVB11 e CDI; revisão trimestral",
+  "sem_custos": {
+   "acumulado": 3.834478163608635,
+   "anualizado": 0.11141994376248965,
+   "volatilidade": 0.08281917253463189,
+   "maior_queda": -0.15471089184549558,
+   "final_liquido": 483447.8163608629,
+   "custos": 0,
+   "ir_pago": 0,
+   "giro_anual": 0.12393722546687061
+  },
+  "com_custos": {
+   "acumulado": 3.4032313053158205,
+   "anualizado": 0.1044800251032425,
+   "volatilidade": 0.08242591715280802,
+   "maior_queda": -0.15515256562236668,
+   "final_liquido": 408922.1509446849,
+   "custos": 543.9186369220961,
+   "ir_pago": 23159.544048080737,
+   "giro_anual": 0.12280397192138247
+  }
+ },
+ "resumo": {
+  "carteira_sem_custos": 5.18890239899467,
+  "carteira_com_custos": 4.137343957386529,
+  "carteira_liquida_final": 505951.13437106047,
+  "preguicosa_com_custos": 3.4032313053158205,
+  "preguicosa_liquida_final": 408922.1509446849,
+  "cdi_bruto": 3.0457859497197814,
+  "cdi_liquido": 2.588918057261814,
+  "giro_atual": 1.2940070667226264
+ }
+}

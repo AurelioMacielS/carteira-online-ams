@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -60,7 +60,7 @@
      "grupo": "Energia Elétrica",
      "nota": 63.09,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 2,
      "alertas": [],
      "preco": 11.24
@@ -376,12 +376,6 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "VIVT3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
    "ativo": "ROMI3",
    "motivo": "saiu do ranking"
   },
@@ -390,12 +384,6 @@
    "tipo": "sai",
    "ativo": "MILS3",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "CMIG4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,17 +33,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "ROMI3",
-     "nome": "ROMI3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 60.24,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 16.72
-    },
-    {
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
@@ -66,6 +55,19 @@
      "preco": 4.72
     },
     {
+     "id": "VIVT3",
+     "nome": "VIVT3",
+     "grupo": "Telecomunicações",
+     "nota": 49.62,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 20
+    },
+    {
      "id": "GGBR4",
      "nome": "GGBR4",
      "grupo": "Siderurgia e Metalurgia",
@@ -77,17 +79,15 @@
      "preco": 23.97
     },
     {
-     "id": "VIVT3",
-     "nome": "VIVT3",
-     "grupo": "Telecomunicações",
-     "nota": 49.62,
-     "posicao": 8,
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 60.24,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 20
+     "alertas": [],
+     "preco": 16.72
     }
    ]
   },
@@ -172,19 +172,6 @@
      "preco": 8.32
     },
     {
-     "id": "MTRE3",
-     "nome": "MTRE3",
-     "grupo": "Construção Civil",
-     "nota": 32.5,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [
-      "Dív.líq/EBITDA > 3,5"
-     ],
-     "preco": 5.55
-    },
-    {
      "id": "SHUL4",
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
@@ -205,6 +192,19 @@
      "peso": 1,
      "alertas": [],
      "preco": 6.99
+    },
+    {
+     "id": "MTRE3",
+     "nome": "MTRE3",
+     "grupo": "Construção Civil",
+     "nota": 32.5,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 1,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 5.55
     }
    ]
   },
@@ -212,6 +212,17 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
+    {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 54.65,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 125.3
+    },
     {
      "id": "BRCO11",
      "nome": "BRCO11",
@@ -224,28 +235,6 @@
      "preco": 113
     },
     {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 59.44,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 87.03
-    },
-    {
-     "id": "VILG11",
-     "nome": "VILG11",
-     "grupo": "Logística",
-     "nota": 56.61,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 97.72
-    },
-    {
      "id": "BCFF11",
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
@@ -255,6 +244,17 @@
      "peso": 8,
      "alertas": [],
      "preco": 67.5
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.44,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 87.03
     },
     {
      "id": "IRDM11",
@@ -392,7 +392,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "VIVT3",
+   "ativo": "ROMI3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -403,8 +403,20 @@
   },
   {
    "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "PARD3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "CAML3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "MTRE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

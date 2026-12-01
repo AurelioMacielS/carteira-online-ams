@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -77,15 +77,15 @@
      "preco": 14.69
     },
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 68.07,
-     "posicao": 11,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 72.68,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 4.37
+     "preco": 21.39
     }
    ]
   },
@@ -157,6 +157,17 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 62.8,
+     "posicao": 21,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 4.37
+    },
+    {
      "id": "BMOB3",
      "nome": "BMOB3",
      "grupo": "Tecnologia",
@@ -199,17 +210,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 19.8
-    },
-    {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 69.53,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 24.4
     }
    ]
   },
@@ -240,6 +240,17 @@
      "preco": 84.22
     },
     {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 72.89,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 72.43
+    },
+    {
      "id": "MALL11",
      "nome": "MALL11",
      "grupo": "Shoppings",
@@ -249,17 +260,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 116.73
-    },
-    {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 65.53,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 101.8
     },
     {
      "id": "HFOF11",

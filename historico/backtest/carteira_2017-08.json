@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,39 +32,26 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 78.88,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 3.533333
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 57.35,
-     "posicao": 24,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 32.8
-    },
-    {
-     "id": "TRPL4",
-     "nome": "TRPL4",
+     "id": "TAEE11",
+     "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 77.26,
-     "posicao": 4,
+     "nota": 62.99,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 17.5
+     "alertas": [],
+     "preco": 23.22
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 57.73,
+     "posicao": 23,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 21.49
     },
     {
      "id": "MPLU3",
@@ -78,15 +65,28 @@
      "preco": 39.79
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 76.93,
-     "posicao": 5,
+     "id": "SAPR4",
+     "nome": "SAPR4",
+     "grupo": "Água e Saneamento",
+     "nota": 78.88,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 26.44
+     "preco": 3.533333
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 67.93,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 46.71
     }
    ]
   },
@@ -169,6 +169,17 @@
      "preco": 25.59
     },
     {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 63.91,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 32.8
+    },
+    {
      "id": "MRVE3",
      "nome": "MRVE3",
      "grupo": "Construção Civil",
@@ -191,26 +202,15 @@
      "preco": 35.65
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 71.82,
-     "posicao": 4,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 75.02,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 23.22
-    },
-    {
-     "id": "SMTO3",
-     "nome": "SMTO3",
-     "grupo": "Alimentos Processados",
-     "nota": 66.97,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 17.56
+     "preco": 26.44
     }
    ]
   },

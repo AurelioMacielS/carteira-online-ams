@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,19 +44,6 @@
      "preco": 17.31
     },
     {
-     "id": "LOGG3",
-     "nome": "LOGG3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 68.94,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 26.75
-    },
-    {
      "id": "TIMS3",
      "nome": "TIMS3",
      "grupo": "Telecomunicações",
@@ -79,6 +66,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 31.84
+    },
+    {
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 73.08,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 17.58
     },
     {
      "id": "ENAT3",
@@ -163,6 +161,19 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 74.29,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 102.5
+    },
+    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
@@ -185,17 +196,6 @@
      "preco": 4.49
     },
     {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 82.03,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 14.13
-    },
-    {
      "id": "ALUP11",
      "nome": "ALUP11",
      "grupo": "Energia Elétrica",
@@ -207,17 +207,15 @@
      "preco": 27.355769
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 74.29,
-     "posicao": 7,
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 82.03,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 102.5
+     "alertas": [],
+     "preco": 14.13
     }
    ]
   },

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -59,6 +59,19 @@
      "preco": 27.5
     },
     {
+     "id": "KLBN11",
+     "nome": "KLBN11",
+     "grupo": "Madeira e Papel",
+     "nota": 45.2,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 17.81
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -70,19 +83,6 @@
       "receita caiu em 5 anos"
      ],
      "preco": 14.96
-    },
-    {
-     "id": "KLBN11",
-     "nome": "KLBN11",
-     "grupo": "Madeira e Papel",
-     "nota": 45.2,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 2.8,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 17.81
     }
    ]
   },
@@ -284,21 +284,15 @@
    "motivo": "saiu do ranking"
   },
   {
-   "segmento": "Ações",
+   "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "MOVI3",
+   "ativo": "GUAR3",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "KLBN11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "GUAR3",
+   "ativo": "MOVI3",
    "motivo": "saiu do ranking"
   },
   {

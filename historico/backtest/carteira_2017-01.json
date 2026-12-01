@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,6 +43,17 @@
      "preco": 20.74
     },
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 62.11,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.91139
+    },
+    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -54,15 +65,17 @@
      "preco": 17.58
     },
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
+     "id": "SBSP3",
+     "nome": "SBSP3",
      "grupo": "Água e Saneamento",
-     "nota": 78.45,
-     "posicao": 1,
-     "situacao": "vaga",
+     "nota": 52.13,
+     "posicao": 25,
+     "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
-     "preco": 3.583333
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 5.758
     },
     {
      "id": "BRML3",
@@ -74,19 +87,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 9.958333
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 68.35,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 19.25
     }
    ]
   },
@@ -156,17 +156,6 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 66.53,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 18.67
-    },
-    {
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
@@ -178,15 +167,15 @@
      "preco": 20.76
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 74.22,
-     "posicao": 2,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 66.53,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 10.94
+     "preco": 18.67
     },
     {
      "id": "ENBR3",
@@ -194,21 +183,34 @@
      "grupo": "Energia Elétrica",
      "nota": 65.35,
      "posicao": 9,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 13.4
     },
     {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 58.32,
-     "posicao": 11,
-     "situacao": "vaga",
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 63.33,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 19.25
+    },
+    {
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 74.22,
+     "posicao": 2,
+     "situacao": "destaque",
      "peso": 3.3,
      "alertas": [],
-     "preco": 8.013333
+     "preco": 10.94
     }
    ]
   },
@@ -278,26 +280,8 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "EZTC3",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "WEGE3",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
    "ativo": "CGAS5",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "SAPR4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",
@@ -306,34 +290,16 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "QUAL3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "HGTX3",
-   "motivo": "caiu para #13 (fora do top 11)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "CPLE6",
-   "motivo": "caiu para #17 (fora do top 11)"
+   "motivo": "substituído por MRVE3 (nota 74.22 vs 56.91)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "ENBR3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "TOTS3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "ativo": "MRVE3",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

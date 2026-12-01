@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,17 +43,6 @@
      "preco": 16.8
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 71.42,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 30.383333
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -65,15 +54,15 @@
      "preco": 19.15
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 73.82,
-     "posicao": 3,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 71.42,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 22.385
+     "preco": 30.383333
     },
     {
      "id": "TRPL4",
@@ -85,6 +74,17 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 8.475
+    },
+    {
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 73.82,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 22.385
     }
    ]
   },
@@ -176,17 +176,6 @@
      "preco": 8.233929
     },
     {
-     "id": "LIGT3",
-     "nome": "LIGT3",
-     "grupo": "Energia Elétrica",
-     "nota": 57.54,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 18
-    },
-    {
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
@@ -196,6 +185,17 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 12.466667
+    },
+    {
+     "id": "LIGT3",
+     "nome": "LIGT3",
+     "grupo": "Energia Elétrica",
+     "nota": 57.54,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 18
     },
     {
      "id": "UCAS3",

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -224,19 +224,6 @@
      "preco": 103
     },
     {
-     "id": "MCCI11",
-     "nome": "MCCI11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.19,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 97.82
-    },
-    {
      "id": "HSML11",
      "nome": "HSML11",
      "grupo": "Shoppings",
@@ -248,6 +235,19 @@
       "inadimplência > 5%"
      ],
      "preco": 80.51
+    },
+    {
+     "id": "MCCI11",
+     "nome": "MCCI11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.19,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 97.82
     },
     {
      "id": "HGRU11",

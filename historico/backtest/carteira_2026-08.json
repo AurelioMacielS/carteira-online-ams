@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "nome": "Ações",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 71.13,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 26.89
+    },
     {
      "id": "GMAT3",
      "nome": "GMAT3",
@@ -75,21 +86,10 @@
      "grupo": "Tecnologia",
      "nota": 75.34,
      "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 23.8
-    },
-    {
-     "id": "SUZB3",
-     "nome": "SUZB3",
-     "grupo": "Madeira e Papel",
-     "nota": 72.56,
-     "posicao": 4,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 43.32
+     "preco": 23.8
     }
    ]
   },
@@ -159,39 +159,41 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "CSED3",
-     "nome": "CSED3",
-     "grupo": "Diversos",
-     "nota": 71.68,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 4.5
-    },
-    {
-     "id": "FIQE3",
-     "nome": "FIQE3",
-     "grupo": "Telecomunicações",
-     "nota": 75.2,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 5.4
-    },
-    {
-     "id": "SBSP3",
-     "nome": "SBSP3",
-     "grupo": "Água e Saneamento",
-     "nota": 73.72,
-     "posicao": 3,
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 69.48,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
+      "DY > 15%: provável dividendo extraordinário"
      ],
-     "preco": 27.7
+     "preco": 5.31
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 68.99,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 10.67
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 61.44,
+     "posicao": 28,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 39.66
     },
     {
      "id": "RDOR3",
@@ -205,15 +207,15 @@
      "preco": 34.64
     },
     {
-     "id": "EUCA4",
-     "nome": "EUCA4",
-     "grupo": "Madeira e Papel",
-     "nota": 72.62,
-     "posicao": 4,
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 75.2,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 23
+     "preco": 5.4
     }
    ]
   },
@@ -221,30 +223,6 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 64.93,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 7.52
-    },
-    {
-     "id": "VGHF11",
-     "nome": "VGHF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 63.39,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 5.86
-    },
     {
      "id": "TRXF11",
      "nome": "TRXF11",
@@ -266,6 +244,28 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 7.17
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 64.93,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 7.52
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 71.67,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 8.94
     },
     {
      "id": "GARE11",
@@ -365,17 +365,6 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 63.34,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 100.03
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -385,6 +374,17 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 21.18
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 63.34,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 100.03
     },
     {
      "id": "JPMC34",
@@ -432,7 +432,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "SUZB3",
+   "ativo": "BMOB3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

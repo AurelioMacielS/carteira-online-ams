@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,6 +43,30 @@
      "preco": 28.6
     },
     {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 73.99,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 49.14
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 68.24,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 17
+    },
+    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -67,28 +91,6 @@
       "DY > 15%: provável dividendo extraordinário"
      ],
      "preco": 16.582679
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 73.83,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 24.55
-    },
-    {
-     "id": "CCRO3",
-     "nome": "CCRO3",
-     "grupo": "Transporte",
-     "nota": 67.51,
-     "posicao": 14,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 11.96
     }
    ]
   },
@@ -96,6 +98,17 @@
    "nome": "Bancos e seguros",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "IRBR3",
+     "nome": "IRBR3",
+     "grupo": "Previdência e Seguros",
+     "nota": 32.5,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 15.766667
+    },
     {
      "id": "ITSA4",
      "nome": "ITSA4",
@@ -141,17 +154,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 18.76
-    },
-    {
-     "id": "IRBR3",
-     "nome": "IRBR3",
-     "grupo": "Previdência e Seguros",
-     "nota": 32.5,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 15.766667
     }
    ]
   },
@@ -171,6 +173,39 @@
      "preco": 16.6
     },
     {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 63.07,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 27.33
+    },
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 59.26,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 5.2025
+    },
+    {
+     "id": "ALUP11",
+     "nome": "ALUP11",
+     "grupo": "Energia Elétrica",
+     "nota": 59.57,
+     "posicao": 18,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 16.740385
+    },
+    {
      "id": "SLCE3",
      "nome": "SLCE3",
      "grupo": "Agropecuária",
@@ -180,41 +215,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 18.480921
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 72.93,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 24.35
-    },
-    {
-     "id": "ECOR3",
-     "nome": "ECOR3",
-     "grupo": "Transporte",
-     "nota": 71.19,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 9.95
-    },
-    {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 67.69,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 19.1
     }
    ]
   },

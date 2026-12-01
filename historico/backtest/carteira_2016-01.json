@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,6 +43,17 @@
      "preco": 22.166667
     },
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 68.51,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 16.75
+    },
+    {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
@@ -65,26 +76,15 @@
      "preco": 13.95
     },
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 62.82,
-     "posicao": 7,
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 75.21,
+     "posicao": 3,
      "situacao": "vaga",
      "peso": 2,
      "alertas": [],
-     "preco": 12.04
-    },
-    {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 60.73,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 10.343333
+     "preco": 12.847483
     }
    ]
   },
@@ -162,15 +162,37 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 69.13,
-     "posicao": 9,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 66.39,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 16.75
+     "preco": 15.21
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 70.44,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 24.75
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 74.97,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.343333
     },
     {
      "id": "SEER3",
@@ -184,37 +206,15 @@
      "preco": 7.7
     },
     {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 72.83,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 12.847483
-    },
-    {
      "id": "CGAS5",
      "nome": "CGAS5",
      "grupo": "Gás",
      "nota": 74.04,
      "posicao": 5,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 3.3,
      "alertas": [],
      "preco": 39.6
-    },
-    {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 72.39,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 8.832081
     }
    ]
   },
@@ -280,13 +280,7 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "ANIM3",
-   "motivo": "caiu para #40 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "ALSC3",
-   "motivo": "saiu do ranking"
+   "motivo": "caiu para #40 (fora do top 30)"
   },
   {
    "segmento": "Ações",
@@ -297,13 +291,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "ENBR3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "TOTS3",
+   "ativo": "LREN3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -321,26 +309,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "HGTX3",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "FESA4",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "ativo": "MRVE3",
+   "motivo": "substituído por CGAS5 (nota 74.04 vs 60.3)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "CGAS5",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "ODPV3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

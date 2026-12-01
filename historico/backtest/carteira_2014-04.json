@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 14,
    "ativos": [
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 75.29,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 30.466667
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -54,15 +43,15 @@
      "preco": 15.52
     },
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 69.77,
-     "posicao": 6,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 75.29,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 25
+     "preco": 30.466667
     },
     {
      "id": "TAEE11",
@@ -85,6 +74,17 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 8.430198
+    },
+    {
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 73.28,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 13.6
     }
    ]
   },
@@ -178,17 +178,6 @@
      "preco": 12.9
     },
     {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 68.79,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 23.8
-    },
-    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -200,15 +189,26 @@
      "preco": 27.38
     },
     {
-     "id": "LIGT3",
-     "nome": "LIGT3",
-     "grupo": "Energia Elétrica",
-     "nota": 66.59,
-     "posicao": 12,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.2,
+     "posicao": 8,
      "situacao": "vaga",
      "peso": 4.6,
      "alertas": [],
-     "preco": 18.75
+     "preco": 25
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 68.79,
+     "posicao": 9,
+     "situacao": "vaga",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 23.8
     }
    ]
   },
@@ -244,6 +244,12 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
+   "ativo": "BRML3",
+   "motivo": "caiu para #34 (fora do top 30)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
    "ativo": "CMIG4",
    "motivo": "saiu do ranking"
   },
@@ -251,7 +257,7 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "FLRY3",
-   "motivo": "caiu para #51 (fora do top 10)"
+   "motivo": "caiu para #51 (fora do top 30)"
   },
   {
    "segmento": "Ações",
@@ -263,6 +269,12 @@
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "ODPV3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ECOR3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -293,12 +305,24 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "TOTS3",
-   "motivo": "caiu para #31 (fora do top 12)"
+   "motivo": "caiu para #31 (fora do top 30)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "POMO4",
+   "motivo": "caiu para #49 (fora do top 30)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "LIGT3",
+   "ativo": "MPLU3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "LEVE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

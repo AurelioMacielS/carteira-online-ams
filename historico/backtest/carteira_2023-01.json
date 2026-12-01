@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -55,6 +55,17 @@
      "preco": 26.32
     },
     {
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 75.36,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 17.01
+    },
+    {
      "id": "ENAT3",
      "nome": "ENAT3",
      "grupo": "Petróleo e Gás",
@@ -68,23 +79,12 @@
      "preco": 13.5
     },
     {
-     "id": "ALSO3",
-     "nome": "ALSO3",
-     "grupo": "Comércio (varejo)",
-     "nota": 75.36,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 17.01
-    },
-    {
      "id": "LOGG3",
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
      "nota": 77.96,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
      "preco": 16.12
@@ -161,6 +161,30 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 73.58,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 88.01
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 72.58,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 5.02
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -183,41 +207,17 @@
      "preco": 14.31
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 73.58,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 88.01
-    },
-    {
      "id": "SYNE3",
      "nome": "SYNE3",
      "grupo": "Exploração de Imóveis",
      "nota": 78.29,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.6,
      "alertas": [
       "P/L < 3: lucro possivelmente não recorrente"
      ],
      "preco": 4.15
-    },
-    {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 76.29,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 11.43
     }
    ]
   },
@@ -237,6 +237,17 @@
      "preco": 91.95
     },
     {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 63.12,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 122.19
+    },
+    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
@@ -248,6 +259,17 @@
      "preco": 98.32
     },
     {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 54.42,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 66.26
+    },
+    {
      "id": "RECR11",
      "nome": "RECR11",
      "grupo": "Papel (CRI)",
@@ -257,30 +279,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 87.78
-    },
-    {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 60.93,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 81.84
-    },
-    {
-     "id": "VILG11",
-     "nome": "VILG11",
-     "grupo": "Logística",
-     "nota": 63.88,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 99.93
     }
    ]
   },
@@ -452,14 +450,14 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "RAPT4",
-   "motivo": "caiu para #17 (fora do top 10)"
+   "ativo": "TIMS3",
+   "motivo": "substituído por LOGG3 (nota 77.96 vs 67.08)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "LOGG3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -476,26 +474,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "JHSF3",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
    "ativo": "ALUP11",
-   "motivo": "caiu para #29 (fora do top 10)"
+   "motivo": "substituído por SYNE3 (nota 78.29 vs 58.35)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "SYNE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "MILS3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

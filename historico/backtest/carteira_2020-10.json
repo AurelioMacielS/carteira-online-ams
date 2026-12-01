@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -83,7 +83,7 @@
      "grupo": "Saúde",
      "nota": 80.7,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
      "preco": 11.21534
@@ -160,15 +160,26 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 78.52,
-     "posicao": 3,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 59.75,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 7
+     "preco": 16.95
+    },
+    {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 62.75,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 28.38
     },
     {
      "id": "HGTX3",
@@ -204,17 +215,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 13.72
-    },
-    {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 69,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 4.36
     }
    ]
   },
@@ -222,6 +222,17 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.81,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 90.25
+    },
     {
      "id": "BRCR11",
      "nome": "BRCR11",
@@ -261,23 +272,12 @@
      "grupo": "Shoppings",
      "nota": 69.92,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [
       "inadimplência > 5%"
      ],
      "preco": 91.99
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 62.42,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 119.9
     }
    ]
   },
@@ -331,14 +331,14 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "PARD3",
-   "motivo": "caiu para #22 (fora do top 10)"
+   "ativo": "QUAL3",
+   "motivo": "substituído por ODPV3 (nota 80.7 vs 66.33)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "ODPV3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -355,20 +355,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "QUAL3",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "ativo": "LCAM3",
+   "motivo": "saiu do ranking"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "AGRO3",
-   "motivo": "caiu para #44 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "LEVE3",
-   "motivo": "caiu para #20 (fora do top 10)"
+   "motivo": "caiu para #44 (fora do top 30)"
   },
   {
    "segmento": "Small caps",
@@ -383,34 +377,16 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "FESA4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "KNCR11",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "KNIP11",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "motivo": "substituído por MALL11 (nota 69.92 vs 49.23)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "MALL11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "RBVA11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

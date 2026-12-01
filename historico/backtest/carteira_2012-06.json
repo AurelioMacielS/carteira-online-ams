@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -31,6 +31,17 @@
    "nome": "Ações",
    "peso": 14,
    "ativos": [
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 68.97,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 27.942125
+    },
     {
      "id": "NATU3",
      "nome": "NATU3",
@@ -74,17 +85,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 6.64
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 57.15,
-     "posicao": 20,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 4.102
     }
    ]
   },
@@ -154,6 +154,28 @@
    "peso": 23,
    "ativos": [
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 46.24,
+     "posicao": 27,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 5.99
+    },
+    {
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 66.45,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 18.4
+    },
+    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -174,28 +196,6 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 4.975
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 70.4,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 10.29
-    },
-    {
-     "id": "FLRY3",
-     "nome": "FLRY3",
-     "grupo": "Saúde",
-     "nota": 36.95,
-     "posicao": 35,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 12.07
     },
     {
      "id": "QGEP3",

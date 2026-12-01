@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -68,6 +68,17 @@
      "preco": 11.1
     },
     {
+     "id": "PARD3",
+     "nome": "PARD3",
+     "grupo": "Saúde",
+     "nota": 72.16,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 18.45
+    },
+    {
      "id": "BOAS3",
      "nome": "BOAS3",
      "grupo": "Tecnologia",
@@ -77,17 +88,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 5.16
-    },
-    {
-     "id": "LOGG3",
-     "nome": "LOGG3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 71.05,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 28
     }
    ]
   },
@@ -157,17 +157,6 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 75.12,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 5.53
-    },
-    {
      "id": "UNIP6",
      "nome": "UNIP6",
      "grupo": "Químicos",
@@ -181,15 +170,15 @@
      "preco": 86.318183
     },
     {
-     "id": "TASA4",
-     "nome": "TASA4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 70.52,
-     "posicao": 10,
+     "id": "LOGG3",
+     "nome": "LOGG3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 49.67,
+     "posicao": 60,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 22.39
+     "preco": 28
     },
     {
      "id": "SLCE3",
@@ -203,17 +192,26 @@
      "preco": 39.976149
     },
     {
-     "id": "CESP6",
-     "nome": "CESP6",
-     "grupo": "Energia Elétrica",
-     "nota": 69.83,
-     "posicao": 11,
+     "id": "TASA4",
+     "nome": "TASA4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 70.52,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 22.79
+     "alertas": [],
+     "preco": 22.39
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 75.12,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 5.53
     }
    ]
   },
@@ -233,6 +231,30 @@
      "preco": 102.4
     },
     {
+     "id": "HSML11",
+     "nome": "HSML11",
+     "grupo": "Shoppings",
+     "nota": 62.49,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 77
+    },
+    {
+     "id": "LVBI11",
+     "nome": "LVBI11",
+     "grupo": "Logística",
+     "nota": 45.76,
+     "posicao": 25,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 98.78
+    },
+    {
      "id": "MCCI11",
      "nome": "MCCI11",
      "grupo": "Papel (CRI)",
@@ -246,17 +268,6 @@
      "preco": 99.89
     },
     {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 62.49,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 77
-    },
-    {
      "id": "HGRU11",
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
@@ -266,17 +277,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 112.8
-    },
-    {
-     "id": "TRXF11",
-     "nome": "TRXF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 48.41,
-     "posicao": 24,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 100.84
     }
    ]
   },
@@ -396,17 +396,6 @@
      "preco": 76.26
     },
     {
-     "id": "MSFT34",
-     "nome": "MSFT34",
-     "grupo": "Tecnologia",
-     "nota": 62.67,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 63.47
-    },
-    {
      "id": "MSCD34",
      "nome": "MSCD34",
      "grupo": "Serviços Diversos",
@@ -440,6 +429,17 @@
       "liquidez corrente < 1"
      ],
      "preco": 48.31
+    },
+    {
+     "id": "COWC34",
+     "nome": "COWC34",
+     "grupo": "Comércio (varejo)",
+     "nota": 58.71,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 61.25
     }
    ]
   }

@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,15 +32,30 @@
    "peso": 10.1,
    "ativos": [
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
+     "id": "TAEE11",
+     "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 67.92,
-     "posicao": 6,
+     "nota": 70.83,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
-     "preco": 13.62
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 19.2
+    },
+    {
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 62.16,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 19.04
     },
     {
      "id": "MPLU3",
@@ -70,21 +85,10 @@
      "grupo": "Telecomunicações",
      "nota": 67.14,
      "posicao": 8,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 6.84
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 63.77,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 18.61
     }
    ]
   },
@@ -156,15 +160,15 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 69.19,
-     "posicao": 7,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.75,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 12.47
+     "preco": 14.84
     },
     {
      "id": "LEVE3",
@@ -178,37 +182,37 @@
      "preco": 22.95
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 71.75,
-     "posicao": 5,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 69.19,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 14.84
+     "preco": 12.47
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 64,
-     "posicao": 10,
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 76.73,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 10.81
+     "preco": 13.62
     },
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 68.76,
-     "posicao": 8,
-     "situacao": "vaga",
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 76,
+     "posicao": 2,
+     "situacao": "destaque",
      "peso": 3.3,
      "alertas": [],
-     "preco": 1.766667
+     "preco": 18.61
     }
    ]
   },
@@ -268,25 +272,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "ESTC3",
-   "motivo": "caiu para #26 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "BRKM5",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "substituído por TIMP3 (nota 67.14 vs 48.74)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "TIMP3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "QUAL3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -315,14 +307,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "TAEE11",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "ativo": "MRVE3",
+   "motivo": "substituído por QUAL3 (nota 76 vs 64)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "SAPR4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "ativo": "QUAL3",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

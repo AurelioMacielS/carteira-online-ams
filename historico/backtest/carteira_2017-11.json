@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,26 +32,15 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 81.23,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 3.616667
-    },
-    {
-     "id": "TRPL4",
-     "nome": "TRPL4",
+     "id": "TAEE11",
+     "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 78.5,
-     "posicao": 3,
+     "nota": 68.81,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 16.625
+     "preco": 20.5
     },
     {
      "id": "MPLU3",
@@ -65,15 +54,28 @@
      "preco": 38
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 75.88,
-     "posicao": 6,
+     "id": "SAPR4",
+     "nome": "SAPR4",
+     "grupo": "Água e Saneamento",
+     "nota": 81.23,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 27.51
+     "preco": 3.616667
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 67.93,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 50.5
     },
     {
      "id": "MDIA3",
@@ -176,15 +178,15 @@
      "preco": 12.65
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 72.35,
-     "posicao": 5,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 77.86,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 20.5
+     "preco": 27.51
     },
     {
      "id": "FLRY3",

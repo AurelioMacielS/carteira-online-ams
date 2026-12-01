@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -70,6 +70,19 @@
      "preco": 25.83
     },
     {
+     "id": "KLBN11",
+     "nome": "KLBN11",
+     "grupo": "Madeira e Papel",
+     "nota": 42.29,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 15.99
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -81,19 +94,6 @@
       "receita caiu em 5 anos"
      ],
      "preco": 14.88
-    },
-    {
-     "id": "MOVI3",
-     "nome": "MOVI3",
-     "grupo": "Diversos",
-     "nota": 52.88,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 2.2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 8.09
     }
    ]
   },
@@ -171,7 +171,7 @@
      "nota": 47.02,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 1.4,
+     "peso": 1.1,
      "alertas": [],
      "preco": 3.2425
     },
@@ -182,9 +182,22 @@
      "nota": 48.25,
      "posicao": 3,
      "situacao": "vaga",
-     "peso": 1.4,
+     "peso": 1.1,
      "alertas": [],
      "preco": 10.91
+    },
+    {
+     "id": "MOVI3",
+     "nome": "MOVI3",
+     "grupo": "Diversos",
+     "nota": 47.26,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 1.1,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 8.09
     },
     {
      "id": "CARD3",
@@ -193,7 +206,7 @@
      "nota": 45.71,
      "posicao": 6,
      "situacao": "vaga",
-     "peso": 1.4,
+     "peso": 1.1,
      "alertas": [
       "liquidez corrente < 1"
      ],
@@ -206,7 +219,7 @@
      "nota": 38.38,
      "posicao": 9,
      "situacao": "vaga",
-     "peso": 1.4,
+     "peso": 1.1,
      "alertas": [],
      "preco": 2.47
     }
@@ -315,12 +328,6 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "KLBN11",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
    "ativo": "FLRY3",
    "motivo": "saiu do ranking"
   },
@@ -328,12 +335,6 @@
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "HGTX3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "MOVI3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -358,6 +359,12 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "GUAR3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "MOVI3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

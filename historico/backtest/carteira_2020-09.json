@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,15 +43,15 @@
      "preco": 21.43
     },
     {
-     "id": "PARD3",
-     "nome": "PARD3",
+     "id": "QUAL3",
+     "nome": "QUAL3",
      "grupo": "Saúde",
-     "nota": 61.02,
-     "posicao": 22,
+     "nota": 70.11,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 25.8
+     "preco": 31.24
     },
     {
      "id": "TGMA3",
@@ -160,26 +160,37 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 80.22,
-     "posicao": 2,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 58.58,
+     "posicao": 19,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 7.11
+     "preco": 16.97
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 68.27,
-     "posicao": 8,
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 62.64,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 31.24
+     "preco": 30.69
+    },
+    {
+     "id": "LCAM3",
+     "nome": "LCAM3",
+     "grupo": "Transporte",
+     "nota": 48.75,
+     "posicao": 34,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 20.4
     },
     {
      "id": "AGRO3",
@@ -193,17 +204,6 @@
       "F-Score ≤ 2: fundamentos piorando"
      ],
      "preco": 20.71
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 58.58,
-     "posicao": 19,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 16.97
     },
     {
      "id": "HGTX3",

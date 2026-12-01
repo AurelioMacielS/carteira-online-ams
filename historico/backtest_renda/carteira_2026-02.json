@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,17 +33,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 65.86,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 9.87
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -55,6 +44,28 @@
       "DY > 15%: provável dividendo extraordinário"
      ],
      "preco": 4.96
+    },
+    {
+     "id": "ALOS3",
+     "nome": "ALOS3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 61.53,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 30.9
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 65.68,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 9.55
     },
     {
      "id": "ISAE4",
@@ -77,17 +88,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 39
-    },
-    {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 70.66,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 9.09
     }
    ]
   },
@@ -168,6 +168,17 @@
      "preco": 17.89
     },
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 61.54,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 9.87
+    },
+    {
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
@@ -194,26 +205,17 @@
      "preco": 11.24
     },
     {
-     "id": "SHUL4",
-     "nome": "SHUL4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 64.33,
-     "posicao": 10,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.41,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1,
-     "alertas": [],
-     "preco": 5.34
-    },
-    {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 62.55,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 14.93
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 18.02
     }
    ]
   },
@@ -233,6 +235,17 @@
      "preco": 9.62
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 61.34,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 82.97
+    },
+    {
      "id": "GGRC11",
      "nome": "GGRC11",
      "grupo": "Logística",
@@ -242,17 +255,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 10.05
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 68.37,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 8.17
     },
     {
      "id": "VGHF11",
@@ -322,17 +324,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 62.56,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 133.91
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -342,6 +333,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 20.99
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 62.56,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 133.91
     },
     {
      "id": "JPMC34",

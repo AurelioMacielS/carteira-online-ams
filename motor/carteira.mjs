@@ -16,7 +16,9 @@ function comBdrs(p) {
 // ---------------------------------------------------------------- REGRAS (ajuste aqui)
 export const REGRAS = {
   max_por_segmento: Number(process.env.MAX_SEG) || 5,
-  zona_permanencia: 10,        // ativo da carteira fica enquanto estiver no top 10 do segmento
+  // faixa de tolerância: entra pelo top 10 (vagas e destaques), mas só sai se cair abaixo do top 30. Adotada em 01/12/2026 pela regra
+  // fixada antes do teste (menor giro entre as opções que renderam pelo menos o mesmo com custos e IR): backtest/robustez.mjs
+  zona_permanencia: Number(process.env.ZONA) || 30,
   margem_troca: 10,
   margem_tesouro: 0.5,
   // categorias de fundos que disputam vaga com o Tesouro. Padrão: só pós-fixados (o risco da renda fixa nos perfis é o do CDI).
@@ -27,7 +29,7 @@ export const REGRAS = {
   max_alertas: 1,              // 2 ou mais alertas = não entra / sai
   // revisão trimestral (Fase 2: com custos e IR, trocar a cada 3 meses rendeu mais que todo mês). Fora desses meses só sai
   // quem tem 2+ alertas ou deixa de aparecer no ranking; vagas abertas são preenchidas. REVISAO=1 força revisão completa.
-  meses_revisao: [1, 4, 7, 10],
+  meses_revisao: process.env.REVISAO_MESES ? process.env.REVISAO_MESES.split(",").map(Number) : [1, 4, 7, 10],   // REVISAO_MESES=1,7 para testar
   // divisão entre segmentos: perfil padrão de config/perfis.json (paridade de risco + volatilidade-alvo); sem o arquivo, pesos iguais.
   // PERFIL=conservador|moderado|arrojado|iguais escolhe outro perfil; PERFIL=nenhum força pesos iguais (usado nos testes)
   // CARTEIRA=renda: carteira modelo "Renda mensal" (divisão própria em config/carteira_renda.json; ranking com FILTRO_RENDA=1)

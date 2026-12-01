@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,30 +33,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 82.33,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 13.27
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 73.09,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 9.77
-    },
-    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -68,6 +44,41 @@
      "preco": 25.73
     },
     {
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 82.33,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 13.27
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 63.21,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 15.83
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 78.12,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.97
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -77,17 +88,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 8.71
-    },
-    {
-     "id": "SOJA3",
-     "nome": "SOJA3",
-     "grupo": "Agropecuária",
-     "nota": 66.71,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 18.19
     }
    ]
   },
@@ -183,6 +183,17 @@
      "preco": 24.22
     },
     {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 70.81,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 21.79
+    },
+    {
      "id": "ALOS3",
      "nome": "ALOS3",
      "grupo": "Exploração de Imóveis",
@@ -203,19 +214,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 3.82
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 77.29,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/EBITDA > 3,5"
-     ],
-     "preco": 35.22
     }
    ]
   },
@@ -224,15 +222,26 @@
    "peso": 21.7,
    "ativos": [
     {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 59.12,
-     "posicao": 10,
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 60.91,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 105.01
+     "preco": 119.79
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.48,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 75.67
     },
     {
      "id": "RBVA11",
@@ -244,17 +253,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 112.18
-    },
-    {
-     "id": "VGHF11",
-     "nome": "VGHF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 63.61,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 8.96
     },
     {
      "id": "GTWR11",

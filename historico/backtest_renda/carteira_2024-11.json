@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -46,19 +46,6 @@
      "preco": 11.37
     },
     {
-     "id": "CSMG3",
-     "nome": "CSMG3",
-     "grupo": "Água e Saneamento",
-     "nota": 65.52,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 23.05
-    },
-    {
      "id": "KEPL3",
      "nome": "KEPL3",
      "grupo": "Máquinas e Equipamentos",
@@ -90,6 +77,19 @@
      "peso": 2,
      "alertas": [],
      "preco": 7.47
+    },
+    {
+     "id": "CSMG3",
+     "nome": "CSMG3",
+     "grupo": "Água e Saneamento",
+     "nota": 65.52,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 23.05
     }
    ]
   },
@@ -148,6 +148,30 @@
    "peso": 5,
    "ativos": [
     {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 44.1,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 7.57
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.49,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 16.42
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -181,28 +205,6 @@
      "peso": 1,
      "alertas": [],
      "preco": 23.97
-    },
-    {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 67.06,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 8.46
-    },
-    {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 69.1,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 10.5
     }
    ]
   },
@@ -335,17 +337,6 @@
      "preco": 56.23
     },
     {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 42.68,
-     "posicao": 18,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 98.46
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -368,6 +359,17 @@
       "receita caiu em 5 anos"
      ],
      "preco": 20.24
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 62.5,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 60.81
     }
    ]
   }

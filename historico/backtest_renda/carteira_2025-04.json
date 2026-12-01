@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -46,6 +46,19 @@
      "preco": 10.26
     },
     {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 67.57,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 7.67
+    },
+    {
      "id": "VBBR3",
      "nome": "VBBR3",
      "grupo": "Petróleo e Gás",
@@ -57,15 +70,17 @@
      "preco": 17.78
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 70.65,
-     "posicao": 4,
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 62.86,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
-     "preco": 8.95
+     "alertas": [
+      "F-Score ≤ 2: fundamentos piorando"
+     ],
+     "preco": 9.46
     },
     {
      "id": "ALOS3",
@@ -73,21 +88,10 @@
      "grupo": "Exploração de Imóveis",
      "nota": 73.37,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 19.13
-    },
-    {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 70.08,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 4.18
     }
    ]
   },
@@ -157,6 +161,17 @@
    "peso": 5,
    "ativos": [
     {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 67.95,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 15.8
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -179,26 +194,15 @@
      "preco": 23.38
     },
     {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 67.16,
-     "posicao": 7,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 68.49,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 12.23
-    },
-    {
-     "id": "VULC3",
-     "nome": "VULC3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 67.95,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 15.8
+     "preco": 8.95
     },
     {
      "id": "POMO4",
@@ -206,7 +210,7 @@
      "grupo": "Material de Transporte",
      "nota": 74.87,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 1,
      "alertas": [],
      "preco": 6.12
@@ -318,26 +322,15 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 64.23,
-     "posicao": 2,
+     "id": "AMZO34",
+     "nome": "AMZO34",
+     "grupo": "Comércio (varejo)",
+     "nota": 53.66,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 117.7
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 57.38,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 93.64
+     "preco": 54.25
     },
     {
      "id": "NVDC34",
@@ -371,6 +364,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 140.29
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 64.23,
+     "posicao": 2,
+     "situacao": "destaque",
+     "peso": 2,
+     "alertas": [],
+     "preco": 117.7
     }
    ]
   }
@@ -380,25 +384,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "CSMG3",
-   "motivo": "caiu para #20 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "HYPE3",
-   "motivo": "caiu para #22 (fora do top 10)"
+   "motivo": "substituído por ALOS3 (nota 73.37 vs 48.2)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "ALOS3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "JHSF3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -415,14 +407,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "MILS3",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "ativo": "HYPE3",
+   "motivo": "substituído por POMO4 (nota 74.87 vs 55.11)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "POMO4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
@@ -447,6 +439,18 @@
    "tipo": "entra",
    "ativo": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "NFLX34",
+   "motivo": "substituído por M1TA34 (nota 64.23 vs 46.81)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "M1TA34",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,17 +44,6 @@
      "preco": 8.57
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 77.06,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 11.11
-    },
-    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -77,15 +66,26 @@
      "preco": 20.05
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 69.88,
-     "posicao": 9,
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 77.06,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 16.58
+     "preco": 11.11
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 72.63,
+     "posicao": 5,
+     "situacao": "destaque",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.3
     }
    ]
   },
@@ -155,6 +155,28 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 68.04,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 28.63
+    },
+    {
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 68.24,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 3.5
+    },
+    {
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
@@ -168,48 +190,26 @@
      "preco": 32.86
     },
     {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 74.99,
+     "posicao": 1,
+     "situacao": "destaque",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 16.58
+    },
+    {
      "id": "CSMG3",
      "nome": "CSMG3",
      "grupo": "Água e Saneamento",
      "nota": 74.83,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.6,
      "alertas": [],
      "preco": 20.82
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 71.42,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 24.3
-    },
-    {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 71.06,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 10.25
-    },
-    {
-     "id": "HYPE3",
-     "nome": "HYPE3",
-     "grupo": "Comércio e Distribuição",
-     "nota": 70.61,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 18.09
     }
    ]
   },
@@ -256,7 +256,7 @@
      "grupo": "Fundo de fundos",
      "nota": 68.4,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 57.79
@@ -267,7 +267,7 @@
      "grupo": "Lajes corporativas",
      "nota": 67.4,
      "posicao": 4,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 71.47
@@ -379,26 +379,15 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 55.32,
-     "posicao": 8,
+     "id": "AMZO34",
+     "nome": "AMZO34",
+     "grupo": "Comércio (varejo)",
+     "nota": 49.99,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
-     "preco": 131.5
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 56.86,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 89.87
+     "preco": 69.19
     },
     {
      "id": "NVDC34",
@@ -417,7 +406,7 @@
      "grupo": "Bancos",
      "nota": 82.5,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
      "preco": 68.23
@@ -428,86 +417,85 @@
      "grupo": "Bancos",
      "nota": 76.25,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.2,
      "alertas": [],
      "preco": 147.5
+    },
+    {
+     "id": "QCOM34",
+     "nome": "QCOM34",
+     "grupo": "Tecnologia",
+     "nota": 68.84,
+     "posicao": 3,
+     "situacao": "destaque",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 80.55
     }
    ]
   }
  },
  "mudancas": [
   {
-   "segmento": "Small caps",
+   "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "KEPL3",
-   "motivo": "caiu para #26 (fora do top 10)"
+   "ativo": "VULC3",
+   "motivo": "substituído por VLID3 (nota 72.63 vs 60.73)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "VLID3",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "FIQE3",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "ativo": "KEPL3",
+   "motivo": "substituído por BRAP4 (nota 74.99 vs 61.69)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "BRAP4",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "RECV3",
-   "motivo": "caiu para #21 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "TGMA3",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "motivo": "substituído por CSMG3 (nota 74.83 vs 63.19)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "CSMG3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "VLID3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "GOAU4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "HYPE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "HGRE11",
-   "motivo": "caiu para #26 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "RZTR11",
-   "motivo": "caiu para #23 (fora do top 10)"
+   "motivo": "substituído por HFOF11 (nota 68.4 vs 51.34)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HFOF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "RZTR11",
+   "motivo": "substituído por GTWR11 (nota 67.4 vs 51.89)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "GTWR11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
@@ -536,26 +524,26 @@
   {
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "sai",
-   "ativo": "AMZO34",
-   "motivo": "caiu para #14 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "sai",
    "ativo": "M2ST34",
-   "motivo": "caiu para #26 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "entra",
-   "ativo": "BOAC34",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "substituído por JPMC34 (nota 76.25 vs 30)"
   },
   {
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "entra",
    "ativo": "JPMC34",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "M1TA34",
+   "motivo": "substituído por QCOM34 (nota 68.84 vs 55.32)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "QCOM34",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,30 +33,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 66.48,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 11.01
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 69.42,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 11.63
-    },
-    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -68,6 +44,41 @@
      "preco": 28.66
     },
     {
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 66.48,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 11.01
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.35,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 17.67
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 75.98,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.71
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -77,17 +88,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 8.3
-    },
-    {
-     "id": "LJQQ3",
-     "nome": "LJQQ3",
-     "grupo": "Comércio (varejo)",
-     "nota": 56.26,
-     "posicao": 45,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 4.25
     }
    ]
   },
@@ -168,6 +168,28 @@
      "preco": 11.17
     },
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 71.88,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 26.25
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 71.33,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 20.4
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -184,34 +206,12 @@
      "grupo": "Energia Elétrica",
      "nota": 75.69,
      "posicao": 3,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 2.6,
      "alertas": [
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 35.45
-    },
-    {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 71.33,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 20.4
-    },
-    {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 71.88,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 26.25
     }
    ]
   },
@@ -219,17 +219,6 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
-    {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 62.32,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 105.36
-    },
     {
      "id": "BRCO11",
      "nome": "BRCO11",
@@ -240,6 +229,17 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 115.11
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.06,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 72
     },
     {
      "id": "RVBI11",
@@ -460,7 +460,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "TGMA3",
+   "ativo": "TAEE11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

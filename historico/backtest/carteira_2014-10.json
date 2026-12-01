@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "peso": 10.1,
    "ativos": [
     {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 64.74,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 32.54
+    },
+    {
      "id": "ODPV3",
      "nome": "ODPV3",
      "grupo": "Saúde",
@@ -43,15 +54,28 @@
      "preco": 8.318044
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 72.03,
-     "posicao": 3,
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 68.37,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 12.06
+    },
+    {
+     "id": "SBSP3",
+     "nome": "SBSP3",
+     "grupo": "Água e Saneamento",
+     "nota": 65.19,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 15.406033
+     "preco": 3.956
     },
     {
      "id": "GRND3",
@@ -59,32 +83,10 @@
      "grupo": "Tecidos e Vestuário",
      "nota": 74.52,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 17
-    },
-    {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 71.96,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 29.52
-    },
-    {
-     "id": "ABEV3",
-     "nome": "ABEV3",
-     "grupo": "Bebidas",
-     "nota": 70.3,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 16.04
     }
    ]
   },
@@ -176,39 +178,39 @@
      "preco": 24.8
     },
     {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.66,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 29.52
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 63.6,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 21.5
+    },
+    {
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
      "nota": 72.2,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 3.3,
      "alertas": [
       "liquidez corrente < 1"
      ],
      "preco": 9.933221
-    },
-    {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 67.71,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 10.91
-    },
-    {
-     "id": "KLBN11",
-     "nome": "KLBN11",
-     "grupo": "Madeira e Papel",
-     "nota": 65.4,
-     "posicao": 11,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 11.84
     }
    ]
   },
@@ -267,38 +269,14 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "MDIA3",
-   "motivo": "caiu para #13 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
    "ativo": "TAEE11",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "SBSP3",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "motivo": "substituído por GRND3 (nota 74.52 vs 62.03)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "GRND3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "MPLU3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "ABEV3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -315,38 +293,14 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "LEVE3",
-   "motivo": "caiu para #15 (fora do top 11)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
    "ativo": "GOAU4",
-   "motivo": "caiu para #29 (fora do top 11)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "ESTC3",
-   "motivo": "caiu para #38 (fora do top 11)"
+   "motivo": "substituído por CMIG4 (nota 72.2 vs 57.38)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "CMIG4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "LPSB3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "KLBN11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Internacionais (ETFs)",

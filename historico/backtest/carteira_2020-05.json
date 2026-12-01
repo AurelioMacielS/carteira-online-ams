@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 65.4,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 17
+    },
+    {
      "id": "TRPL4",
      "nome": "TRPL4",
      "grupo": "Energia Elétrica",
@@ -41,6 +52,19 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 19.43
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 62.69,
+     "posicao": 21,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 25.92
     },
     {
      "id": "UNIP6",
@@ -54,17 +78,6 @@
      "preco": 21.272728
     },
     {
-     "id": "PARD3",
-     "nome": "PARD3",
-     "grupo": "Saúde",
-     "nota": 74.95,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 19.45
-    },
-    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
@@ -76,19 +89,6 @@
       "receita caiu em 5 anos"
      ],
      "preco": 18.8
-    },
-    {
-     "id": "CEAB3",
-     "nome": "CEAB3",
-     "grupo": "Comércio (varejo)",
-     "nota": 70.42,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 9.45
     }
    ]
   },
@@ -162,37 +162,15 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "CVCB3",
-     "nome": "CVCB3",
-     "grupo": "Viagens e Lazer",
-     "nota": 75.88,
-     "posicao": 1,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 66.85,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 13.8
-    },
-    {
-     "id": "ROMI3",
-     "nome": "ROMI3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 51.06,
-     "posicao": 34,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 7.898465
-    },
-    {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 71.68,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 4.16
+     "preco": 17.59
     },
     {
      "id": "TUPY3",
@@ -206,15 +184,37 @@
      "preco": 14.8
     },
     {
-     "id": "MYPK3",
-     "nome": "MYPK3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 66.9,
-     "posicao": 6,
-     "situacao": "vaga",
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 64.18,
+     "posicao": 10,
+     "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 12.71
+     "preco": 23.24
+    },
+    {
+     "id": "LCAM3",
+     "nome": "LCAM3",
+     "grupo": "Transporte",
+     "nota": 58.76,
+     "posicao": 22,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.28
+    },
+    {
+     "id": "CVCB3",
+     "nome": "CVCB3",
+     "grupo": "Viagens e Lazer",
+     "nota": 75.88,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.8
     }
    ]
   },
@@ -329,18 +329,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "TOTS3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "MYPK3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,6 +43,17 @@
      "preco": 21.146667
     },
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 66.96,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 18.86
+    },
+    {
      "id": "ESTC3",
      "nome": "ESTC3",
      "grupo": "Diversos",
@@ -54,37 +65,28 @@
      "preco": 12.76
     },
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 60.22,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 12.73
-    },
-    {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 59.67,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 10.5
-    },
-    {
-     "id": "MPLU3",
-     "nome": "MPLU3",
+     "id": "LREN3",
+     "nome": "LREN3",
      "grupo": "Comércio (varejo)",
-     "nota": 85.4,
-     "posicao": 1,
+     "nota": 56.13,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 13.523666
+    },
+    {
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 70.04,
+     "posicao": 3,
      "situacao": "vaga",
      "peso": 2,
-     "alertas": [],
-     "preco": 26.6
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 25.5
     }
    ]
   },
@@ -156,6 +158,39 @@
    "peso": 16.6,
    "ativos": [
     {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.82,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 13.24
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 73.75,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 24.9
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 72.83,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.5
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -178,39 +213,6 @@
       "DY > 15%: provável dividendo extraordinário"
      ],
      "preco": 35.35
-    },
-    {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 67.72,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 9.486309
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 73.75,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 24.9
-    },
-    {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 69.82,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 13.24
     }
    ]
   },
@@ -275,7 +277,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "MPLU3",
+   "ativo": "BRKM5",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -288,30 +290,6 @@
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "SANB11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "TAEE11",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "LREN3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "LEVE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "HGTX3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

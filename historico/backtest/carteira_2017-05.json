@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,39 +32,39 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 82.82,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 3.426667
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 77.2,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 22.6
-    },
-    {
-     "id": "TRPL4",
-     "nome": "TRPL4",
+     "id": "TAEE11",
+     "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 77.96,
-     "posicao": 4,
+     "nota": 65.16,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 23.01
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 56.88,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
+      "receita caiu em 5 anos"
      ],
-     "preco": 15.5
+     "preco": 16.764181
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 58.4,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 22.02
     },
     {
      "id": "MPLU3",
@@ -78,15 +78,15 @@
      "preco": 39.08
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 78.87,
-     "posicao": 3,
-     "situacao": "mantido",
+     "id": "SAPR4",
+     "nome": "SAPR4",
+     "grupo": "Água e Saneamento",
+     "nota": 82.82,
+     "posicao": 1,
+     "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 24.65
+     "preco": 3.426667
     }
    ]
   },
@@ -169,6 +169,28 @@
      "preco": 24.5
     },
     {
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 51.85,
+     "posicao": 23,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.42
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 80.86,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 22.6
+    },
+    {
      "id": "MRVE3",
      "nome": "MRVE3",
      "grupo": "Construção Civil",
@@ -189,28 +211,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 30.96
-    },
-    {
-     "id": "SSBR3",
-     "nome": "SSBR3",
-     "grupo": "Comércio (varejo)",
-     "nota": 65.14,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 21.69
-    },
-    {
-     "id": "CGAS5",
-     "nome": "CGAS5",
-     "grupo": "Gás",
-     "nota": 62.91,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 48
     }
    ]
   },
@@ -323,5 +323,18 @@
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "CGAS5",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "SAPR4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

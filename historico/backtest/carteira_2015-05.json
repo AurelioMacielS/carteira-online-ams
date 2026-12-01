@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,28 +32,6 @@
    "peso": 10.1,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 69.08,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 18
-    },
-    {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 69.94,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 33.5
-    },
-    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -65,6 +43,39 @@
      "preco": 28.846667
     },
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 61.41,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 9.813423
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.08,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 18
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 72.02,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 19.83
+    },
+    {
      "id": "ANIM3",
      "nome": "ANIM3",
      "grupo": "Diversos",
@@ -74,17 +85,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 6.726667
-    },
-    {
-     "id": "DIRR3",
-     "nome": "DIRR3",
-     "grupo": "Construção Civil",
-     "nota": 70.86,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 2.126667
     }
    ]
   },
@@ -167,26 +167,37 @@
      "preco": 17.51
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 73.03,
-     "posicao": 3,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 65.41,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 19.83
+     "preco": 33.5
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 70.36,
-     "posicao": 4,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 56.96,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 9.813423
+     "preco": 20.3
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 63.29,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.603333
     },
     {
      "id": "MRVE3",
@@ -198,17 +209,6 @@
      "peso": 3.3,
      "alertas": [],
      "preco": 8.25
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 75.43,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 14.75
     }
    ]
   },
@@ -274,18 +274,6 @@
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "BRSR6",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "BRKM5",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SEER3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

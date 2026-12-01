@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "nome": "Ações",
    "peso": 10,
    "ativos": [
-    {
-     "id": "ROMI3",
-     "nome": "ROMI3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 55.87,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 14.98
-    },
     {
      "id": "CMIG4",
      "nome": "CMIG4",
@@ -75,6 +64,19 @@
      "peso": 2,
      "alertas": [],
      "preco": 15.84
+    },
+    {
+     "id": "VIVT3",
+     "nome": "VIVT3",
+     "grupo": "Telecomunicações",
+     "nota": 43.25,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 20.56
     },
     {
      "id": "ODPV3",
@@ -172,17 +174,17 @@
      "preco": 8.68
     },
     {
-     "id": "MTRE3",
-     "nome": "MTRE3",
-     "grupo": "Construção Civil",
-     "nota": 29.44,
-     "posicao": 8,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 60.9,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [
-      "Dív.líq/EBITDA > 3,5"
+      "DY > 15%: provável dividendo extraordinário"
      ],
-     "preco": 3.64
+     "preco": 11.66
     },
     {
      "id": "SHUL4",
@@ -196,17 +198,17 @@
      "preco": 4.38
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 60.9,
-     "posicao": 4,
+     "id": "PARD3",
+     "nome": "PARD3",
+     "grupo": "Saúde",
+     "nota": 54.85,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 1,
      "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
+      "liquidez corrente < 1"
      ],
-     "preco": 11.66
+     "preco": 20.25
     }
    ]
   },
@@ -214,6 +216,17 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
+    {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 64.88,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 122.89
+    },
     {
      "id": "BRCO11",
      "nome": "BRCO11",
@@ -226,28 +239,6 @@
      "preco": 102.34
     },
     {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.49,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 82.84
-    },
-    {
-     "id": "VILG11",
-     "nome": "VILG11",
-     "grupo": "Logística",
-     "nota": 67.96,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 94.3
-    },
-    {
      "id": "BCFF11",
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
@@ -257,6 +248,17 @@
      "peso": 8,
      "alertas": [],
      "preco": 67.79
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.49,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 82.84
     },
     {
      "id": "IRDM11",
@@ -398,7 +400,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "GOAU4",
+   "ativo": "PARD3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

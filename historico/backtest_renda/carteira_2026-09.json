@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,15 +33,15 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 59.76,
-     "posicao": 11,
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 61.95,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 10.39
+     "preco": 10.9
     },
     {
      "id": "ISAE4",
@@ -68,17 +68,15 @@
      "preco": 45.02
     },
     {
-     "id": "VULC3",
-     "nome": "VULC3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 64.55,
-     "posicao": 6,
+     "id": "RDOR3",
+     "nome": "RDOR3",
+     "grupo": "Saúde",
+     "nota": 66.58,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 13.46
+     "alertas": [],
+     "preco": 35.18
     },
     {
      "id": "ALOS3",
@@ -159,15 +157,28 @@
    "peso": 5,
    "ativos": [
     {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 65.6,
-     "posicao": 2,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 51.91,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 10.9
+     "preco": 10.39
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 64.69,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 13.46
     },
     {
      "id": "TAEE11",
@@ -183,37 +194,26 @@
      "preco": 39.1
     },
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 69,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 10.9
-    },
-    {
-     "id": "MULT3",
-     "nome": "MULT3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 60.72,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1,
-     "alertas": [],
-     "preco": 27.92
-    },
-    {
      "id": "SHUL4",
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
      "nota": 57.29,
      "posicao": 9,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 1,
      "alertas": [],
      "preco": 4.52
+    },
+    {
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 65.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 10.9
     }
    ]
   },
@@ -221,17 +221,6 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.93,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 7.47
-    },
     {
      "id": "TRXF11",
      "nome": "TRXF11",
@@ -257,6 +246,28 @@
      "preco": 7.04
     },
     {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.93,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 7.47
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 59.48,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 8.79
+    },
+    {
      "id": "GARE11",
      "nome": "GARE11",
      "grupo": "Logística",
@@ -268,17 +279,6 @@
       "um imóvel responde por mais da metade da receita"
      ],
      "preco": 8.44
-    },
-    {
-     "id": "GGRC11",
-     "nome": "GGRC11",
-     "grupo": "Logística",
-     "nota": 78.6,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 9.13
     }
    ]
   },
@@ -304,17 +304,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 62.76,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 106.12
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -324,6 +313,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 23.77
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 62.76,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 106.12
     },
     {
      "id": "JPMC34",
@@ -361,42 +361,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "RDOR3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "VIVT3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "MULT3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SHUL4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "VGHF11",
-   "motivo": "alertas: DY 12m > 15%: checar recorrência; desconto > 30%: investigar motivo"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "GGRC11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

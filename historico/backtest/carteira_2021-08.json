@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -66,17 +66,17 @@
      "preco": 15.99
     },
     {
-     "id": "CARD3",
-     "nome": "CARD3",
-     "grupo": "Holdings Diversificadas",
-     "nota": 76.14,
-     "posicao": 5,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 75.72,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 21.9
+     "preco": 11.03
     },
     {
      "id": "PARD3",
@@ -161,15 +161,30 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 68.7,
-     "posicao": 10,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 58.86,
+     "posicao": 22,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [],
-     "preco": 7.46
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 37.2
+    },
+    {
+     "id": "CARD3",
+     "nome": "CARD3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 48.55,
+     "posicao": 48,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 21.9
     },
     {
      "id": "UNIP6",
@@ -203,19 +218,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 38
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 70.07,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 11.03
     }
    ]
   },
@@ -223,6 +225,28 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.78,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 93.16
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 62.06,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 81.01
+    },
     {
      "id": "XPIN11",
      "nome": "XPIN11",
@@ -255,30 +279,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 109.98
-    },
-    {
-     "id": "RBRF11",
-     "nome": "RBRF11",
-     "grupo": "Fundo de fundos",
-     "nota": 54.28,
-     "posicao": 14,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 81.85
-    },
-    {
-     "id": "MCCI11",
-     "nome": "MCCI11",
-     "grupo": "Papel (CRI)",
-     "nota": 65.17,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 104.04
     }
    ]
   },

@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,15 +33,41 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "ISAE4",
-     "nome": "ISAE4",
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 62.86,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "F-Score ≤ 2: fundamentos piorando"
+     ],
+     "preco": 9.46
+    },
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 80.54,
-     "posicao": 1,
-     "situacao": "vaga",
+     "nota": 63.25,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 10.26
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 74.27,
+     "posicao": 3,
+     "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 22.34
+     "preco": 23.38
     },
     {
      "id": "VBBR3",
@@ -64,28 +90,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 19.13
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 72.66,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 5.5
-    },
-    {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 70.08,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 4.18
     }
    ]
   },
@@ -155,6 +159,28 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 59.1,
+     "posicao": 28,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 33.65
+    },
+    {
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 76.62,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 3.67
+    },
+    {
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
@@ -166,37 +192,15 @@
      "preco": 33.66
     },
     {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 73.66,
-     "posicao": 5,
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 68.65,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 23.38
-    },
-    {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 68.49,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 8.95
-    },
-    {
-     "id": "FIQE3",
-     "nome": "FIQE3",
-     "grupo": "Telecomunicações",
-     "nota": 76.62,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 3.67
+     "preco": 17.91
     },
     {
      "id": "POMO4",
@@ -377,26 +381,15 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 64.23,
-     "posicao": 2,
+     "id": "AMZO34",
+     "nome": "AMZO34",
+     "grupo": "Comércio (varejo)",
+     "nota": 53.66,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
-     "preco": 117.7
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 57.38,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 93.64
+     "preco": 54.25
     },
     {
      "id": "NVDC34",
@@ -430,23 +423,22 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 140.29
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 64.23,
+     "posicao": 2,
+     "situacao": "destaque",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 117.7
     }
    ]
   }
  },
  "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "MILS3",
-   "motivo": "caiu para #17 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "CMIG4",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
   {
    "segmento": "Ações",
    "tipo": "sai",
@@ -457,19 +449,7 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "MDIA3",
-   "motivo": "caiu para #65 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "BRAP4",
-   "motivo": "caiu para #18 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "ISAE4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "caiu para #65 (fora do top 30)"
   },
   {
    "segmento": "Ações",
@@ -484,34 +464,10 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "GRND3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "JHSF3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "CSMG3",
-   "motivo": "caiu para #39 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "HYPE3",
-   "motivo": "caiu para #37 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "FIQE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "caiu para #39 (fora do top 30)"
   },
   {
    "segmento": "Small caps",
@@ -542,6 +498,18 @@
    "tipo": "entra",
    "ativo": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "NFLX34",
+   "motivo": "substituído por M1TA34 (nota 64.23 vs 46.81)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "M1TA34",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

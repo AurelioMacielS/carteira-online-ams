@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,15 +43,28 @@
      "preco": 21.46
     },
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 73.72,
-     "posicao": 1,
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 61.65,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 4.7
+     "preco": 15.064663
+    },
+    {
+     "id": "SBSP3",
+     "nome": "SBSP3",
+     "grupo": "Água e Saneamento",
+     "nota": 56.86,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 6.27
     },
     {
      "id": "BRML3",
@@ -63,19 +76,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 12.225
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 68.35,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 20.61
     },
     {
      "id": "HGTX3",
@@ -156,17 +156,6 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 61.65,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 17.74
-    },
-    {
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
@@ -178,15 +167,15 @@
      "preco": 21.27
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 78.35,
-     "posicao": 1,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 61.65,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 12.76
+     "preco": 17.74
     },
     {
      "id": "ENBR3",
@@ -200,15 +189,28 @@
      "preco": 14.05
     },
     {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 58.32,
-     "posicao": 13,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 65.95,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 20.61
+    },
+    {
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 78.35,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 8.696667
+     "preco": 12.76
     }
    ]
   },

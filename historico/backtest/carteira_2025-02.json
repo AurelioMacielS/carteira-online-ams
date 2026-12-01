@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,17 +44,6 @@
      "preco": 9.17
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 78.78,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.96
-    },
-    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -77,15 +66,26 @@
      "preco": 23.08
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 70.95,
-     "posicao": 9,
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 78.78,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 16.65
+     "preco": 10.96
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 69.45,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 23.84
     }
    ]
   },
@@ -155,6 +155,28 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 68.04,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 30.18
+    },
+    {
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 68.24,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 3.45
+    },
+    {
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
@@ -168,6 +190,17 @@
      "preco": 33.51
     },
     {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 75.9,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 16.65
+    },
+    {
      "id": "CSMG3",
      "nome": "CSMG3",
      "grupo": "Água e Saneamento",
@@ -177,39 +210,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 22.38
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 68.81,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 23.84
-    },
-    {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 70.16,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 9.62
-    },
-    {
-     "id": "HYPE3",
-     "nome": "HYPE3",
-     "grupo": "Comércio e Distribuição",
-     "nota": 70.61,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 18.28
     }
    ]
   },
@@ -381,26 +381,15 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 62.58,
-     "posicao": 5,
+     "id": "AMZO34",
+     "nome": "AMZO34",
+     "grupo": "Comércio (varejo)",
+     "nota": 49.99,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
-     "preco": 143.83
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 51.61,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 94.63
+     "preco": 69.58
     },
     {
      "id": "NVDC34",
@@ -434,6 +423,17 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 156.4
+    },
+    {
+     "id": "NFLX34",
+     "nome": "NFLX34",
+     "grupo": "Serviços Diversos",
+     "nota": 64.64,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 11.349
     }
    ]
   }
@@ -449,6 +449,18 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "BRCO11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "QCOM34",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "NFLX34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

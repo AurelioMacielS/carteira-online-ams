@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 14,
    "ativos": [
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 76.93,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 32.126667
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -54,15 +43,15 @@
      "preco": 14.1
     },
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 71.07,
-     "posicao": 7,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 76.93,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 28.53
+     "preco": 32.126667
     },
     {
      "id": "TAEE11",
@@ -85,6 +74,17 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 8.364775
+    },
+    {
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 53.24,
+     "posicao": 32,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 13.33
     }
    ]
   },
@@ -178,17 +178,6 @@
      "preco": 11.15
     },
     {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 64.92,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 22.01
-    },
-    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -200,15 +189,26 @@
      "preco": 23.56
     },
     {
-     "id": "LIGT3",
-     "nome": "LIGT3",
-     "grupo": "Energia Elétrica",
-     "nota": 61.82,
-     "posicao": 21,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.59,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 4.6,
      "alertas": [],
-     "preco": 17.8
+     "preco": 28.53
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 64.92,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 22.01
     }
    ]
   },

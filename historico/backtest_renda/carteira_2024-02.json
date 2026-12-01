@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,6 +44,17 @@
      "preco": 11.52
     },
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 61.14,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 4.74
+    },
+    {
      "id": "GGBR4",
      "nome": "GGBR4",
      "grupo": "Siderurgia e Metalurgia",
@@ -75,19 +86,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 10.08
-    },
-    {
-     "id": "TIMS3",
-     "nome": "TIMS3",
-     "grupo": "Telecomunicações",
-     "nota": 63.42,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 17.34
     }
    ]
   },
@@ -148,6 +146,17 @@
    "peso": 5,
    "ativos": [
     {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 70.87,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 9.74
+    },
+    {
      "id": "GOAU4",
      "nome": "GOAU4",
      "grupo": "Siderurgia e Metalurgia",
@@ -192,17 +201,6 @@
      "peso": 1,
      "alertas": [],
      "preco": 7.75
-    },
-    {
-     "id": "CSUD3",
-     "nome": "CSUD3",
-     "grupo": "Serviços Diversos",
-     "nota": 60.47,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 18.59
     }
    ]
   },
@@ -210,6 +208,39 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 64.56,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 123.47
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 55.07,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 85.41
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.06,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 77.7
+    },
     {
      "id": "MALL11",
      "nome": "MALL11",
@@ -222,48 +253,15 @@
      "preco": 118
     },
     {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 63.55,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 103.78
-    },
-    {
      "id": "RBVA11",
      "nome": "RBVA11",
      "grupo": "Híbrido/renda urbana",
      "nota": 70.34,
      "posicao": 1,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 8,
      "alertas": [],
      "preco": 112.75
-    },
-    {
-     "id": "HGBS11",
-     "nome": "HGBS11",
-     "grupo": "Shoppings",
-     "nota": 68.66,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 228.5
-    },
-    {
-     "id": "VGHF11",
-     "nome": "VGHF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 68.27,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 9.52
     }
    ]
   },
@@ -370,18 +368,6 @@
  },
  "mudancas": [
   {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "CURY3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "TIMS3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "RBRF11",
@@ -389,20 +375,8 @@
   },
   {
    "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BTAL11",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "FIIs",
    "tipo": "entra",
-   "ativo": "HGBS11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "VGHF11",
+   "ativo": "RBVA11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

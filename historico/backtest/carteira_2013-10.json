@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 14,
    "ativos": [
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 68.34,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 34
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -54,15 +43,15 @@
      "preco": 19.74
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 71.46,
-     "posicao": 3,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 68.34,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 24.75
+     "preco": 34
     },
     {
      "id": "TRPL4",
@@ -76,12 +65,23 @@
      "preco": 8.6625
     },
     {
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 71.46,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 24.75
+    },
+    {
      "id": "BRML3",
      "nome": "BRML3",
      "grupo": "Comércio (varejo)",
      "nota": 69.73,
      "posicao": 5,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.8,
      "alertas": [],
      "preco": 12.884615
@@ -203,7 +203,7 @@
      "grupo": "Material de Transporte",
      "nota": 70.16,
      "posicao": 6,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.6,
      "alertas": [],
      "preco": 6.6
@@ -254,25 +254,25 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "PETR4",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "motivo": "substituído por BRML3 (nota 69.73 vs 58.58)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "BRML3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "LIGT3",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "motivo": "substituído por POMO4 (nota 70.16 vs 57.54)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "POMO4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

@@ -42,6 +42,12 @@ const meses = [...(BT ? BT.meses.filter((m) => !reais.has(m.mes)).map((m) => ({ 
 const app = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), base: R.gerado_em, revisao_completa: C.revisao_completa !== false,
   mudancas: (C.mudancas || []).map((x) => ({ seg: x.segmento, tipo: x.tipo, ativo: x.ativo, motivo: x.motivo })),
   carteira, perfis, perfis_periodo: PF?.periodo, padrao: PF?.padrao || "moderado", pesquisa, meses, inicio_simulacao: BT?.inicio, fim_simulacao: BT?.fim };
+// capa realista: resultado com custos e IR (simulação), carteira preguiçosa e CDI líquido (historico/robustez.json, variantes.json)
+{ const RB = opc("historico/robustez.json"), VR = opc("historico/variantes.json"), cen = (id) => VR?.renda?.cenarios?.find((c) => c.id === id);
+  if (!REN && RB) app.realista = { com_custos: RB.resumo.carteira_com_custos, sem_custos: RB.resumo.carteira_sem_custos, preguicosa: RB.resumo.preguicosa_com_custos,
+    cdi_liquido: RB.resumo.cdi_liquido, aleatorias: RB.aleatorias.com_custos.percentil };
+  if (REN && cen("renda")) app.realista = { com_custos: cen("renda").acumulado, sem_custos: BT?.metricas?.carteira?.acumulado ?? null, preguicosa: RB?.resumo?.preguicosa_com_custos ?? null,
+    cdi_liquido: RB?.resumo?.cdi_liquido ?? null }; }
 fs.mkdirSync("docs", { recursive: true });
 if (REN) {
   const cen = (id) => opc("historico/variantes.json")?.renda?.cenarios?.find((c) => c.id === id);

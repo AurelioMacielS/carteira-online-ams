@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 77.39,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 28.881819
-    },
-    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -54,6 +43,28 @@
       "liquidez corrente < 1"
      ],
      "preco": 28.066667
+    },
+    {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 77.39,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 28.881819
+    },
+    {
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 80.05,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 38
     },
     {
      "id": "SEER3",
@@ -72,21 +83,10 @@
      "grupo": "Energia Elétrica",
      "nota": 84.93,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
      "preco": 24.7
-    },
-    {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 80.22,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 4.525
     }
    ]
   },
@@ -156,37 +156,15 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "SMLS3",
-     "nome": "SMLS3",
-     "grupo": "Comércio (varejo)",
-     "nota": 74.29,
-     "posicao": 4,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 69.65,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 38
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 76.87,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 31.1
-    },
-    {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 69.57,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 19.6
+     "preco": 23.73
     },
     {
      "id": "TUPY3",
@@ -200,12 +178,34 @@
      "preco": 17.95
     },
     {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 68,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 24.64
+    },
+    {
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 69.57,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 19.6
+    },
+    {
      "id": "AGRO3",
      "nome": "AGRO3",
      "grupo": "Agropecuária",
      "nota": 80.79,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.6,
      "alertas": [],
      "preco": 17.8
@@ -268,7 +268,7 @@
      "grupo": "Shoppings",
      "nota": 94.98,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 254.7
@@ -337,25 +337,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "VIVT4",
-   "motivo": "caiu para #24 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "ENAT3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "substituído por TRPL4 (nota 84.93 vs 62.59)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "TRPL4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "FESA4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -373,25 +361,25 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "LINX3",
-   "motivo": "caiu para #16 (fora do top 10)"
+   "motivo": "substituído por AGRO3 (nota 80.79 vs 62.88)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "AGRO3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "VISC11",
-   "motivo": "caiu para #16 (fora do top 10)"
+   "motivo": "substituído por HGBS11 (nota 94.98 vs 5.02)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HGBS11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

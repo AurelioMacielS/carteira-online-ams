@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,28 +33,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 87.05,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 11.11
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 78.07,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.86
-    },
-    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -66,6 +44,41 @@
      "preco": 27.32
     },
     {
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 87.05,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 11.11
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.98,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 15.48
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 76.37,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.56
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -75,17 +88,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 8.91
-    },
-    {
-     "id": "LJQQ3",
-     "nome": "LJQQ3",
-     "grupo": "Comércio (varejo)",
-     "nota": 68.27,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 3.91
     }
    ]
   },
@@ -170,39 +172,15 @@
      "preco": 10.58
     },
     {
-     "id": "FIQE3",
-     "nome": "FIQE3",
-     "grupo": "Telecomunicações",
-     "nota": 83.3,
-     "posicao": 1,
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 66.67,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 3.4
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 76.57,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/EBITDA > 3,5"
-     ],
-     "preco": 33.79
-    },
-    {
-     "id": "SMTO3",
-     "nome": "SMTO3",
-     "grupo": "Alimentos Processados",
-     "nota": 78.25,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 29.06
+     "preco": 24.22
     },
     {
      "id": "RECV3",
@@ -214,6 +192,28 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 20.66
+    },
+    {
+     "id": "FIQE3",
+     "nome": "FIQE3",
+     "grupo": "Telecomunicações",
+     "nota": 83.3,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 3.4
+    },
+    {
+     "id": "SMTO3",
+     "nome": "SMTO3",
+     "grupo": "Alimentos Processados",
+     "nota": 78.25,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 29.06
     }
    ]
   },
@@ -222,15 +222,26 @@
    "peso": 21.7,
    "ativos": [
     {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.53,
-     "posicao": 2,
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 56.14,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 105.79
+     "preco": 116.96
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.78,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 71.95
     },
     {
      "id": "GTWR11",
@@ -242,17 +253,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 82.63
-    },
-    {
-     "id": "BRCO11",
-     "nome": "BRCO11",
-     "grupo": "Logística",
-     "nota": 56.14,
-     "posicao": 20,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 116.96
     },
     {
      "id": "RVBI11",

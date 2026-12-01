@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,19 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "TRPL4",
-     "nome": "TRPL4",
-     "grupo": "Energia Elétrica",
-     "nota": 69.36,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 16.6775
-    },
-    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
@@ -56,15 +43,17 @@
      "preco": 34.43
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 72.51,
-     "posicao": 6,
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 67.93,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [],
-     "preco": 28.41
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 50.65
     },
     {
      "id": "MDIA3",
@@ -76,6 +65,19 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 59.83
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 69.36,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 16.6775
     },
     {
      "id": "SAPR11",
@@ -97,17 +99,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 48.75,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 29.1
-    },
-    {
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
@@ -117,6 +108,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 22.895
+    },
+    {
+     "id": "IRBR3",
+     "nome": "IRBR3",
+     "grupo": "Previdência e Seguros",
+     "nota": 50,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 12.9
     },
     {
      "id": "ITSA4",
@@ -171,6 +173,28 @@
      "preco": 31
     },
     {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.02,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 28.41
+    },
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 61.12,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 27.13
+    },
+    {
      "id": "FESA4",
      "nome": "FESA4",
      "grupo": "Siderurgia e Metalurgia",
@@ -182,41 +206,15 @@
      "preco": 5.8875
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 75.26,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/EBITDA > 3,5"
-     ],
-     "preco": 14.348336
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 65.31,
-     "posicao": 10,
+     "id": "ALUP11",
+     "nome": "ALUP11",
+     "grupo": "Energia Elétrica",
+     "nota": 64.56,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 28.75
-    },
-    {
-     "id": "ECOR3",
-     "nome": "ECOR3",
-     "grupo": "Transporte",
-     "nota": 70.5,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 10.05
+     "preco": 17.5
     }
    ]
   },
@@ -378,18 +376,6 @@
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "SULA11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "TAEE11",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "ECOR3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

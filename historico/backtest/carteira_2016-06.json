@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,19 @@
    "peso": 10.1,
    "ativos": [
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 70.83,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 18.85
+    },
+    {
      "id": "ESTC3",
      "nome": "ESTC3",
      "grupo": "Diversos",
@@ -43,15 +56,17 @@
      "preco": 10.86
     },
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 67.92,
-     "posicao": 8,
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 62.16,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
-     "preco": 12.21
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 21
     },
     {
      "id": "MPLU3",
@@ -74,19 +89,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 13.002141
-    },
-    {
-     "id": "BRKM5",
-     "nome": "BRKM5",
-     "grupo": "Químicos",
-     "nota": 62.16,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 21
     }
    ]
   },
@@ -158,15 +160,15 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 67.19,
-     "posicao": 6,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 68.31,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 11.36
+     "preco": 12.72
     },
     {
      "id": "LEVE3",
@@ -180,28 +182,26 @@
      "preco": 23.35
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 68.31,
-     "posicao": 5,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 67.19,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 12.72
+     "preco": 11.36
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
+     "id": "ENBR3",
+     "nome": "ENBR3",
      "grupo": "Energia Elétrica",
-     "nota": 62.13,
-     "posicao": 13,
+     "nota": 74.06,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 3.3,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 18.85
+     "alertas": [],
+     "preco": 12.21
     },
     {
      "id": "MRVE3",

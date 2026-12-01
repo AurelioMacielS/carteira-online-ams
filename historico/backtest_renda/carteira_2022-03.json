@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -204,6 +204,30 @@
      "preco": 102.4
     },
     {
+     "id": "HSML11",
+     "nome": "HSML11",
+     "grupo": "Shoppings",
+     "nota": 62.49,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 77
+    },
+    {
+     "id": "LVBI11",
+     "nome": "LVBI11",
+     "grupo": "Logística",
+     "nota": 45.76,
+     "posicao": 25,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 98.78
+    },
+    {
      "id": "MCCI11",
      "nome": "MCCI11",
      "grupo": "Papel (CRI)",
@@ -217,17 +241,6 @@
      "preco": 99.89
     },
     {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 62.49,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 77
-    },
-    {
      "id": "HGRU11",
      "nome": "HGRU11",
      "grupo": "Híbrido/renda urbana",
@@ -237,17 +250,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 112.8
-    },
-    {
-     "id": "TRXF11",
-     "nome": "TRXF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 48.41,
-     "posicao": 24,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 100.84
     }
    ]
   },
@@ -306,17 +308,6 @@
      "preco": 76.26
     },
     {
-     "id": "MSFT34",
-     "nome": "MSFT34",
-     "grupo": "Tecnologia",
-     "nota": 62.67,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 63.47
-    },
-    {
      "id": "MSCD34",
      "nome": "MSCD34",
      "grupo": "Serviços Diversos",
@@ -350,6 +341,17 @@
       "liquidez corrente < 1"
      ],
      "preco": 48.31
+    },
+    {
+     "id": "COWC34",
+     "nome": "COWC34",
+     "grupo": "Comércio (varejo)",
+     "nota": 58.71,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 61.25
     }
    ]
   }

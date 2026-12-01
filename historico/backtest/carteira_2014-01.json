@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 14,
    "ativos": [
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 73.06,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 33.333333
-    },
-    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -52,6 +41,17 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 18.09
+    },
+    {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 73.06,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 33.333333
     },
     {
      "id": "NATU3",
@@ -65,6 +65,19 @@
      "preco": 20.685
     },
     {
+     "id": "BRML3",
+     "nome": "BRML3",
+     "grupo": "Comércio (varejo)",
+     "nota": 64.86,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 10.929487
+    },
+    {
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
@@ -74,17 +87,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 9.283818
-    },
-    {
-     "id": "VALE3",
-     "nome": "VALE3",
-     "grupo": "Mineração",
-     "nota": 65.91,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 35.71
     }
    ]
   },
@@ -187,6 +189,17 @@
      "preco": 12.32
     },
     {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 55.6,
+     "posicao": 22,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 5.1
+    },
+    {
      "id": "LPSB3",
      "nome": "LPSB3",
      "grupo": "Exploração de Imóveis",
@@ -196,17 +209,6 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 14.44
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 64.45,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 27.4
     }
    ]
   },
@@ -243,36 +245,12 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "TRPL4",
-   "motivo": "caiu para #59 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "BRML3",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "motivo": "caiu para #59 (fora do top 30)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "CMIG4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "VALE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "POMO4",
-   "motivo": "caiu para #22 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "LEVE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

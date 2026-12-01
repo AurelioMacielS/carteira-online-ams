@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -167,6 +167,28 @@
    "peso": 40,
    "ativos": [
     {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.78,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 93.16
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 62.06,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 81.01
+    },
+    {
      "id": "XPIN11",
      "nome": "XPIN11",
      "grupo": "Logística",
@@ -198,30 +220,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 109.98
-    },
-    {
-     "id": "RBRF11",
-     "nome": "RBRF11",
-     "grupo": "Fundo de fundos",
-     "nota": 54.28,
-     "posicao": 14,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 81.85
-    },
-    {
-     "id": "MCCI11",
-     "nome": "MCCI11",
-     "grupo": "Papel (CRI)",
-     "nota": 65.17,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 104.04
     }
    ]
   },

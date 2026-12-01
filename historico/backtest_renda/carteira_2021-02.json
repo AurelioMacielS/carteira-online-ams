@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -134,6 +134,17 @@
    "peso": 40,
    "ativos": [
     {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 56.59,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 88.82
+    },
+    {
      "id": "BRCR11",
      "nome": "BRCR11",
      "grupo": "Lajes corporativas",
@@ -156,6 +167,17 @@
      "preco": 115.1
     },
     {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 54.03,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 104.22
+    },
+    {
      "id": "RBVA11",
      "nome": "RBVA11",
      "grupo": "Híbrido/renda urbana",
@@ -165,28 +187,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 113.7
-    },
-    {
-     "id": "MXRF11",
-     "nome": "MXRF11",
-     "grupo": "Papel (CRI)",
-     "nota": 49.61,
-     "posicao": 17,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 10.62
-    },
-    {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 61.35,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 109.2
     }
    ]
   },
@@ -245,6 +245,17 @@
      "preco": 53.16
     },
     {
+     "id": "AAPL34",
+     "nome": "AAPL34",
+     "grupo": "Tecnologia",
+     "nota": 48.78,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 72.02
+    },
+    {
      "id": "N1EM34",
      "nome": "N1EM34",
      "grupo": "Mineração",
@@ -265,19 +276,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 2.4276
-    },
-    {
-     "id": "COCA34",
-     "nome": "COCA34",
-     "grupo": "Bebidas",
-     "nota": 66.07,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 44.165
     }
    ]
   }

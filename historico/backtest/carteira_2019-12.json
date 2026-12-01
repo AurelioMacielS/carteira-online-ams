@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -45,6 +45,17 @@
      "preco": 30.6
     },
     {
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 80.11,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 34.76
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -67,26 +78,15 @@
      "preco": 22.14
     },
     {
-     "id": "TEND3",
-     "nome": "TEND3",
-     "grupo": "Construção Civil",
-     "nota": 71.57,
-     "posicao": 7,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 84.57,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.83
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 74.77,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 15.869127
+     "preco": 36.8
     }
    ]
   },
@@ -156,37 +156,15 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "SMLS3",
-     "nome": "SMLS3",
-     "grupo": "Comércio (varejo)",
-     "nota": 73.35,
-     "posicao": 3,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 68.24,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 34.76
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 76.62,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 36.8
-    },
-    {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 66.3,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 19.89
+     "preco": 24.79
     },
     {
      "id": "TUPY3",
@@ -200,15 +178,37 @@
      "preco": 19.7
     },
     {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 68.24,
-     "posicao": 8,
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 70.83,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 24.79
+     "preco": 23.83
+    },
+    {
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 66.3,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 19.89
+    },
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 68.92,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 4.885
     }
    ]
   },
@@ -321,18 +321,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "TIMP3",
-   "motivo": "alertas: liquidez corrente < 1; receita caiu em 5 anos"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "SLCE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

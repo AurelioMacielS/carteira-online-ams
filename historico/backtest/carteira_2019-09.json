@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 79.49,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 27.8
-    },
-    {
      "id": "VIVT4",
      "nome": "VIVT4",
      "grupo": "Telecomunicações",
@@ -67,6 +56,28 @@
      "preco": 29.133333
     },
     {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 79.49,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 27.8
+    },
+    {
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 81.64,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 37
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -76,19 +87,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 23.5
-    },
-    {
-     "id": "ENAT3",
-     "nome": "ENAT3",
-     "grupo": "Petróleo e Gás",
-     "nota": 71.55,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 11.09
     }
    ]
   },
@@ -160,37 +158,37 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "SMLS3",
-     "nome": "SMLS3",
-     "grupo": "Comércio (varejo)",
-     "nota": 74.29,
-     "posicao": 2,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 68.68,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 37
+     "preco": 23.68
     },
     {
-     "id": "LINX3",
-     "nome": "LINX3",
-     "grupo": "Tecnologia",
-     "nota": 55.46,
-     "posicao": 22,
+     "id": "TUPY3",
+     "nome": "TUPY3",
+     "grupo": "Material de Transporte",
+     "nota": 72.34,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 31.88
+     "preco": 17.64
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 71.32,
-     "posicao": 6,
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 69.24,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 28.59
+     "preco": 25.34
     },
     {
      "id": "ENBR3",
@@ -204,15 +202,15 @@
      "preco": 20.1
     },
     {
-     "id": "TUPY3",
-     "nome": "TUPY3",
-     "grupo": "Material de Transporte",
-     "nota": 72.34,
-     "posicao": 4,
+     "id": "LINX3",
+     "nome": "LINX3",
+     "grupo": "Tecnologia",
+     "nota": 55.46,
+     "posicao": 22,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 17.64
+     "preco": 31.88
     }
    ]
   },

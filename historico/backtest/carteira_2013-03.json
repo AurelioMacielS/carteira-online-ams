@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,6 +43,17 @@
      "preco": 16.61
     },
     {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 65.3,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 52.14
+    },
+    {
      "id": "VLID3",
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
@@ -52,17 +63,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 37.909091
-    },
-    {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 73.85,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 25.333333
     },
     {
      "id": "GRND3",
@@ -76,15 +76,15 @@
      "preco": 18.34
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 73.4,
-     "posicao": 4,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 73.85,
+     "posicao": 3,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 25.55
+     "preco": 25.333333
     }
    ]
   },
@@ -167,17 +167,6 @@
      "preco": 30.15
     },
     {
-     "id": "TRPL4",
-     "nome": "TRPL4",
-     "grupo": "Energia Elétrica",
-     "nota": 68.16,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 8.9325
-    },
-    {
      "id": "QGEP3",
      "nome": "QGEP3",
      "grupo": "Petróleo e Gás",
@@ -187,6 +176,17 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 12.47
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 68.16,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 8.9325
     },
     {
      "id": "HGTX3",
@@ -261,7 +261,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "NATU3",
+   "ativo": "MDIA3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,17 +33,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "ISAE4",
-     "nome": "ISAE4",
-     "grupo": "Energia Elétrica",
-     "nota": 72.15,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 28.46
-    },
-    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -55,28 +44,28 @@
      "preco": 18.41
     },
     {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 75.91,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 39.45
-    },
-    {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 69.33,
-     "posicao": 11,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.1,
+     "posicao": 19,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
-      "liquidez corrente < 1"
+      "DY > 15%: provável dividendo extraordinário"
      ],
-     "preco": 14.64
+     "preco": 5.1
+    },
+    {
+     "id": "SBSP3",
+     "nome": "SBSP3",
+     "grupo": "Água e Saneamento",
+     "nota": 64.86,
+     "posicao": 21,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 30.778
     },
     {
      "id": "RANI3",
@@ -88,6 +77,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 9.84
+    },
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 72.15,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 28.46
     }
    ]
   },
@@ -157,6 +157,17 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 80.58,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 39.45
+    },
+    {
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
@@ -179,26 +190,17 @@
      "preco": 12.32
     },
     {
-     "id": "FIQE3",
-     "nome": "FIQE3",
-     "grupo": "Telecomunicações",
-     "nota": 74.03,
-     "posicao": 4,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 72.03,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [],
-     "preco": 5.28
-    },
-    {
-     "id": "SHUL4",
-     "nome": "SHUL4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 65.04,
-     "posicao": 18,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 5.62
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 14.64
     },
     {
      "id": "TAEE11",
@@ -229,6 +231,17 @@
      "preco": 9.99
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 61.1,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 82.42
+    },
+    {
      "id": "GGRC11",
      "nome": "GGRC11",
      "grupo": "Logística",
@@ -238,17 +251,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 10.36
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 72.48,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 8.09
     },
     {
      "id": "VGHF11",
@@ -379,17 +381,6 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 62.45,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 118.29
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -399,6 +390,17 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 19.01
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 62.45,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 118.29
     },
     {
      "id": "JPMC34",

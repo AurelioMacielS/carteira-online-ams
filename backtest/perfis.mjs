@@ -58,8 +58,17 @@ if (process.argv[1]?.endsWith("perfis.mjs")) {
     series[k] = s;
   }
   ajustarEventos({ ...Object.fromEntries(Object.entries(series).map(([k, s]) => [TICKERS[k], s])) });   // desdobramentos de ETFs (ex.: SPXI11)
-  const cdiJ = await (await fetch("https://api.bcb.gov.br/dados/serie/bcdata.sgs.4391/dados?formato=json&dataInicial=01/01/2010&dataFinal=" +
-    new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }))).json();
+  // CDI mensal (BCB SGS 4391): até 3 tentativas; se o Banco Central falhar, usa o último guardado em cache/cdi_mensal.json
+  const arqCdi = path.join(CACHE, "cdi_mensal.json");
+  let cdiJ = null;
+  for (let t = 1; t <= 3 && !Array.isArray(cdiJ); t++) {
+    try { const r = await fetch("https://api.bcb.gov.br/dados/serie/bcdata.sgs.4391/dados?formato=json&dataInicial=01/01/2010&dataFinal=" +
+      new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }), { signal: AbortSignal.timeout(30000) }); if (r.ok) cdiJ = await r.json(); } catch { /* nova tentativa */ }
+    if (!Array.isArray(cdiJ)) await new Promise((ok) => setTimeout(ok, 3000 * t));
+  }
+  if (Array.isArray(cdiJ)) fs.writeFileSync(arqCdi, JSON.stringify(cdiJ));
+  else if (fs.existsSync(arqCdi)) { console.log("aviso: CDI indisponível no Banco Central; usando o guardado"); cdiJ = JSON.parse(fs.readFileSync(arqCdi, "utf8")); }
+  else throw new Error("CDI indisponível no Banco Central e sem cópia guardada");
   const cdi = Object.fromEntries(cdiJ.map((x) => [x.data.slice(6) + x.data.slice(3, 5), Number(x.valor) / 100]));
   // retornos mensais (meses completos)
   const fm = Object.fromEntries(Object.entries(series).map(([k, s]) => [k, fimDeMes(s)]));

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "nome": "Ações",
    "peso": 10,
    "ativos": [
-    {
-     "id": "ROMI3",
-     "nome": "ROMI3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 67.63,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 12.78
-    },
     {
      "id": "CMIG4",
      "nome": "CMIG4",
@@ -75,6 +64,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 25.85
+    },
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 67.63,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.78
     },
     {
      "id": "VIVT3",
@@ -211,17 +211,6 @@
      "preco": 125.72
     },
     {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 50.96,
-     "posicao": 18,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 89.73
-    },
-    {
      "id": "BCFF11",
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
@@ -233,6 +222,28 @@
      "preco": 74.18
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 50.96,
+     "posicao": 18,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 89.73
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 70.53,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 81.7
+    },
+    {
      "id": "MALL11",
      "nome": "MALL11",
      "grupo": "Shoppings",
@@ -242,17 +253,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 117.31
-    },
-    {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 75.19,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 99.63
     }
    ]
   },

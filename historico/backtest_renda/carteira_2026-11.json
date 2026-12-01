@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,6 +33,19 @@
    "peso": 10,
    "ativos": [
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 61.56,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 8.97
+    },
+    {
      "id": "ISAE4",
      "nome": "ISAE4",
      "grupo": "Energia Elétrica",
@@ -57,17 +70,6 @@
      "preco": 52.71
     },
     {
-     "id": "ALOS3",
-     "nome": "ALOS3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 65.94,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 23.5
-    },
-    {
      "id": "RDOR3",
      "nome": "RDOR3",
      "grupo": "Saúde",
@@ -79,15 +81,15 @@
      "preco": 31.68
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 62.06,
-     "posicao": 8,
+     "id": "ALOS3",
+     "nome": "ALOS3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 65.94,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 15.35
+     "preco": 23.5
     }
    ]
   },
@@ -157,15 +159,15 @@
    "peso": 5,
    "ativos": [
     {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 69.33,
-     "posicao": 1,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 53.64,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 8.98
+     "preco": 11.11
     },
     {
      "id": "TAEE11",
@@ -181,19 +183,6 @@
      "preco": 39.59
     },
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 66.15,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 8.97
-    },
-    {
      "id": "SHUL4",
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
@@ -205,15 +194,26 @@
      "preco": 4.11
     },
     {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 57.45,
-     "posicao": 9,
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.33,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 7.59
+     "preco": 8.98
+    },
+    {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 64.43,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 15.35
     }
    ]
   },
@@ -221,6 +221,17 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
+    {
+     "id": "JSAF11",
+     "nome": "JSAF11",
+     "grupo": "Fundo de fundos",
+     "nota": 71.97,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 6.77
+    },
     {
      "id": "CPTS11",
      "nome": "CPTS11",
@@ -233,15 +244,15 @@
      "preco": 7
     },
     {
-     "id": "JSAF11",
-     "nome": "JSAF11",
-     "grupo": "Fundo de fundos",
-     "nota": 71.97,
-     "posicao": 2,
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 67.55,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 8,
      "alertas": [],
-     "preco": 6.77
+     "preco": 8.12
     },
     {
      "id": "GGRC11",
@@ -255,28 +266,15 @@
      "preco": 8.48
     },
     {
-     "id": "HSLG11",
-     "nome": "HSLG11",
-     "grupo": "Logística",
-     "nota": 63.57,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [
-      "desconto > 30%: investigar motivo"
-     ],
-     "preco": 71.8
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 67.55,
-     "posicao": 3,
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 64.08,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 8,
      "alertas": [],
-     "preco": 8.12
+     "preco": 104.98
     }
    ]
   },
@@ -313,6 +311,17 @@
    "peso": 10,
    "ativos": [
     {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 61.49,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 23.33
+    },
+    {
      "id": "M1TA34",
      "nome": "M1TA34",
      "grupo": "Tecnologia",
@@ -324,15 +333,15 @@
      "preco": 119.78
     },
     {
-     "id": "NVDC34",
-     "nome": "NVDC34",
-     "grupo": "Tecnologia",
-     "nota": 61.49,
-     "posicao": 6,
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 43.75,
+     "posicao": 37,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 23.33
+     "preco": 183.5
     },
     {
      "id": "BOAC34",
@@ -355,17 +364,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 161.19
-    },
-    {
-     "id": "FCXO34",
-     "nome": "FCXO34",
-     "grupo": "Mineração",
-     "nota": 74.79,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 113.51
     }
    ]
   }
@@ -380,25 +378,13 @@
   {
    "segmento": "FIIs",
    "tipo": "entra",
-   "ativo": "RBVA11",
+   "ativo": "KNCR11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",
    "ativo": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "sai",
-   "ativo": "N1EM34",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "entra",
-   "ativo": "FCXO34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

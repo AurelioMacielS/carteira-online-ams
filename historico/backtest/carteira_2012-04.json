@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -31,6 +31,19 @@
    "nome": "Ações",
    "peso": 14,
    "ativos": [
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 63.97,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 30.86383
+    },
     {
      "id": "NATU3",
      "nome": "NATU3",
@@ -74,17 +87,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 7.03
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 64.86,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 4.275
     }
    ]
   },
@@ -154,6 +156,28 @@
    "peso": 23,
    "ativos": [
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 58.3,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 5.99
+    },
+    {
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 54.66,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 18.525
+    },
+    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -185,28 +209,6 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 4.62
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 65.88,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 9.9
-    },
-    {
-     "id": "FLRY3",
-     "nome": "FLRY3",
-     "grupo": "Saúde",
-     "nota": 64.96,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 12.05
     }
    ]
   },
@@ -262,18 +264,6 @@
  },
  "mudancas": [
   {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "BRAP4",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "CPLE6",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
    "ativo": "BVMF3",
@@ -300,18 +290,6 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "JHSF3",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "LPSB3",
-   "motivo": "caiu para #15 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
    "ativo": "HGTX3",
    "motivo": "saiu do ranking"
   },
@@ -319,18 +297,6 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "ETER3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "GRND3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "FLRY3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

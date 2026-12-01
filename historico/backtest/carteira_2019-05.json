@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 84.57,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 27.707143
-    },
-    {
      "id": "VIVT4",
      "nome": "VIVT4",
      "grupo": "Telecomunicações",
@@ -54,39 +43,50 @@
      "preco": 46.57
     },
     {
-     "id": "TUPY3",
-     "nome": "TUPY3",
-     "grupo": "Material de Transporte",
-     "nota": 76.84,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 17.5
-    },
-    {
-     "id": "TEND3",
-     "nome": "TEND3",
-     "grupo": "Construção Civil",
-     "nota": 79.89,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 17.97
-    },
-    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 87.44,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
       "liquidez corrente < 1"
      ],
      "preco": 26.133333
+    },
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 81.38,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 16.984925
+    },
+    {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 84.57,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 27.707143
+    },
+    {
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 80.06,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 49
     }
    ]
   },
@@ -158,6 +158,28 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 61.13,
+     "posicao": 22,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 24.07
+    },
+    {
+     "id": "TUPY3",
+     "nome": "TUPY3",
+     "grupo": "Material de Transporte",
+     "nota": 72.66,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 17.5
+    },
+    {
      "id": "ECOR3",
      "nome": "ECOR3",
      "grupo": "Transporte",
@@ -171,39 +193,6 @@
      "preco": 8.11
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 79.99,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 16.984925
-    },
-    {
-     "id": "SMLS3",
-     "nome": "SMLS3",
-     "grupo": "Comércio (varejo)",
-     "nota": 74.93,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 49
-    },
-    {
-     "id": "ESTC3",
-     "nome": "ESTC3",
-     "grupo": "Diversos",
-     "nota": 78.52,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 27.18
-    },
-    {
      "id": "TRPL4",
      "nome": "TRPL4",
      "grupo": "Energia Elétrica",
@@ -215,6 +204,17 @@
       "P/L < 3: lucro possivelmente não recorrente"
      ],
      "preco": 21
+    },
+    {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 76.53,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 17.97
     }
    ]
   },
@@ -350,7 +350,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "SAPR11",
+   "ativo": "SMLS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

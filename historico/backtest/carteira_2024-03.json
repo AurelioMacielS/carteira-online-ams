@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,6 +33,17 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "SAPR11",
+     "nome": "SAPR11",
+     "grupo": "Água e Saneamento",
+     "nota": 75.21,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 25.83
+    },
+    {
      "id": "MILS3",
      "nome": "MILS3",
      "grupo": "Diversos",
@@ -42,17 +53,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 12.45
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 81.99,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 19.66
     },
     {
      "id": "VULC3",
@@ -66,26 +66,26 @@
      "preco": 18.55
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 71.41,
-     "posicao": 10,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 81.99,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 11.97
+     "preco": 19.66
     },
     {
-     "id": "SAPR11",
-     "nome": "SAPR11",
-     "grupo": "Água e Saneamento",
-     "nota": 75.21,
-     "posicao": 6,
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 79.53,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 25.83
+     "preco": 25.8
     }
    ]
   },
@@ -218,6 +218,39 @@
    "peso": 21.7,
    "ativos": [
     {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 58.68,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 122.9
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 55.66,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 85.76
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.9,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 74.89
+    },
+    {
      "id": "MALL11",
      "nome": "MALL11",
      "grupo": "Shoppings",
@@ -229,17 +262,6 @@
      "preco": 119.11
     },
     {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 63.7,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 104.2
-    },
-    {
      "id": "RBVA11",
      "nome": "RBVA11",
      "grupo": "Híbrido/renda urbana",
@@ -249,28 +271,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 113.2
-    },
-    {
-     "id": "HGBS11",
-     "nome": "HGBS11",
-     "grupo": "Shoppings",
-     "nota": 52.36,
-     "posicao": 17,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 229.6
-    },
-    {
-     "id": "VGHF11",
-     "nome": "VGHF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 63.97,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 9.36
     }
    ]
   },
@@ -439,7 +439,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "SAPR11",
+   "ativo": "TRPL4",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

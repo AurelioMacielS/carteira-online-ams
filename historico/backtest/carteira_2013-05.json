@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,15 +43,15 @@
      "preco": 20.09
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 84.14,
-     "posicao": 1,
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 59.01,
+     "posicao": 17,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 29.666667
+     "preco": 53.11
     },
     {
      "id": "GRND3",
@@ -65,15 +65,15 @@
      "preco": 22.82
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 69.87,
-     "posicao": 6,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 84.14,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 25.335
+     "preco": 29.666667
     },
     {
      "id": "MILS3",
@@ -165,6 +165,17 @@
      "preco": 31.65
     },
     {
+     "id": "QGEP3",
+     "nome": "QGEP3",
+     "grupo": "Petróleo e Gás",
+     "nota": 56.39,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 11.41
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -196,17 +207,6 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 9.486309
-    },
-    {
-     "id": "LIGT3",
-     "nome": "LIGT3",
-     "grupo": "Energia Elétrica",
-     "nota": 76.08,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 20.2
     }
    ]
   },

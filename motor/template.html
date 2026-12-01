@@ -91,6 +91,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
     <p class="meta">Atualização automática mensal · {{STATUS}}</p>
     <p class="meta" id="macro"></p>
     <p class="lead">Triagem por números públicos, com critérios revisados a partir das metodologias oficiais da B3, da CVM e de autores de referência. Cada lista mostra os 10 primeiros pela nota de 0 a 100, calculada dentro de grupos comparáveis.</p>
+    <div id="realista"></div>
     <p class="note">Material de estudo. Não é recomendação de compra nem de venda. Nota alta significa "bons números públicos hoje", não "bom investimento". Antes de qualquer decisão, leia os documentos oficiais do ativo (formulário de referência, informe do FII, lâmina do fundo).</p>
   </header>
 
@@ -121,8 +122,8 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
       </ul></div>
       <div><h3>Regras da revisão</h3><ul>
         <li><strong>Revisão completa a cada trimestre</strong> (janeiro, abril, julho e outubro). Com custos e IR, trocar a cada 3 meses rendeu mais do que todo mês na simulação desde 2012, com menos giro e menos custo. Nos outros meses, só sai quem passa a ter 2+ alertas ou deixa de ser negociado.</li>
-        <li><strong>Fica</strong> enquanto continuar no top 10 do segmento e sem alertas excessivos.</li>
-        <li><strong>Sai</strong> quando cai para fora do top 10, some do ranking ou passa a ter 2+ alertas.</li>
+        <li><strong>Fica</strong> enquanto continuar no top 30 do segmento e sem alertas excessivos (faixa de tolerância: entra pelo top 10, só sai abaixo do 30º; reduz trocas por oscilação pequena da nota, ver Robustez).</li>
+        <li><strong>Sai</strong> quando cai para fora do top 30, some do ranking ou passa a ter 2+ alertas.</li>
         <li><strong>Troca por destaque</strong> só quando um novo ativo tem nota pelo menos 10 pontos acima do mais fraco da carteira. A margem evita trocas por oscilação pequena.</li>
         <li>Vaga aberta é preenchida pelo melhor ativo elegível do ranking. Cada troca fica registrada com o motivo.</li>
         <li><strong>Exterior:</strong> o peso do exterior de cada perfil é dividido ao meio entre ETFs internacionais e BDRs de empresas (até 2 por setor). BDRs só a partir de nov/2020, quando foram liberados ao investidor comum (CVM); antes disso o exterior fica todo nos ETFs.</li>
@@ -167,6 +168,15 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
     <p class="meta" id="dnotas"></p>
   </section>
 
+  <section id="robustez">
+    <h2>Robustez: o sistema agrega de verdade?</h2>
+    <p class="lead">Três testes com regras fixadas antes de rodar. (1) Carteiras aleatórias: mesmos ativos elegíveis, mesmos filtros, limites, pesos e revisão; só a escolha dentro de cada segmento é sorteada. Se o sistema não ficar bem acima da mediana, a nota não está agregando e o resultado vem da estrutura (divisão entre classes, peso igual). (2) Faixa de tolerância: o ativo só sai se cair abaixo do top 20 ou 30, para reduzir o giro. Adota-se a opção de menor giro que renda pelo menos o mesmo depois de custos. (3) Carteira preguiçosa: a mesma divisão só com ETFs e CDI, o adversário real de qualquer seleção ativa.</p>
+    <div class="tbl"><table id="rbale"></table></div>
+    <div class="tbl"><table id="rbzon"></table></div>
+    <div class="tbl"><table id="rbpre"></table></div>
+    <p class="meta">Custos e IR como na seção abaixo. A preguiçosa usa o índice IFIX com desconto de 0,3% a.a. (o índice não é investível) e, antes do IVVB11 existir (out/2014), deixa essa parte no CDI.</p>
+  </section>
+
   <section id="custos">
     <h2>Custos, impostos e frequência de troca</h2>
     <p class="lead">Simulação com R$ 100 mil seguindo as carteiras mês a mês desde jan/2012, com custos de negociação estimados e IR: ações 15% sobre o ganho (isenção de vendas até R$ 20 mil/mês), FIIs 20%, ETFs 15%, prejuízos compensados na mesma classe; JCP com 15% retido na fonte (17,5% desde 2026); renda fixa pela tabela regressiva (22,5% a 15%) e come-cotas dos fundos em maio e novembro. Estimativa para comparar cenários, não orientação tributária.</p>
@@ -176,7 +186,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
 
   <section id="evidencia">
     <h2>Evidência de cada critério</h2>
-    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados com 2025. Recalibrar pela mesma regra só com 2012–2019 foi testado: rendeu mais antes de 2020, dentro da amostra (+199% x +170%), mas menos em 2020–2024, período fora da amostra para os dois (+61% x +75%); por isso os pesos atuais foram mantidos. No histórico longo, o período antes de 2020 serve de teste fora da amostra: ali a nota das ações grandes quase não ajudou (IC +0,003) e o valuation não ajudou (IC −0,003); baixa volatilidade, momento e saúde financeira foram os que mais ajudaram, e nas small caps a nota ajudou (IC +0,024). Depois de 2020, quase todos os grupos ajudaram.</p>
+    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados com 2025. Recalibrar pela mesma regra só com 2012–2019 foi testado: rendeu mais antes de 2020, dentro da amostra (+188% x +182%), mas menos em 2020–2024, período fora da amostra para os dois (+63% x +72%); por isso os pesos atuais foram mantidos. No histórico longo, o período antes de 2020 serve de teste fora da amostra: ali a nota das ações grandes quase não ajudou (IC +0,003) e o valuation não ajudou (IC −0,003); baixa volatilidade, momento e saúde financeira foram os que mais ajudaram, e nas small caps a nota ajudou (IC +0,024). Depois de 2020, quase todos os grupos ajudaram.</p>
     <div class="tabs" id="evbtn" role="group" aria-label="Grupo de ativos"></div>
     <div class="tbl"><table id="evtab"></table></div>
     <p class="meta" id="evnota"></p>
@@ -203,10 +213,10 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
     <div class="tbl"><table id="valoc"></table></div>
     <h3>Estudo de renda mensal</h3>
     <p class="crit">Regras fixadas antes do teste: ações, bancos e small caps só se pagaram proventos em 4 ou mais dos últimos 12 meses e têm DY de 12 meses de pelo menos 4%; divisão com 40% em FIIs (pagam todo mês), 25% em renda fixa, 10% em ações, 10% em bancos, 5% em small caps, 10% em BDRs (pagam a cada trimestre) e nada em ETFs (não distribuem). "Renda" = proventos líquidos (JCP com IR retido; BDRs com os 30% retidos nos EUA) em % do patrimônio no início do mês. Tesouro e fundos não distribuem: o rendimento fica no título ou na cota. * Desde abr/2017, quando os FIIs passam a existir no backtest.</p>
-    <p class="crit">Resultado: a divisão de renda deixa a renda bem mais regular (só 1 a 2 meses fracos em 116, contra 10) e aumenta a renda de cerca de 0,34% para 0,50% do patrimônio por mês (R$ 7,3 mil contra R$ 5,7 mil por ano a cada R$ 100 mil), mas o patrimônio cresceu bem menos: +123% contra +168% desde abr/2017 (CDI: +134% antes do IR), com queda maior (−19% contra −16%). O motivo é trocar ETFs do exterior, que não distribuem e renderam muito, por FIIs, que distribuem todo mês e renderam pouco. O filtro de pagadoras frequentes sozinho, com a divisão atual, rendeu mais (+223% desde abr/2017) sem mudar muito a renda; é um único teste e não foi adotado. Renda não é retorno: o que fica na cota (Tesouro, fundos, ETFs) também pode virar renda vendendo uma parte.</p>
+    <p class="crit">Resultado: a divisão de renda deixa a renda bem mais regular (1 a 3 meses fracos em 116, contra 11) e aumenta a renda de cerca de 0,33% para 0,49% do patrimônio por mês (R$ 7,2 mil contra R$ 5,3 mil por ano a cada R$ 100 mil), mas o patrimônio cresceu bem menos: +121% contra +170% desde abr/2017 (CDI: +134% antes do IR), com queda maior (−19% contra −16%). O motivo é trocar ETFs do exterior, que não distribuem e renderam muito, por FIIs, que distribuem todo mês e renderam pouco. O filtro de pagadoras frequentes sozinho, com a divisão atual, rendeu mais desde abr/2017 (+208%), mas menos no período todo (+363% x +410% com custos e aportes); não foi adotado. Renda não é retorno: o que fica na cota (Tesouro, fundos, ETFs) também pode virar renda vendendo uma parte.</p>
     <div class="tbl"><table id="vrenda"></table></div>
     <div id="vrendag"></div>
-    <p class="crit">Resultado (jan/2012 a nov/2026, 179 meses): a regra ARCA (mínimo de 15% em renda fixa) segue adotada nos perfis. O rebalanceamento pelos aportes (AUVP) rendeu mais (+430% x +375%) e pagou cerca de metade do IR: é uma opção válida para quem faz aportes mensais. Ter 3 ativos por segmento em vez de 5 rendeu mais nos dois períodos (+420% x +375% depois de custos), com um pouco mais de risco; ainda não foi adotado, porque menos ativos concentra mais e o resultado precisa ser confirmado. O filtro estilo Bazin ficou praticamente empatado depois de custos (+382% x +375%, com mais giro) e o estilo Sardinha rendeu menos (+324%). Os pesos recalibrados com 2012–2019 renderam mais no total (+381%), mas só por causa do período usado para calibrar; em 2020–2026 renderam menos.</p>
+    <p class="crit">Resultado (jan/2012 a nov/2026, 179 meses): a regra ARCA (mínimo de 15% em renda fixa) segue adotada nos perfis. O rebalanceamento pelos aportes (AUVP) rendeu um pouco mais (+417% x +410%) e pagou cerca de metade do IR: é uma opção válida para quem faz aportes mensais. Ter 3 ativos por segmento em vez de 5 rendeu mais nos dois períodos (+419% x +410% depois de custos), com um pouco mais de risco; ainda não foi adotado, porque menos ativos concentra mais e o resultado precisa ser confirmado. O filtro estilo Bazin ficou praticamente empatado depois de custos (+416% x +410%, com mais giro) e o estilo Sardinha rendeu menos (+316%). Os pesos recalibrados com 2012–2019 renderam menos (+396%).</p>
     <p class="meta">Fontes: InfoMoney (método ARCA, 2021 e entrevista 2022), resumo do livro Me Poupe! (Voitto), AUVP (nosso processo), entrevista de Raul Sena (resumo de terceiros), Suno (guia de carteiras, preço-teto, Bazin), Rico (RICO11, carteira de dividendos), EQI (alocação recomendada out/2024). Cada pessoa ou casa pode ter critérios adicionais não públicos.</p>
   </section>
 
@@ -577,6 +587,30 @@ if (RD) {
     <div class="tbl"><table><tr><th class="l">Ativo</th><th class="l">Segmento</th>${MESES.map((m) => `<th>${m}</th>`).join("")}</tr>` +
     RD.calendario.map((a) => `<tr><td class="tk l">${esc(a.id)}</td><td class="l">${esc(a.segmento)}</td>${MESES.map((m, i) => `<td>${a.meses.includes(i + 1) ? "●" : ""}</td>`).join("")}</tr>`).join("") +
     `<tr><td class="l"><b>Ativos pagando no mês</b></td><td></td>${MESES.map((m, i) => `<td><b>${RD.calendario.filter((a) => a.meses.includes(i + 1)).length}</b></td>`).join("")}</tr></table></div>`;
+}
+
+// ---------------- robustez: carteiras aleatórias, faixa de tolerância, carteira preguiçosa e resumo realista
+const RB = __ROBUSTEZ__;
+if (!RB) document.getElementById("robustez").hidden = true;
+if (RB) {
+  const p1 = (x) => pctf(x, 0);
+  const brl = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+  const r = RB.resumo, a = RB.aleatorias;
+  document.getElementById("realista").innerHTML = `<div class="tiles">
+    <div class="tile main"><span>Carteira com custos e IR (${RB.periodo[0].slice(0, 4)}–${RB.periodo[1].slice(0, 4)})</span><b>${p1(r.carteira_com_custos)}</b><span>antes de custos: ${p1(r.carteira_sem_custos)}</span></div>
+    <div class="tile"><span>Carteira preguiçosa (só ETFs e CDI), com custos e IR</span><b>${p1(r.preguicosa_com_custos)}</b><span>mesma divisão entre classes</span></div>
+    <div class="tile"><span>CDI no período</span><b>${p1(r.cdi_bruto)}</b><span>cerca de ${p1(r.cdi_liquido)} depois do IR</span></div>
+    <div class="tile"><span>Contra 300 carteiras sorteadas (com custos)</span><b>melhor que ${Math.round(a.com_custos.percentil * 100)}%</b><span>mesmas regras, ativos escolhidos ao acaso</span></div>
+  </div>`;
+  document.getElementById("rbale").innerHTML = `<tr><th class="l">Carteiras aleatórias (${a.n} sorteios)</th><th>Sistema</th><th>Mediana dos sorteios</th><th>5% piores</th><th>5% melhores</th><th>Sistema melhor que</th></tr>` +
+    [["Antes de custos (revisão mensal)", a.sem_custos], ["Com custos e IR (trimestral, Moderado)", a.com_custos]].map(([n, x]) =>
+      `<tr><td class="l">${n}</td><td class="${cls(x.oficial)}">${pctf(x.oficial, 0)}</td><td>${pctf(x.p50, 0)}</td><td>${pctf(x.p5, 0)}</td><td>${pctf(x.p95, 0)}</td><td><b>${Math.round(x.percentil * 100)}%</b> dos sorteios</td></tr>`).join("");
+  document.getElementById("rbzon").innerHTML = `<tr><th class="l">Regra de permanência</th><th>Antes de custos</th><th>Com custos e IR</th><th>Giro por ano</th><th>Custos</th><th>IR pago</th></tr>` +
+    RB.zonas.map((z) => `<tr><td class="l">${esc(z.nome)}${z.id === RB.zona_escolhida ? ' <span class="chip">adotada</span>' : ""}</td><td>${pctf(z.sem_custos, 0)}</td><td class="${cls(z.acumulado)}">${pctf(z.acumulado, 0)}</td><td>${Math.round(z.giro_anual * 100)}%</td><td>${brl(z.custos)}</td><td>${brl(z.ir_pago)}</td></tr>`).join("");
+  const pg = RB.preguicosa;
+  document.getElementById("rbpre").innerHTML = `<tr><th class="l">Carteira</th><th>Antes de custos</th><th>Com custos e IR</th><th>Volatilidade</th><th>Maior queda</th><th>Giro por ano</th></tr>
+    <tr><td class="l">Sistema (perfil Moderado, revisão trimestral)</td><td>${pctf(r.carteira_sem_custos, 0)}</td><td class="${cls(r.carteira_com_custos)}">${pctf(r.carteira_com_custos, 0)}</td><td>–</td><td>–</td><td>${Math.round(r.giro_atual * 100)}%</td></tr>
+    <tr><td class="l">Preguiçosa: ${esc(pg.regra)}</td><td>${pctf(pg.sem_custos.acumulado, 0)}</td><td class="${cls(pg.com_custos.acumulado)}">${pctf(pg.com_custos.acumulado, 0)}</td><td>${pctf(pg.com_custos.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(pg.com_custos.maior_queda, 1)}</td><td>${Math.round(pg.com_custos.giro_anual * 100)}%</td></tr>`;
 }
 
 // ---------------- histórico de revisões

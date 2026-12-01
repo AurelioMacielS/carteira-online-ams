@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -159,15 +159,26 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 75.77,
-     "posicao": 2,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 50.7,
+     "posicao": 30,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 7.34
+     "preco": 19.18
+    },
+    {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 59.79,
+     "posicao": 18,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 28.6
     },
     {
      "id": "HGTX3",
@@ -194,17 +205,6 @@
      "preco": 14.64
     },
     {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 37.39,
-     "posicao": 54,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 4.7475
-    },
-    {
      "id": "ROMI3",
      "nome": "ROMI3",
      "grupo": "Máquinas e Equipamentos",
@@ -221,6 +221,17 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 56.1,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 88.7
+    },
     {
      "id": "BRCR11",
      "nome": "BRCR11",
@@ -266,17 +277,6 @@
       "inadimplência > 5%"
      ],
      "preco": 96.04
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 54.89,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 119.32
     }
    ]
   },

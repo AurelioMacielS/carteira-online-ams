@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,28 +32,6 @@
    "peso": 10.1,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 67.07,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 17.37
-    },
-    {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 72.4,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 38.06
-    },
-    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -65,6 +43,39 @@
      "preco": 28.7
     },
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 61.41,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 10.570458
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 67.07,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 17.37
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 74.81,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 20.59
+    },
+    {
      "id": "ANIM3",
      "nome": "ANIM3",
      "grupo": "Diversos",
@@ -74,17 +85,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 7.136667
-    },
-    {
-     "id": "DIRR3",
-     "nome": "DIRR3",
-     "grupo": "Construção Civil",
-     "nota": 70.53,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 1.866667
     }
    ]
   },
@@ -167,26 +167,37 @@
      "preco": 12.9
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 75.23,
-     "posicao": 3,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 71.44,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 20.59
+     "preco": 38.06
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 70.36,
-     "posicao": 7,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 66.59,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 10.570458
+     "preco": 22.7
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 63.29,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 12.433333
     },
     {
      "id": "MRVE3",
@@ -198,17 +209,6 @@
      "peso": 3.3,
      "alertas": [],
      "preco": 7.6
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 76.22,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 13.73
     }
    ]
   },

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 10.1,
    "ativos": [
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 69.26,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 34.34
-    },
-    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -52,6 +41,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 23.3
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 73.89,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 19.9
     },
     {
      "id": "EZTC3",
@@ -169,48 +169,48 @@
      "preco": 15.15
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 76.45,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 19.9
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 74.24,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 9.39
-    },
-    {
-     "id": "LREN3",
-     "nome": "LREN3",
+     "id": "MPLU3",
+     "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
-     "nota": 73.26,
-     "posicao": 4,
+     "nota": 71.46,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 13.899324
+     "preco": 34.34
     },
     {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 64,
-     "posicao": 12,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 63.52,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 1.8475
+     "preco": 23.41
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 64.45,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.39
+    },
+    {
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 62.11,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 7.42
     }
    ]
   },

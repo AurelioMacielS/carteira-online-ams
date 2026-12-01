@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "nome": "Ações",
    "peso": 10,
    "ativos": [
-    {
-     "id": "ROMI3",
-     "nome": "ROMI3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 59.59,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 12.13
-    },
     {
      "id": "CMIG4",
      "nome": "CMIG4",
@@ -77,12 +66,23 @@
      "preco": 24.13
     },
     {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 59.59,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.13
+    },
+    {
      "id": "LREN3",
      "nome": "LREN3",
      "grupo": "Comércio (varejo)",
      "nota": 61.22,
      "posicao": 6,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 13.4
@@ -209,6 +209,17 @@
      "preco": 87.25
     },
     {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.63,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 78.95
+    },
+    {
      "id": "MALL11",
      "nome": "MALL11",
      "grupo": "Shoppings",
@@ -218,17 +229,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 117.69
-    },
-    {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 73.75,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 100.9
     },
     {
      "id": "RBRL11",
@@ -349,13 +349,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "VIVT3",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "motivo": "substituído por LREN3 (nota 61.22 vs 48.63)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "LREN3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
@@ -367,7 +367,7 @@
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "BCFF11",
-   "motivo": "caiu para #34 (fora do top 10)"
+   "motivo": "caiu para #34 (fora do top 30)"
   },
   {
    "segmento": "FIIs",

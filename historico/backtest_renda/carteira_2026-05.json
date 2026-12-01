@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,15 +33,15 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 62.76,
-     "posicao": 8,
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 68.81,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 9.93
+     "preco": 12.55
     },
     {
      "id": "ISAE4",
@@ -53,17 +53,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 29.51
-    },
-    {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 68.88,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 7.8
     },
     {
      "id": "PETR4",
@@ -79,17 +68,26 @@
      "preco": 49.08
     },
     {
-     "id": "VULC3",
-     "nome": "VULC3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 70.85,
-     "posicao": 2,
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 68.88,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 7.8
+    },
+    {
+     "id": "RDOR3",
+     "nome": "RDOR3",
+     "grupo": "Saúde",
+     "nota": 60.53,
+     "posicao": 9,
      "situacao": "vaga",
      "peso": 2,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 15.78
+     "alertas": [],
+     "preco": 38.37
     }
    ]
   },
@@ -159,6 +157,17 @@
    "peso": 5,
    "ativos": [
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 58.64,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 9.93
+    },
+    {
      "id": "ODPV3",
      "nome": "ODPV3",
      "grupo": "Saúde",
@@ -172,26 +181,17 @@
      "preco": 15.25
     },
     {
-     "id": "SHUL4",
-     "nome": "SHUL4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 65.53,
-     "posicao": 4,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.03,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1,
-     "alertas": [],
-     "preco": 5.21
-    },
-    {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 62.96,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 13.6
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 15.78
     },
     {
      "id": "TAEE11",
@@ -207,15 +207,15 @@
      "preco": 42.52
     },
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 72.4,
-     "posicao": 2,
+     "id": "SHUL4",
+     "nome": "SHUL4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 65.53,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 12.55
+     "preco": 5.21
     }
    ]
   },
@@ -223,6 +223,17 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.39,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 83.41
+    },
     {
      "id": "GGRC11",
      "nome": "GGRC11",
@@ -233,28 +244,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 10.27
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 74.06,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 7.93
-    },
-    {
-     "id": "VGHF11",
-     "nome": "VGHF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 65.88,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 6.8
     },
     {
      "id": "TRXF11",
@@ -277,6 +266,19 @@
      "peso": 8,
      "alertas": [],
      "preco": 7.9
+    },
+    {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 75.11,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 8,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 6.86
     }
    ]
   },
@@ -324,17 +326,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 65.46,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 108.8
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -344,6 +335,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 20.77
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 65.46,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 108.8
     },
     {
      "id": "JPMC34",
@@ -391,7 +393,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "VULC3",
+   "ativo": "RDOR3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -404,6 +406,18 @@
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "ITSA4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "BBIG11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "HFOF11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -46,15 +46,26 @@
      "preco": 11.34
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 63.67,
-     "posicao": 13,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.08,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 11.09
+     "preco": 5.26
+    },
+    {
+     "id": "ALOS3",
+     "nome": "ALOS3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 49.63,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 24.95
     },
     {
      "id": "JHSF3",
@@ -66,17 +77,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 6.59
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 71.08,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 5.26
     },
     {
      "id": "ABEV3",
@@ -157,6 +157,17 @@
      "preco": 14.95
     },
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 62.51,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 11.09
+    },
+    {
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
@@ -190,17 +201,6 @@
       "liquidez corrente < 1"
      ],
      "preco": 12.73
-    },
-    {
-     "id": "VULC3",
-     "nome": "VULC3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 75.03,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 23.1
     }
    ]
   },
@@ -220,6 +220,30 @@
      "preco": 9.65
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 60.42,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 77.4
+    },
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 46.75,
+     "posicao": 26,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 116.69
+    },
+    {
      "id": "GGRC11",
      "nome": "GGRC11",
      "grupo": "Logística",
@@ -229,17 +253,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 10.03
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 61.93,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 7.61
     },
     {
      "id": "RCRB11",
@@ -253,17 +266,6 @@
       "desconto > 30%: investigar motivo"
      ],
      "preco": 127.72
-    },
-    {
-     "id": "VGHF11",
-     "nome": "VGHF11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 63.97,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 7.6
     }
    ]
   },
@@ -311,17 +313,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 64.86,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 125.14
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -342,6 +333,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 71.88
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 64.86,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 125.14
     },
     {
      "id": "AIRB34",

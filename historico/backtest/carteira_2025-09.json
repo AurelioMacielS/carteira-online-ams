@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,15 +33,28 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "ISAE4",
-     "nome": "ISAE4",
+     "id": "CMIG4",
+     "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 82.03,
-     "posicao": 1,
+     "nota": 64.77,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 11.11
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 71.53,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.21
+     "preco": 20.71
     },
     {
      "id": "ALOS3",
@@ -55,17 +68,6 @@
      "preco": 23.96
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 76.57,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 5.43
-    },
-    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -77,15 +79,15 @@
      "preco": 12.91
     },
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 67.15,
-     "posicao": 12,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 76.57,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 7.96
+     "preco": 5.43
     }
    ]
   },
@@ -155,6 +157,17 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 67.45,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 36.5
+    },
+    {
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
@@ -164,28 +177,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 34.87
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 68.31,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 20.71
-    },
-    {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 70.65,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 9.27
     },
     {
      "id": "BRAP4",
@@ -199,17 +190,26 @@
      "preco": 16.38
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 70.05,
-     "posicao": 8,
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 70.65,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 13.16
+     "alertas": [],
+     "preco": 9.27
+    },
+    {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 66.18,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 7.96
     }
    ]
   },
@@ -227,6 +227,28 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 9.62
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 63.46,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 81.9
+    },
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 54.28,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 111.08
     },
     {
      "id": "GGRC11",
@@ -249,30 +271,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 83
-    },
-    {
-     "id": "PVBI11",
-     "nome": "PVBI11",
-     "grupo": "Lajes corporativas",
-     "nota": 62.7,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "vacância > 15%"
-     ],
-     "preco": 76.29
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.44,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 7.45
     }
    ]
   },
@@ -381,28 +379,6 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 58.74,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 144.4
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 53.42,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 112.25
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -425,6 +401,17 @@
      "preco": 68.36
     },
     {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 58.74,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 144.4
+    },
+    {
      "id": "UNHH34",
      "nome": "UNHH34",
      "grupo": "Previdência e Seguros",
@@ -434,6 +421,17 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 23.82
+    },
+    {
+     "id": "MELI34",
+     "nome": "MELI34",
+     "grupo": "Serviços Diversos",
+     "nota": 53.42,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 112.25
     }
    ]
   }

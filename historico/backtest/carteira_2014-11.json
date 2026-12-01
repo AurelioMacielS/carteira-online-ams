@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "peso": 10.1,
    "ativos": [
     {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 67.89,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 32.12
+    },
+    {
      "id": "ODPV3",
      "nome": "ODPV3",
      "grupo": "Saúde",
@@ -43,15 +54,28 @@
      "preco": 8.364775
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 70.68,
-     "posicao": 3,
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 69.49,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 11.08
+    },
+    {
+     "id": "SBSP3",
+     "nome": "SBSP3",
+     "grupo": "Água e Saneamento",
+     "nota": 65.19,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 15.552757
+     "preco": 3.878
     },
     {
      "id": "GRND3",
@@ -63,28 +87,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 17.49
-    },
-    {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 69.27,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 34.75
-    },
-    {
-     "id": "ABEV3",
-     "nome": "ABEV3",
-     "grupo": "Bebidas",
-     "nota": 70.3,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 16.4
     }
    ]
   },
@@ -176,15 +178,26 @@
      "preco": 25
     },
     {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 55.2,
-     "posicao": 22,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 71.58,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 8.5
+     "preco": 34.75
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 65.02,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 23.4
     },
     {
      "id": "GOAU4",
@@ -196,17 +209,6 @@
      "peso": 3.3,
      "alertas": [],
      "preco": 13.4
-    },
-    {
-     "id": "SSBR3",
-     "nome": "SSBR3",
-     "grupo": "Comércio (varejo)",
-     "nota": 67.19,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 17.9
     }
    ]
   },
@@ -270,20 +272,8 @@
   },
   {
    "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "KLBN11",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "GOAU4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SSBR3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

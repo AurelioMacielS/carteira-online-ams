@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,6 +33,17 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "SAPR11",
+     "nome": "SAPR11",
+     "grupo": "Água e Saneamento",
+     "nota": 68.81,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 29.19
+    },
+    {
      "id": "BLAU3",
      "nome": "BLAU3",
      "grupo": "Comércio e Distribuição",
@@ -55,37 +66,26 @@
      "preco": 13.58
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 87.18,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 18.82
-    },
-    {
      "id": "VULC3",
      "nome": "VULC3",
      "grupo": "Tecidos e Vestuário",
      "nota": 72.68,
      "posicao": 7,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 20.14
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 70.45,
-     "posicao": 9,
-     "situacao": "vaga",
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 87.18,
+     "posicao": 1,
+     "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
-     "preco": 11.48
+     "preco": 18.82
     }
    ]
   },
@@ -206,7 +206,7 @@
      "grupo": "Telecomunicações",
      "nota": 76.45,
      "posicao": 7,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.6,
      "alertas": [],
      "preco": 3.99
@@ -217,6 +217,39 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 58.13,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 123.39
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 55.29,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 87.9
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 55.15,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 82
+    },
     {
      "id": "MALL11",
      "nome": "MALL11",
@@ -229,17 +262,6 @@
      "preco": 118.8
     },
     {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 58.22,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 104.35
-    },
-    {
      "id": "RBRF11",
      "nome": "RBRF11",
      "grupo": "Fundo de fundos",
@@ -249,28 +271,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 81.55
-    },
-    {
-     "id": "BTAL11",
-     "nome": "BTAL11",
-     "grupo": "Logística",
-     "nota": 65.65,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 79.44
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 65.33,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 113.56
     }
    ]
   },
@@ -429,85 +429,37 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "SAPR11",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
    "ativo": "AURE3",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "JHSF3",
-   "motivo": "caiu para #30 (fora do top 10)"
+   "motivo": "substituído por SLCE3 (nota 87.18 vs 65.37)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "SLCE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "VULC3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "CMIG4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "BRAP4",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "ativo": "JHSF3",
+   "motivo": "substituído por FIQE3 (nota 76.45 vs 57.76)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "FIQE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BRCO11",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "RECR11",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "HFOF11",
-   "motivo": "caiu para #37 (fora do top 10)"
+   "motivo": "caiu para #37 (fora do top 30)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RBRF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "BTAL11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "RBVA11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

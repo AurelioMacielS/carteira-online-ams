@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -46,19 +46,6 @@
      "preco": 11.63
     },
     {
-     "id": "CSMG3",
-     "nome": "CSMG3",
-     "grupo": "Água e Saneamento",
-     "nota": 65.52,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 23.72
-    },
-    {
      "id": "KEPL3",
      "nome": "KEPL3",
      "grupo": "Máquinas e Equipamentos",
@@ -90,6 +77,19 @@
      "peso": 2,
      "alertas": [],
      "preco": 8.65
+    },
+    {
+     "id": "CSMG3",
+     "nome": "CSMG3",
+     "grupo": "Água e Saneamento",
+     "nota": 65.52,
+     "posicao": 8,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 23.72
     }
    ]
   },
@@ -148,6 +148,30 @@
    "peso": 5,
    "ativos": [
     {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 61.06,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 7.99
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 62.78,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 17.67
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -172,17 +196,6 @@
      "preco": 35.45
     },
     {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 61.06,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 7.99
-    },
-    {
      "id": "VLID3",
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
@@ -192,17 +205,6 @@
      "peso": 1,
      "alertas": [],
      "preco": 22.75
-    },
-    {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 67.59,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1,
-     "alertas": [],
-     "preco": 7.35
     }
    ]
   },
@@ -210,17 +212,6 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
-    {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 62.32,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 105.36
-    },
     {
      "id": "BRCO11",
      "nome": "BRCO11",
@@ -231,6 +222,17 @@
      "peso": 8,
      "alertas": [],
      "preco": 115.11
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.06,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 72
     },
     {
      "id": "RVBI11",
@@ -372,6 +374,12 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
+   "ativo": "LREN3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
    "ativo": "MULT3",
    "motivo": "saiu do ranking"
   },
@@ -382,22 +390,16 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "CSMG3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
    "ativo": "CIEL3",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "LREN3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "POMO4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "FIIs",

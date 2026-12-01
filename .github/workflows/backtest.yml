@@ -48,6 +48,8 @@ jobs:
         run: node --max-old-space-size=12288 backtest/simular.mjs
       - name: Variantes inspiradas em critérios públicos (Sardinha, Bazin, AUVP, ARCA, menos ativos)
         run: node --max-old-space-size=12288 backtest/variantes.mjs
+      - name: Robustez (carteiras aleatórias, faixa de tolerância, carteira preguiçosa)
+        run: N_SORTEIOS=300 node --max-old-space-size=12288 backtest/robustez.mjs
       - name: Atualizar página
         run: |
           ULT=$(ls historico/carteira_*.json | sort | tail -1)

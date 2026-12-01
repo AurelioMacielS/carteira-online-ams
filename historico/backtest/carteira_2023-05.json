@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -157,15 +157,17 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 79.58,
-     "posicao": 5,
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 62.78,
+     "posicao": 25,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [],
-     "preco": 13.67
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 65.25
     },
     {
      "id": "JHSF3",
@@ -177,6 +179,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 3.88
+    },
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 79.58,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.67
     },
     {
      "id": "KEPL3",
@@ -201,17 +214,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 18.84
-    },
-    {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 81.62,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 19.68
     }
    ]
   },
@@ -219,6 +221,17 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 64.88,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 122.89
+    },
     {
      "id": "BRCO11",
      "nome": "BRCO11",
@@ -231,28 +244,6 @@
      "preco": 102.34
     },
     {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.49,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 82.84
-    },
-    {
-     "id": "VILG11",
-     "nome": "VILG11",
-     "grupo": "Logística",
-     "nota": 67.96,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 94.3
-    },
-    {
      "id": "BCFF11",
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
@@ -262,6 +253,17 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 67.79
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.49,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 82.84
     },
     {
      "id": "IRDM11",

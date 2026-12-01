@@ -183,9 +183,14 @@ function viewHero() {
   let v = 100; const pts = [100, ...M.map((m) => (v *= 1 + (m.c ?? 0)))];
   const lo = Math.min(...pts), hi = Math.max(...pts), W = 320, H = 56;
   const xy = pts.map((p, k) => `${(k / (pts.length - 1) * W).toFixed(1)},${(H - 3 - (p - lo) / (hi - lo || 1) * (H - 6)).toFixed(1)}`).join(" ");
-  $("#hero").innerHTML = `<div class="lbl">Carteira ${A.renda ? "renda mensal" : "de crescimento"} desde ${mesBR(M[0]?.m)} · retorno total, antes de custos e IR</div>
+  const RL = A.realista;
+  $("#hero").innerHTML = RL ? `<div class="lbl">Carteira ${A.renda ? "renda mensal" : "de crescimento"} desde ${mesBR(M[0]?.m)} · simulação com custos e IR</div>
+    <div class="big">${pct(RL.com_custos, 0)}</div>
+    <div class="cmp"><span>antes de custos <b>${pct(RL.sem_custos, 0)}</b></span><span>só ETFs e CDI <b>${pct(RL.preguicosa, 0)}</b></span><span>CDI líquido <b>${pct(RL.cdi_liquido, 0)}</b></span></div>`
+  : `<div class="lbl">Carteira ${A.renda ? "renda mensal" : "de crescimento"} desde ${mesBR(M[0]?.m)} · retorno total, antes de custos e IR</div>
     <div class="big">${pct(c?.acum, 0)}</div>
-    <div class="cmp"><span>Ibovespa <b>${pct(i?.acum, 0)}</b></span><span>CDI <b>${pct(d?.acum, 0)}</b></span><span>ao ano <b>${fmt(c?.aa * 100)}%</b></span></div>
+    <div class="cmp"><span>Ibovespa <b>${pct(i?.acum, 0)}</b></span><span>CDI <b>${pct(d?.acum, 0)}</b></span><span>ao ano <b>${fmt(c?.aa * 100)}%</b></span></div>`;
+  $("#hero").innerHTML += `
     <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
       <polygon fill="url(#hg)" points="0,${H} ${xy} ${W},${H}"/><polyline fill="none" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke" points="${xy}"/></svg>
     <div class="base">dados de ${dataBR(A.base)} · atualização automática mensal</div>`;
@@ -301,7 +306,7 @@ function carregar() {
 }
 carregar();
 // ---------------- instalação (PWA)
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612011934").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612012322").catch(() => {});
 let pedido = null;
 window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); pedido = e; $("#instalar").style.display = "block"; });
 $("#instalar").onclick = async () => { if (!pedido) return; pedido.prompt(); await pedido.userChoice; pedido = null; $("#instalar").style.display = "none"; };

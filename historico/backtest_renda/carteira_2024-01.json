@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,6 +44,17 @@
      "preco": 11.48
     },
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 58.01,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 5.57
+    },
+    {
      "id": "GGBR4",
      "nome": "GGBR4",
      "grupo": "Siderurgia e Metalurgia",
@@ -75,17 +86,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 9.37
-    },
-    {
-     "id": "CURY3",
-     "nome": "CURY3",
-     "grupo": "Construção Civil",
-     "nota": 60.2,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 17.99
     }
    ]
   },
@@ -146,6 +146,17 @@
    "peso": 5,
    "ativos": [
     {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 54.45,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 10.92
+    },
+    {
      "id": "GOAU4",
      "nome": "GOAU4",
      "grupo": "Siderurgia e Metalurgia",
@@ -186,21 +197,10 @@
      "grupo": "Construção Civil",
      "nota": 68.68,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 1,
      "alertas": [],
      "preco": 8.81
-    },
-    {
-     "id": "CSUD3",
-     "nome": "CSUD3",
-     "grupo": "Serviços Diversos",
-     "nota": 59.64,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 1,
-     "alertas": [],
-     "preco": 19.57
     }
    ]
   },
@@ -208,6 +208,39 @@
    "nome": "FIIs",
    "peso": 40,
    "ativos": [
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 58.13,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 123.39
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 55.29,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 87.9
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 55.15,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 82
+    },
     {
      "id": "MALL11",
      "nome": "MALL11",
@@ -220,17 +253,6 @@
      "preco": 118.8
     },
     {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 58.22,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 104.35
-    },
-    {
      "id": "RBRF11",
      "nome": "RBRF11",
      "grupo": "Fundo de fundos",
@@ -240,28 +262,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 81.55
-    },
-    {
-     "id": "BTAL11",
-     "nome": "BTAL11",
-     "grupo": "Logística",
-     "nota": 65.65,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 79.44
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 65.33,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 113.56
     }
    ]
   },
@@ -370,12 +370,6 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "JHSF3",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
    "ativo": "MULT3",
    "motivo": "saiu do ranking"
   },
@@ -386,69 +380,27 @@
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "CURY3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "RANI3",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "VLID3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "substituído por LAVV3 (nota 68.68 vs 52.26)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "LAVV3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "CSUD3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BRCO11",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "RECR11",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "HFOF11",
-   "motivo": "caiu para #37 (fora do top 10)"
+   "motivo": "caiu para #37 (fora do top 30)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RBRF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "BTAL11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "RBVA11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

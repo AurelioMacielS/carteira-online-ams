@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,6 +43,17 @@
      "preco": 19.336667
     },
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 68.51,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 17.39
+    },
+    {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
@@ -65,26 +76,15 @@
      "preco": 11.71
     },
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 62.82,
-     "posicao": 8,
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 73.63,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 12.12
-    },
-    {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 60.73,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 10.8
+     "preco": 13.328325
     }
    ]
   },
@@ -160,15 +160,37 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 69.79,
-     "posicao": 6,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 70.11,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 17.39
+     "preco": 12.94
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 70.2,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 24.27
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 74.97,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.8
     },
     {
      "id": "SEER3",
@@ -182,17 +204,6 @@
      "preco": 7.55
     },
     {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 68.52,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 13.328325
-    },
-    {
      "id": "CGAS5",
      "nome": "CGAS5",
      "grupo": "Gás",
@@ -202,17 +213,6 @@
      "peso": 3.3,
      "alertas": [],
      "preco": 40.43
-    },
-    {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 64,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 9.439578
     }
    ]
   },

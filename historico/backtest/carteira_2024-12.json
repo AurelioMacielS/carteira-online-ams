@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,15 +44,17 @@
      "preco": 9.36
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 77.92,
-     "posicao": 3,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 64.78,
+     "posicao": 17,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [],
-     "preco": 11.9
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 16.35
     },
     {
      "id": "LAVV3",
@@ -77,15 +79,15 @@
      "preco": 22.21
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 73.32,
-     "posicao": 4,
-     "situacao": "mantido",
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 77.92,
+     "posicao": 3,
+     "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 18.45
+     "preco": 11.9
     }
    ]
   },
@@ -166,6 +168,30 @@
      "preco": 9.84
     },
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 70.21,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 30.6
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 42.87,
+     "posicao": 61,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 16.54
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -188,30 +214,6 @@
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 34.09
-    },
-    {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 42.87,
-     "posicao": 61,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 16.54
-    },
-    {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 70.21,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 30.6
     }
    ]
   },
@@ -405,17 +407,6 @@
      "preco": 62.53
     },
     {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 44.77,
-     "posicao": 17,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 99.34
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -438,9 +429,33 @@
       "receita caiu em 5 anos"
      ],
      "preco": 33.61
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 62,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 71.48
     }
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "TRPL4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "CMIG4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

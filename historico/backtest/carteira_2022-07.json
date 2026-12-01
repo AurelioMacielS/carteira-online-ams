@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,17 +44,6 @@
      "preco": 18.24
     },
     {
-     "id": "LOGG3",
-     "nome": "LOGG3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 81.9,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 18.27
-    },
-    {
      "id": "TIMS3",
      "nome": "TIMS3",
      "grupo": "Telecomunicações",
@@ -75,6 +64,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 25.06
+    },
+    {
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 73.81,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 16.01
     },
     {
      "id": "ENAT3",
@@ -159,6 +159,17 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 72.49,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 91.1
+    },
+    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
@@ -181,17 +192,6 @@
      "preco": 3.37
     },
     {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 80.54,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 11.97
-    },
-    {
      "id": "ALUP11",
      "nome": "ALUP11",
      "grupo": "Energia Elétrica",
@@ -203,15 +203,15 @@
      "preco": 24.951923
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 72.49,
-     "posicao": 8,
-     "situacao": "vaga",
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 80.54,
+     "posicao": 4,
+     "situacao": "destaque",
      "peso": 2.6,
      "alertas": [],
-     "preco": 91.1
+     "preco": 11.97
     }
    ]
   },
@@ -273,7 +273,7 @@
      "grupo": "Fundo de fundos",
      "nota": 65.84,
      "posicao": 6,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 63.39
@@ -435,8 +435,8 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "ALSO3",
-   "motivo": "substituído por ENAT3 (nota 87.28 vs 73.81)"
+   "ativo": "TRPL4",
+   "motivo": "substituído por ENAT3 (nota 87.28 vs 59.92)"
   },
   {
    "segmento": "Ações",
@@ -448,25 +448,25 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "TASA4",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "motivo": "substituído por BMOB3 (nota 80.54 vs 68.91)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "UNIP6",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "ativo": "BMOB3",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "HSML11",
-   "motivo": "caiu para #26 (fora do top 10)"
+   "motivo": "substituído por BCFF11 (nota 65.84 vs 46.72)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "BCFF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

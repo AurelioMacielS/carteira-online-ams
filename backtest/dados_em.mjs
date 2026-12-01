@@ -284,9 +284,21 @@ async function carregarCdi() {
   if (fs.existsSync(arq) && Date.now() - fs.statSync(arq).mtimeMs < 20 * 3600e3) return JSON.parse(fs.readFileSync(arq, "utf8"));
   const hoje = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
   const cdi = {};
-  for (const [ini, fim] of [["01/01/2010", "31/12/2018"], ["01/01/2019", hoje]]) {
-    const r = await fetch(`https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=${ini}&dataFinal=${fim}`);
-    for (const x of await r.json()) cdi[x.data.split("/").reverse().join("-")] = Number(x.valor) / 100;
+  // a API do Banco Central às vezes responde com página de erro: até 3 tentativas; se falhar, usa o CDI já guardado (mesmo antigo)
+  try {
+    for (const [ini, fim] of [["01/01/2010", "31/12/2018"], ["01/01/2019", hoje]]) {
+      let lista = null;
+      for (let t = 1; t <= 3 && !lista; t++) {
+        try { const r = await fetch(`https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=${ini}&dataFinal=${fim}`, { signal: AbortSignal.timeout(30000) });
+          if (r.ok) lista = await r.json(); } catch { /* nova tentativa */ }
+        if (!lista) await new Promise((ok) => setTimeout(ok, 3000 * t));
+      }
+      if (!Array.isArray(lista)) throw new Error("CDI indisponível no Banco Central");
+      for (const x of lista) cdi[x.data.split("/").reverse().join("-")] = Number(x.valor) / 100;
+    }
+  } catch (e) {
+    if (fs.existsSync(arq)) { console.log("aviso:", e.message, "- usando o CDI guardado"); return JSON.parse(fs.readFileSync(arq, "utf8")); }
+    throw e;
   }
   fs.writeFileSync(arq, JSON.stringify(cdi));
   return cdi;

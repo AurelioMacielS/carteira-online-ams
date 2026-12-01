@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -159,15 +159,15 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
+     "id": "TEND3",
+     "nome": "TEND3",
      "grupo": "Construção Civil",
-     "nota": 73.11,
-     "posicao": 3,
+     "nota": 60.42,
+     "posicao": 18,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 7.81
+     "preco": 30.19
     },
     {
      "id": "HGTX3",
@@ -222,6 +222,17 @@
    "peso": 21.7,
    "ativos": [
     {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.57,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 87.05
+    },
+    {
      "id": "BRCR11",
      "nome": "BRCR11",
      "grupo": "Lajes corporativas",
@@ -244,37 +255,26 @@
      "preco": 117.8
     },
     {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 54.03,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 105
+    },
+    {
      "id": "RBVA11",
      "nome": "RBVA11",
      "grupo": "Híbrido/renda urbana",
      "nota": 70.44,
      "posicao": 3,
-     "situacao": "mantido",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 118
-    },
-    {
-     "id": "MXRF11",
-     "nome": "MXRF11",
-     "grupo": "Papel (CRI)",
-     "nota": 60.42,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 10.49
-    },
-    {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 59.85,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 111.2
     }
    ]
   },
@@ -350,6 +350,17 @@
      "preco": 48.2
     },
     {
+     "id": "AAPL34",
+     "nome": "AAPL34",
+     "grupo": "Tecnologia",
+     "nota": 49.33,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 69
+    },
+    {
      "id": "N1EM34",
      "nome": "N1EM34",
      "grupo": "Mineração",
@@ -370,19 +381,6 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 2.614
-    },
-    {
-     "id": "COCA34",
-     "nome": "COCA34",
-     "grupo": "Bebidas",
-     "nota": 58.19,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 2.2,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 47.1
     }
    ]
   }
@@ -403,8 +401,8 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "FESA4",
-   "motivo": "caiu para #47 (fora do top 10)"
+   "ativo": "LEVE3",
+   "motivo": "caiu para #33 (fora do top 30)"
   },
   {
    "segmento": "Small caps",
@@ -415,32 +413,14 @@
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "HFOF11",
-   "motivo": "caiu para #13 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
    "ativo": "MALL11",
-   "motivo": "caiu para #27 (fora do top 10)"
+   "motivo": "substituído por RBVA11 (nota 70.44 vs 43.38)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
-   "ativo": "MXRF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "RECR11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "sai",
-   "ativo": "AAPL34",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "ativo": "RBVA11",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Ações internacionais (BDRs)",
@@ -452,12 +432,6 @@
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "entra",
    "ativo": "BKNG34",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações internacionais (BDRs)",
-   "tipo": "entra",
-   "ativo": "COCA34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

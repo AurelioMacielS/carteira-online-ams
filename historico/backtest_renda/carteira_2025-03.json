@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,15 +44,15 @@
      "preco": 11.13
     },
     {
-     "id": "CSMG3",
-     "nome": "CSMG3",
-     "grupo": "Água e Saneamento",
-     "nota": 74.21,
-     "posicao": 3,
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 72.5,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 23.27
+     "preco": 7.83
     },
     {
      "id": "VBBR3",
@@ -68,26 +68,26 @@
      "preco": 17.02
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 66.83,
-     "posicao": 8,
+     "id": "CSMG3",
+     "nome": "CSMG3",
+     "grupo": "Água e Saneamento",
+     "nota": 74.21,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 9.17
+     "preco": 23.27
     },
     {
-     "id": "HYPE3",
-     "nome": "HYPE3",
-     "grupo": "Comércio e Distribuição",
-     "nota": 50.51,
-     "posicao": 21,
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 70,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 19.05
+     "preco": 8.83
     }
    ]
   },
@@ -157,6 +157,17 @@
    "peso": 5,
    "ativos": [
     {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 67.57,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 15.79
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -179,37 +190,26 @@
      "preco": 25.72
     },
     {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 70.38,
-     "posicao": 5,
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 66.61,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 8.83
+     "preco": 9.17
     },
     {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 66.99,
-     "posicao": 8,
+     "id": "HYPE3",
+     "nome": "HYPE3",
+     "grupo": "Comércio e Distribuição",
+     "nota": 69.02,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 11.33
-    },
-    {
-     "id": "VULC3",
-     "nome": "VULC3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 67.57,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 15.79
+     "preco": 19.05
     }
    ]
   },
@@ -320,26 +320,15 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 63.25,
-     "posicao": 3,
+     "id": "AMZO34",
+     "nome": "AMZO34",
+     "grupo": "Comércio (varejo)",
+     "nota": 56.29,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 139.65
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 54.61,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 102.07
+     "preco": 61.93
     },
     {
      "id": "NVDC34",
@@ -373,6 +362,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 155.35
+    },
+    {
+     "id": "NFLX34",
+     "nome": "NFLX34",
+     "grupo": "Serviços Diversos",
+     "nota": 46.68,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.491
     }
    ]
   }

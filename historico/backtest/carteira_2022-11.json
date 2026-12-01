@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,6 +44,19 @@
      "preco": 19.14
     },
     {
+     "id": "TIMS3",
+     "nome": "TIMS3",
+     "grupo": "Telecomunicações",
+     "nota": 68.65,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 13.2
+    },
+    {
      "id": "BLAU3",
      "nome": "BLAU3",
      "grupo": "Comércio e Distribuição",
@@ -53,6 +66,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 33.83
+    },
+    {
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 75.37,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 21.73
     },
     {
      "id": "ENAT3",
@@ -66,28 +90,6 @@
       "P/L < 3: lucro possivelmente não recorrente"
      ],
      "preco": 15.24
-    },
-    {
-     "id": "RAPT4",
-     "nome": "RAPT4",
-     "grupo": "Material de Transporte",
-     "nota": 75.46,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 9.94
-    },
-    {
-     "id": "ALSO3",
-     "nome": "ALSO3",
-     "grupo": "Comércio (varejo)",
-     "nota": 75.37,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 21.73
     }
    ]
   },
@@ -161,6 +163,19 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 76.77,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 106.79
+    },
+    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
@@ -183,17 +198,6 @@
      "preco": 3.92
     },
     {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 82.14,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 16.7
-    },
-    {
      "id": "ALUP11",
      "nome": "ALUP11",
      "grupo": "Energia Elétrica",
@@ -205,17 +209,15 @@
      "preco": 27.182692
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 76.77,
-     "posicao": 3,
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 82.14,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 106.79
+     "alertas": [],
+     "preco": 16.7
     }
    ]
   },
@@ -237,6 +239,19 @@
      "preco": 95.3
     },
     {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 43.91,
+     "posicao": 25,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 126.9
+    },
+    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
@@ -248,6 +263,17 @@
      "preco": 109.65
     },
     {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 50.65,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 69.59
+    },
+    {
      "id": "RECR11",
      "nome": "RECR11",
      "grupo": "Papel (CRI)",
@@ -257,30 +283,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 89.88
-    },
-    {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 64.26,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 91
-    },
-    {
-     "id": "SARE11",
-     "nome": "SARE11",
-     "grupo": "Fundo de fundos",
-     "nota": 60.11,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 77.4
     }
    ]
   },

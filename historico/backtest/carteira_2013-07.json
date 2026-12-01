@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,15 +43,15 @@
      "preco": 16.18
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 71.42,
-     "posicao": 5,
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 64.92,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 27.833333
+     "preco": 50.4
     },
     {
      "id": "GRND3",
@@ -65,15 +65,15 @@
      "preco": 20.26
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 69.87,
-     "posicao": 6,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 71.42,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 23.85
+     "preco": 27.833333
     },
     {
      "id": "TRPL4",
@@ -81,7 +81,7 @@
      "grupo": "Energia Elétrica",
      "nota": 73.8,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.8,
      "alertas": [],
      "preco": 8.375
@@ -176,17 +176,6 @@
      "preco": 8.598428
     },
     {
-     "id": "LIGT3",
-     "nome": "LIGT3",
-     "grupo": "Energia Elétrica",
-     "nota": 81.06,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 15.55
-    },
-    {
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
@@ -196,6 +185,17 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 11.663333
+    },
+    {
+     "id": "LIGT3",
+     "nome": "LIGT3",
+     "grupo": "Energia Elétrica",
+     "nota": 81.06,
+     "posicao": 2,
+     "situacao": "destaque",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 15.55
     },
     {
      "id": "ETER3",
@@ -243,13 +243,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "MILS3",
-   "motivo": "caiu para #23 (fora do top 10)"
+   "motivo": "substituído por TRPL4 (nota 73.8 vs 56.29)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "TRPL4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -266,13 +266,25 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "HGTX3",
-   "motivo": "substituído por TOTS3 (nota 83.94 vs 61.31)"
+   "ativo": "QGEP3",
+   "motivo": "substituído por TOTS3 (nota 83.94 vs 56.39)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "TOTS3",
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "HGTX3",
+   "motivo": "substituído por LIGT3 (nota 81.06 vs 61.31)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "LIGT3",
    "motivo": "destaque: nota 10+ pontos acima"
   },
   {

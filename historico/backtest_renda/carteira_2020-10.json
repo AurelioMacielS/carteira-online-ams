@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -123,6 +123,17 @@
    "peso": 44.4,
    "ativos": [
     {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.81,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 90.25
+    },
+    {
      "id": "BRCR11",
      "nome": "BRCR11",
      "grupo": "Lajes corporativas",
@@ -161,23 +172,12 @@
      "grupo": "Shoppings",
      "nota": 69.92,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 8.9,
      "alertas": [
       "inadimplência > 5%"
      ],
      "preco": 91.99
-    },
-    {
-     "id": "RBVA11",
-     "nome": "RBVA11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 62.42,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 8.9,
-     "alertas": [],
-     "preco": 119.9
     }
    ]
   },
@@ -219,26 +219,14 @@
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "KNCR11",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
    "ativo": "KNIP11",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "motivo": "substituído por MALL11 (nota 69.92 vs 49.23)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "MALL11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "RBVA11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

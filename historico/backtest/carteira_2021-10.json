@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -66,19 +66,6 @@
      "preco": 11.6
     },
     {
-     "id": "CARD3",
-     "nome": "CARD3",
-     "grupo": "Holdings Diversificadas",
-     "nota": 76.14,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 19.7
-    },
-    {
      "id": "PARD3",
      "nome": "PARD3",
      "grupo": "Saúde",
@@ -88,6 +75,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 22.6
+    },
+    {
+     "id": "ALLD3",
+     "nome": "ALLD3",
+     "grupo": "Comércio (varejo)",
+     "nota": 76.79,
+     "posicao": 5,
+     "situacao": "destaque",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 19.04
     }
    ]
   },
@@ -161,15 +159,17 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 72.24,
-     "posicao": 6,
+     "id": "CARD3",
+     "nome": "CARD3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 66.5,
+     "posicao": 18,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [],
-     "preco": 5.92
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 19.7
     },
     {
      "id": "UNIP6",
@@ -183,6 +183,17 @@
      "preco": 71.89091
     },
     {
+     "id": "LOGG3",
+     "nome": "LOGG3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 61.92,
+     "posicao": 27,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 25.92
+    },
+    {
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
@@ -194,26 +205,17 @@
      "preco": 35.84
     },
     {
-     "id": "TASA4",
-     "nome": "TASA4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 72.31,
-     "posicao": 5,
+     "id": "CYRE3",
+     "nome": "CYRE3",
+     "grupo": "Construção Civil",
+     "nota": 72.76,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 2.6,
-     "alertas": [],
-     "preco": 21.29
-    },
-    {
-     "id": "AGRO3",
-     "nome": "AGRO3",
-     "grupo": "Agropecuária",
-     "nota": 70.43,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 30.45
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 18
     }
    ]
   },
@@ -221,6 +223,28 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 62.42,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 97.26
+    },
+    {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 57.28,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 73.4
+    },
     {
      "id": "KNIP11",
      "nome": "KNIP11",
@@ -231,17 +255,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 104.02
-    },
-    {
-     "id": "MCCI11",
-     "nome": "MCCI11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.31,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 102.03
     },
     {
      "id": "HSML11",
@@ -266,17 +279,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 101.48
-    },
-    {
-     "id": "HGRU11",
-     "nome": "HGRU11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 63.91,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 113
     }
    ]
   },
@@ -434,7 +436,7 @@
      "grupo": "Tecnologia",
      "nota": 62.72,
      "posicao": 4,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.2,
      "alertas": [],
      "preco": 66.3
@@ -443,6 +445,18 @@
   }
  },
  "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "GRND3",
+   "motivo": "substituído por ALLD3 (nota 76.79 vs 66.55)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ALLD3",
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
   {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
@@ -458,44 +472,26 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "LOGG3",
-   "motivo": "caiu para #27 (fora do top 10)"
+   "ativo": "HGTX3",
+   "motivo": "saiu do ranking"
   },
   {
    "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "CYRE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "GRND3",
-   "motivo": "caiu para #23 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "TASA4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "AGRO3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "ativo": "BRCR11",
+   "motivo": "alertas: DY 12m > 15%: checar recorrência; vacância > 15%; desconto > 30%: investigar motivo"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "XPIN11",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BCFF11",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "RBRF11",
-   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
@@ -507,12 +503,6 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "LVBI11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "HGRU11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -531,13 +521,13 @@
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "sai",
    "ativo": "NVDC34",
-   "motivo": "caiu para #21 (fora do top 10)"
+   "motivo": "substituído por FBOK34 (nota 62.72 vs 42.05)"
   },
   {
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "entra",
    "ativo": "FBOK34",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

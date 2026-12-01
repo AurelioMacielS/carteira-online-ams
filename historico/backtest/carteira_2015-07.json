@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,17 +32,6 @@
    "peso": 10.1,
    "ativos": [
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 72.4,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 37.5
-    },
-    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -54,39 +43,48 @@
      "preco": 27.333333
     },
     {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 64.53,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 16.73
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 75.25,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 20.58
+    },
+    {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
      "nota": 81.78,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 11.371033
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 77,
-     "posicao": 4,
-     "situacao": "vaga",
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 77.57,
+     "posicao": 3,
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
-     "preco": 7.859106
-    },
-    {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 65.13,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 43.56
+     "preco": 14.38
     }
    ]
   },
@@ -169,26 +167,37 @@
      "preco": 12.15
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 79.74,
-     "posicao": 1,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 71.44,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 20.58
+     "preco": 37.5
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 70.36,
-     "posicao": 6,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 68.5,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 10.075114
+     "preco": 21.4
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 63.29,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 13
     },
     {
      "id": "MRVE3",
@@ -200,17 +209,6 @@
      "peso": 3.3,
      "alertas": [],
      "preco": 7.81
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 73.5,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 14.38
     }
    ]
   },
@@ -269,38 +267,26 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "GRND3",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "ANIM3",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "DIRR3",
-   "motivo": "saiu do ranking"
+   "ativo": "ODPV3",
+   "motivo": "substituído por EZTC3 (nota 81.78 vs 61.41)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "EZTC3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ANIM3",
+   "motivo": "substituído por SEER3 (nota 77.57 vs 62.6)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "CMIG4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "VIVT4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "ativo": "SEER3",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

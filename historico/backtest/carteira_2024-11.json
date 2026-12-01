@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,17 +44,28 @@
      "preco": 10.5
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 68.12,
-     "posicao": 11,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 68.55,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
-      "liquidez corrente < 1"
+      "DY > 15%: provável dividendo extraordinário"
      ],
-     "preco": 11.37
+     "preco": 16.42
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 80.02,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.29
     },
     {
      "id": "LAVV3",
@@ -77,19 +88,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 25.01
-    },
-    {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 68.51,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 19.64
     }
    ]
   },
@@ -170,6 +168,28 @@
      "preco": 10.15
     },
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 65.34,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 29.52
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 78.76,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 16.98
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -192,28 +212,6 @@
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 35.02
-    },
-    {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 78.76,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 16.98
-    },
-    {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 65.34,
-     "posicao": 19,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 29.52
     }
    ]
   },
@@ -407,17 +405,6 @@
      "preco": 56.23
     },
     {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 42.68,
-     "posicao": 18,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 98.46
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -440,6 +427,17 @@
       "receita caiu em 5 anos"
      ],
      "preco": 20.24
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 62.5,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 60.81
     }
    ]
   }

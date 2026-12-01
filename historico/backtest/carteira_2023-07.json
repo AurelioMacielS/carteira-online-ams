@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -157,17 +157,6 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 83.18,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 14.19
-    },
-    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
@@ -177,6 +166,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 5.09
+    },
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 83.18,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 14.19
     },
     {
      "id": "KEPL3",
@@ -208,7 +208,7 @@
      "grupo": "Petróleo e Gás",
      "nota": 76.13,
      "posicao": 8,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 2.6,
      "alertas": [
       "liquidez corrente < 1"
@@ -233,17 +233,6 @@
      "preco": 116.57
     },
     {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 58.03,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 89.29
-    },
-    {
      "id": "BCFF11",
      "nome": "BCFF11",
      "grupo": "Fundo de fundos",
@@ -255,6 +244,28 @@
      "preco": 71.72
     },
     {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.03,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 89.29
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 55.97,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 88.82
+    },
+    {
      "id": "MALL11",
      "nome": "MALL11",
      "grupo": "Shoppings",
@@ -264,17 +275,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 117.48
-    },
-    {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 82.85,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 97.65
     }
    ]
   },
@@ -443,27 +443,27 @@
    "motivo": "destaque: nota 10+ pontos acima"
   },
   {
-   "segmento": "FIIs",
+   "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "VILG11",
-   "motivo": "caiu para #20 (fora do top 10)"
+   "ativo": "UNIP6",
+   "motivo": "caiu para #32 (fora do top 30)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "RECV3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "IRDM11",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "ativo": "HGRU11",
+   "motivo": "caiu para #32 (fora do top 30)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "MALL11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "KNCR11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,41 @@
    "peso": 10.1,
    "ativos": [
     {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 67.89,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 30.333333
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 64.2,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 9.215271
+    },
+    {
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 68.37,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 10.66
+    },
+    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
@@ -43,50 +78,17 @@
      "preco": 15.3
     },
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 70.65,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 32
-    },
-    {
-     "id": "ABEV3",
-     "nome": "ABEV3",
-     "grupo": "Bebidas",
-     "nota": 70.3,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 16.35
-    },
-    {
-     "id": "ECOR3",
-     "nome": "ECOR3",
-     "grupo": "Transporte",
-     "nota": 68.37,
-     "posicao": 6,
-     "situacao": "vaga",
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 70.48,
+     "posicao": 4,
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [
-      "liquidez corrente < 1"
+      "DY > 15%: provável dividendo extraordinário"
      ],
-     "preco": 10.66
-    },
-    {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 67.89,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 30.333333
+     "preco": 18.84
     }
    ]
   },
@@ -156,6 +158,17 @@
    "peso": 16.6,
    "ativos": [
     {
+     "id": "STBP11",
+     "nome": "STBP11",
+     "grupo": "Transporte",
+     "nota": 56.3,
+     "posicao": 18,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 14
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -167,39 +180,15 @@
      "preco": 20.25
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 70.21,
-     "posicao": 3,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 68.66,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 18.84
-    },
-    {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 64.45,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 3.3,
      "alertas": [],
-     "preco": 11.666667
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 64.24,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 29.59
+     "preco": 32
     },
     {
      "id": "LEVE3",
@@ -207,10 +196,21 @@
      "grupo": "Automóveis e Motocicletas",
      "nota": 63.24,
      "posicao": 8,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 20.96
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 64.45,
+     "posicao": 6,
+     "situacao": "destaque",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.666667
     }
    ]
   },
@@ -269,62 +269,26 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "ODPV3",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "EZTC3",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "ativo": "SBSP3",
+   "motivo": "substituído por TAEE11 (nota 70.48 vs 55.75)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "ECOR3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "MDIA3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "STBP11",
-   "motivo": "caiu para #18 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "LPSB3",
-   "motivo": "caiu para #17 (fora do top 10)"
+   "ativo": "TAEE11",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "GOAU4",
-   "motivo": "caiu para #23 (fora do top 10)"
+   "motivo": "substituído por TOTS3 (nota 64.45 vs 53.55)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "TOTS3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SEER3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "LEVE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

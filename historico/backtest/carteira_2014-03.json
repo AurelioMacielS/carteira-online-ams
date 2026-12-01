@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "peso": 14,
    "ativos": [
     {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.4,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 13.8
+    },
+    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -43,15 +54,17 @@
      "preco": 27.3
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 69.4,
-     "posicao": 3,
+     "id": "BRML3",
+     "nome": "BRML3",
+     "grupo": "Comércio (varejo)",
+     "nota": 64.07,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.8,
-     "alertas": [],
-     "preco": 13.8
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 11.512821
     },
     {
      "id": "CMIG4",
@@ -76,17 +89,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 10
-    },
-    {
-     "id": "MPLU3",
-     "nome": "MPLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 67.5,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 25.66
     }
    ]
   },
@@ -180,6 +182,17 @@
      "preco": 10.786667
     },
     {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 52.32,
+     "posicao": 32,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 4.63
+    },
+    {
      "id": "LPSB3",
      "nome": "LPSB3",
      "grupo": "Exploração de Imóveis",
@@ -189,17 +202,6 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 12.04
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 65.77,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 23.8
     },
     {
      "id": "HGTX3",
@@ -251,20 +253,8 @@
   },
   {
    "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "VALE3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
    "tipo": "entra",
    "ativo": "FLRY3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "MPLU3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

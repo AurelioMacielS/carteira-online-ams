@@ -38,10 +38,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 287,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 221,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.05419875763983998
   },
@@ -79,10 +79,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 284,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 263,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.035368245102336215
   },
@@ -120,10 +120,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 276,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 257,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.004307072475209426
   },
@@ -132,7 +132,7 @@
    "de": "2012-03-31",
    "ate": "2012-04-30",
    "parcial": false,
-   "carteira": 0.011013992252902404,
+   "carteira": 0.0006607764885442581,
    "cobertura": 1,
    "ibov_bova11": -0.041548630783758256,
    "ifix_xfix11": 0.014342538055534204,
@@ -140,7 +140,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.013340586337730253,
+     "retorno": -0.008948066881864914,
      "referencia": -0.041548630783758256
     },
     "bancos": {
@@ -150,7 +150,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07821345170046,
+     "retorno": 0.04681149040545798,
      "referencia": -0.003098591549295704
     },
     "fundos": {
@@ -159,12 +159,12 @@
      "referencia": 0.006999081703227716
     }
    },
-   "trocas": 16,
+   "trocas": 10,
    "universo": {
-    "acoes": 278,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 213,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.008932674397309277
   },
@@ -173,7 +173,7 @@
    "de": "2012-04-30",
    "ate": "2012-05-31",
    "parcial": false,
-   "carteira": -0.005380811299038964,
+   "carteira": 0.0003997034176630278,
    "cobertura": 1,
    "ibov_bova11": -0.11986863711001638,
    "ifix_xfix11": 0.03512688058519675,
@@ -181,7 +181,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.07996760150658762,
+     "retorno": -0.06899824908055126,
      "referencia": -0.11986863711001638
     },
     "bancos": {
@@ -191,7 +191,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03661241475594081,
+     "retorno": 0.05504295763568081,
      "referencia": -0.1523029104266742
     },
     "fundos": {
@@ -202,10 +202,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 287,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 216,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0650761242606683
   },
@@ -214,7 +214,7 @@
    "de": "2012-05-31",
    "ate": "2012-06-30",
    "parcial": false,
-   "carteira": 0.004373731361859961,
+   "carteira": -0.004159646027148205,
    "cobertura": 1,
    "ibov_bova11": -0.0033582089552238736,
    "ifix_xfix11": 0.03967565913611093,
@@ -222,7 +222,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.02409592465846697,
+     "retorno": 0.01733653991987145,
      "referencia": -0.0033582089552238736
     },
     "bancos": {
@@ -232,7 +232,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.003706479473339106,
+     "retorno": -0.036656610552538174,
      "referencia": 0.05716666666666659
     },
     "fundos": {
@@ -243,10 +243,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 297,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 223,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.015346046780062584
   },
@@ -255,7 +255,7 @@
    "de": "2012-06-30",
    "ate": "2012-07-31",
    "parcial": false,
-   "carteira": 0.027939814582960486,
+   "carteira": 0.029294308081758008,
    "cobertura": 1,
    "ibov_bova11": 0.03144889554473984,
    "ifix_xfix11": 0.05946366381938084,
@@ -273,7 +273,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.0705589782382968,
+     "retorno": 0.07644219130481299,
      "referencia": 0.02096799621630141
     },
     "fundos": {
@@ -282,12 +282,12 @@
      "referencia": 0.006754136133780175
     }
    },
-   "trocas": 16,
+   "trocas": 14,
    "universo": {
-    "acoes": 292,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 220,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016948050502197182
   },
@@ -296,7 +296,7 @@
    "de": "2012-07-31",
    "ate": "2012-08-31",
    "parcial": false,
-   "carteira": 0.02792693092620945,
+   "carteira": 0.029769611312030177,
    "cobertura": 1,
    "ibov_bova11": 0.019056261343012748,
    "ifix_xfix11": -0.004259400112437639,
@@ -314,7 +314,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06432541824046693,
+     "retorno": 0.07232906043801002,
      "referencia": 0.07828906732550944
     },
     "fundos": {
@@ -325,10 +325,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 284,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 216,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.026726225000030825
   },
@@ -337,7 +337,7 @@
    "de": "2012-08-31",
    "ate": "2012-09-30",
    "parcial": false,
-   "carteira": 0.016170276010363163,
+   "carteira": 0.010482818603613565,
    "cobertura": 1,
    "ibov_bova11": 0.0356188780053428,
    "ifix_xfix11": 0.017595366354258735,
@@ -355,7 +355,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.0036183987388790605,
+     "retorno": -0.028321746344717538,
      "referencia": 0.028784190176142088
     },
     "fundos": {
@@ -366,10 +366,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 296,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 220,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.019239719781974154
   },
@@ -378,7 +378,7 @@
    "de": "2012-09-30",
    "ate": "2012-10-31",
    "parcial": false,
-   "carteira": -0.006903744471624186,
+   "carteira": -0.009274442972564561,
    "cobertura": 1,
    "ibov_bova11": -0.036285468615649186,
    "ifix_xfix11": -0.020515665796344673,
@@ -386,7 +386,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.013465904454700325,
+     "retorno": 0.00868939937503661,
      "referencia": -0.036285468615649186
     },
     "bancos": {
@@ -396,7 +396,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.04499325688961826,
+     "retorno": -0.05239320380173764,
      "referencia": -0.006124721603563477
     },
     "fundos": {
@@ -405,12 +405,12 @@
      "referencia": 0.006072902289131266
     }
    },
-   "trocas": 7,
+   "trocas": 5,
    "universo": {
-    "acoes": 292,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 221,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.008607575537353538
   },
@@ -419,7 +419,7 @@
    "de": "2012-10-31",
    "ate": "2012-11-30",
    "parcial": false,
-   "carteira": -0.0037643963703380147,
+   "carteira": 0.004315794091292988,
    "cobertura": 1,
    "ibov_bova11": 0.008208422555317618,
    "ifix_xfix11": 0.0039651599059025155,
@@ -427,7 +427,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.02149025297038043,
+     "retorno": 0.0015802270963780618,
      "referencia": 0.008208422555317618
     },
     "bancos": {
@@ -437,7 +437,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.02310010075011848,
+     "retorno": -0.002011738783662766,
      "referencia": -0.006442577030812413
     },
     "fundos": {
@@ -448,10 +448,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 289,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 218,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0034826154384171868
   },
@@ -460,7 +460,7 @@
    "de": "2012-11-30",
    "ate": "2012-12-31",
    "parcial": false,
-   "carteira": 0.034074021712519005,
+   "carteira": 0.030843467096231363,
    "cobertura": 1,
    "ibov_bova11": 0.05646017699115036,
    "ifix_xfix11": 0.044353875155988653,
@@ -468,7 +468,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03796756782310378,
+     "retorno": 0.05473001993038351,
      "referencia": 0.05646017699115036
     },
     "bancos": {
@@ -478,7 +478,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.05994697392258293,
+     "retorno": 0.035697852569075095,
      "referencia": 0.06427967296306747
     },
     "fundos": {
@@ -489,10 +489,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 289,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 217,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03323884192124307
   },
@@ -501,7 +501,7 @@
    "de": "2012-12-31",
    "ate": "2013-01-31",
    "parcial": false,
-   "carteira": 0.00975262995501009,
+   "carteira": 0.014255424683524748,
    "cobertura": 1,
    "ibov_bova11": -0.016753224995811666,
    "ifix_xfix11": 0.02569056910775802,
@@ -509,7 +509,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.04491780175597332,
+     "retorno": -0.012787145086072328,
      "referencia": -0.016753224995811666
     },
     "bancos": {
@@ -519,7 +519,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03689612751970488,
+     "retorno": 0.036896127519704884,
      "referencia": 0.0027814569536424028
     },
     "fundos": {
@@ -530,10 +530,10 @@
    },
    "trocas": 7,
    "universo": {
-    "acoes": 293,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 222,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0011836954372615824
   },
@@ -542,7 +542,7 @@
    "de": "2013-01-31",
    "ate": "2013-02-28",
    "parcial": false,
-   "carteira": -0.0033749518433706547,
+   "carteira": -0.0012761267505395745,
    "cobertura": 1,
    "ibov_bova11": -0.04344862838643715,
    "ifix_xfix11": -0.009840372793971763,
@@ -550,7 +550,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.030273755274449175,
+     "retorno": -0.015297139076318817,
      "referencia": -0.04344862838643715
     },
     "bancos": {
@@ -569,12 +569,12 @@
      "referencia": 0.004815787621320178
     }
    },
-   "trocas": 4,
+   "trocas": 2,
    "universo": {
-    "acoes": 298,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 272,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.009394783492014539
   },
@@ -583,7 +583,7 @@
    "de": "2013-02-28",
    "ate": "2013-03-31",
    "parcial": false,
-   "carteira": 0.005653699813567362,
+   "carteira": 0.007568164032661369,
    "cobertura": 1,
    "ibov_bova11": -0.018525115781973578,
    "ifix_xfix11": -0.011615390392269886,
@@ -591,7 +591,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0454892617605495,
+     "retorno": 0.05916400618264955,
      "referencia": -0.018525115781973578
     },
     "bancos": {
@@ -612,10 +612,10 @@
    },
    "trocas": 9,
    "universo": {
-    "acoes": 298,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 272,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.011635866805113845
   },
@@ -624,7 +624,7 @@
    "de": "2013-03-31",
    "ate": "2013-04-30",
    "parcial": false,
-   "carteira": 0.02271099349329476,
+   "carteira": 0.018537936679734263,
    "cobertura": 1,
    "ibov_bova11": -0.011796733212341204,
    "ifix_xfix11": -0.019198135906592695,
@@ -632,7 +632,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.07308951163740021,
+     "retorno": 0.06985464973188947,
      "referencia": -0.011796733212341204
     },
     "bancos": {
@@ -642,7 +642,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06574673626464674,
+     "retorno": 0.04957205736556415,
      "referencia": -0.0020587427944003256
     },
     "fundos": {
@@ -651,12 +651,12 @@
      "referencia": 0.006008402637849075
     }
    },
-   "trocas": 12,
+   "trocas": 10,
    "universo": {
-    "acoes": 288,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 218,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0008393265788382527
   },
@@ -665,7 +665,7 @@
    "de": "2013-04-30",
    "ate": "2013-05-31",
    "parcial": false,
-   "carteira": -0.003841978715085689,
+   "carteira": 0.00675318171465904,
    "cobertura": 1,
    "ibov_bova11": -0.03673094582185488,
    "ifix_xfix11": 0.00023240800516455273,
@@ -673,7 +673,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0010809723310155836,
+     "retorno": -0.0006603484610504548,
      "referencia": -0.03673094582185488
     },
     "bancos": {
@@ -683,7 +683,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.04470753502256943,
+     "retorno": 0.0024183142845348045,
      "referencia": -0.01911704029707051
     },
     "fundos": {
@@ -694,10 +694,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 296,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 226,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.011833419301174682
   },
@@ -706,7 +706,7 @@
    "de": "2013-05-31",
    "ate": "2013-06-30",
    "parcial": false,
-   "carteira": -0.04571173671380263,
+   "carteira": -0.045598751409761024,
    "cobertura": 1,
    "ibov_bova11": -0.11344137273593902,
    "ifix_xfix11": -0.07202974131254192,
@@ -714,7 +714,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.09509299672937563,
+     "retorno": -0.09191313213064108,
      "referencia": -0.11344137273593902
     },
     "bancos": {
@@ -724,7 +724,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.10308045339348067,
+     "retorno": -0.10452478269687733,
      "referencia": -0.09856982613572618
     },
     "fundos": {
@@ -735,10 +735,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 298,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 224,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.05159165931795991
   },
@@ -747,7 +747,7 @@
    "de": "2013-06-30",
    "ate": "2013-07-31",
    "parcial": false,
-   "carteira": 0.01578888231424179,
+   "carteira": 0.01565489088046,
    "cobertura": 1,
    "ibov_bova11": 0.017634408602150486,
    "ifix_xfix11": -0.007407355886935307,
@@ -755,7 +755,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.02823365810546283,
+     "retorno": 0.02727753351726278,
      "referencia": 0.017634408602150486
     },
     "bancos": {
@@ -774,12 +774,12 @@
      "referencia": 0.00708798623698681
     }
    },
-   "trocas": 9,
+   "trocas": 11,
    "universo": {
-    "acoes": 297,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 224,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.00844788295419444
   },
@@ -788,7 +788,7 @@
    "de": "2013-07-31",
    "ate": "2013-08-31",
    "parcial": false,
-   "carteira": -0.007141947194166173,
+   "carteira": -0.00714194719416617,
    "cobertura": 1,
    "ibov_bova11": 0.04606931530008462,
    "ifix_xfix11": -0.03646530400599812,
@@ -806,7 +806,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.03743545844963598,
+     "retorno": -0.03743545844963597,
      "referencia": -0.012130637636080799
     },
     "fundos": {
@@ -815,12 +815,12 @@
      "referencia": 0.006957961801975943
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 295,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 224,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.013525330279170515
   },
@@ -829,7 +829,7 @@
    "de": "2013-08-31",
    "ate": "2013-09-30",
    "parcial": false,
-   "carteira": 0.04309113318418871,
+   "carteira": 0.04309113318418872,
    "cobertura": 1,
    "ibov_bova11": 0.03616161616161606,
    "ifix_xfix11": 0.01880631531485677,
@@ -837,7 +837,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.07409522004231026,
+     "retorno": 0.07409522004231027,
      "referencia": 0.03616161616161606
     },
     "bancos": {
@@ -858,10 +858,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 295,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 223,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.024793657116536826
   },
@@ -899,10 +899,10 @@
    },
    "trocas": 7,
    "universo": {
-    "acoes": 298,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 226,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.009356640588493994
   },
@@ -940,10 +940,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 302,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 233,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.006308093484042671
   },
@@ -981,10 +981,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 301,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 232,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.005882509743959425
   },
@@ -993,7 +993,7 @@
    "de": "2013-12-31",
    "ate": "2014-01-31",
    "parcial": false,
-   "carteira": -0.04994596838381286,
+   "carteira": -0.045253161731841615,
    "cobertura": 1,
    "ibov_bova11": -0.07523885350318471,
    "ifix_xfix11": -0.06740379719211465,
@@ -1001,7 +1001,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.08427880217581875,
+     "retorno": -0.09108189420668648,
      "referencia": -0.07523885350318471
     },
     "bancos": {
@@ -1011,7 +1011,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.12015090167277641,
+     "retorno": -0.09562678545694704,
      "referencia": -0.0833593019632285
     },
     "fundos": {
@@ -1020,12 +1020,12 @@
      "referencia": 0.008397794696763494
     }
    },
-   "trocas": 7,
+   "trocas": 3,
    "universo": {
-    "acoes": 299,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 228,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.036169165991708635
   },
@@ -1034,7 +1034,7 @@
    "de": "2014-01-31",
    "ate": "2014-02-28",
    "parcial": false,
-   "carteira": 0.00021388227683162176,
+   "carteira": 0.0023839776712323048,
    "cobertura": 1,
    "ibov_bova11": -0.00817907877744306,
    "ifix_xfix11": 0.037736732083242464,
@@ -1042,7 +1042,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.05481109340299929,
+     "retorno": -0.01819273206849816,
      "referencia": -0.00817907877744306
     },
     "bancos": {
@@ -1052,7 +1052,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.03238843681551131,
+     "retorno": -0.04525211197996295,
      "referencia": -0.011898691143974127
     },
     "fundos": {
@@ -1063,10 +1063,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 297,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 269,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.001200760898426435
   },
@@ -1075,7 +1075,7 @@
    "de": "2014-02-28",
    "ate": "2014-03-31",
    "parcial": false,
-   "carteira": 0.04545890641126048,
+   "carteira": 0.04758782062252784,
    "cobertura": 1,
    "ibov_bova11": 0.06532118055555558,
    "ifix_xfix11": 0.004246779212579321,
@@ -1083,7 +1083,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.06644346513810769,
+     "retorno": 0.08607014814546612,
      "referencia": 0.06532118055555558
     },
     "bancos": {
@@ -1093,7 +1093,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.08195323255145967,
+     "retorno": 0.07925344853418106,
      "referencia": 0.04283502494409075
     },
     "fundos": {
@@ -1102,12 +1102,12 @@
      "referencia": 0.007599512285523025
     }
    },
-   "trocas": 12,
+   "trocas": 10,
    "universo": {
-    "acoes": 303,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 276,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.031890037838155354
   },
@@ -1116,7 +1116,7 @@
    "de": "2014-03-31",
    "ate": "2014-04-30",
    "parcial": false,
-   "carteira": 0.004217176397255116,
+   "carteira": 0.00594376606231233,
    "cobertura": 1,
    "ibov_bova11": 0.024444897127724463,
    "ifix_xfix11": 0.010994932900222354,
@@ -1124,7 +1124,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03761928956602554,
+     "retorno": 0.018247930580731438,
      "referencia": 0.024444897127724463
     },
     "bancos": {
@@ -1134,7 +1134,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.03861325727244162,
+     "retorno": -0.019322590605774966,
      "referencia": -0.008413064995051123
     },
     "fundos": {
@@ -1143,12 +1143,12 @@
      "referencia": 0.00815449904239851
     }
    },
-   "trocas": 10,
+   "trocas": 14,
    "universo": {
-    "acoes": 306,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 280,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.008906022300934898
   },
@@ -1157,7 +1157,7 @@
    "de": "2014-04-30",
    "ate": "2014-05-31",
    "parcial": false,
-   "carteira": 0.013610007216962811,
+   "carteira": 0.013784282420084625,
    "cobertura": 1,
    "ibov_bova11": -0.006164247365281428,
    "ifix_xfix11": 0.013688590127039602,
@@ -1165,7 +1165,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.050569686194793066,
+     "retorno": 0.03654794931998552,
      "referencia": -0.006164247365281428
     },
     "bancos": {
@@ -1175,7 +1175,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03290430791433005,
+     "retorno": 0.04219623874212025,
      "referencia": 0.009815338545999142
     },
     "fundos": {
@@ -1186,10 +1186,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 305,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 283,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.004733326999857639
   },
@@ -1198,7 +1198,7 @@
    "de": "2014-05-31",
    "ate": "2014-06-30",
    "parcial": false,
-   "carteira": 0.017274938333185826,
+   "carteira": 0.01652934254832554,
    "cobertura": 1,
    "ibov_bova11": 0.03421368547418968,
    "ifix_xfix11": 0.0134234069746213,
@@ -1206,7 +1206,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.027874130294824485,
+     "retorno": 0.012823388923895961,
      "referencia": 0.03421368547418968
     },
     "bancos": {
@@ -1216,7 +1216,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.012343258157577926,
+     "retorno": 0.018266099909119534,
      "referencia": 0.024876441515650605
     },
     "fundos": {
@@ -1227,10 +1227,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 312,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 289,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01931782182184396
   },
@@ -1239,7 +1239,7 @@
    "de": "2014-06-30",
    "ate": "2014-07-31",
    "parcial": false,
-   "carteira": -0.01075211285214956,
+   "carteira": -0.014825181786193017,
    "cobertura": 1,
    "ibov_bova11": 0.05107370864770755,
    "ifix_xfix11": 0.015703033229319097,
@@ -1247,7 +1247,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.022547679716990652,
+     "retorno": -0.033713603906479726,
      "referencia": 0.05107370864770755
     },
     "bancos": {
@@ -1257,7 +1257,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.06660692723543828,
+     "retorno": -0.07750156409883367,
      "referencia": -0.03247066388040509
     },
     "fundos": {
@@ -1266,12 +1266,12 @@
      "referencia": 0.009404189181517753
     }
    },
-   "trocas": 10,
+   "trocas": 6,
    "universo": {
-    "acoes": 302,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 232,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.011442476715342466
   },
@@ -1280,7 +1280,7 @@
    "de": "2014-07-31",
    "ate": "2014-08-31",
    "parcial": false,
-   "carteira": 0.0670559667129127,
+   "carteira": 0.06316409173533319,
    "cobertura": 1,
    "ibov_bova11": 0.09865635928584582,
    "ifix_xfix11": 0.0026110031076611584,
@@ -1288,7 +1288,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.08753877461579908,
+     "retorno": 0.0768312320367237,
      "referencia": 0.09865635928584582
     },
     "bancos": {
@@ -1298,7 +1298,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.11526373943381364,
+     "retorno": 0.10487709968802501,
      "referencia": 0.07360026582488799
     },
     "fundos": {
@@ -1309,10 +1309,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 306,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 242,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.04880373485404305
   },
@@ -1321,7 +1321,7 @@
    "de": "2014-08-31",
    "ate": "2014-09-30",
    "parcial": false,
-   "carteira": -0.04409366410990368,
+   "carteira": -0.042257248281046766,
    "cobertura": 1,
    "ibov_bova11": -0.11811023622047245,
    "ifix_xfix11": 0.005901917769443266,
@@ -1329,7 +1329,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.09131299257123174,
+     "retorno": -0.09275101991448387,
      "referencia": -0.11811023622047245
     },
     "bancos": {
@@ -1339,7 +1339,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.09316867952787318,
+     "retorno": -0.08430894188912443,
      "referencia": -0.0933147632311978
     },
     "fundos": {
@@ -1350,10 +1350,10 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 309,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 295,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0501795935814016
   },
@@ -1362,7 +1362,7 @@
    "de": "2014-09-30",
    "ate": "2014-10-31",
    "parcial": false,
-   "carteira": 0.010714806495594762,
+   "carteira": 0.01892265022028047,
    "cobertura": 1,
    "ibov_bova11": 0.006458966565349389,
    "ifix_xfix11": -0.013352656461053547,
@@ -1370,7 +1370,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.05513919681910875,
+     "retorno": -0.012207977968194483,
      "referencia": 0.006458966565349389
     },
     "bancos": {
@@ -1380,7 +1380,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.052740899058790154,
+     "retorno": 0.03762109990192068,
      "referencia": -0.016043693463048347
     },
     "fundos": {
@@ -1394,12 +1394,12 @@
      "referencia": 0.030532786885245855
     }
    },
-   "trocas": 15,
+   "trocas": 7,
    "universo": {
-    "acoes": 307,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 295,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.010454097093919562
   },
@@ -1408,7 +1408,7 @@
    "de": "2014-10-31",
    "ate": "2014-11-30",
    "parcial": false,
-   "carteira": 0.03583524364863302,
+   "carteira": 0.029208217827529564,
    "cobertura": 1,
    "ibov_bova11": 0.0032087580218951306,
    "ifix_xfix11": -0.029198693723885172,
@@ -1416,7 +1416,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.037531242777958496,
+     "retorno": 0.021823847741404778,
      "referencia": 0.0032087580218951306
     },
     "bancos": {
@@ -1426,7 +1426,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.032771658647489765,
+     "retorno": 0.0022881543192250875,
      "referencia": -0.0064180398959236
     },
     "fundos": {
@@ -1440,12 +1440,12 @@
      "referencia": 0.07277788824816067
     }
    },
-   "trocas": 4,
+   "trocas": 2,
    "universo": {
-    "acoes": 300,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 237,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.022730988859027024
   },
@@ -1454,7 +1454,7 @@
    "de": "2014-11-30",
    "ate": "2014-12-31",
    "parcial": false,
-   "carteira": -0.0242561281425961,
+   "carteira": -0.019505104219677997,
    "cobertura": 1,
    "ibov_bova11": -0.08673565380997172,
    "ifix_xfix11": -0.01820772524623393,
@@ -1462,7 +1462,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.046182556103925985,
+     "retorno": -0.05826898806738166,
      "referencia": -0.08673565380997172
     },
     "bancos": {
@@ -1472,7 +1472,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.14716833458522302,
+     "retorno": -0.11116431626054424,
      "referencia": -0.07280027932960897
     },
     "fundos": {
@@ -1486,12 +1486,12 @@
      "referencia": 0.026691380908248297
     }
    },
-   "trocas": 2,
+   "trocas": 0,
    "universo": {
-    "acoes": 298,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 237,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.01884708977117742
   },
@@ -1500,7 +1500,7 @@
    "de": "2014-12-31",
    "ate": "2015-01-31",
    "parcial": false,
-   "carteira": -0.03454356780497897,
+   "carteira": -0.017341383783337116,
    "cobertura": 1,
    "ibov_bova11": -0.060362587556654246,
    "ifix_xfix11": 0.02643784786641934,
@@ -1508,7 +1508,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.007352071035510455,
+     "retorno": -0.023557651979948146,
      "referencia": -0.060362587556654246
     },
     "bancos": {
@@ -1518,7 +1518,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.13815011523031023,
+     "retorno": -0.024489912927285685,
      "referencia": -0.11899830540387879
     },
     "fundos": {
@@ -1532,12 +1532,12 @@
      "referencia": -0.012457122224228123
     }
    },
-   "trocas": 10,
+   "trocas": 4,
    "universo": {
-    "acoes": 303,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 238,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.03213982851837121
   },
@@ -1546,7 +1546,7 @@
    "de": "2015-01-31",
    "ate": "2015-02-28",
    "parcial": false,
-   "carteira": 0.04986428193186532,
+   "carteira": 0.05165811946631492,
    "cobertura": 1,
    "ibov_bova11": 0.09647007235255423,
    "ifix_xfix11": -0.00192411410579707,
@@ -1554,7 +1554,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0482742612253515,
+     "retorno": 0.05360968538304265,
      "referencia": 0.09647007235255423
     },
     "bancos": {
@@ -1564,7 +1564,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.017943053213071856,
+     "retorno": -0.010348387949176805,
      "referencia": 0.057704637743107634
     },
     "fundos": {
@@ -1580,10 +1580,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 303,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 283,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.06418400883493529
   },
@@ -1592,7 +1592,7 @@
    "de": "2015-02-28",
    "ate": "2015-03-31",
    "parcial": false,
-   "carteira": 0.03616834349749193,
+   "carteira": 0.027174013176514737,
    "cobertura": 1,
    "ibov_bova11": -0.010197960407918427,
    "ifix_xfix11": -0.015911845890961063,
@@ -1600,7 +1600,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.0297490323542841,
+     "retorno": -0.013007337987758393,
      "referencia": -0.010197960407918427
     },
     "bancos": {
@@ -1610,7 +1610,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.02518439820475362,
+     "retorno": -0.03925513171249401,
      "referencia": 0.008688623964437259
     },
     "fundos": {
@@ -1626,10 +1626,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 303,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 287,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.029804496613250072
   },
@@ -1638,7 +1638,7 @@
    "de": "2015-03-31",
    "ate": "2015-04-30",
    "parcial": false,
-   "carteira": 0.018139180031473946,
+   "carteira": 0.01127446513176146,
    "cobertura": 1,
    "ibov_bova11": 0.10343434343434343,
    "ifix_xfix11": 0.03667920720078932,
@@ -1646,7 +1646,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.10806684353509617,
+     "retorno": 0.0845397773176152,
      "referencia": 0.10343434343434343
     },
     "bancos": {
@@ -1656,7 +1656,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.054415778013769435,
+     "retorno": 0.027236690629735858,
      "referencia": 0.028846153846153744
     },
     "fundos": {
@@ -1670,12 +1670,12 @@
      "referencia": -0.04526441589483121
     }
    },
-   "trocas": 12,
+   "trocas": 6,
    "universo": {
-    "acoes": 308,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 247,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016517363576371718
   },
@@ -1684,7 +1684,7 @@
    "de": "2015-04-30",
    "ate": "2015-05-31",
    "parcial": false,
-   "carteira": 0.0079644721046153,
+   "carteira": 0.019354339933837054,
    "cobertura": 1,
    "ibov_bova11": -0.059868180153789696,
    "ifix_xfix11": 0.014659356076331731,
@@ -1692,7 +1692,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.01044383877960855,
+     "retorno": 0.029431757476124188,
      "referencia": -0.059868180153789696
     },
     "bancos": {
@@ -1702,7 +1702,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.045615593885426624,
+     "retorno": 0.011629960588835836,
      "referencia": -0.02161214953271029
     },
     "fundos": {
@@ -1716,12 +1716,12 @@
      "referencia": 0.07166327648255355
     }
    },
-   "trocas": 4,
+   "trocas": 2,
    "universo": {
-    "acoes": 321,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 262,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.007660186906198342
   },
@@ -1730,7 +1730,7 @@
    "de": "2015-05-31",
    "ate": "2015-06-30",
    "parcial": false,
-   "carteira": -0.009496404523929082,
+   "carteira": -0.009075859016784794,
    "cobertura": 1,
    "ibov_bova11": 0.0021421616358325846,
    "ifix_xfix11": 0.030277805211845976,
@@ -1738,7 +1738,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.036302329801530454,
+     "retorno": -0.02285480190069149,
      "referencia": 0.0021421616358325846
     },
     "bancos": {
@@ -1748,7 +1748,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.005771324894351124,
+     "retorno": -0.011382776197188613,
      "referencia": -0.013532338308457681
     },
     "fundos": {
@@ -1764,10 +1764,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 316,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 255,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.010143480985506206
   },
@@ -1776,7 +1776,7 @@
    "de": "2015-06-30",
    "ate": "2015-07-31",
    "parcial": false,
-   "carteira": 0.02398083753426302,
+   "carteira": 0.02743291625582848,
    "cobertura": 1,
    "ibov_bova11": -0.0406140691799457,
    "ifix_xfix11": 0.007032031003930239,
@@ -1784,7 +1784,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.03254655528763737,
+     "retorno": -0.04976788491044237,
      "referencia": -0.0406140691799457
     },
     "bancos": {
@@ -1794,7 +1794,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.04657403705299461,
+     "retorno": -0.015298865119905546,
      "referencia": -0.03752269517853535
     },
     "fundos": {
@@ -1808,12 +1808,12 @@
      "referencia": 0.12152671755725186
     }
    },
-   "trocas": 8,
+   "trocas": 6,
    "universo": {
-    "acoes": 320,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 258,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.023421202489974532
   },
@@ -1822,7 +1822,7 @@
    "de": "2015-07-31",
    "ate": "2015-08-31",
    "parcial": false,
-   "carteira": -0.03570315980289166,
+   "carteira": -0.027262832353410434,
    "cobertura": 1,
    "ibov_bova11": -0.08162851934373094,
    "ifix_xfix11": -0.008573973468957719,
@@ -1830,7 +1830,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.12094736087438833,
+     "retorno": -0.11163646561392455,
      "referencia": -0.08162851934373094
     },
     "bancos": {
@@ -1840,7 +1840,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.06682242125157595,
+     "retorno": -0.021516502381049123,
      "referencia": -0.0886606581429471
     },
     "fundos": {
@@ -1854,12 +1854,12 @@
      "referencia": -0.004900626191124413
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 319,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 258,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.028672297501857392
   },
@@ -1868,7 +1868,7 @@
    "de": "2015-08-31",
    "ate": "2015-09-30",
    "parcial": false,
-   "carteira": -0.005402903596741968,
+   "carteira": -0.003690280470260019,
    "cobertura": 1,
    "ibov_bova11": -0.042126157917953266,
    "ifix_xfix11": -0.039571503031300415,
@@ -1876,7 +1876,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.12288333019548696,
+     "retorno": -0.08205442588274725,
      "referencia": -0.042126157917953266
     },
     "bancos": {
@@ -1886,7 +1886,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.018368606608224765,
+     "retorno": -0.032775381137303244,
      "referencia": -0.029898804047838068
     },
     "fundos": {
@@ -1900,12 +1900,12 @@
      "referencia": 0.06703146374829005
     }
    },
-   "trocas": 2,
+   "trocas": 0,
    "universo": {
-    "acoes": 314,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 293,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.009024533029687146
   },
@@ -1914,7 +1914,7 @@
    "de": "2015-09-30",
    "ate": "2015-10-31",
    "parcial": false,
-   "carteira": 0.048877601676251534,
+   "carteira": 0.059181670018959895,
    "cobertura": 1,
    "ibov_bova11": 0.02233479161869667,
    "ifix_xfix11": 0.021243626911926494,
@@ -1922,7 +1922,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.16127321130340114,
+     "retorno": 0.15515158344666138,
      "referencia": 0.02233479161869667
     },
     "bancos": {
@@ -1932,7 +1932,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.04094903819112672,
+     "retorno": 0.10685821913059038,
      "referencia": 0.05476529160739685
     },
     "fundos": {
@@ -1946,12 +1946,12 @@
      "referencia": 0.05641025641025643
     }
    },
-   "trocas": 6,
+   "trocas": 2,
    "universo": {
-    "acoes": 323,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 301,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03318284504053457
   },
@@ -1960,7 +1960,7 @@
    "de": "2015-10-31",
    "ate": "2015-11-30",
    "parcial": false,
-   "carteira": -0.00558668730934896,
+   "carteira": 0.013944441772763458,
    "cobertura": 1,
    "ibov_bova11": -0.015765765765765716,
    "ifix_xfix11": 0.015725403273736616,
@@ -1968,7 +1968,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.014819658042295458,
+     "retorno": -0.032843876173220064,
      "referencia": -0.015765765765765716
     },
     "bancos": {
@@ -1978,7 +1978,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.07788378268026352,
+     "retorno": 0.06890020512176993,
      "referencia": -0.0206788042256687
     },
     "fundos": {
@@ -1994,10 +1994,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 322,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 298,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0006146760209393728
   },
@@ -2006,7 +2006,7 @@
    "de": "2015-11-30",
    "ate": "2015-12-31",
    "parcial": false,
-   "carteira": 0.002685281893669063,
+   "carteira": -0.00266340837596564,
    "cobertura": 1,
    "ibov_bova11": -0.035926773455377536,
    "ifix_xfix11": -0.030048325141464716,
@@ -2014,7 +2014,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.00743565523914178,
+     "retorno": -0.00477808012087273,
      "referencia": -0.035926773455377536
     },
     "bancos": {
@@ -2024,7 +2024,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.007497314968129867,
+     "retorno": -0.026399976064494797,
      "referencia": -0.046821207252696784
     },
     "fundos": {
@@ -2040,10 +2040,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 322,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 262,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.009733148461793975
   },
@@ -2052,7 +2052,7 @@
    "de": "2015-12-31",
    "ate": "2016-01-31",
    "parcial": false,
-   "carteira": -0.02099585531917989,
+   "carteira": -0.029406584623655255,
    "cobertura": 1,
    "ibov_bova11": -0.06978400189888456,
    "ifix_xfix11": -0.061078345788887156,
@@ -2060,7 +2060,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.05391579420381034,
+     "retorno": -0.04894769105363399,
      "referencia": -0.06978400189888456
     },
     "bancos": {
@@ -2070,7 +2070,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.029179600214164186,
+     "retorno": -0.024601591920836413,
      "referencia": -0.09198169997592098
     },
     "fundos": {
@@ -2084,12 +2084,12 @@
      "referencia": -0.0544152744630072
     }
    },
-   "trocas": 14,
+   "trocas": 10,
    "universo": {
-    "acoes": 318,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 259,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.04074467124159431
   },
@@ -2098,7 +2098,7 @@
    "de": "2016-01-31",
    "ate": "2016-02-29",
    "parcial": false,
-   "carteira": 0.025813298665614978,
+   "carteira": 0.024609651328787282,
    "cobertura": 1,
    "ibov_bova11": 0.05766777239091625,
    "ifix_xfix11": 0.028799274348992654,
@@ -2106,7 +2106,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.05816880008073015,
+     "retorno": 0.07349584586705374,
      "referencia": 0.05766777239091625
     },
     "bancos": {
@@ -2116,7 +2116,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07346408197599669,
+     "retorno": 0.05690931030258612,
      "referencia": 0.051445239989392766
     },
     "fundos": {
@@ -2132,10 +2132,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 322,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 257,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.02648717663806736
   },
@@ -2144,7 +2144,7 @@
    "de": "2016-02-29",
    "ate": "2016-03-31",
    "parcial": false,
-   "carteira": 0.03111814824525522,
+   "carteira": 0.02368044822581635,
    "cobertura": 1,
    "ibov_bova11": 0.17346200241254506,
    "ifix_xfix11": 0.09162044010139225,
@@ -2152,7 +2152,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.01462789989161506,
+     "retorno": 0.02696906166976094,
      "referencia": 0.17346200241254506
     },
     "bancos": {
@@ -2162,7 +2162,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.10881096789325685,
+     "retorno": 0.05643481397097989,
      "referencia": 0.11601513240857497
     },
     "fundos": {
@@ -2176,12 +2176,12 @@
      "referencia": -0.04836290927268172
     }
    },
-   "trocas": 8,
+   "trocas": 4,
    "universo": {
-    "acoes": 318,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 254,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.045054612282834916
   },
@@ -2190,7 +2190,7 @@
    "de": "2016-03-31",
    "ate": "2016-04-30",
    "parcial": false,
-   "carteira": 0.010026112014870933,
+   "carteira": 0.010656391450405318,
    "cobertura": 1,
    "ibov_bova11": 0.07216282894736836,
    "ifix_xfix11": 0.04605081608615191,
@@ -2198,7 +2198,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.09134394932143626,
+     "retorno": 0.08168612904770933,
      "referencia": 0.07216282894736836
     },
     "bancos": {
@@ -2208,7 +2208,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.01620201328612525,
+     "retorno": 0.025859833559852174,
      "referencia": 0.05423728813559325
     },
     "fundos": {
@@ -2224,10 +2224,10 @@
    },
    "trocas": 14,
    "universo": {
-    "acoes": 330,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 319,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01612553806379748
   },
@@ -2236,7 +2236,7 @@
    "de": "2016-04-30",
    "ate": "2016-05-31",
    "parcial": false,
-   "carteira": 0.010821246650059329,
+   "carteira": 0.010264251137566101,
    "cobertura": 1,
    "ibov_bova11": -0.09837008628954924,
    "ifix_xfix11": 0.03744120656041483,
@@ -2244,7 +2244,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.07850204593995888,
+     "retorno": -0.06996716085621653,
      "referencia": -0.09837008628954924
     },
     "bancos": {
@@ -2254,7 +2254,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.012480992308213822,
+     "retorno": 0.0039461072244714596,
      "referencia": -0.05123258306538048
     },
     "fundos": {
@@ -2270,10 +2270,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 326,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 265,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.005202392103982708
   },
@@ -2282,7 +2282,7 @@
    "de": "2016-05-31",
    "ate": "2016-06-30",
    "parcial": false,
-   "carteira": 0.0034516945327712142,
+   "carteira": 0.004716603358959639,
    "cobertura": 1,
    "ibov_bova11": 0.06125053168864314,
    "ifix_xfix11": 0.01600138926790562,
@@ -2290,7 +2290,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.13824270292470403,
+     "retorno": 0.11886040768033983,
      "referencia": 0.06125053168864314
     },
     "bancos": {
@@ -2300,7 +2300,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07243276738518456,
+     "retorno": 0.09181506262954876,
      "referencia": 0.09466787166741986
     },
     "fundos": {
@@ -2316,10 +2316,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 327,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 262,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0014666696052651692
   },
@@ -2328,7 +2328,7 @@
    "de": "2016-06-30",
    "ate": "2016-07-31",
    "parcial": false,
-   "carteira": 0.08180618773778921,
+   "carteira": 0.0770507506213489,
    "cobertura": 1,
    "ibov_bova11": 0.1158316633266534,
    "ifix_xfix11": 0.05971944132441265,
@@ -2336,7 +2336,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.1443262584291703,
+     "retorno": 0.16664719485741453,
      "referencia": 0.1158316633266534
     },
     "bancos": {
@@ -2346,7 +2346,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.21713953738319758,
+     "retorno": 0.1749061494389614,
      "referencia": 0.1455108359133126
     },
     "fundos": {
@@ -2360,12 +2360,12 @@
      "referencia": 0.04706390328151988
     }
    },
-   "trocas": 10,
+   "trocas": 8,
    "universo": {
-    "acoes": 327,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 264,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.06457454892124494
   },
@@ -2374,7 +2374,7 @@
    "de": "2016-07-31",
    "ate": "2016-08-31",
    "parcial": false,
-   "carteira": 0.00643124432250486,
+   "carteira": 0.005389396859880256,
    "cobertura": 1,
    "ibov_bova11": 0.004489942528735691,
    "ifix_xfix11": 0.017926370543609016,
@@ -2382,7 +2382,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.00429209762802858,
+     "retorno": 0.029530919827219004,
      "referencia": 0.004489942528735691
     },
     "bancos": {
@@ -2392,7 +2392,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.01590859002312417,
+     "retorno": -0.010879178572626522,
      "referencia": 0
     },
     "fundos": {
@@ -2408,10 +2408,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 325,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 324,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.004446016619356328
   },
@@ -2420,7 +2420,7 @@
    "de": "2016-08-31",
    "ate": "2016-09-30",
    "parcial": false,
-   "carteira": 0.006728146076417962,
+   "carteira": -0.000058855627280280024,
    "cobertura": 1,
    "ibov_bova11": 0.01126408010012514,
    "ifix_xfix11": 0.027694936930921177,
@@ -2428,7 +2428,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.04590191805745294,
+     "retorno": -0.02699921953188127,
      "referencia": 0.01126408010012514
     },
     "bancos": {
@@ -2438,7 +2438,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.033297774660050905,
+     "retorno": -0.019127216548680104,
      "referencia": 0.0014414414414414267
     },
     "fundos": {
@@ -2454,10 +2454,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 323,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 263,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.006900168819602965
   },
@@ -2466,7 +2466,7 @@
    "de": "2016-09-30",
    "ate": "2016-10-31",
    "parcial": false,
-   "carteira": 0.027745718299679308,
+   "carteira": 0.03123795876380989,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.11209335219236194,
    "ifix_xfix11": 0.03847361030808627,
@@ -2474,7 +2474,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03353198427690973,
+     "retorno": 0.0629162701063524,
      "referencia": 0.11209335219236194
     },
     "bancos": {
@@ -2484,7 +2484,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07017904869997207,
+     "retorno": 0.07345082396863754,
      "referencia": 0.07052896725440805
     },
     "fundos": {
@@ -2498,12 +2498,12 @@
      "referencia": -0.032613182881519265
     }
    },
-   "trocas": 9,
+   "trocas": 5,
    "universo": {
-    "acoes": 319,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 260,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.029053791650686382
   },
@@ -2512,7 +2512,7 @@
    "de": "2016-10-31",
    "ate": "2016-11-30",
    "parcial": false,
-   "carteira": -0.044531335692532925,
+   "carteira": -0.03826235932107106,
    "cobertura": 1,
    "ibov_bova11": -0.04610492845786962,
    "ifix_xfix11": -0.025870662594383642,
@@ -2520,7 +2520,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.11764681854775118,
+     "retorno": -0.11677448242689872,
      "referencia": -0.04610492845786962
     },
     "bancos": {
@@ -2530,7 +2530,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.09610249062645541,
+     "retorno": -0.06940431524310302,
      "referencia": -0.07563025210084029
     },
     "fundos": {
@@ -2539,12 +2539,12 @@
      "referencia": 0.010368927878631196
     }
    },
-   "trocas": 1,
+   "trocas": 3,
    "universo": {
-    "acoes": 314,
+    "acoes": 0,
     "fiis": 0,
-    "smll": 256,
-    "bdrs": 0
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.02525919141015626
   },
@@ -2553,7 +2553,7 @@
    "de": "2016-11-30",
    "ate": "2016-12-31",
    "parcial": false,
-   "carteira": -0.008443820127469923,
+   "carteira": -0.0045678088134941015,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.029333333333333322,
    "ifix_xfix11": 0.014958114014794743,
@@ -2561,7 +2561,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.04848588180614346,
+     "retorno": 0.04056363899353865,
      "referencia": -0.029333333333333322
     },
     "bancos": {
@@ -2571,7 +2571,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.05280474160151295,
+     "retorno": -0.024606368571328713,
      "referencia": -0.016363636363636358
     },
     "fundos": {
@@ -2587,10 +2587,10 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 317,
-    "fiis": 22,
-    "smll": 259,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.009693292851923765
   },
@@ -2599,7 +2599,7 @@
    "de": "2016-12-31",
    "ate": "2017-01-31",
    "parcial": false,
-   "carteira": 0.03373761343001485,
+   "carteira": 0.030711189789115034,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.07125686813186816,
    "ifix_xfix11": 0.03758426695126604,
@@ -2607,7 +2607,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.13950177396657404,
+     "retorno": 0.11418490779059005,
      "referencia": 0.07125686813186816
     },
     "bancos": {
@@ -2617,7 +2617,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.05497958400679523,
+     "retorno": 0.05205454565080842,
      "referencia": 0.1182994454713493
     },
     "fundos": {
@@ -2631,12 +2631,12 @@
      "referencia": -0.021063717746182098
     }
    },
-   "trocas": 12,
+   "trocas": 6,
    "universo": {
-    "acoes": 319,
-    "fiis": 29,
-    "smll": 261,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03206837231935604
   },
@@ -2645,7 +2645,7 @@
    "de": "2017-01-31",
    "ate": "2017-02-28",
    "parcial": false,
-   "carteira": 0.025587790855725073,
+   "carteira": 0.027578731636711793,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03381952235935248,
    "ifix_xfix11": 0.04867446464291425,
@@ -2653,7 +2653,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.02870098774750529,
+     "retorno": 0.053454845021357625,
      "referencia": 0.03381952235935248
     },
     "bancos": {
@@ -2663,7 +2663,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03242755956802946,
+     "retorno": 0.029443264358802426,
      "referencia": 0.05454545454545445
     },
     "fundos": {
@@ -2679,10 +2679,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 325,
-    "fiis": 30,
-    "smll": 264,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.026756242368853773
   },
@@ -2691,7 +2691,7 @@
    "de": "2017-02-28",
    "ate": "2017-03-31",
    "parcial": false,
-   "carteira": 0.0028941197273946373,
+   "carteira": 0.004561564661964397,
    "cobertura": 1,
    "ibov_bova11": -0.026666666666666616,
    "ifix_xfix11": 0.0019469061443373459,
@@ -2699,7 +2699,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.028473335413575336,
+     "retorno": 0.007758765930188672,
      "referencia": -0.026666666666666616
     },
     "bancos": {
@@ -2709,7 +2709,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.04620547711198994,
+     "retorno": 0.03672247235917509,
      "referencia": -0.016144200626959204
     },
     "fiis": {
@@ -2730,10 +2730,10 @@
    },
    "trocas": 8,
    "universo": {
-    "acoes": 324,
-    "fiis": 56,
-    "smll": 259,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0028408913357104914
   },
@@ -2742,7 +2742,7 @@
    "de": "2017-03-31",
    "ate": "2017-04-30",
    "parcial": false,
-   "carteira": 0.020973457132419843,
+   "carteira": 0.02646742508076977,
    "cobertura": 1,
    "ibov_bova11": 0.006530742274609702,
    "ifix_xfix11": 0.0014954668660622783,
@@ -2750,7 +2750,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.04007637401558302,
+     "retorno": 0.0908289737888139,
      "referencia": 0.006530742274609702
     },
     "bancos": {
@@ -2760,7 +2760,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.08150367364080922,
+     "retorno": 0.09249033516806388,
      "referencia": 0.033933407678827576
     },
     "fiis": {
@@ -2779,12 +2779,12 @@
      "referencia": 0.031372549019607954
     }
    },
-   "trocas": 18,
+   "trocas": 12,
    "universo": {
-    "acoes": 338,
-    "fiis": 55,
-    "smll": 273,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.014765587217921426
   },
@@ -2793,7 +2793,7 @@
    "de": "2017-04-30",
    "ate": "2017-05-31",
    "parcial": false,
-   "carteira": 0.015045613175485884,
+   "carteira": 0.016169297130535748,
    "cobertura": 1,
    "ibov_bova11": -0.041620509574299636,
    "ifix_xfix11": 0.010265982267848806,
@@ -2801,7 +2801,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.08406572808467702,
+     "retorno": -0.005518947719273059,
      "referencia": -0.041620509574299636
     },
     "bancos": {
@@ -2811,7 +2811,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.0605403550312255,
+     "retorno": 0.003223755241165404,
      "referencia": -0.00801232665639462
     },
     "fiis": {
@@ -2830,12 +2830,12 @@
      "referencia": 0.03117870722433458
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 340,
-    "fiis": 56,
-    "smll": 272,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.003943588596605123
   },
@@ -2844,7 +2844,7 @@
    "de": "2017-05-31",
    "ate": "2017-06-30",
    "parcial": false,
-   "carteira": 0.010476270991790082,
+   "carteira": 0.011029357890395889,
    "cobertura": 1,
    "ibov_bova11": 0.006109643328930048,
    "ifix_xfix11": 0.008455086908958354,
@@ -2852,7 +2852,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.005131173512340272,
+     "retorno": -0.018823091648657433,
      "referencia": 0.006109643328930048
     },
     "bancos": {
@@ -2862,7 +2862,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.027004157299227734,
+     "retorno": 0.04599124912760014,
      "referencia": 0.000776638707673305
     },
     "fiis": {
@@ -2881,12 +2881,12 @@
      "referencia": 0.03121927236971489
     }
    },
-   "trocas": 3,
+   "trocas": 1,
    "universo": {
-    "acoes": 344,
-    "fiis": 65,
-    "smll": 274,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.011926006272348882
   },
@@ -2895,7 +2895,7 @@
    "de": "2017-06-30",
    "ate": "2017-07-31",
    "parcial": false,
-   "carteira": 0.0033441470916747967,
+   "carteira": 0.004299522625338176,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.04579025110782875,
    "ifix_xfix11": -0.0038329138823800513,
@@ -2903,7 +2903,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.057378190484750576,
+     "retorno": 0.04208070749785345,
      "referencia": 0.04579025110782875
     },
     "bancos": {
@@ -2913,7 +2913,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.059146494627320675,
+     "retorno": 0.07590202383563978,
      "referencia": 0.0825702312587302
     },
     "fiis": {
@@ -2934,10 +2934,10 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 343,
-    "fiis": 71,
-    "smll": 274,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.010691594166902805
   },
@@ -2946,7 +2946,7 @@
    "de": "2017-07-31",
    "ate": "2017-08-31",
    "parcial": false,
-   "carteira": 0.019303125077089475,
+   "carteira": 0.025577545463567986,
    "cobertura": 1,
    "ibov_bova11": 0.07360326428123032,
    "ifix_xfix11": 0.008619730034507889,
@@ -2954,7 +2954,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.011318492091141864,
+     "retorno": 0.0480566183886282,
      "referencia": 0.07360326428123032
     },
     "bancos": {
@@ -2964,7 +2964,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.025011024265718378,
+     "retorno": 0.05066771874786918,
      "referencia": 0.08673835125448015
     },
     "fiis": {
@@ -2985,10 +2985,10 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 340,
-    "fiis": 72,
-    "smll": 270,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.029180176622265703
   },
@@ -2997,7 +2997,7 @@
    "de": "2017-08-31",
    "ate": "2017-09-30",
    "parcial": false,
-   "carteira": 0.03203607423581193,
+   "carteira": 0.03258605256503783,
    "cobertura": 1,
    "ibov_bova11": 0.04633825464113439,
    "ifix_xfix11": 0.06576295585412684,
@@ -3005,7 +3005,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.024660408237047075,
+     "retorno": 0.03400195327425908,
      "referencia": 0.04633825464113439
     },
     "bancos": {
@@ -3015,7 +3015,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.015881087736522793,
+     "retorno": 0.014358816566674527,
      "referencia": 0.03430079155672838
     },
     "fiis": {
@@ -3036,10 +3036,10 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 347,
-    "fiis": 73,
-    "smll": 275,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03345276550629112
   },
@@ -3048,7 +3048,7 @@
    "de": "2017-09-30",
    "ate": "2017-10-31",
    "parcial": false,
-   "carteira": 0.009362259968085408,
+   "carteira": 0.010877839468545444,
    "cobertura": 1,
    "ibov_bova11": 0.002654372729812726,
    "ifix_xfix11": 0.0023412350014631045,
@@ -3056,7 +3056,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.010801224045096404,
+     "retorno": -0.0269209489363035,
      "referencia": 0.002654372729812726
     },
     "bancos": {
@@ -3066,7 +3066,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.014714495631875012,
+     "retorno": 0.006851980616249188,
      "referencia": -0.012755102040816313
     },
     "fiis": {
@@ -3087,10 +3087,10 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 348,
-    "fiis": 72,
-    "smll": 276,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01305150543175947
   },
@@ -3099,7 +3099,7 @@
    "de": "2017-10-31",
    "ate": "2017-11-30",
    "parcial": false,
-   "carteira": -0.005098534910569936,
+   "carteira": -0.0062480861295419465,
    "cobertura": 1,
    "ibov_bova11": -0.033022154103385715,
    "ifix_xfix11": -0.005915777653003995,
@@ -3107,7 +3107,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.04110573919179025,
+     "retorno": -0.023283523255808604,
      "referencia": -0.033022154103385715
     },
     "bancos": {
@@ -3117,7 +3117,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.012027616982986024,
+     "retorno": -0.031820150763082936,
      "referencia": -0.028036175710594358
     },
     "fiis": {
@@ -3138,10 +3138,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 347,
-    "fiis": 72,
-    "smll": 275,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0025639528378972086
   },
@@ -3150,7 +3150,7 @@
    "de": "2017-11-30",
    "ate": "2017-12-31",
    "parcial": false,
-   "carteira": 0.039697912925962794,
+   "carteira": 0.03963712025380332,
    "cobertura": 1,
    "ibov_bova11": 0.06368876080691632,
    "ifix_xfix11": 0.006045872720371603,
@@ -3158,7 +3158,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.09058294567830566,
+     "retorno": 0.06355875475702852,
      "referencia": 0.06368876080691632
     },
     "bancos": {
@@ -3168,7 +3168,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.12274649132388285,
+     "retorno": 0.1389100619922445,
      "referencia": 0.07603349727502318
     },
     "fiis": {
@@ -3189,10 +3189,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 349,
-    "fiis": 74,
-    "smll": 275,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03009179255743358
   },
@@ -3201,7 +3201,7 @@
    "de": "2017-12-31",
    "ate": "2018-01-31",
    "parcial": false,
-   "carteira": 0.029512574883939997,
+   "carteira": 0.029505043345997236,
    "cobertura": 1,
    "ibov_bova11": 0.11081007856949343,
    "ifix_xfix11": 0.02639616251807797,
@@ -3209,17 +3209,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.009027067046015462,
+     "retorno": 0.024916945801602912,
      "referencia": 0.11081007856949343
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.13913532507917764,
+     "retorno": 0.1416252596279357,
      "referencia": 0.11081007856949343
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06305312630795663,
+     "retorno": 0.051684652929383415,
      "referencia": 0.04014823965410752
     },
     "fiis": {
@@ -3238,12 +3238,12 @@
      "referencia": 0.00801710315339399
     }
    },
-   "trocas": 7,
+   "trocas": 9,
    "universo": {
-    "acoes": 347,
-    "fiis": 75,
-    "smll": 272,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03184276475847274
   },
@@ -3252,7 +3252,7 @@
    "de": "2018-01-31",
    "ate": "2018-02-28",
    "parcial": false,
-   "carteira": -0.001731132505364349,
+   "carteira": -0.0062764088255284345,
    "cobertura": 1,
    "ibov_bova11": 0.0060975609756097615,
    "ifix_xfix11": 0.011456177277560542,
@@ -3260,17 +3260,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.008062469025153552,
+     "retorno": -0.014203744648323325,
      "referencia": 0.0060975609756097615
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": -0.0009180920276542943,
+     "retorno": 0.011972521418050386,
      "referencia": 0.0060975609756097615
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.00008756182783071946,
+     "retorno": -0.038959613505450436,
      "referencia": -0.0065320665083135054
     },
     "fiis": {
@@ -3291,10 +3291,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 341,
-    "fiis": 77,
-    "smll": 275,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0000239069429164018
   },
@@ -3303,7 +3303,7 @@
    "de": "2018-02-28",
    "ate": "2018-03-31",
    "parcial": false,
-   "carteira": -0.017539499467339587,
+   "carteira": -0.006573496287028487,
    "cobertura": 1,
    "ibov_bova11": -0.0008484848484847651,
    "ifix_xfix11": 0.019957515109824797,
@@ -3311,17 +3311,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.02985678533410699,
+     "retorno": -0.023452188701732275,
      "referencia": -0.0008484848484847651
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.03504986569596902,
+     "retorno": 0.0587011529616703,
      "referencia": -0.0008484848484847651
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.1626344423625739,
+     "retorno": -0.09694520803869391,
      "referencia": 0.001195457262402888
     },
     "fiis": {
@@ -3340,12 +3340,12 @@
      "referencia": -0.010151187904967607
     }
    },
-   "trocas": 10,
+   "trocas": 8,
    "universo": {
-    "acoes": 349,
-    "fiis": 79,
-    "smll": 280,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0036253791388890415
   },
@@ -3354,7 +3354,7 @@
    "de": "2018-03-31",
    "ate": "2018-04-30",
    "parcial": false,
-   "carteira": 0.022446353138437576,
+   "carteira": 0.0180135580883986,
    "cobertura": 1,
    "ibov_bova11": 0.009098629139876246,
    "ifix_xfix11": -0.008606428735037364,
@@ -3362,17 +3362,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.044927140335311866,
+     "retorno": -0.03267780419458282,
      "referencia": 0.009098629139876246
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.025319718214382038,
+     "retorno": 0.02531971821438204,
      "referencia": 0.009098629139876246
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06364303891318987,
+     "retorno": 0.022074759288595855,
      "referencia": 0.02173134328358195
     },
     "fiis": {
@@ -3391,12 +3391,12 @@
      "referencia": 0.06480471307004154
     }
    },
-   "trocas": 16,
+   "trocas": 10,
    "universo": {
-    "acoes": 354,
-    "fiis": 82,
-    "smll": 284,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.017909108781698782
   },
@@ -3405,7 +3405,7 @@
    "de": "2018-04-30",
    "ate": "2018-05-31",
    "parcial": false,
-   "carteira": -0.008102548384167695,
+   "carteira": -0.00524214317669691,
    "cobertura": 1,
    "ibov_bova11": -0.10952151959605694,
    "ifix_xfix11": -0.052685848753877385,
@@ -3413,17 +3413,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.06406803175958285,
+     "retorno": -0.09043791184094976,
      "referencia": -0.10952151959605694
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": -0.10888926436990022,
+     "retorno": -0.10888926436990023,
      "referencia": -0.10952151959605694
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.07899268757250377,
+     "retorno": -0.0407839551973294,
      "referencia": -0.11183826107280581
     },
     "fiis": {
@@ -3444,10 +3444,10 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 357,
-    "fiis": 79,
-    "smll": 286,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.02014059626368436
   },
@@ -3456,7 +3456,7 @@
    "de": "2018-05-31",
    "ate": "2018-06-30",
    "parcial": false,
-   "carteira": -0.009866748949963209,
+   "carteira": -0.022393028334666325,
    "cobertura": 1,
    "ibov_bova11": -0.05022276225192379,
    "ifix_xfix11": -0.040147056830961536,
@@ -3464,7 +3464,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.016935754308800722,
+     "retorno": -0.00995518690935164,
      "referencia": -0.05022276225192379
     },
     "bancos": {
@@ -3474,7 +3474,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.03722672160759175,
+     "retorno": -0.13768573866828124,
      "referencia": -0.0368421052631579
     },
     "fiis": {
@@ -3493,12 +3493,12 @@
      "referencia": 0.033808326348141904
     }
    },
-   "trocas": 3,
+   "trocas": 5,
    "universo": {
-    "acoes": 351,
-    "fiis": 84,
-    "smll": 280,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.01267934003356483
   },
@@ -3507,7 +3507,7 @@
    "de": "2018-06-30",
    "ate": "2018-07-31",
    "parcial": false,
-   "carteira": 0.019928265858460532,
+   "carteira": 0.01699363737914611,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.08670931058990772,
    "ifix_xfix11": 0.013753870187557027,
@@ -3515,17 +3515,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.028579112501616377,
+     "retorno": -0.003260241505106117,
      "referencia": 0.08670931058990772
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.061470412907910735,
+     "retorno": 0.048652317078018294,
      "referencia": 0.08670931058990772
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.05165060861959974,
+     "retorno": 0.056580625051092744,
      "referencia": 0.051912568306010876
     },
     "fiis": {
@@ -3544,12 +3544,12 @@
      "referencia": 0.005225225225225172
     }
    },
-   "trocas": 7,
+   "trocas": 9,
    "universo": {
-    "acoes": 338,
-    "fiis": 88,
-    "smll": 267,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.026095225134682466
   },
@@ -3558,7 +3558,7 @@
    "de": "2018-07-31",
    "ate": "2018-08-31",
    "parcial": false,
-   "carteira": 0.01585977310374495,
+   "carteira": 0.010722128018672741,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.030477436232831945,
    "ifix_xfix11": -0.006985541553528596,
@@ -3566,17 +3566,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.10435821089285785,
+     "retorno": -0.09291487741192087,
      "referencia": -0.030477436232831945
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": -0.014223650439508462,
+     "retorno": 0.0020530013081015326,
      "referencia": -0.030477436232831945
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.00781269064347797,
+     "retorno": -0.0643519695532541,
      "referencia": -0.04155844155844157
     },
     "fiis": {
@@ -3597,10 +3597,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 343,
-    "fiis": 91,
-    "smll": 275,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016340951797548024
   },
@@ -3609,7 +3609,7 @@
    "de": "2018-08-31",
    "ate": "2018-09-30",
    "parcial": false,
-   "carteira": 0.0037585221625967015,
+   "carteira": 0.00017210533323280353,
    "cobertura": 1,
    "ibov_bova11": 0.033594171613599455,
    "ifix_xfix11": -0.0021454613443021575,
@@ -3617,17 +3617,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.007911902490482969,
+     "retorno": 0.020130779698832257,
      "referencia": 0.033594171613599455
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.0011350324615600448,
+     "retorno": 0.00874232170494101,
      "referencia": 0.033594171613599455
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.020861641126737364,
+     "retorno": -0.01887172281052103,
      "referencia": -0.017615176151761447
     },
     "fiis": {
@@ -3648,10 +3648,10 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 347,
-    "fiis": 95,
-    "smll": 277,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0019444057709676675
   },
@@ -3660,7 +3660,7 @@
    "de": "2018-09-30",
    "ate": "2018-10-31",
    "parcial": false,
-   "carteira": -0.004959465537531159,
+   "carteira": -0.006080392607312505,
    "cobertura": 1,
    "ibov_bova11": 0.09750685289126748,
    "ifix_xfix11": 0.05042134897250805,
@@ -3668,17 +3668,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.10017889303790319,
+     "retorno": 0.045236493406766096,
      "referencia": 0.09750685289126748
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.11604261827253974,
+     "retorno": 0.11886313109305255,
      "referencia": 0.09750685289126748
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.03947252140228007,
+     "retorno": -0.016002785023755774,
      "referencia": 0.12413793103448278
     },
     "fiis": {
@@ -3697,12 +3697,12 @@
      "referencia": -0.13819500402900875
     }
    },
-   "trocas": 8,
+   "trocas": 10,
    "universo": {
-    "acoes": 349,
-    "fiis": 97,
-    "smll": 280,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01401537372736452
   },
@@ -3711,7 +3711,7 @@
    "de": "2018-10-31",
    "ate": "2018-11-30",
    "parcial": false,
-   "carteira": 0.024380668520788403,
+   "carteira": 0.028301206521779896,
    "cobertura": 1,
    "ibov_bova11": 0.027235965746907675,
    "ifix_xfix11": 0.025877945996566343,
@@ -3719,17 +3719,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.019667122081883107,
+     "retorno": -0.02895326039828361,
      "referencia": 0.027235965746907675
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.023186123280056842,
+     "retorno": 0.009961214548235644,
      "referencia": 0.027235965746907675
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.026166695065383563,
+     "retorno": 0.09432300446498773,
      "referencia": 0.05509202453987716
     },
     "fiis": {
@@ -3748,12 +3748,12 @@
      "referencia": 0.05563347358578774
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 362,
-    "fiis": 98,
-    "smll": 290,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.030550917600551054
   },
@@ -3762,7 +3762,7 @@
    "de": "2018-11-30",
    "ate": "2018-12-31",
    "parcial": false,
-   "carteira": -0.017558163725595714,
+   "carteira": -0.0190507530242084,
    "cobertura": 1,
    "ibov_bova11": -0.020493226814866428,
    "ifix_xfix11": 0.022217102517735565,
@@ -3770,17 +3770,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.02585567542922234,
+     "retorno": -0.012755488920264568,
      "referencia": -0.020493226814866428
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": 0.014874121580949962,
+     "retorno": 0.010684247517963619,
      "referencia": -0.020493226814866428
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.0289818642373268,
+     "retorno": -0.014101256906692974,
      "referencia": 0.012327014769159206
     },
     "fiis": {
@@ -3801,10 +3801,10 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 351,
-    "fiis": 101,
-    "smll": 276,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.015067191147891576
   },
@@ -3813,7 +3813,7 @@
    "de": "2018-12-31",
    "ate": "2019-01-31",
    "parcial": false,
-   "carteira": 0.049028437421804856,
+   "carteira": 0.04544647365177532,
    "cobertura": 1,
    "ibov_bova11": 0.11111111111111116,
    "ifix_xfix11": 0.024706687815478023,
@@ -3821,7 +3821,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.12374351339252435,
+     "retorno": 0.12749672814853982,
      "referencia": 0.11111111111111116
     },
     "bancos": {
@@ -3831,7 +3831,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.14003622738819568,
+     "retorno": 0.11022809644226712,
      "referencia": 0.09477311889718543
     },
     "fiis": {
@@ -3850,12 +3850,12 @@
      "referencia": 0.017721518987341645
     }
    },
-   "trocas": 10,
+   "trocas": 2,
    "universo": {
-    "acoes": 347,
-    "fiis": 105,
-    "smll": 276,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.040627837435431746
   },
@@ -3864,7 +3864,7 @@
    "de": "2019-01-31",
    "ate": "2019-02-28",
    "parcial": false,
-   "carteira": 0.01485597480289944,
+   "carteira": 0.020647058412561235,
    "cobertura": 1,
    "ibov_bova11": -0.02287234042553199,
    "ifix_xfix11": 0.010320829650287022,
@@ -3872,7 +3872,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.041032261393227354,
+     "retorno": 0.010337575892604027,
      "referencia": -0.02287234042553199
     },
     "bancos": {
@@ -3882,7 +3882,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.033739606576321315,
+     "retorno": 0.02960713405823512,
      "referencia": -0.020251836306400817
     },
     "fiis": {
@@ -3903,10 +3903,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 352,
-    "fiis": 108,
-    "smll": 277,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.011344079602484427
   },
@@ -3915,7 +3915,7 @@
    "de": "2019-02-28",
    "ate": "2019-03-31",
    "parcial": false,
-   "carteira": 0.0046366806780577564,
+   "carteira": 0.0032239589139725954,
    "cobertura": 1,
    "ibov_bova11": -0.0004354926510614643,
    "ifix_xfix11": 0.01986806650893791,
@@ -3923,7 +3923,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.00338064142945251,
+     "retorno": 0.03219765468917626,
      "referencia": -0.0004354926510614643
     },
     "bancos": {
@@ -3933,7 +3933,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.04916312344258904,
+     "retorno": -0.07774202637593436,
      "referencia": 0.0034272250187425968
     },
     "fiis": {
@@ -3954,10 +3954,10 @@
    },
    "trocas": 5,
    "universo": {
-    "acoes": 362,
-    "fiis": 105,
-    "smll": 285,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.019465069053284583
   },
@@ -3966,7 +3966,7 @@
    "de": "2019-03-31",
    "ate": "2019-04-30",
    "parcial": false,
-   "carteira": 0.014748498730846193,
+   "carteira": 0.012252493773586906,
    "cobertura": 1,
    "ibov_bova11": 0.011654503866681099,
    "ifix_xfix11": 0.010278179409004773,
@@ -3974,7 +3974,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03008148444555694,
+     "retorno": 0.03439016728870414,
      "referencia": 0.011654503866681099
     },
     "bancos": {
@@ -3984,7 +3984,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.014552870886557169,
+     "retorno": -0.007260264304185469,
      "referencia": 0.01451595687906937
     },
     "fiis": {
@@ -4003,12 +4003,12 @@
      "referencia": 0.03977994075327973
     }
    },
-   "trocas": 14,
+   "trocas": 12,
    "universo": {
-    "acoes": 356,
-    "fiis": 105,
-    "smll": 284,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016042817744129766
   },
@@ -4017,7 +4017,7 @@
    "de": "2019-04-30",
    "ate": "2019-05-31",
    "parcial": false,
-   "carteira": 0.0008289083978216834,
+   "carteira": 0.0019334319879883413,
    "cobertura": 1,
    "ibov_bova11": 0.007644272179156086,
    "ifix_xfix11": 0.017636389005162734,
@@ -4025,7 +4025,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.05263752031942966,
+     "retorno": -0.007692377665885643,
      "referencia": 0.007644272179156086
     },
     "bancos": {
@@ -4035,7 +4035,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.05872167871795342,
+     "retorno": 0.1043271124241961,
      "referencia": 0.018411362440820644
     },
     "fiis": {
@@ -4056,10 +4056,10 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 353,
-    "fiis": 106,
-    "smll": 280,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.004850031564013346
   },
@@ -4068,7 +4068,7 @@
    "de": "2019-05-31",
    "ate": "2019-06-30",
    "parcial": false,
-   "carteira": 0.027484599036875872,
+   "carteira": 0.03459227469304085,
    "cobertura": 1,
    "ibov_bova11": 0.037610855860668924,
    "ifix_xfix11": 0.028757898530569648,
@@ -4076,7 +4076,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.11245728972205106,
+     "retorno": 0.022076060259318873,
      "referencia": 0.037610855860668924
     },
     "bancos": {
@@ -4086,7 +4086,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.000882353407229573,
+     "retorno": 0.11106665080623906,
      "referencia": 0.0702479338842974
     },
     "fiis": {
@@ -4107,10 +4107,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 349,
-    "fiis": 112,
-    "smll": 277,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.031415786682684806
   },
@@ -4119,7 +4119,7 @@
    "de": "2019-06-30",
    "ate": "2019-07-31",
    "parcial": false,
-   "carteira": 0.011199783531402073,
+   "carteira": 0.013357686024991449,
    "cobertura": 1,
    "ibov_bova11": 0.008958912573370448,
    "ifix_xfix11": 0.012737519515631623,
@@ -4127,7 +4127,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.022114437915252985,
+     "retorno": 0.0058039444871125,
      "referencia": 0.008958912573370448
     },
     "bancos": {
@@ -4137,7 +4137,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.004558461516879977,
+     "retorno": 0.022044816658915684,
      "referencia": 0.06418918918918926
     },
     "fiis": {
@@ -4156,12 +4156,12 @@
      "referencia": 0.01177944862155389
     }
    },
-   "trocas": 14,
+   "trocas": 10,
    "universo": {
-    "acoes": 347,
-    "fiis": 113,
-    "smll": 276,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016669750067480785
   },
@@ -4170,7 +4170,7 @@
    "de": "2019-07-31",
    "ate": "2019-08-31",
    "parcial": false,
-   "carteira": 0.01721390690912401,
+   "carteira": 0.012155168375432355,
    "cobertura": 1,
    "ibov_bova11": -0.003776280873647675,
    "ifix_xfix11": -0.0010753698934030664,
@@ -4178,7 +4178,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.06135849597060322,
+     "retorno": -0.041080362761046256,
      "referencia": -0.003776280873647675
     },
     "bancos": {
@@ -4188,7 +4188,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03385269709728476,
+     "retorno": -0.01746170069801394,
      "referencia": 0.01133786848072571
     },
     "fiis": {
@@ -4207,12 +4207,12 @@
      "referencia": 0.06580794319213945
     }
    },
-   "trocas": 8,
+   "trocas": 6,
    "universo": {
-    "acoes": 350,
-    "fiis": 116,
-    "smll": 273,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016330332249731176
   },
@@ -4221,7 +4221,7 @@
    "de": "2019-08-31",
    "ate": "2019-09-30",
    "parcial": false,
-   "carteira": 0.013256992999891375,
+   "carteira": 0.010034327704073838,
    "cobertura": 1,
    "ibov_bova11": 0.03483249667042321,
    "ifix_xfix11": 0.010377575102853642,
@@ -4229,7 +4229,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.004339079435686344,
+     "retorno": 0.0010663259697190515,
      "referencia": 0.03483249667042321
     },
     "bancos": {
@@ -4239,7 +4239,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.024389429006693407,
+     "retorno": -0.0036771278983706917,
      "referencia": 0.011659192825112186
     },
     "fiis": {
@@ -4260,10 +4260,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 355,
-    "fiis": 119,
-    "smll": 273,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01601865182866003
   },
@@ -4272,7 +4272,7 @@
    "de": "2019-09-30",
    "ate": "2019-10-31",
    "parcial": false,
-   "carteira": 0.009922811037794648,
+   "carteira": 0.006367511428804218,
    "cobertura": 1,
    "ibov_bova11": 0.0219780219780219,
    "ifix_xfix11": 0.04013024073673921,
@@ -4280,7 +4280,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0035023860127969993,
+     "retorno": -0.0022027608322160884,
      "referencia": 0.0219780219780219
     },
     "bancos": {
@@ -4290,7 +4290,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.029944011138458057,
+     "retorno": 0.00616110912175498,
      "referencia": 0.0245567375886524
     },
     "fiis": {
@@ -4309,12 +4309,12 @@
      "referencia": -0.017533252720677073
     }
    },
-   "trocas": 14,
+   "trocas": 12,
    "universo": {
-    "acoes": 348,
-    "fiis": 124,
-    "smll": 268,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.012908920231199059
   },
@@ -4323,7 +4323,7 @@
    "de": "2019-10-31",
    "ate": "2019-11-30",
    "parcial": false,
-   "carteira": 0.04397277236711605,
+   "carteira": 0.042235116812064176,
    "cobertura": 1,
    "ibov_bova11": 0.010849559236655981,
    "ifix_xfix11": 0.03520082522081114,
@@ -4331,7 +4331,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03180499236208163,
+     "retorno": 0.010088502241332332,
      "referencia": 0.010849559236655981
     },
     "bancos": {
@@ -4341,7 +4341,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.04067136616549494,
+     "retorno": 0.04069551205563467,
      "referencia": 0.048715064463096036
     },
     "fiis": {
@@ -4360,12 +4360,12 @@
      "referencia": 0.10461538461538455
     }
    },
-   "trocas": 7,
+   "trocas": 5,
    "universo": {
-    "acoes": 347,
-    "fiis": 123,
-    "smll": 266,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03948045483571192
   },
@@ -4374,7 +4374,7 @@
    "de": "2019-11-30",
    "ate": "2019-12-31",
    "parcial": false,
-   "carteira": 0.05814819863924125,
+   "carteira": 0.05597665152249573,
    "cobertura": 1,
    "ibov_bova11": 0.06593195975083854,
    "ifix_xfix11": 0.1063295343671502,
@@ -4382,7 +4382,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.17963960013932562,
+     "retorno": 0.09706295168687092,
      "referencia": 0.06593195975083854
     },
     "bancos": {
@@ -4392,7 +4392,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.1444852060457009,
+     "retorno": 0.17863080492019587,
      "referencia": 0.12574257425742563
     },
     "fiis": {
@@ -4411,12 +4411,12 @@
      "referencia": -0.034052924791086236
     }
    },
-   "trocas": 2,
+   "trocas": 0,
    "universo": {
-    "acoes": 350,
-    "fiis": 131,
-    "smll": 266,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.04352926756175023
   },
@@ -4425,7 +4425,7 @@
    "de": "2019-12-31",
    "ate": "2020-01-31",
    "parcial": false,
-   "carteira": 0.013833246187394337,
+   "carteira": 0.01376278967368251,
    "cobertura": 1,
    "ibov_bova11": -0.020947586082891267,
    "ifix_xfix11": -0.03762220179010367,
@@ -4433,17 +4433,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.031065002431987065,
+     "retorno": 0.03639968949377037,
      "referencia": -0.020947586082891267
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": -0.05777529679657199,
+     "retorno": -0.08724334113745827,
      "referencia": -0.020947586082891267
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.0389266437907482,
+     "retorno": 0.05323705134185462,
      "referencia": 0.0034447376136030883
     },
     "fiis": {
@@ -4462,12 +4462,12 @@
      "referencia": 0.06769519140653157
     }
    },
-   "trocas": 14,
+   "trocas": 12,
    "universo": {
-    "acoes": 349,
-    "fiis": 136,
-    "smll": 261,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.004711922385877768
   },
@@ -4476,7 +4476,7 @@
    "de": "2020-01-31",
    "ate": "2020-02-29",
    "parcial": false,
-   "carteira": -0.038569099467990746,
+   "carteira": -0.03568914976408526,
    "cobertura": 1,
    "ibov_bova11": -0.07621671258034901,
    "ifix_xfix11": -0.03687347267716956,
@@ -4484,17 +4484,17 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.07909432283016103,
+     "retorno": -0.09882994608317884,
      "referencia": -0.07621671258034901
     },
     "bancos": {
      "nome": "Bancos e seguros",
-     "retorno": -0.05238642121535389,
+     "retorno": -0.05576215624833192,
      "referencia": -0.07621671258034901
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.12887395271296637,
+     "retorno": -0.09254242604083283,
      "referencia": -0.08041779271053973
     },
     "fiis": {
@@ -4515,10 +4515,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 351,
-    "fiis": 143,
-    "smll": 263,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.03930635459448178
   },
@@ -4527,7 +4527,7 @@
    "de": "2020-02-29",
    "ate": "2020-03-31",
    "parcial": false,
-   "carteira": -0.12857471997730077,
+   "carteira": -0.13837828064322716,
    "cobertura": 1,
    "ibov_bova11": -0.31063618290258455,
    "ifix_xfix11": -0.1584818190099906,
@@ -4535,7 +4535,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.1932283975419004,
+     "retorno": -0.3550225151434595,
      "referencia": -0.31063618290258455
     },
     "bancos": {
@@ -4545,7 +4545,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.4121190556494276,
+     "retorno": -0.3878146259299645,
      "referencia": -0.3748212867355044
     },
     "fiis": {
@@ -4566,10 +4566,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 341,
-    "fiis": 145,
-    "smll": 257,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.12669652103402024
   },
@@ -4578,7 +4578,7 @@
    "de": "2020-03-31",
    "ate": "2020-04-30",
    "parcial": false,
-   "carteira": 0.09948632633358699,
+   "carteira": 0.08424565096241927,
    "cobertura": 1,
    "ibov_bova11": 0.11333813987022356,
    "ifix_xfix11": 0.04391163145022259,
@@ -4586,7 +4586,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.07208005999917931,
+     "retorno": 0.031977285562569846,
      "referencia": 0.11333813987022356
     },
     "bancos": {
@@ -4596,7 +4596,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.24575713099644914,
+     "retorno": 0.15343426895416729,
      "referencia": 0.14877398043450651
     },
     "fiis": {
@@ -4615,12 +4615,12 @@
      "referencia": 0.1789517355829069
     }
    },
-   "trocas": 24,
+   "trocas": 12,
    "universo": {
-    "acoes": 342,
-    "fiis": 151,
-    "smll": 258,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.08648512130418619
   },
@@ -4629,7 +4629,7 @@
    "de": "2020-04-30",
    "ate": "2020-05-31",
    "parcial": false,
-   "carteira": 0.013146597712359879,
+   "carteira": 0.010540891305618348,
    "cobertura": 1,
    "ibov_bova11": 0.0898847299572596,
    "ifix_xfix11": 0.020763398652645204,
@@ -4637,7 +4637,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.002001137377948204,
+     "retorno": -0.03408228478921695,
      "referencia": 0.0898847299572596
     },
     "bancos": {
@@ -4647,7 +4647,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.05220268436087132,
+     "retorno": 0.05440405958737257,
      "referencia": 0.046781685467816914
     },
     "fiis": {
@@ -4666,12 +4666,12 @@
      "referencia": 0.03020527859237543
     }
    },
-   "trocas": 2,
+   "trocas": 0,
    "universo": {
-    "acoes": 341,
-    "fiis": 158,
-    "smll": 258,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03202883088259599
   },
@@ -4680,7 +4680,7 @@
    "de": "2020-05-31",
    "ate": "2020-06-30",
    "parcial": false,
-   "carteira": 0.06477190433047501,
+   "carteira": 0.05652734675134766,
    "cobertura": 1,
    "ibov_bova11": 0.08877005347593592,
    "ifix_xfix11": 0.05591342825321344,
@@ -4688,7 +4688,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.13016243363734634,
+     "retorno": 0.12506010458108138,
      "referencia": 0.08877005347593592
     },
     "bancos": {
@@ -4698,7 +4698,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.24161444926546238,
+     "retorno": 0.18146150973109387,
      "referencia": 0.13893291072371894
     },
     "fiis": {
@@ -4719,10 +4719,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 337,
-    "fiis": 160,
-    "smll": 255,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.05235962730198076
   },
@@ -4731,7 +4731,7 @@
    "de": "2020-06-30",
    "ate": "2020-07-31",
    "parcial": false,
-   "carteira": 0.024545104093291508,
+   "carteira": 0.018458472533552414,
    "cobertura": 1,
    "ibov_bova11": 0.08371534599432451,
    "ifix_xfix11": -0.026070099918753753,
@@ -4739,7 +4739,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.1008567889397976,
+     "retorno": 0.039645977451808596,
      "referencia": 0.08371534599432451
     },
     "bancos": {
@@ -4749,7 +4749,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.08661391179424818,
+     "retorno": 0.07755550119747512,
      "referencia": 0.09461966604823746
     },
     "fiis": {
@@ -4768,12 +4768,12 @@
      "referencia": 0.01078582434514641
     }
    },
-   "trocas": 14,
+   "trocas": 10,
    "universo": {
-    "acoes": 344,
-    "fiis": 160,
-    "smll": 263,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.022772005023007427
   },
@@ -4782,7 +4782,7 @@
    "de": "2020-07-31",
    "ate": "2020-08-31",
    "parcial": false,
-   "carteira": 0.011541594867495116,
+   "carteira": 0.016989821874010217,
    "cobertura": 1,
    "ibov_bova11": -0.03615671265988518,
    "ifix_xfix11": 0.017920910900362852,
@@ -4790,7 +4790,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.057270538929764685,
+     "retorno": -0.018413396072621848,
      "referencia": -0.03615671265988518
     },
     "bancos": {
@@ -4800,7 +4800,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.06202763768252041,
+     "retorno": -0.044114105959977,
      "referencia": -0.016949152542372836
     },
     "fiis": {
@@ -4821,10 +4821,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 354,
-    "fiis": 169,
-    "smll": 267,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.02416726392860291
   },
@@ -4833,7 +4833,7 @@
    "de": "2020-08-31",
    "ate": "2020-09-30",
    "parcial": false,
-   "carteira": -0.01565686199280667,
+   "carteira": -0.011741256550881908,
    "cobertura": 1,
    "ibov_bova11": -0.048589341692790056,
    "ifix_xfix11": 0.004593652277056881,
@@ -4841,7 +4841,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.07033543734768646,
+     "retorno": -0.029766614432466396,
      "referencia": -0.048589341692790056
     },
     "bancos": {
@@ -4851,7 +4851,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.006777787083184684,
+     "retorno": 0.01187215937413322,
      "referencia": -0.04870689655172422
     },
     "fiis": {
@@ -4872,10 +4872,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 360,
-    "fiis": 173,
-    "smll": 268,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.015914041413788625
   },
@@ -4884,7 +4884,7 @@
    "de": "2020-09-30",
    "ate": "2020-10-31",
    "parcial": false,
-   "carteira": -0.006742824903163404,
+   "carteira": -0.005648442824199182,
    "cobertura": 1,
    "ibov_bova11": -0.004283360790774293,
    "ifix_xfix11": -0.010061254866040703,
@@ -4902,12 +4902,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.01998536598635772,
+     "retorno": -0.014314393149232087,
      "referencia": -0.0231082917988219
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.01922315677030224,
+     "retorno": -0.01757214818434893,
      "referencia": -0.010061254866040703
     },
     "fundos": {
@@ -4921,12 +4921,12 @@
      "referencia": -0.00676536915383863
     }
    },
-   "trocas": 14,
+   "trocas": 10,
    "universo": {
-    "acoes": 371,
-    "fiis": 172,
-    "smll": 277,
-    "bdrs": 0
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.006904334294907969
   },
@@ -4935,7 +4935,7 @@
    "de": "2020-10-31",
    "ate": "2020-11-30",
    "parcial": false,
-   "carteira": 0.05267621731599905,
+   "carteira": 0.05040545800002666,
    "cobertura": 0.9999999999999999,
    "ibov_bova11": 0.15817339510258122,
    "ifix_xfix11": 0.015107924070031364,
@@ -4953,12 +4953,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.11919714101289564,
+     "retorno": 0.11122546898709615,
      "referencia": 0.17532467532467533
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0279220856043771,
+     "retorno": 0.02219105679831904,
      "referencia": 0.015107924070031364
     },
     "fundos": {
@@ -4979,10 +4979,10 @@
    },
    "trocas": 7,
    "universo": {
-    "acoes": 371,
-    "fiis": 176,
-    "smll": 283,
-    "bdrs": 258
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.05829334103844925
   },
@@ -4991,7 +4991,7 @@
    "de": "2020-11-30",
    "ate": "2020-12-31",
    "parcial": false,
-   "carteira": 0.034348817603767234,
+   "carteira": 0.03482700400821123,
    "cobertura": 0.9999999999999999,
    "ibov_bova11": 0.09190476190476193,
    "ifix_xfix11": 0.021929387301677705,
@@ -5009,12 +5009,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.09813237241098474,
+     "retorno": 0.10581847165631607,
      "referencia": 0.06787687450670887
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.03433175055359226,
+     "retorno": 0.03190624039613403,
      "referencia": 0.021929387301677705
     },
     "fundos": {
@@ -5035,10 +5035,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 372,
-    "fiis": 181,
-    "smll": 282,
-    "bdrs": 264
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.02964529490439247
   },
@@ -5047,7 +5047,7 @@
    "de": "2020-12-31",
    "ate": "2021-01-31",
    "parcial": false,
-   "carteira": -0.008410628598546454,
+   "carteira": -0.004690926291796529,
    "cobertura": 0.9999999999999999,
    "ibov_bova11": -0.03567378979502833,
    "ifix_xfix11": 0.0032402487674858538,
@@ -5065,12 +5065,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.027105813601974928,
+     "retorno": -0.019416654164031953,
      "referencia": -0.03917220990391734
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.0010640798357998077,
+     "retorno": 0.0007153637717268121,
      "referencia": 0.0032402487674858538
     },
     "fundos": {
@@ -5085,16 +5085,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.01989337399889275,
+     "retorno": 0.04110984219791425,
      "referencia": 0.06111785979309059
     }
    },
-   "trocas": 12,
+   "trocas": 8,
    "universo": {
-    "acoes": 374,
-    "fiis": 187,
-    "smll": 286,
-    "bdrs": 263
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.002114632590006643
   },
@@ -5103,7 +5103,7 @@
    "de": "2021-01-31",
    "ate": "2021-02-28",
    "parcial": false,
-   "carteira": 0.008358121928941394,
+   "carteira": 0.0025870393154970098,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.044952966714905895,
    "ifix_xfix11": 0.0024588028963865582,
@@ -5121,12 +5121,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07297524122724355,
+     "retorno": 0.06925644992494238,
      "referencia": -0.02184615384615385
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01206741940245129,
+     "retorno": -0.005095074786359314,
      "referencia": 0.0024588028963865582
     },
     "fundos": {
@@ -5141,16 +5141,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.08505873173285784,
+     "retorno": 0.07058661890615324,
      "referencia": 0.03926615180903026
     }
    },
    "trocas": 1,
    "universo": {
-    "acoes": 375,
-    "fiis": 194,
-    "smll": 288,
-    "bdrs": 265
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0006055879194619196
   },
@@ -5159,7 +5159,7 @@
    "de": "2021-02-28",
    "ate": "2021-03-31",
    "parcial": false,
-   "carteira": 0.02693121149666704,
+   "carteira": 0.029090040915887235,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.06089591817406936,
    "ifix_xfix11": -0.013774324188558618,
@@ -5177,12 +5177,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.12880211899538407,
+     "retorno": 0.1174315311864401,
      "referencia": 0.05497011638880167
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.03593844475446353,
+     "retorno": -0.008974923523952943,
      "referencia": -0.013774324188558618
     },
     "fundos": {
@@ -5197,16 +5197,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.06785893293065576,
+     "retorno": 0.04820156875250959,
      "referencia": 0.03079905131861982
     }
    },
    "trocas": 4,
    "universo": {
-    "acoes": 384,
-    "fiis": 204,
-    "smll": 297,
-    "bdrs": 265
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.023412652080281506
   },
@@ -5215,7 +5215,7 @@
    "de": "2021-03-31",
    "ate": "2021-04-30",
    "parcial": false,
-   "carteira": 0.0078635494264418,
+   "carteira": 0.04787686056952471,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.021246206034636783,
    "ifix_xfix11": 0.005051338885825096,
@@ -5233,12 +5233,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.0022096206041388733,
+     "retorno": 0.2741336087614152,
      "referencia": 0.047335072679836054
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.018068225499883003,
+     "retorno": 0.014353325737320165,
      "referencia": 0.005051338885825096
     },
     "fundos": {
@@ -5253,16 +5253,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.04480550019066817,
+     "retorno": 0.00448434363155829,
      "referencia": 0.00976901403282926
     }
    },
-   "trocas": 23,
+   "trocas": 13,
    "universo": {
-    "acoes": 380,
-    "fiis": 208,
-    "smll": 292,
-    "bdrs": 266
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.013952623204771268
   },
@@ -5271,7 +5271,7 @@
    "de": "2021-04-30",
    "ate": "2021-05-31",
    "parcial": false,
-   "carteira": 0.01982774339027015,
+   "carteira": 0.0035605419930899627,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.059877622377622286,
    "ifix_xfix11": -0.015619593520088126,
@@ -5289,12 +5289,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.12309850285932175,
+     "retorno": 0.03380815235878303,
      "referencia": 0.06306049822064064
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.011493215430116123,
+     "retorno": -0.017576406256247123,
      "referencia": -0.015619593520088126
     },
     "fundos": {
@@ -5309,16 +5309,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.005392994891755973,
+     "retorno": -0.03571392764716337,
      "referencia": -0.03845047456544226
     }
    },
    "trocas": 8,
    "universo": {
-    "acoes": 388,
-    "fiis": 214,
-    "smll": 293,
-    "bdrs": 272
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.006943894926439453
   },
@@ -5327,7 +5327,7 @@
    "de": "2021-05-31",
    "ate": "2021-06-30",
    "parcial": false,
-   "carteira": 0.008450758840447192,
+   "carteira": 0.0025939700658038256,
    "cobertura": 1,
    "ibov_bova11": 0.00461855670103084,
    "ifix_xfix11": -0.021860775583533942,
@@ -5345,12 +5345,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.04070711157143658,
+     "retorno": -0.022842115010798067,
      "referencia": 0.00428494911622912
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.006298425430411868,
+     "retorno": -0.0011520744654619482,
      "referencia": -0.021860775583533942
     },
     "fundos": {
@@ -5365,16 +5365,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.038080674072305025,
+     "retorno": -0.026226110323600005,
      "referencia": -0.002822379064796543
     }
    },
-   "trocas": 5,
+   "trocas": 7,
    "universo": {
-    "acoes": 394,
-    "fiis": 217,
-    "smll": 294,
-    "bdrs": 279
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.005415912298398092
   },
@@ -5383,7 +5383,7 @@
    "de": "2021-06-30",
    "ate": "2021-07-31",
    "parcial": false,
-   "carteira": 0.009379593553145344,
+   "carteira": 0.009910260970318956,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.03858468106066826,
    "ifix_xfix11": 0.025129859994409864,
@@ -5391,7 +5391,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.048584574410721844,
+     "retorno": -0.021256532152272925,
      "referencia": -0.03858468106066826
     },
     "bancos": {
@@ -5401,12 +5401,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.0019856346700009874,
+     "retorno": -0.01706036811127693,
      "referencia": -0.05466666666666664
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.02273352951395928,
+     "retorno": 0.02415059951991623,
      "referencia": 0.025129859994409864
     },
     "fundos": {
@@ -5425,12 +5425,12 @@
      "referencia": 0.05914402109551409
     }
    },
-   "trocas": 26,
+   "trocas": 20,
    "universo": {
-    "acoes": 401,
-    "fiis": 221,
-    "smll": 303,
-    "bdrs": 283
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.007930217774738617
   },
@@ -5439,7 +5439,7 @@
    "de": "2021-07-31",
    "ate": "2021-08-31",
    "parcial": false,
-   "carteira": -0.0017962310352858282,
+   "carteira": 0.0008279323396738008,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.02587311075057641,
    "ifix_xfix11": -0.026301998498647228,
@@ -5447,7 +5447,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.016071638229056107,
+     "retorno": 0.020629683230691323,
      "referencia": -0.02587311075057641
     },
     "bancos": {
@@ -5457,12 +5457,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.02765094677878028,
+     "retorno": -0.009259497704483668,
      "referencia": -0.038575458392101525
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.023764834995008463,
+     "retorno": -0.024363646350612132,
      "referencia": -0.026301998498647228
     },
     "fundos": {
@@ -5483,10 +5483,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 411,
-    "fiis": 227,
-    "smll": 312,
-    "bdrs": 281
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.00961038848176517
   },
@@ -5495,7 +5495,7 @@
    "de": "2021-08-31",
    "ate": "2021-09-30",
    "parcial": false,
-   "carteira": -0.02169404903803308,
+   "carteira": -0.016295173722229644,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.06653225806451613,
    "ifix_xfix11": -0.012426177523055859,
@@ -5503,7 +5503,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.05827487255355153,
+     "retorno": -0.0754325633663708,
      "referencia": -0.06653225806451613
     },
     "bancos": {
@@ -5513,12 +5513,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.09969406906200834,
+     "retorno": -0.060208476661844895,
      "referencia": -0.06550282402992746
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.020027989698443806,
+     "retorno": -0.012382582981590156,
      "referencia": -0.012426177523055859
     },
     "fundos": {
@@ -5539,10 +5539,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 412,
-    "fiis": 229,
-    "smll": 313,
-    "bdrs": 287
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.02030061512336057
   },
@@ -5551,7 +5551,7 @@
    "de": "2021-09-30",
    "ate": "2021-10-31",
    "parcial": false,
-   "carteira": 0.002132344669448828,
+   "carteira": -0.006012288204750461,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.06394966663536472,
    "ifix_xfix11": -0.014725647814351595,
@@ -5559,7 +5559,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.06318297754135108,
+     "retorno": -0.0701416645694618,
      "referencia": -0.06394966663536472
     },
     "bancos": {
@@ -5569,12 +5569,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.05731284105724892,
+     "retorno": -0.09725508163776062,
      "referencia": -0.12715855572998436
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.009873724579551388,
+     "retorno": -0.021053218855635613,
      "referencia": -0.014725647814351595
     },
     "fundos": {
@@ -5593,12 +5593,12 @@
      "referencia": 0.11152417171088147
     }
    },
-   "trocas": 16,
+   "trocas": 14,
    "universo": {
-    "acoes": 411,
-    "fiis": 232,
-    "smll": 312,
-    "bdrs": 290
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.004589661193227637
   },
@@ -5607,7 +5607,7 @@
    "de": "2021-10-31",
    "ate": "2021-11-30",
    "parcial": false,
-   "carteira": -0.00956602220044317,
+   "carteira": -0.01429147303452287,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.013342696629213613,
    "ifix_xfix11": -0.03635711295820121,
@@ -5615,7 +5615,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.06711202127597815,
+     "retorno": -0.009270851971351864,
      "referencia": -0.013342696629213613
     },
     "bancos": {
@@ -5625,12 +5625,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03719440970925398,
+     "retorno": -0.033237870276904107,
      "referencia": -0.021582733812949728
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.036785213310726886,
+     "retorno": -0.03772136880413774,
      "referencia": -0.03635711295820121
     },
     "fundos": {
@@ -5649,12 +5649,12 @@
      "referencia": -0.00672456350765005
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 410,
-    "fiis": 234,
-    "smll": 314,
-    "bdrs": 290
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.012865065306519308
   },
@@ -5663,7 +5663,7 @@
    "de": "2021-11-30",
    "ate": "2021-12-31",
    "parcial": false,
-   "carteira": 0.04865221711536883,
+   "carteira": 0.05163219641347674,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.02491103202846978,
    "ifix_xfix11": 0.08780251318647214,
@@ -5671,7 +5671,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03347147745622348,
+     "retorno": 0.037709808104736765,
      "referencia": 0.02491103202846978
     },
     "bancos": {
@@ -5681,12 +5681,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.11756568589253848,
+     "retorno": 0.13811604673113137,
      "referencia": 0.04136029411764697
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.11168610374517397,
+     "retorno": 0.11155748010102456,
      "referencia": 0.08780251318647214
     },
     "fundos": {
@@ -5707,10 +5707,10 @@
    },
    "trocas": 5,
    "universo": {
-    "acoes": 409,
-    "fiis": 241,
-    "smll": 308,
-    "bdrs": 291
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0374280116523201
   },
@@ -5719,7 +5719,7 @@
    "de": "2021-12-31",
    "ate": "2022-01-31",
    "parcial": false,
-   "carteira": -0.001568764284346448,
+   "carteira": -0.001001555201668609,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.0712301587301587,
    "ifix_xfix11": -0.009936572791545806,
@@ -5727,7 +5727,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.04166466062494538,
+     "retorno": 0.0561536658841459,
      "referencia": 0.0712301587301587
     },
     "bancos": {
@@ -5737,12 +5737,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03117955093224025,
+     "retorno": 0.03827481904390231,
      "referencia": 0.032656663724624835
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.013684459361571508,
+     "retorno": -0.01898443262147007,
      "referencia": -0.009936572791545806
     },
     "fundos": {
@@ -5757,16 +5757,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.07720810428264797,
+     "retorno": -0.08061023821549705,
      "referencia": -0.0983321240680205
     }
    },
-   "trocas": 11,
+   "trocas": 15,
    "universo": {
-    "acoes": 408,
-    "fiis": 243,
-    "smll": 305,
-    "bdrs": 290
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.007462392535735879
   },
@@ -5775,7 +5775,7 @@
    "de": "2022-01-31",
    "ate": "2022-02-28",
    "parcial": false,
-   "carteira": -0.02738589426904905,
+   "carteira": -0.030123184360093792,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.008520096314132308,
    "ifix_xfix11": -0.012881177707676161,
@@ -5783,7 +5783,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.018887314427946,
+     "retorno": -0.06246166798441784,
      "referencia": 0.008520096314132308
     },
     "bancos": {
@@ -5793,12 +5793,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.034319091577867965,
+     "retorno": -0.02587663721052806,
      "referencia": -0.05094017094017089
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.002347336432908126,
+     "retorno": 0.0019428625030293613,
      "referencia": -0.012881177707676161
     },
     "fundos": {
@@ -5813,16 +5813,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.12392102176777456,
+     "retorno": -0.12632680603548627,
      "referencia": -0.06815961328942655
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 407,
-    "fiis": 243,
-    "smll": 310,
-    "bdrs": 294
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.01955988053168289
   },
@@ -5831,7 +5831,7 @@
    "de": "2022-02-28",
    "ate": "2022-03-31",
    "parcial": false,
-   "carteira": 0.03135934698597692,
+   "carteira": 0.0342974829763428,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.06152433425160697,
    "ifix_xfix11": 0.014161939332032025,
@@ -5839,7 +5839,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.1524092550999023,
+     "retorno": 0.15624004548808662,
      "referencia": 0.06152433425160697
     },
     "bancos": {
@@ -5849,12 +5849,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.13401182350864188,
+     "retorno": 0.11942340753672434,
      "referencia": 0.08915706051873196
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01624811496819643,
+     "retorno": 0.021392226140657434,
      "referencia": 0.014161939332032025
     },
     "fundos": {
@@ -5869,16 +5869,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.07267807608547784,
+     "retorno": -0.04154061181664448,
      "referencia": -0.039822091263343906
     }
    },
    "trocas": 4,
    "universo": {
-    "acoes": 399,
-    "fiis": 248,
-    "smll": 303,
-    "bdrs": 306
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01835506944088635
   },
@@ -5887,7 +5887,7 @@
    "de": "2022-03-31",
    "ate": "2022-04-30",
    "parcial": false,
-   "carteira": -0.020369867272958253,
+   "carteira": -0.01548396425056024,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.10553633217993075,
    "ifix_xfix11": 0.011903006147548467,
@@ -5895,7 +5895,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.0713013566629094,
+     "retorno": -0.06334515245607071,
      "referencia": -0.10553633217993075
     },
     "bancos": {
@@ -5905,7 +5905,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.032636737967307,
+     "retorno": 0.00008858963941082987,
      "referencia": -0.0854969406317182
     },
     "fiis": {
@@ -5929,12 +5929,12 @@
      "referencia": -0.06961730508250574
     }
    },
-   "trocas": 20,
+   "trocas": 16,
    "universo": {
-    "acoes": 402,
-    "fiis": 249,
-    "smll": 306,
-    "bdrs": 310
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.03577899318355839
   },
@@ -5943,7 +5943,7 @@
    "de": "2022-04-30",
    "ate": "2022-05-31",
    "parcial": false,
-   "carteira": 0.0018463735536420503,
+   "carteira": 0.004075017050071523,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.0365570599613152,
    "ifix_xfix11": 0.0026270324841985992,
@@ -5951,7 +5951,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.019146309633841785,
+     "retorno": 0.02410260439127221,
      "referencia": 0.0365570599613152
     },
     "bancos": {
@@ -5961,7 +5961,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.04546055360164179,
+     "retorno": -0.03135002622216896,
      "referencia": -0.011754068716093968
     },
     "fiis": {
@@ -5985,12 +5985,12 @@
      "referencia": -0.04318937164843206
     }
    },
-   "trocas": 2,
+   "trocas": 4,
    "universo": {
-    "acoes": 403,
-    "fiis": 249,
-    "smll": 307,
-    "bdrs": 312
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0016103055080345773
   },
@@ -5999,7 +5999,7 @@
    "de": "2022-05-31",
    "ate": "2022-06-30",
    "parcial": false,
-   "carteira": -0.026591451083489277,
+   "carteira": -0.022983328130113292,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.1136406045904087,
    "ifix_xfix11": -0.008803559715648168,
@@ -6007,7 +6007,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.10083119728579863,
+     "retorno": -0.07402197158563392,
      "referencia": -0.1136406045904087
     },
     "bancos": {
@@ -6017,12 +6017,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.14524075625270821,
+     "retorno": -0.13401170414186642,
      "referencia": -0.16440988106129917
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.00005859117105142637,
+     "retorno": -0.00005859117105142605,
      "referencia": -0.008803559715648168
     },
     "fundos": {
@@ -6043,10 +6043,10 @@
    },
    "trocas": 9,
    "universo": {
-    "acoes": 398,
-    "fiis": 250,
-    "smll": 306,
-    "bdrs": 309
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.03653506890551755
   },
@@ -6055,7 +6055,7 @@
    "de": "2022-06-30",
    "ate": "2022-07-31",
    "parcial": false,
-   "carteira": 0.04210861484130081,
+   "carteira": 0.04064587054302028,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.045263157894736894,
    "ifix_xfix11": 0.006610340461149944,
@@ -6063,7 +6063,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.07087031018211937,
+     "retorno": 0.05260429075734137,
      "referencia": 0.045263157894736894
     },
     "bancos": {
@@ -6073,7 +6073,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.079874034672501,
+     "retorno": 0.07987403467250097,
      "referencia": 0.047300996386729466
     },
     "fiis": {
@@ -6099,10 +6099,10 @@
    },
    "trocas": 12,
    "universo": {
-    "acoes": 400,
-    "fiis": 257,
-    "smll": 310,
-    "bdrs": 311
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03480268398155933
   },
@@ -6111,7 +6111,7 @@
    "de": "2022-07-31",
    "ate": "2022-08-31",
    "parcial": false,
-   "carteira": 0.03192976606858599,
+   "carteira": 0.028148041486363618,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.06576032225579054,
    "ifix_xfix11": 0.05761344657261658,
@@ -6119,7 +6119,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03821832318959401,
+     "retorno": -0.009100505645463434,
      "referencia": 0.06576032225579054
     },
     "bancos": {
@@ -6129,7 +6129,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.09853383474162553,
+     "retorno": 0.09853383474162551,
      "referencia": 0.11657083115525335
     },
     "fiis": {
@@ -6155,10 +6155,10 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 394,
-    "fiis": 259,
-    "smll": 306,
-    "bdrs": 309
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03414994182220013
   },
@@ -6167,7 +6167,7 @@
    "de": "2022-08-31",
    "ate": "2022-09-30",
    "parcial": false,
-   "carteira": -0.006797257357610226,
+   "carteira": -0.003492809793011469,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.005952943399792021,
    "ifix_xfix11": 0.00489545498835775,
@@ -6175,7 +6175,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.02954201181376377,
+     "retorno": 0.011804888338278172,
      "referencia": 0.005952943399792021
     },
     "bancos": {
@@ -6185,7 +6185,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.026978150282681627,
+     "retorno": 0.02697815028268162,
      "referencia": -0.012734082397003688
     },
     "fiis": {
@@ -6211,10 +6211,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 397,
-    "fiis": 261,
-    "smll": 308,
-    "bdrs": 313
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.011728808866679716
   },
@@ -6223,7 +6223,7 @@
    "de": "2022-09-30",
    "ate": "2022-10-31",
    "parcial": false,
-   "carteira": 0.03280874259032948,
+   "carteira": 0.03085950360416775,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.05344730415179422,
    "ifix_xfix11": 0.00021733315500860328,
@@ -6231,7 +6231,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.06826183752215256,
+     "retorno": 0.07754172598503165,
      "referencia": 0.05344730415179422
     },
     "bancos": {
@@ -6246,7 +6246,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.021145971027028476,
+     "retorno": 0.008617695202943722,
      "referencia": 0.00021733315500860328
     },
     "fundos": {
@@ -6265,12 +6265,12 @@
      "referencia": 0.013305293846372024
     }
    },
-   "trocas": 12,
+   "trocas": 4,
    "universo": {
-    "acoes": 404,
-    "fiis": 266,
-    "smll": 316,
-    "bdrs": 310
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.024919856787625302
   },
@@ -6279,7 +6279,7 @@
    "de": "2022-10-31",
    "ate": "2022-11-30",
    "parcial": false,
-   "carteira": -0.024746303693405754,
+   "carteira": -0.019476440005120277,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.03183236736513606,
    "ifix_xfix11": -0.04153169867455575,
@@ -6287,7 +6287,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.0967737435117752,
+     "retorno": -0.0875304046909716,
      "referencia": -0.03183236736513606
     },
     "bancos": {
@@ -6302,7 +6302,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.0688265211994668,
+     "retorno": -0.04773039819337623,
      "referencia": -0.04153169867455575
     },
     "fundos": {
@@ -6323,10 +6323,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 403,
-    "fiis": 270,
-    "smll": 315,
-    "bdrs": 311
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.011668025987260132
   },
@@ -6335,7 +6335,7 @@
    "de": "2022-11-30",
    "ate": "2022-12-31",
    "parcial": false,
-   "carteira": -0.007890216592980424,
+   "carteira": -0.006873974012677099,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.02422177196537112,
    "ifix_xfix11": -0.000027901688400944202,
@@ -6343,7 +6343,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.04866131087969745,
+     "retorno": -0.03719381941848881,
      "referencia": -0.02422177196537112
     },
     "bancos": {
@@ -6358,7 +6358,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01110558779189414,
+     "retorno": 0.011570050610438032,
      "referencia": -0.000027901688400944202
     },
     "fundos": {
@@ -6377,12 +6377,12 @@
      "referencia": -0.0421741964130381
     }
    },
-   "trocas": 2,
+   "trocas": 0,
    "universo": {
-    "acoes": 400,
-    "fiis": 269,
-    "smll": 314,
-    "bdrs": 313
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.013622406454317483
   },
@@ -6391,7 +6391,7 @@
    "de": "2022-12-31",
    "ate": "2023-01-31",
    "parcial": false,
-   "carteira": 0.017335763895596094,
+   "carteira": 0.020760243754530065,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.03671543180745629,
    "ifix_xfix11": -0.016040430674577055,
@@ -6409,12 +6409,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.002658576607285299,
+     "retorno": 0.02035370487308546,
      "referencia": 0.030252797347700033
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.016760063710444903,
+     "retorno": -0.014730725355353273,
      "referencia": -0.016040430674577055
     },
     "fundos": {
@@ -6433,12 +6433,12 @@
      "referencia": 0.04372664633457579
     }
    },
-   "trocas": 16,
+   "trocas": 14,
    "universo": {
-    "acoes": 398,
-    "fiis": 269,
-    "smll": 312,
-    "bdrs": 315
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.015654496901718724
   },
@@ -6447,7 +6447,7 @@
    "de": "2023-01-31",
    "ate": "2023-02-28",
    "parcial": false,
-   "carteira": -0.012194653080341412,
+   "carteira": -0.01608559092417038,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.07911507647487248,
    "ifix_xfix11": -0.0045194495842106885,
@@ -6465,12 +6465,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.066930114753135,
+     "retorno": -0.11619573396288069,
      "referencia": -0.11142397425583261
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.024919796476052778,
+     "retorno": -0.013246765240731179,
      "referencia": -0.0045194495842106885
     },
     "fundos": {
@@ -6489,12 +6489,12 @@
      "referencia": 0.011452675032510573
     }
    },
-   "trocas": 6,
+   "trocas": 4,
    "universo": {
-    "acoes": 396,
-    "fiis": 265,
-    "smll": 310,
-    "bdrs": 311
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.023712708650010544
   },
@@ -6503,7 +6503,7 @@
    "de": "2023-02-28",
    "ate": "2023-03-31",
    "parcial": false,
-   "carteira": -0.003876501228592613,
+   "carteira": -0.0046292479625929224,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.02629757785467135,
    "ifix_xfix11": -0.016888679991026834,
@@ -6521,12 +6521,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.1002069460766028,
+     "retorno": -0.10020694607660278,
      "referencia": -0.00611136260751477
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.0014471562208339408,
+     "retorno": -0.004951804968435399,
      "referencia": -0.016888679991026834
     },
     "fundos": {
@@ -6545,12 +6545,12 @@
      "referencia": 0.029926162558784997
     }
    },
-   "trocas": 6,
+   "trocas": 4,
    "universo": {
-    "acoes": 389,
-    "fiis": 269,
-    "smll": 307,
-    "bdrs": 314
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0019203589989767954
   },
@@ -6559,7 +6559,7 @@
    "de": "2023-03-31",
    "ate": "2023-04-30",
    "parcial": false,
-   "carteira": 0.02379437859136446,
+   "carteira": 0.02311202415261037,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.024469489288252655,
    "ifix_xfix11": 0.035230499536393234,
@@ -6577,12 +6577,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.015560882510346439,
+     "retorno": -0.02176746358272745,
      "referencia": 0.013436574812115687
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.07253726122906855,
+     "retorno": 0.07311316237426246,
      "referencia": 0.035230499536393234
     },
     "fundos": {
@@ -6601,12 +6601,12 @@
      "referencia": -0.004862853566688252
     }
    },
-   "trocas": 21,
+   "trocas": 17,
    "universo": {
-    "acoes": 391,
-    "fiis": 269,
-    "smll": 310,
-    "bdrs": 312
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01530662869609756
   },
@@ -6615,7 +6615,7 @@
    "de": "2023-04-30",
    "ate": "2023-05-31",
    "parcial": false,
-   "carteira": 0.04478827010859047,
+   "carteira": 0.048548176188059435,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.039048562933597486,
    "ifix_xfix11": 0.054309835107741566,
@@ -6633,12 +6633,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.09316345344079185,
+     "retorno": 0.12768634849732866,
      "referencia": 0.1292134831460674
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.06282833762577643,
+     "retorno": 0.059459452175537615,
      "referencia": 0.054309835107741566
     },
     "fundos": {
@@ -6659,10 +6659,10 @@
    },
    "trocas": 3,
    "universo": {
-    "acoes": 392,
-    "fiis": 275,
-    "smll": 308,
-    "bdrs": 308
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.045974922199590075
   },
@@ -6671,7 +6671,7 @@
    "de": "2023-05-31",
    "ate": "2023-06-30",
    "parcial": false,
-   "carteira": 0.034820221249562446,
+   "carteira": 0.032544766730892,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.08899275085845093,
    "ifix_xfix11": 0.047075454792829596,
@@ -6689,12 +6689,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06705964696409565,
+     "retorno": 0.07597812915590854,
      "referencia": 0.08955223880597019
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.06913607560928929,
+     "retorno": 0.053149412083127505,
      "referencia": 0.047075454792829596
     },
     "fundos": {
@@ -6715,10 +6715,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 391,
-    "fiis": 274,
-    "smll": 303,
-    "bdrs": 306
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.040418018152803825
   },
@@ -6727,7 +6727,7 @@
    "de": "2023-06-30",
    "ate": "2023-07-31",
    "parcial": false,
-   "carteira": 0.025232954315226337,
+   "carteira": 0.02359181245675825,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.03310852237890871,
    "ifix_xfix11": 0.013266483272694973,
@@ -6750,7 +6750,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.013753413668864362,
+     "retorno": 0.006127828940447536,
      "referencia": 0.013266483272694973
     },
     "fundos": {
@@ -6771,10 +6771,10 @@
    },
    "trocas": 7,
    "universo": {
-    "acoes": 395,
-    "fiis": 279,
-    "smll": 308,
-    "bdrs": 309
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.019552436445095214
   },
@@ -6783,7 +6783,7 @@
    "de": "2023-07-31",
    "ate": "2023-08-31",
    "parcial": false,
-   "carteira": 0.004240296891941279,
+   "carteira": 0.0013275197154641075,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.04781687155574399,
    "ifix_xfix11": 0.0048886831520278395,
@@ -6806,7 +6806,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.030328063171442213,
+     "retorno": 0.01676671454979734,
      "referencia": 0.0048886831520278395
     },
     "fundos": {
@@ -6827,10 +6827,10 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 392,
-    "fiis": 284,
-    "smll": 304,
-    "bdrs": 301
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.006323873412140096
   },
@@ -6839,7 +6839,7 @@
    "de": "2023-08-31",
    "ate": "2023-09-30",
    "parcial": false,
-   "carteira": -0.0020767841961438632,
+   "carteira": -0.0041988724978617945,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.0074792983705813665,
    "ifix_xfix11": 0.002013813453020985,
@@ -6862,7 +6862,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0005717955309212504,
+     "retorno": -0.009308252794751535,
      "referencia": 0.002013813453020985
     },
     "fundos": {
@@ -6883,10 +6883,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 386,
-    "fiis": 282,
-    "smll": 303,
-    "bdrs": 303
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.006491033793356834
   },
@@ -6895,7 +6895,7 @@
    "de": "2023-09-30",
    "ate": "2023-10-31",
    "parcial": false,
-   "carteira": -0.011626599711715205,
+   "carteira": -0.014513520891915372,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.031197525408749427,
    "ifix_xfix11": -0.019749757709798588,
@@ -6913,12 +6913,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.029999382639666398,
+     "retorno": -0.04640221137679506,
      "referencia": -0.07319952774498228
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.015476143647836354,
+     "retorno": -0.018999122092271892,
      "referencia": -0.019749757709798588
     },
     "fundos": {
@@ -6937,12 +6937,12 @@
      "referencia": -0.015686582845584662
     }
    },
-   "trocas": 8,
+   "trocas": 6,
    "universo": {
-    "acoes": 386,
-    "fiis": 288,
-    "smll": 304,
-    "bdrs": 308
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.019867892947110548
   },
@@ -6951,7 +6951,7 @@
    "de": "2023-10-31",
    "ate": "2023-11-30",
    "parcial": false,
-   "carteira": 0.04732864552514428,
+   "carteira": 0.04294918636689559,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.12725779967159268,
    "ifix_xfix11": 0.0066102607979212635,
@@ -6959,7 +6959,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.11661944434745744,
+     "retorno": 0.15342585401818873,
      "referencia": 0.12725779967159268
     },
     "bancos": {
@@ -6969,12 +6969,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07259258085631975,
+     "retorno": 0.04188281428153676,
      "referencia": 0.12898089171974503
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.004435359941195302,
+     "retorno": -0.0110405601426519,
      "referencia": 0.0066102607979212635
     },
     "fundos": {
@@ -6995,10 +6995,10 @@
    },
    "trocas": 7,
    "universo": {
-    "acoes": 384,
-    "fiis": 289,
-    "smll": 305,
-    "bdrs": 312
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.055177313322518434
   },
@@ -7007,7 +7007,7 @@
    "de": "2023-11-30",
    "ate": "2023-12-31",
    "parcial": false,
-   "carteira": 0.04245808212601113,
+   "carteira": 0.047574988490407956,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.055191389495832244,
    "ifix_xfix11": 0.042457878963406914,
@@ -7015,7 +7015,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.10778946372117543,
+     "retorno": 0.03977538696666643,
      "referencia": 0.055191389495832244
     },
     "bancos": {
@@ -7025,12 +7025,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.0708493509323371,
+     "retorno": 0.1168478542995577,
      "referencia": 0.06440996708979796
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.05262168005915182,
+     "retorno": 0.07389195987614933,
      "referencia": 0.042457878963406914
     },
     "fundos": {
@@ -7051,10 +7051,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 382,
-    "fiis": 288,
-    "smll": 304,
-    "bdrs": 312
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03534598533569217
   },
@@ -7063,7 +7063,7 @@
    "de": "2023-12-31",
    "ate": "2024-01-31",
    "parcial": false,
-   "carteira": -0.006746146724401433,
+   "carteira": -0.00765799076774484,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.049390290666462056,
    "ifix_xfix11": 0.0066678142071552315,
@@ -7071,7 +7071,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.05291948654636527,
+     "retorno": -0.06122169495385533,
      "referencia": -0.049390290666462056
     },
     "bancos": {
@@ -7086,7 +7086,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.009147504087036438,
+     "retorno": -0.010295204211226481,
      "referencia": 0.0066678142071552315
     },
     "fundos": {
@@ -7105,12 +7105,12 @@
      "referencia": 0.0478062828049024
     }
    },
-   "trocas": 14,
+   "trocas": 6,
    "universo": {
-    "acoes": 383,
-    "fiis": 296,
-    "smll": 302,
-    "bdrs": 311
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0025874164891113915
   },
@@ -7119,7 +7119,7 @@
    "de": "2024-01-31",
    "ate": "2024-02-29",
    "parcial": false,
-   "carteira": 0.031219121859390214,
+   "carteira": 0.027591651482484464,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.010488100040338733,
    "ifix_xfix11": 0.007946578831321771,
@@ -7127,7 +7127,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0043260451827336075,
+     "retorno": -0.019512095842907425,
      "referencia": 0.010488100040338733
     },
     "bancos": {
@@ -7142,7 +7142,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01050689543654851,
+     "retorno": 0.002521818113397051,
      "referencia": 0.007946578831321771
     },
     "fundos": {
@@ -7161,12 +7161,12 @@
      "referencia": 0.06296108945963241
     }
    },
-   "trocas": 6,
+   "trocas": 4,
    "universo": {
-    "acoes": 381,
-    "fiis": 300,
-    "smll": 302,
-    "bdrs": 309
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01845910432304806
   },
@@ -7175,7 +7175,7 @@
    "de": "2024-02-29",
    "ate": "2024-03-31",
    "parcial": false,
-   "carteira": 0.027736299298372076,
+   "carteira": 0.028478329487725974,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.007345309381237564,
    "ifix_xfix11": 0.014330357142857242,
@@ -7183,7 +7183,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.027241417876484975,
+     "retorno": 0.008319824676240171,
      "referencia": -0.007345309381237564
     },
     "bancos": {
@@ -7198,7 +7198,7 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.008910077851407327,
+     "retorno": 0.019398522573193976,
      "referencia": 0.014330357142857242
     },
     "fundos": {
@@ -7219,10 +7219,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 387,
-    "fiis": 303,
-    "smll": 307,
-    "bdrs": 312
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016122195817907595
   },
@@ -7231,7 +7231,7 @@
    "de": "2024-03-31",
    "ate": "2024-04-30",
    "parcial": false,
-   "carteira": -0.016048461283511305,
+   "carteira": -0.015006876343956171,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.015684066596959756,
    "ifix_xfix11": -0.007734401361442433,
@@ -7239,7 +7239,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.06638239902981095,
+     "retorno": -0.03867919185412552,
      "referencia": -0.015684066596959756
     },
     "bancos": {
@@ -7249,12 +7249,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.074105738505223,
+     "retorno": -0.08254533562139657,
      "referencia": -0.07798165137614677
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.004918171106973953,
+     "retorno": -0.005283592475981817,
      "referencia": -0.007734401361442433
     },
     "fundos": {
@@ -7273,12 +7273,12 @@
      "referencia": 0.00571643377492026
     }
    },
-   "trocas": 24,
+   "trocas": 20,
    "universo": {
-    "acoes": 385,
-    "fiis": 297,
-    "smll": 304,
-    "bdrs": 313
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.011832730518896665
   },
@@ -7287,7 +7287,7 @@
    "de": "2024-04-30",
    "ate": "2024-05-31",
    "parcial": false,
-   "carteira": 0.011539193412438434,
+   "carteira": 0.009539577826403514,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.030397123713024943,
    "ifix_xfix11": 0.0001626357639001874,
@@ -7295,7 +7295,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.020338427431233555,
+     "retorno": -0.013914341361020521,
      "referencia": -0.030397123713024943
     },
     "bancos": {
@@ -7305,12 +7305,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.00005322470698132466,
+     "retorno": -0.013067999068487456,
      "referencia": -0.036119402985074545
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.005654127173841629,
+     "retorno": -0.009420559715362818,
      "referencia": 0.0001626357639001874
     },
     "fundos": {
@@ -7331,10 +7331,10 @@
    },
    "trocas": 1,
    "universo": {
-    "acoes": 384,
-    "fiis": 306,
-    "smll": 305,
-    "bdrs": 310
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.007141787255626103
   },
@@ -7343,7 +7343,7 @@
    "de": "2024-05-31",
    "ate": "2024-06-30",
    "parcial": false,
-   "carteira": 0.026548405116589617,
+   "carteira": 0.02352878006850683,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.014495196359346041,
    "ifix_xfix11": -0.010350822211841582,
@@ -7351,7 +7351,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.03867061028832643,
+     "retorno": -0.010835992061094422,
      "referencia": 0.014495196359346041
     },
     "bancos": {
@@ -7361,12 +7361,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.002300842467666087,
+     "retorno": -0.005133318036616829,
      "referencia": -0.004335707649427034
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.001045585793264777,
+     "retorno": -0.0209663916804864,
      "referencia": -0.010350822211841582
     },
     "fundos": {
@@ -7387,10 +7387,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 375,
-    "fiis": 311,
-    "smll": 296,
-    "bdrs": 312
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.026616633162349062
   },
@@ -7399,7 +7399,7 @@
    "de": "2024-06-30",
    "ate": "2024-07-31",
    "parcial": false,
-   "carteira": 0.015050896521436066,
+   "carteira": 0.012472910627761156,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.030403721548430074,
    "ifix_xfix11": 0.005213110150478206,
@@ -7407,7 +7407,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.04736047826200557,
+     "retorno": 0.013912831202202635,
      "referencia": 0.030403721548430074
     },
     "bancos": {
@@ -7417,12 +7417,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.018603886263686052,
+     "retorno": 0.019374403220079477,
      "referencia": 0.021254536029030602
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01329845877225286,
+     "retorno": 0.013275578218227307,
      "referencia": 0.005213110150478206
     },
     "fundos": {
@@ -7441,12 +7441,12 @@
      "referencia": 0.002856204093098169
     }
    },
-   "trocas": 20,
+   "trocas": 14,
    "universo": {
-    "acoes": 372,
-    "fiis": 315,
-    "smll": 293,
-    "bdrs": 312
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.01404855154414036
   },
@@ -7455,7 +7455,7 @@
    "de": "2024-07-31",
    "ate": "2024-08-31",
    "parcial": false,
-   "carteira": 0.02405407983275135,
+   "carteira": 0.02532568362229559,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.06900999677523378,
    "ifix_xfix11": 0.00855033612895939,
@@ -7463,7 +7463,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0406754839862541,
+     "retorno": 0.03270868318538851,
      "referencia": 0.06900999677523378
     },
     "bancos": {
@@ -7473,12 +7473,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03826214416780456,
+     "retorno": 0.0514378879531857,
      "referencia": 0.043350253807106665
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.00009798256797180736,
+     "retorno": 0.0008200302939048549,
      "referencia": 0.00855033612895939
     },
     "fundos": {
@@ -7499,10 +7499,10 @@
    },
    "trocas": 0,
    "universo": {
-    "acoes": 367,
-    "fiis": 324,
-    "smll": 290,
-    "bdrs": 314
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.02365990259329075
   },
@@ -7511,7 +7511,7 @@
    "de": "2024-08-31",
    "ate": "2024-09-30",
    "parcial": false,
-   "carteira": -0.017528156626949853,
+   "carteira": -0.017740689476384963,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.031447963800904866,
    "ifix_xfix11": -0.02580778241074988,
@@ -7519,7 +7519,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.04832100415852221,
+     "retorno": -0.01237843819131719,
      "referencia": -0.031447963800904866
     },
     "bancos": {
@@ -7529,12 +7529,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.049523092829279976,
+     "retorno": -0.04952309282927998,
      "referencia": -0.04680354188965652
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.023172010589965136,
+     "retorno": -0.03753550203024862,
      "referencia": -0.02580778241074988
     },
     "fundos": {
@@ -7555,10 +7555,10 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 368,
-    "fiis": 324,
-    "smll": 295,
-    "bdrs": 315
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.01613237621056673
   },
@@ -7567,7 +7567,7 @@
    "de": "2024-09-30",
    "ate": "2024-10-31",
    "parcial": false,
-   "carteira": 0.025833379724439623,
+   "carteira": 0.02747869463571812,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.016896363777933465,
    "ifix_xfix11": -0.030590114247860622,
@@ -7575,7 +7575,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.007547631886228846,
+     "retorno": -0.004870289404678419,
      "referencia": -0.016896363777933465
     },
     "bancos": {
@@ -7605,16 +7605,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.18545179647677001,
+     "retorno": 0.198477004001004,
      "referencia": 0.060178191540285475
     }
    },
    "trocas": 14,
    "universo": {
-    "acoes": 368,
-    "fiis": 330,
-    "smll": 296,
-    "bdrs": 317
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.004627324971062116
   },
@@ -7623,7 +7623,7 @@
    "de": "2024-10-31",
    "ate": "2024-11-30",
    "parcial": false,
-   "carteira": 0.0271617211951316,
+   "carteira": 0.030307970624171184,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.031205449073340774,
    "ifix_xfix11": -0.02106501416607387,
@@ -7631,7 +7631,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.03792790120284244,
+     "retorno": -0.044355358799235155,
      "referencia": -0.031205449073340774
     },
     "bancos": {
@@ -7661,16 +7661,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.1807750572680304,
+     "retorno": 0.2140804416878489,
      "referencia": 0.08322386118868685
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 362,
-    "fiis": 326,
-    "smll": 290,
-    "bdrs": 310
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.006484363105315699
   },
@@ -7679,7 +7679,7 @@
    "de": "2024-11-30",
    "ate": "2024-12-31",
    "parcial": false,
-   "carteira": -0.009876689506513745,
+   "carteira": -0.007938136560615622,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.04128515369522556,
    "ifix_xfix11": -0.006709526890699924,
@@ -7687,7 +7687,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.074670351217383,
+     "retorno": -0.06517969491435724,
      "referencia": -0.04128515369522556
     },
     "bancos": {
@@ -7697,7 +7697,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.046682650619344374,
+     "retorno": -0.04668265061934439,
      "referencia": -0.07897556793827676
     },
     "fiis": {
@@ -7717,16 +7717,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.01618305810400517,
+     "retorno": -0.005444521789441891,
      "referencia": 0.046431507997307886
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 364,
-    "fiis": 340,
-    "smll": 289,
-    "bdrs": 313
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.009369682062573813
   },
@@ -7735,7 +7735,7 @@
    "de": "2024-12-31",
    "ate": "2025-01-31",
    "parcial": false,
-   "carteira": 0.003729902598784633,
+   "carteira": 0.004324083166110231,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.04886160143259155,
    "ifix_xfix11": -0.030693647554135062,
@@ -7743,7 +7743,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.07414659436493501,
+     "retorno": 0.06951619530215421,
      "referencia": 0.04886160143259155
     },
     "bancos": {
@@ -7753,7 +7753,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.0049636854152495654,
+     "retorno": 0.027756819480801595,
      "referencia": 0.06340895869691687
     },
     "fiis": {
@@ -7773,16 +7773,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.006462282309435513,
+     "retorno": -0.011700451832440633,
      "referencia": -0.042286556705630196
     }
    },
-   "trocas": 20,
+   "trocas": 18,
    "universo": {
-    "acoes": 367,
-    "fiis": 334,
-    "smll": 294,
-    "bdrs": 315
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.00396091362450143
   },
@@ -7791,7 +7791,7 @@
    "de": "2025-01-31",
    "ate": "2025-02-28",
    "parcial": false,
-   "carteira": 0.01018776864878732,
+   "carteira": 0.008304164156336818,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.02430894308943088,
    "ifix_xfix11": 0.03338707488172998,
@@ -7799,7 +7799,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.002697927433213487,
+     "retorno": 0.013674485247923963,
      "referencia": -0.02430894308943088
     },
     "bancos": {
@@ -7809,7 +7809,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.01849711561207295,
+     "retorno": 0.01879379995842645,
      "referencia": -0.04157549234135682
     },
     "fiis": {
@@ -7829,16 +7829,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.017187712900992858,
+     "retorno": -0.012210924157733553,
      "referencia": -0.02796576703264375
     }
    },
-   "trocas": 2,
+   "trocas": 4,
    "universo": {
-    "acoes": 367,
-    "fiis": 333,
-    "smll": 295,
-    "bdrs": 315
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0026942911866067332
   },
@@ -7847,7 +7847,7 @@
    "de": "2025-02-28",
    "ate": "2025-03-31",
    "parcial": false,
-   "carteira": -0.006577522709912245,
+   "carteira": -0.0015280654907641317,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.06074493792183988,
    "ifix_xfix11": 0.061384343324320634,
@@ -7855,7 +7855,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.03684692188195582,
+     "retorno": 0.005930642462255276,
      "referencia": 0.06074493792183988
     },
     "bancos": {
@@ -7865,7 +7865,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.030778808114450905,
+     "retorno": 0.020752639108820307,
      "referencia": 0.06643835616438376
     },
     "fiis": {
@@ -7885,16 +7885,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.12377513554441534,
+     "retorno": -0.11624130926334218,
      "referencia": -0.09436425030300821
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 367,
-    "fiis": 336,
-    "smll": 296,
-    "bdrs": 316
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.014712888275001492
   },
@@ -7903,7 +7903,7 @@
    "de": "2025-03-31",
    "ate": "2025-04-30",
    "parcial": false,
-   "carteira": 0.04232522236079808,
+   "carteira": 0.0361703479021695,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.03401413982717982,
    "ifix_xfix11": 0.030068606648174345,
@@ -7911,7 +7911,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.11514748327279674,
+     "retorno": 0.08172877513575375,
      "referencia": 0.03401413982717982
     },
     "bancos": {
@@ -7921,7 +7921,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06142543211573666,
+     "retorno": 0.06828952443970963,
      "referencia": 0.08649111539284937
     },
     "fiis": {
@@ -7941,16 +7941,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.021472064540213994,
+     "retorno": -0.018344887134697466,
      "referencia": 0.0021345523955029755
     }
    },
-   "trocas": 18,
+   "trocas": 12,
    "universo": {
-    "acoes": 362,
-    "fiis": 333,
-    "smll": 291,
-    "bdrs": 316
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.02503863263896177
   },
@@ -7959,7 +7959,7 @@
    "de": "2025-04-30",
    "ate": "2025-05-31",
    "parcial": false,
-   "carteira": 0.036018007253999035,
+   "carteira": 0.03545909246084559,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.017929043531110134,
    "ifix_xfix11": 0.01442255568155515,
@@ -7967,7 +7967,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.025720221349071926,
+     "retorno": 0.05637821665228721,
      "referencia": 0.017929043531110134
     },
     "bancos": {
@@ -7977,7 +7977,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.02933125717018046,
+     "retorno": 0.006618161430023849,
      "referencia": 0.0604926108374384
     },
     "fiis": {
@@ -7997,16 +7997,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.13904789665517703,
+     "retorno": 0.13850779769169105,
      "referencia": 0.07935214474510888
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 363,
-    "fiis": 334,
-    "smll": 292,
-    "bdrs": 317
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.03306905601451178
   },
@@ -8015,7 +8015,7 @@
    "de": "2025-05-31",
    "ate": "2025-06-30",
    "parcial": false,
-   "carteira": 0.01612035878236137,
+   "carteira": 0.015502677393143816,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.013881632957683188,
    "ifix_xfix11": 0.006308619758342848,
@@ -8023,7 +8023,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.021540027137535066,
+     "retorno": 0.018575046874353893,
      "referencia": 0.013881632957683188
     },
     "bancos": {
@@ -8033,7 +8033,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.01707418008573749,
+     "retorno": 0.005968028784777025,
      "referencia": 0.01291341508732824
     },
     "fiis": {
@@ -8053,16 +8053,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.04749881466049299,
+     "retorno": 0.05715971483842553,
      "referencia": 0.015507739616370975
     }
    },
    "trocas": 6,
    "universo": {
-    "acoes": 368,
-    "fiis": 335,
-    "smll": 294,
-    "bdrs": 324
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.009703231488695537
   },
@@ -8071,7 +8071,7 @@
    "de": "2025-06-30",
    "ate": "2025-07-31",
    "parcial": false,
-   "carteira": -0.0027517787766857056,
+   "carteira": 0.0005771795259018775,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.04394552815605446,
    "ifix_xfix11": -0.013603079422579545,
@@ -8079,7 +8079,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.07183657031599874,
+     "retorno": -0.06802929714727271,
      "referencia": -0.04394552815605446
     },
     "bancos": {
@@ -8089,12 +8089,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.03315563396316408,
+     "retorno": 0.0023973737866915803,
      "referencia": -0.06521140970375128
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.019406780694098676,
+     "retorno": -0.016173893870201416,
      "referencia": -0.013603079422579545
     },
     "fundos": {
@@ -8109,16 +8109,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.05711310873148023,
+     "retorno": 0.036301688120325144,
      "referencia": 0.06152377795948816
     }
    },
-   "trocas": 20,
+   "trocas": 16,
    "universo": {
-    "acoes": 368,
-    "fiis": 345,
-    "smll": 299,
-    "bdrs": 322
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.0024369852247617583
   },
@@ -8127,7 +8127,7 @@
    "de": "2025-07-31",
    "ate": "2025-08-31",
    "parcial": false,
-   "carteira": 0.030235469875687232,
+   "carteira": 0.028453849156455657,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.06636895595934722,
    "ifix_xfix11": 0.011634336132790857,
@@ -8135,7 +8135,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.10373769648376949,
+     "retorno": 0.061838070480091184,
      "referencia": 0.06636895595934722
     },
     "bancos": {
@@ -8145,12 +8145,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06161658239466028,
+     "retorno": 0.0894746762559131,
      "referencia": 0.0540620094191524
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.029451176284034184,
+     "retorno": 0.019902411346269504,
      "referencia": 0.011634336132790857
     },
     "fundos": {
@@ -8165,16 +8165,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.022221228409893535,
+     "retorno": 0.02222122840989353,
      "referencia": -0.006254995679297104
     }
    },
    "trocas": 4,
    "universo": {
-    "acoes": 367,
-    "fiis": 346,
-    "smll": 298,
-    "bdrs": 321
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.021502369057204474
   },
@@ -8183,7 +8183,7 @@
    "de": "2025-08-31",
    "ate": "2025-09-30",
    "parcial": false,
-   "carteira": 0.021773657048436198,
+   "carteira": 0.01806407638798742,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.03422382671480162,
    "ifix_xfix11": 0.03252827670321823,
@@ -8191,7 +8191,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.035998051450346666,
+     "retorno": 0.046369651516637786,
      "referencia": 0.03422382671480162
     },
     "bancos": {
@@ -8201,12 +8201,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.015428770854634568,
+     "retorno": -0.01661860533941102,
      "referencia": 0.020850786558689327
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.033810570078116185,
+     "retorno": 0.032057735933062284,
      "referencia": 0.03252827670321823
     },
     "fundos": {
@@ -8221,16 +8221,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": 0.011062335390423332,
+     "retorno": 0.011062335390423334,
      "referencia": 0.039590773870200824
     }
    },
    "trocas": 0,
    "universo": {
-    "acoes": 357,
-    "fiis": 339,
-    "smll": 286,
-    "bdrs": 323
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.02451221975542649
   },
@@ -8239,7 +8239,7 @@
    "de": "2025-09-30",
    "ate": "2025-10-31",
    "parcial": false,
-   "carteira": 0.017864811153077812,
+   "carteira": 0.014877282617089172,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.022130689751465926,
    "ifix_xfix11": 0.0011533832575554293,
@@ -8247,7 +8247,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0702951566698587,
+     "retorno": 0.014671378177165484,
      "referencia": 0.022130689751465926
     },
     "bancos": {
@@ -8257,12 +8257,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.017132182158260907,
+     "retorno": 0.033669677370242526,
      "referencia": 0.0035561229141971573
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.00011978825996852204,
+     "retorno": -0.003091784589644411,
      "referencia": 0.0011533832575554293
     },
     "fundos": {
@@ -8281,12 +8281,12 @@
      "referencia": 0.05904582053109242
     }
    },
-   "trocas": 18,
+   "trocas": 12,
    "universo": {
-    "acoes": 359,
-    "fiis": 338,
-    "smll": 289,
-    "bdrs": 323
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.017810505267323078
   },
@@ -8295,7 +8295,7 @@
    "de": "2025-10-31",
    "ate": "2025-11-30",
    "parcial": false,
-   "carteira": 0.00933812593050231,
+   "carteira": 0.013479894923584061,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.06447647018646263,
    "ifix_xfix11": 0.01859705363453723,
@@ -8303,7 +8303,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.09000692728672999,
+     "retorno": 0.04154183262960267,
      "referencia": 0.06447647018646263
     },
     "bancos": {
@@ -8313,12 +8313,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.04977419333496173,
+     "retorno": 0.07222911534264848,
      "referencia": 0.058422678538978756
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.008830493786172221,
+     "retorno": 0.014908940974970773,
      "referencia": 0.01859705363453723
     },
     "fundos": {
@@ -8337,12 +8337,12 @@
      "referencia": -0.02411702857998277
     }
    },
-   "trocas": 0,
+   "trocas": 2,
    "universo": {
-    "acoes": 361,
-    "fiis": 368,
-    "smll": 293,
-    "bdrs": 324
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.02158701750494563
   },
@@ -8351,7 +8351,7 @@
    "de": "2025-11-30",
    "ate": "2025-12-31",
    "parcial": false,
-   "carteira": 0.024033921894628576,
+   "carteira": 0.02461502083934279,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.013795316008982983,
    "ifix_xfix11": 0.03138992626509052,
@@ -8359,7 +8359,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.020417033622497367,
+     "retorno": 0.01255889492352176,
      "referencia": 0.013795316008982983
     },
     "bancos": {
@@ -8369,12 +8369,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.013616852798450131,
+     "retorno": 0.012000144346423427,
      "referencia": -0.03468108850545104
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.027064543176168496,
+     "retorno": 0.017204643226137847,
      "referencia": 0.03138992626509052
     },
     "fundos": {
@@ -8395,10 +8395,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 362,
-    "fiis": 368,
-    "smll": 292,
-    "bdrs": 325
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.014898761068591755
   },
@@ -8407,7 +8407,7 @@
    "de": "2025-12-31",
    "ate": "2026-01-31",
    "parcial": false,
-   "carteira": 0.020888471954635123,
+   "carteira": 0.018363154543805,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.1278481012658228,
    "ifix_xfix11": 0.02269482506072351,
@@ -8415,7 +8415,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.049077423060594726,
+     "retorno": 0.06488751964621389,
      "referencia": 0.1278481012658228
     },
     "bancos": {
@@ -8425,12 +8425,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.08654681937423861,
+     "retorno": 0.07172440384364114,
      "referencia": 0.10093374833259228
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.022226690210728657,
+     "retorno": 0.013548846321831873,
      "referencia": 0.02269482506072351
     },
     "fundos": {
@@ -8449,12 +8449,12 @@
      "referencia": -0.030510852591465576
     }
    },
-   "trocas": 16,
+   "trocas": 12,
    "universo": {
-    "acoes": 363,
-    "fiis": 363,
-    "smll": 294,
-    "bdrs": 321
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.034795507925931
   },
@@ -8463,7 +8463,7 @@
    "de": "2026-01-31",
    "ate": "2026-02-28",
    "parcial": false,
-   "carteira": 0.012595786556570484,
+   "carteira": 0.016634949822172392,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": 0.03905723905723901,
    "ifix_xfix11": 0.013209047420480236,
@@ -8471,7 +8471,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.10266737332599343,
+     "retorno": 0.06345025571422332,
      "referencia": 0.03905723905723901
     },
     "bancos": {
@@ -8481,12 +8481,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.052247930143358524,
+     "retorno": 0.10644312431373236,
      "referencia": 0.02084006462035548
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01861557511013779,
+     "retorno": 0.019244396485302996,
      "referencia": 0.013209047420480236
     },
     "fundos": {
@@ -8507,10 +8507,10 @@
    },
    "trocas": 6,
    "universo": {
-    "acoes": 358,
-    "fiis": 365,
-    "smll": 292,
-    "bdrs": 321
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.005393907219075099
   },
@@ -8519,7 +8519,7 @@
    "de": "2026-02-28",
    "ate": "2026-03-31",
    "parcial": false,
-   "carteira": -0.007074686282473303,
+   "carteira": -0.01771594599886401,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.004752646359904911,
    "ifix_xfix11": -0.010587961625668663,
@@ -8527,7 +8527,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.09819118499975726,
+     "retorno": -0.04762272704720352,
      "referencia": -0.004752646359904911
     },
     "bancos": {
@@ -8537,12 +8537,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.055319792614571935,
+     "retorno": -0.05525378888307298,
      "referencia": -0.05048267130875139
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.0027834300398703097,
+     "retorno": -0.004284881284603119,
      "referencia": -0.010587961625668663
     },
     "fundos": {
@@ -8563,10 +8563,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 353,
-    "fiis": 360,
-    "smll": 292,
-    "bdrs": 327
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.014765477825778292
   },
@@ -8575,7 +8575,7 @@
    "de": "2026-03-31",
    "ate": "2026-04-30",
    "parcial": false,
-   "carteira": 0.01068425866935078,
+   "carteira": 0.014336973489797218,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.0010310397221618972,
    "ifix_xfix11": 0.015331075267983607,
@@ -8583,7 +8583,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.05186708422448667,
+     "retorno": -0.07413990664352307,
      "referencia": -0.0010310397221618972
     },
     "bancos": {
@@ -8593,12 +8593,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.011223331868816811,
+     "retorno": 0.007651895330210535,
      "referencia": -0.03533333333333333
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0021524782563213524,
+     "retorno": 0.016033472641978273,
      "referencia": 0.015331075267983607
     },
     "fundos": {
@@ -8619,10 +8619,10 @@
    },
    "trocas": 24,
    "universo": {
-    "acoes": 350,
-    "fiis": 357,
-    "smll": 293,
-    "bdrs": 325
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.016367826305793087
   },
@@ -8631,7 +8631,7 @@
    "de": "2026-04-30",
    "ate": "2026-05-31",
    "parcial": false,
-   "carteira": -0.009363085346267522,
+   "carteira": -0.0003860359741954307,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.07246455538052043,
    "ifix_xfix11": -0.013331094096302398,
@@ -8639,7 +8639,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.05024597727137632,
+     "retorno": -0.06403744557053581,
      "referencia": -0.07246455538052043
     },
     "bancos": {
@@ -8649,12 +8649,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.10823329823902182,
+     "retorno": -0.06125975955542799,
      "referencia": -0.04120594333102978
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.02284393864408117,
+     "retorno": -0.004319362567291761,
      "referencia": -0.013331094096302398
     },
     "fundos": {
@@ -8673,12 +8673,12 @@
      "referencia": 0.09219602121532833
     }
    },
-   "trocas": 2,
+   "trocas": 4,
    "universo": {
-    "acoes": 347,
-    "fiis": 358,
-    "smll": 290,
-    "bdrs": 324
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0007192160558971494
   },
@@ -8687,7 +8687,7 @@
    "de": "2026-05-31",
    "ate": "2026-06-30",
    "parcial": false,
-   "carteira": -0.006938792261170899,
+   "carteira": -0.002563330308066078,
    "cobertura": 0.9999999999999997,
    "ibov_bova11": -0.009956076134699732,
    "ifix_xfix11": -0.012103096824774506,
@@ -8695,7 +8695,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": -0.06972882489435854,
+     "retorno": -0.05774269767546872,
      "referencia": -0.009956076134699732
     },
     "bancos": {
@@ -8705,12 +8705,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.044521054286188286,
+     "retorno": -0.02309859512676491,
      "referencia": -0.02711956032074958
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.011718792695884502,
+     "retorno": -0.008760525036248674,
      "referencia": -0.012103096824774506
     },
     "fundos": {
@@ -8731,10 +8731,10 @@
    },
    "trocas": 4,
    "universo": {
-    "acoes": 346,
-    "fiis": 354,
-    "smll": 345,
-    "bdrs": 325
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.004170897152153701
   },
@@ -8743,7 +8743,7 @@
    "de": "2026-06-30",
    "ate": "2026-07-31",
    "parcial": false,
-   "carteira": -0.0008443386312950718,
+   "carteira": -0.005123965794465752,
    "cobertura": 0.9999999999999999,
    "ibov_bova11": 0.035314995563442864,
    "ifix_xfix11": -0.0031509506368471163,
@@ -8751,7 +8751,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.0420337795015076,
+     "retorno": 0.031230452263427914,
      "referencia": 0.035314995563442864
     },
     "bancos": {
@@ -8761,12 +8761,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.013711254817992177,
+     "retorno": -0.015317510332737675,
      "referencia": -0.0067605112057789185
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.000985531540299383,
+     "retorno": 0.0026125977316678994,
      "referencia": -0.0031509506368471163
     },
     "fundos": {
@@ -8785,12 +8785,12 @@
      "referencia": -0.020381963859440355
     }
    },
-   "trocas": 14,
+   "trocas": 12,
    "universo": {
-    "acoes": 347,
-    "fiis": 356,
-    "smll": 346,
-    "bdrs": 325
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.0033890393270475196
   },
@@ -8799,7 +8799,7 @@
    "de": "2026-07-31",
    "ate": "2026-08-31",
    "parcial": false,
-   "carteira": 0.007547711233136614,
+   "carteira": 0.008710578046403463,
    "cobertura": 0.9999999999999999,
    "ibov_bova11": -0.0013712718546452507,
    "ifix_xfix11": -0.014594659711092306,
@@ -8807,7 +8807,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.04914161855797872,
+     "retorno": 0.03806653993150315,
      "referencia": -0.0013712718546452507
     },
     "bancos": {
@@ -8817,12 +8817,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.03217800762240042,
+     "retorno": -0.035176945866696174,
      "referencia": -0.010442890442890485
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.030130373611052825,
+     "retorno": -0.018776602407472,
      "referencia": -0.014594659711092306
     },
     "fundos": {
@@ -8843,10 +8843,10 @@
    },
    "trocas": 2,
    "universo": {
-    "acoes": 341,
-    "fiis": 358,
-    "smll": 340,
-    "bdrs": 324
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.010116150327876662
   },
@@ -8855,7 +8855,7 @@
    "de": "2026-08-31",
    "ate": "2026-09-30",
    "parcial": false,
-   "carteira": 0.025591102610150927,
+   "carteira": 0.02596787945392905,
    "cobertura": 0.9999999999999999,
    "ibov_bova11": 0.05320974939924472,
    "ifix_xfix11": -0.0020118050701740664,
@@ -8863,7 +8863,7 @@
    "segmentos": {
     "acoes": {
      "nome": "Ações",
-     "retorno": 0.08775698026720741,
+     "retorno": 0.09982340603973067,
      "referencia": 0.05320974939924472
     },
     "bancos": {
@@ -8873,12 +8873,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.054279409681102404,
+     "retorno": 0.03840869910681355,
      "referencia": 0.05464995759917102
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.008368897714554945,
+     "retorno": -0.0015065316200369586,
      "referencia": -0.0020118050701740664
     },
     "fundos": {
@@ -8897,12 +8897,12 @@
      "referencia": 0.018639717700324798
     }
    },
-   "trocas": 6,
+   "trocas": 2,
    "universo": {
-    "acoes": 338,
-    "fiis": 351,
-    "smll": 282,
-    "bdrs": 323
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.019647803946195048
   },
@@ -8911,7 +8911,7 @@
    "de": "2026-09-30",
    "ate": "2026-10-31",
    "parcial": false,
-   "carteira": -0.04403025065758816,
+   "carteira": -0.03554009575990413,
    "cobertura": 0.9999999999999999,
    "ibov_bova11": -0.10147761842677105,
    "ifix_xfix11": -0.028919743716746216,
@@ -8929,12 +8929,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.07267482770888672,
+     "retorno": -0.034427885191516426,
      "referencia": -0.1767175913517377
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.06246725361019141,
+     "retorno": -0.05737166789033963,
      "referencia": -0.028919743716746216
     },
     "fundos": {
@@ -8949,16 +8949,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.04086932970808753,
+     "retorno": -0.01869222288578645,
      "referencia": 0.009326868568209301
     }
    },
-   "trocas": 14,
+   "trocas": 10,
    "universo": {
-    "acoes": 336,
-    "fiis": 347,
-    "smll": 282,
-    "bdrs": 322
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": -0.03676097353088515
   },
@@ -8967,7 +8967,7 @@
    "de": "2026-10-31",
    "ate": "2026-11-27",
    "parcial": true,
-   "carteira": 0.026023469664581585,
+   "carteira": 0.027971297896047537,
    "cobertura": 0.8621378621378619,
    "ibov_bova11": 0.05205562273276887,
    "ifix_xfix11": 0.004782510927927808,
@@ -8985,12 +8985,12 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.11167575584270112,
+     "retorno": 0.13026837384601725,
      "referencia": 0.19045035268583832
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.029740194288250307,
+     "retorno": 0.009728931742347716,
      "referencia": 0.004782510927927808
     },
     "fundos": {
@@ -9005,16 +9005,16 @@
     },
     "bdrs": {
      "nome": "Ações internacionais (BDRs)",
-     "retorno": -0.09063251417982193,
+     "retorno": -0.058211088082612175,
      "referencia": -0.03396981416867262
     }
    },
-   "trocas": 5,
+   "trocas": 3,
    "universo": {
-    "acoes": 339,
-    "fiis": 353,
-    "smll": 287,
-    "bdrs": 330
+    "acoes": 0,
+    "fiis": 0,
+    "smll": 0,
+    "reutilizado": true
    },
    "referencia": 0.030992104034917593
   }
@@ -9022,11 +9022,11 @@
  "metricas": {
   "meses": 179,
   "carteira": {
-   "acumulado": 4.951789181700536,
-   "anualizado": 0.12702014420718233,
-   "volatilidade": 0.0907530777957085,
-   "maior_queda": -0.1621848082814178,
-   "sharpe": 0.32974675286370475
+   "acumulado": 5.212889544429414,
+   "anualizado": 0.13026868694999405,
+   "volatilidade": 0.08884812501376295,
+   "maior_queda": -0.16912882722533962,
+   "sharpe": 0.3680631266290814
   },
   "referencia": {
    "acumulado": 3.3592364922856905,
@@ -9056,9 +9056,9 @@
    "maior_queda": 0,
    "sharpe": null
   },
-  "meses_acima_referencia": 101,
+  "meses_acima_referencia": 100,
   "meses_acima_ibov": 97,
-  "meses_acima_cdi": 97
+  "meses_acima_cdi": 100
  },
  "notas": [
   "Simulação: regras atuais aplicadas ao passado, só com dados publicados até cada data (balanços pela data de entrega à CVM).",
@@ -9071,23 +9071,23 @@
   "acoes": {
    "nome": "Ações",
    "referencia": "BOVA11",
-   "selecao": 3.9731042762270903,
+   "selecao": 1.5245203773748583,
    "indice": 2.108431582708114,
-   "meses_acima": 96,
+   "meses_acima": 85,
    "meses": 179
   },
   "bancos": {
    "nome": "Bancos e seguros",
    "referencia": "BOVA11",
-   "selecao": 4.600801435242239,
+   "selecao": 4.597600252763882,
    "indice": 2.108431582708114,
-   "meses_acima": 94,
+   "meses_acima": 95,
    "meses": 179
   },
   "small": {
    "nome": "Small caps",
    "referencia": "SMAL11",
-   "selecao": 2.6281025967102223,
+   "selecao": 6.10420602361618,
    "indice": 0.8618465716225385,
    "meses_acima": 95,
    "meses": 179
@@ -9111,17 +9111,17 @@
   "fiis": {
    "nome": "FIIs",
    "referencia": "IFIX",
-   "selecao": 1.1807219219010152,
+   "selecao": 1.112676346400041,
    "indice": 0.8059698549924594,
-   "meses_acima": 66,
+   "meses_acima": 65,
    "meses": 117
   },
   "bdrs": {
    "nome": "Ações internacionais (BDRs)",
    "referencia": "BDRX",
-   "selecao": 2.453373702612057,
+   "selecao": 2.6828830102805505,
    "indice": 1.4844151078476693,
-   "meses_acima": 43,
+   "meses_acima": 42,
    "meses": 73
   }
  }

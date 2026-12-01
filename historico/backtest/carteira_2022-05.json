@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,6 +33,19 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 66.63,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 25.16
+    },
+    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -42,17 +55,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 19.77
-    },
-    {
-     "id": "LOGG3",
-     "nome": "LOGG3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 58.07,
-     "posicao": 37,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 23.93
     },
     {
      "id": "TIMS3",
@@ -82,7 +84,7 @@
      "grupo": "Petróleo e Gás",
      "nota": 75.52,
      "posicao": 5,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 1.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
@@ -161,26 +163,17 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 73.03,
-     "posicao": 8,
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 70.17,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [],
-     "preco": 6.56
-    },
-    {
-     "id": "TASA4",
-     "nome": "TASA4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 72.31,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 23.78
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 96.01
     },
     {
      "id": "SLCE3",
@@ -194,6 +187,28 @@
      "preco": 48.104118
     },
     {
+     "id": "TASA4",
+     "nome": "TASA4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 72.31,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 23.78
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 73.03,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 6.56
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -203,17 +218,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 4.9
-    },
-    {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 77.33,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 14.42
     }
    ]
   },
@@ -233,6 +237,17 @@
      "preco": 102.37
     },
     {
+     "id": "HSML11",
+     "nome": "HSML11",
+     "grupo": "Shoppings",
+     "nota": 62.49,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 80.75
+    },
+    {
      "id": "MCCI11",
      "nome": "MCCI11",
      "grupo": "Papel (CRI)",
@@ -244,17 +259,6 @@
       "DY 12m > 15%: checar recorrência"
      ],
      "preco": 99.9
-    },
-    {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 62.49,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 80.75
     },
     {
      "id": "HGRU11",
@@ -445,6 +449,18 @@
   }
  },
  "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "PARD3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "PETR4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
   {
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "sai",

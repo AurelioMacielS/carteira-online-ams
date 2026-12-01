@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -88,7 +88,7 @@
      "grupo": "Comércio e Distribuição",
      "nota": 59.29,
      "posicao": 7,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 32.14
@@ -208,6 +208,28 @@
    "peso": 40,
    "ativos": [
     {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 62.42,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 97.26
+    },
+    {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 57.28,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 73.4
+    },
+    {
      "id": "KNIP11",
      "nome": "KNIP11",
      "grupo": "Papel (CRI)",
@@ -217,17 +239,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 104.02
-    },
-    {
-     "id": "MCCI11",
-     "nome": "MCCI11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.31,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 102.03
     },
     {
      "id": "HSML11",
@@ -252,17 +263,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 101.48
-    },
-    {
-     "id": "HGRU11",
-     "nome": "HGRU11",
-     "grupo": "Híbrido/renda urbana",
-     "nota": 63.91,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 113
     }
    ]
   },
@@ -359,7 +359,7 @@
      "grupo": "Tecnologia",
      "nota": 62.72,
      "posicao": 4,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 66.3
@@ -372,13 +372,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "VIVT3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "substituído por HYPE3 (nota 59.29 vs 43.43)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "HYPE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
@@ -389,20 +389,14 @@
   {
    "segmento": "FIIs",
    "tipo": "sai",
+   "ativo": "BRCR11",
+   "motivo": "alertas: DY 12m > 15%: checar recorrência; vacância > 15%; desconto > 30%: investigar motivo"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
    "ativo": "XPIN11",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BCFF11",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "RBRF11",
-   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "FIIs",
@@ -414,12 +408,6 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "LVBI11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "HGRU11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -438,13 +426,13 @@
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "sai",
    "ativo": "NVDC34",
-   "motivo": "caiu para #21 (fora do top 10)"
+   "motivo": "substituído por FBOK34 (nota 62.72 vs 42.05)"
   },
   {
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "entra",
    "ativo": "FBOK34",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

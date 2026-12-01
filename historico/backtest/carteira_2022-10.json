@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,6 +44,19 @@
      "preco": 17.15
     },
     {
+     "id": "TIMS3",
+     "nome": "TIMS3",
+     "grupo": "Telecomunicações",
+     "nota": 68.65,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 12.08
+    },
+    {
      "id": "BLAU3",
      "nome": "BLAU3",
      "grupo": "Comércio e Distribuição",
@@ -53,6 +66,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 32.61
+    },
+    {
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 74.5,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 19.9
     },
     {
      "id": "ENAT3",
@@ -66,28 +90,6 @@
       "P/L < 3: lucro possivelmente não recorrente"
      ],
      "preco": 14.52
-    },
-    {
-     "id": "RAPT4",
-     "nome": "RAPT4",
-     "grupo": "Material de Transporte",
-     "nota": 75.46,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 9.5
-    },
-    {
-     "id": "ALSO3",
-     "nome": "ALSO3",
-     "grupo": "Comércio (varejo)",
-     "nota": 74.5,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 19.9
     }
    ]
   },
@@ -161,6 +163,19 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 76.77,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 95.99
+    },
+    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
@@ -183,17 +198,6 @@
      "preco": 4.35
     },
     {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 82.03,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 15.26
-    },
-    {
      "id": "ALUP11",
      "nome": "ALUP11",
      "grupo": "Energia Elétrica",
@@ -205,17 +209,15 @@
      "preco": 26.153846
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 76.77,
-     "posicao": 6,
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 82.03,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 95.99
+     "alertas": [],
+     "preco": 15.26
     }
    ]
   },
@@ -237,6 +239,19 @@
      "preco": 91.4
     },
     {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 43.55,
+     "posicao": 29,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 129.35
+    },
+    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
@@ -248,6 +263,17 @@
      "preco": 108.5
     },
     {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 50.65,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 71.68
+    },
+    {
      "id": "RECR11",
      "nome": "RECR11",
      "grupo": "Papel (CRI)",
@@ -257,30 +283,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 89.35
-    },
-    {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 66.77,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 94.25
-    },
-    {
-     "id": "SARE11",
-     "nome": "SARE11",
-     "grupo": "Fundo de fundos",
-     "nota": 60.11,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 74.9
     }
    ]
   },
@@ -448,30 +450,6 @@
  },
  "mudancas": [
   {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "LOGG3",
-   "motivo": "caiu para #13 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "TIMS3",
-   "motivo": "caiu para #15 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "RAPT4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "ALSO3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "MCCI11",
@@ -479,32 +457,8 @@
   },
   {
    "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "HGRU11",
-   "motivo": "caiu para #29 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BCFF11",
-   "motivo": "caiu para #17 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RECR11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "HSML11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "SARE11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

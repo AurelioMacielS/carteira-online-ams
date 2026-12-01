@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -157,15 +157,15 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
+     "id": "TEND3",
+     "nome": "TEND3",
      "grupo": "Construção Civil",
-     "nota": 74.67,
-     "posicao": 3,
+     "nota": 60.42,
+     "posicao": 19,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 6.48
+     "preco": 25.55
     },
     {
      "id": "HGTX3",
@@ -220,6 +220,17 @@
    "peso": 21.7,
    "ativos": [
     {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.83,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 89.41
+    },
+    {
      "id": "BRCR11",
      "nome": "BRCR11",
      "grupo": "Lajes corporativas",
@@ -242,6 +253,17 @@
      "preco": 115.13
     },
     {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 54.03,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 103.36
+    },
+    {
      "id": "RBVA11",
      "nome": "RBVA11",
      "grupo": "Híbrido/renda urbana",
@@ -251,28 +273,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 110.95
-    },
-    {
-     "id": "MXRF11",
-     "nome": "MXRF11",
-     "grupo": "Papel (CRI)",
-     "nota": 50.6,
-     "posicao": 17,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 10.8
-    },
-    {
-     "id": "RECR11",
-     "nome": "RECR11",
-     "grupo": "Papel (CRI)",
-     "nota": 57.04,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 115.22
     }
    ]
   },
@@ -359,6 +359,17 @@
      "preco": 54.92
     },
     {
+     "id": "AAPL34",
+     "nome": "AAPL34",
+     "grupo": "Tecnologia",
+     "nota": 49.83,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 69.69
+    },
+    {
      "id": "N1EM34",
      "nome": "N1EM34",
      "grupo": "Mineração",
@@ -381,19 +392,6 @@
       "receita caiu em 5 anos"
      ],
      "preco": 2.998
-    },
-    {
-     "id": "COCA34",
-     "nome": "COCA34",
-     "grupo": "Bebidas",
-     "nota": 47.18,
-     "posicao": 19,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 45.98
     }
    ]
   }

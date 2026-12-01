@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "peso": 10.1,
    "ativos": [
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 77.13,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 20.98
+    },
+    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
@@ -54,15 +65,17 @@
      "preco": 12.556636
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 77.13,
-     "posicao": 3,
-     "situacao": "vaga",
+     "id": "SAPR4",
+     "nome": "SAPR4",
+     "grupo": "Água e Saneamento",
+     "nota": 79.73,
+     "posicao": 2,
+     "situacao": "destaque",
      "peso": 2,
-     "alertas": [],
-     "preco": 20.98
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 2.856667
     },
     {
      "id": "GRND3",
@@ -70,21 +83,10 @@
      "grupo": "Tecidos e Vestuário",
      "nota": 69.75,
      "posicao": 6,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [],
      "preco": 17.87
-    },
-    {
-     "id": "WEGE3",
-     "nome": "WEGE3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 64.68,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 6.792308
     }
    ]
   },
@@ -154,15 +156,15 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 66.88,
-     "posicao": 7,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 61.34,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 17.25
+     "preco": 17.98
     },
     {
      "id": "LEVE3",
@@ -176,37 +178,39 @@
      "preco": 23.2
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 61.34,
-     "posicao": 10,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 66.88,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 17.98
+     "preco": 17.25
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 67.64,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 11.94
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
+     "id": "ENBR3",
+     "nome": "ENBR3",
      "grupo": "Energia Elétrica",
-     "nota": 59.97,
-     "posicao": 11,
-     "situacao": "vaga",
+     "nota": 61.35,
+     "posicao": 9,
+     "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 3.363
+     "preco": 14.38
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 59.32,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 19.18
     }
    ]
   },
@@ -276,50 +280,26 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "ENBR3",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
    "ativo": "TIMP3",
-   "motivo": "caiu para #22 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "QUAL3",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "motivo": "substituído por SAPR4 (nota 79.73 vs 54.28)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "TAEE11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "ativo": "SAPR4",
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "BRKM5",
+   "motivo": "substituído por GRND3 (nota 69.75 vs 59.03)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "GRND3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "WEGE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "SAPR4",
-   "motivo": "caiu para #15 (fora do top 11)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "CPLE6",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

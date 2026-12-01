@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,17 +44,28 @@
      "preco": 11.06
     },
     {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 70.48,
-     "posicao": 6,
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 66.94,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
-      "liquidez corrente < 1"
+      "DY > 15%: provável dividendo extraordinário"
      ],
-     "preco": 11.4
+     "preco": 16.84
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 74.65,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.3
     },
     {
      "id": "LAVV3",
@@ -73,21 +84,10 @@
      "grupo": "Alimentos Processados",
      "nota": 81.5,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
      "preco": 25.48
-    },
-    {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 72.52,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 20.22
     }
    ]
   },
@@ -168,6 +168,28 @@
      "preco": 9.96
     },
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 68.91,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 26.8
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 78.76,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 17.72
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -190,28 +212,6 @@
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 34.24
-    },
-    {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 78.76,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 17.72
-    },
-    {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 68.91,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 26.8
     }
    ]
   },
@@ -249,7 +249,7 @@
      "grupo": "Papel (CRI)",
      "nota": 69.95,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 82.91
@@ -260,7 +260,7 @@
      "grupo": "Híbrido/renda urbana",
      "nota": 68.9,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 90.61
@@ -271,7 +271,7 @@
      "grupo": "Híbrido/renda urbana",
      "nota": 67.21,
      "posicao": 4,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 101.89
@@ -405,17 +405,6 @@
      "preco": 50.5
     },
     {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 51.1,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 92.91
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -432,12 +421,23 @@
      "grupo": "Bancos",
      "nota": 78.33,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.2,
      "alertas": [
       "receita caiu em 5 anos"
      ],
      "preco": 13.16
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 65,
+     "posicao": 2,
+     "situacao": "destaque",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 54.06
     }
    ]
   }
@@ -447,61 +447,49 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "SAPR11",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "LJQQ3",
-   "motivo": "caiu para #27 (fora do top 10)"
+   "motivo": "substituído por MDIA3 (nota 81.5 vs 66.29)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "MDIA3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "BRAP4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "KNCR11",
-   "motivo": "caiu para #13 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BRCO11",
-   "motivo": "caiu para #23 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "RVBI11",
-   "motivo": "caiu para #17 (fora do top 10)"
+   "ativo": "IRDM11",
+   "motivo": "substituído por RECR11 (nota 69.95 vs 57.62)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RECR11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "BRCO11",
+   "motivo": "substituído por RZTR11 (nota 68.9 vs 52.51)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RZTR11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "RVBI11",
+   "motivo": "substituído por RBVA11 (nota 67.21 vs 55.32)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RBVA11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",
@@ -519,13 +507,25 @@
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "sai",
    "ativo": "JPMC34",
-   "motivo": "caiu para #16 (fora do top 10)"
+   "motivo": "substituído por M2ST34 (nota 78.33 vs 48.33)"
   },
   {
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "entra",
    "ativo": "M2ST34",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "MELI34",
+   "motivo": "substituído por BOAC34 (nota 65 vs 51.1)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "BOAC34",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

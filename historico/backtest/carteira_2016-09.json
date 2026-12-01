@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,15 +32,30 @@
    "peso": 10.1,
    "ativos": [
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
+     "id": "TAEE11",
+     "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 61.67,
-     "posicao": 12,
+     "nota": 66.12,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
-     "preco": 14.3
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 23.2
+    },
+    {
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 52.72,
+     "posicao": 23,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 24.11
     },
     {
      "id": "MPLU3",
@@ -74,19 +89,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 8.31
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 55.62,
-     "posicao": 17,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 22.68
     }
    ]
   },
@@ -156,15 +158,15 @@
    "peso": 16.6,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 66.88,
-     "posicao": 6,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 62.45,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 16.24
+     "preco": 17.84
     },
     {
      "id": "LEVE3",
@@ -178,39 +180,39 @@
      "preco": 23.6
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 62.45,
-     "posicao": 10,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 66.88,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 17.84
+     "preco": 16.24
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 67.64,
-     "posicao": 5,
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 60.33,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 12.3
+     "preco": 14.3
     },
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 52.48,
-     "posicao": 19,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 59.32,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 2.5
+     "preco": 22.68
     }
    ]
   },

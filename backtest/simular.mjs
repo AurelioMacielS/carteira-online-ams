@@ -58,7 +58,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
   let pos = {};                      // id -> {k, valor, base}
   let caixa = capital;
   const prejuizo = { acoes: 0, etf: 0, fii: 0, fundo: 0 };
-  const serie = []; let custoTot = 0, irTot = 0, giroTot = 0, aportado = capital, alvoPesos = null;
+  const serie = []; let somaValor = 0, custoTot = 0, irTot = 0, giroTot = 0, aportado = capital, alvoPesos = null;
   const valorTotal = () => caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
   let iAtual = 0;                    // mês corrente (para o tempo médio de aplicação da renda fixa)
   const comprar = (id, k, v) => { const c = custos ? v * CUSTO[k] : 0, liq = Math.min(v, caixa) - c; if (liq <= 0) return;
@@ -117,6 +117,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     } else alocarPorDeficit();        // meses sem revisão: o aporte vai para o que está abaixo da meta (nos dois modos)
     // 2) rende até F
     const v0 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+    somaValor += v0;
     let rendaMes = 0;
     // ativo sem dado no período (ex.: cotas de fundos ainda não publicadas pela CVM): rende o CDI do mês
     for (const [id, p] of Object.entries(pos)) {
@@ -144,7 +145,8 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     if (CATEGORIA_IR[p.k] === "fundo") { irLatente += irRendaFixa(p, 1, meses.length - p.t0); continue; }
     const g = p.valor - p.base; if (g > 0) irLatente += g * ALIQ[CATEGORIA_IR[p.k]]; }
   return { serie, metricas: metricas(serie), final, final_liquido: final - irLatente, custos: custoTot, ir_pago: irTot, ir_latente: irLatente,
-    aportado, giro_anual: giroTot / ((capital + aportado) / 2) / (meses.length / 12) };
+    // giro anual: metade de (compras + vendas) sobre o patrimônio médio, por ano (cada real trocado conta uma vez)
+    aportado, giro_anual: giroTot / 2 / (somaValor / meses.length) / (meses.length / 12) };
 }
 
 if (process.argv[1]?.endsWith("simular.mjs")) {

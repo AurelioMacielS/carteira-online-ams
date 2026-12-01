@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -159,15 +159,41 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 71.53,
-     "posicao": 9,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 52.2,
+     "posicao": 37,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 32.9
+    },
+    {
+     "id": "CARD3",
+     "nome": "CARD3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 47.22,
+     "posicao": 47,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 24.92
+    },
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 55.17,
+     "posicao": 32,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 7.62
+     "preco": 22.834711
     },
     {
      "id": "UNIP6",
@@ -175,32 +201,10 @@
      "grupo": "Químicos",
      "nota": 82.87,
      "posicao": 2,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
      "preco": 94.009092
-    },
-    {
-     "id": "SHUL4",
-     "nome": "SHUL4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 62.25,
-     "posicao": 19,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 5.225
-    },
-    {
-     "id": "GPCP3",
-     "nome": "GPCP3",
-     "grupo": "Holdings Diversificadas",
-     "nota": 77.77,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 40.1
     },
     {
      "id": "LOGG3",
@@ -219,6 +223,17 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 60.99,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 91.02
+    },
     {
      "id": "BRCR11",
      "nome": "BRCR11",
@@ -251,17 +266,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 110.73
-    },
-    {
-     "id": "MXRF11",
-     "nome": "MXRF11",
-     "grupo": "Papel (CRI)",
-     "nota": 57.77,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 10.57
     },
     {
      "id": "CPTS11",
@@ -381,28 +385,28 @@
      "preco": 54.25
     },
     {
-     "id": "ITLC34",
-     "nome": "ITLC34",
+     "id": "AAPL34",
+     "nome": "AAPL34",
      "grupo": "Tecnologia",
-     "nota": 61.56,
-     "posicao": 5,
+     "nota": 45.61,
+     "posicao": 14,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [],
-     "preco": 49.93
+     "preco": 65.5
     },
     {
-     "id": "GMCO34",
-     "nome": "GMCO34",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 60.66,
-     "posicao": 7,
+     "id": "BKNG34",
+     "nome": "BKNG34",
+     "grupo": "Transporte",
+     "nota": 23.12,
+     "posicao": 23,
      "situacao": "mantido",
      "peso": 2.2,
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 78.5
+     "preco": 2.792
     },
     {
      "id": "PFIZ34",
@@ -422,8 +426,20 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
+   "ativo": "MULT3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
    "ativo": "RAPT4",
    "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "UNIP6",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",

@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -55,6 +55,17 @@
      "preco": 14.1375
     },
     {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 52.37,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.48
+    },
+    {
      "id": "TIMS3",
      "nome": "TIMS3",
      "grupo": "Telecomunicações",
@@ -68,28 +79,15 @@
      "preco": 13
     },
     {
-     "id": "ROMI3",
-     "nome": "ROMI3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 64.8,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 12.754546
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 66.3,
-     "posicao": 3,
+     "id": "MYPK3",
+     "nome": "MYPK3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 53.29,
+     "posicao": 11,
      "situacao": "vaga",
      "peso": 2,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 34.54
+     "alertas": [],
+     "preco": 13.2
     }
    ]
   },
@@ -185,6 +183,17 @@
      "preco": 8.7
     },
     {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 41.82,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 12.754546
+    },
+    {
      "id": "MTRE3",
      "nome": "MTRE3",
      "grupo": "Construção Civil",
@@ -194,17 +203,6 @@
      "peso": 1,
      "alertas": [],
      "preco": 4.11
-    },
-    {
-     "id": "MYPK3",
-     "nome": "MYPK3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 58.41,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1,
-     "alertas": [],
-     "preco": 13.2
     }
    ]
   },
@@ -226,6 +224,17 @@
      "preco": 91.77
     },
     {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 61.33,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 120.98
+    },
+    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
@@ -235,6 +244,17 @@
      "peso": 8,
      "alertas": [],
      "preco": 99.66
+    },
+    {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 48.72,
+     "posicao": 23,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 66.34
     },
     {
      "id": "RECR11",
@@ -248,30 +268,6 @@
       "DY 12m > 15%: checar recorrência"
      ],
      "preco": 85.7
-    },
-    {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 60.93,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 81.5
-    },
-    {
-     "id": "VILG11",
-     "nome": "VILG11",
-     "grupo": "Logística",
-     "nota": 62.81,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 100.65
     }
    ]
   },
@@ -386,25 +382,13 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "TAEE11",
+   "ativo": "MYPK3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "B3SA3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "SARE11",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "VILG11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,15 +43,15 @@
      "preco": 18.35
     },
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 84.14,
-     "posicao": 1,
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 65.3,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 26.583333
+     "preco": 53.95
     },
     {
      "id": "GRND3",
@@ -65,15 +65,15 @@
      "preco": 21.49
     },
     {
-     "id": "NATU3",
-     "nome": "NATU3",
-     "grupo": "Medicamentos",
-     "nota": 66.69,
-     "posicao": 7,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 84.14,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 24.69
+     "preco": 26.583333
     },
     {
      "id": "MILS3",
@@ -81,7 +81,7 @@
      "grupo": "Diversos",
      "nota": 68.82,
      "posicao": 5,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.8,
      "alertas": [],
      "preco": 32.6
@@ -167,6 +167,17 @@
      "preco": 30.2
     },
     {
+     "id": "QGEP3",
+     "nome": "QGEP3",
+     "grupo": "Petróleo e Gás",
+     "nota": 56.39,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 4.6,
+     "alertas": [],
+     "preco": 11.99
+    },
+    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
@@ -198,17 +209,6 @@
      "peso": 4.6,
      "alertas": [],
      "preco": 8.645158
-    },
-    {
-     "id": "LIGT3",
-     "nome": "LIGT3",
-     "grupo": "Energia Elétrica",
-     "nota": 71.1,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 4.6,
-     "alertas": [],
-     "preco": 20
     }
    ]
   },
@@ -256,13 +256,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "VLID3",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "motivo": "substituído por MILS3 (nota 68.82 vs 57.97)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "MILS3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -296,20 +296,8 @@
   },
   {
    "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "QGEP3",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "ODPV3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "LIGT3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

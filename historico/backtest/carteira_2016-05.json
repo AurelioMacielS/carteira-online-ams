@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "peso": 10.1,
    "ativos": [
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 73.94,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 19.56
+    },
+    {
      "id": "ESTC3",
      "nome": "ESTC3",
      "grupo": "Diversos",
@@ -43,15 +54,17 @@
      "preco": 11.87
     },
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 69.83,
-     "posicao": 6,
+     "id": "BRKM5",
+     "nome": "BRKM5",
+     "grupo": "Químicos",
+     "nota": 62.16,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
-     "preco": 12.8
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 24.55
     },
     {
      "id": "MPLU3",
@@ -74,19 +87,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 13.114382
-    },
-    {
-     "id": "BRKM5",
-     "nome": "BRKM5",
-     "grupo": "Químicos",
-     "nota": 62.16,
-     "posicao": 11,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "Dív.líq/PL > 2"
-     ],
-     "preco": 24.55
     }
    ]
   },
@@ -158,6 +158,28 @@
    "peso": 16.6,
    "ativos": [
     {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 66.24,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 14.06
+    },
+    {
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 74.52,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 22.63
+    },
+    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
@@ -182,37 +204,15 @@
      "preco": 40.23
     },
     {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 74.52,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 22.63
-    },
-    {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 66.24,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 14.06
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
+     "id": "ENBR3",
+     "nome": "ENBR3",
      "grupo": "Energia Elétrica",
-     "nota": 62.18,
-     "posicao": 11,
+     "nota": 70.17,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 19.56
+     "preco": 12.8
     }
    ]
   },

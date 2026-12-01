@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -33,28 +33,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 87.05,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.49
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 78.41,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 9.89
-    },
-    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -66,6 +44,41 @@
      "preco": 27.56
     },
     {
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 87.05,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 10.49
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.98,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 14.79
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 77.21,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 26.26
+    },
+    {
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
@@ -75,17 +88,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 8.59
-    },
-    {
-     "id": "LJQQ3",
-     "nome": "LJQQ3",
-     "grupo": "Comércio (varejo)",
-     "nota": 72.2,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 3.72
     }
    ]
   },
@@ -170,6 +172,28 @@
      "preco": 9.58
     },
     {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 65.18,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 24.44
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 70.81,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 18.54
+    },
+    {
      "id": "FIQE3",
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
@@ -181,39 +205,15 @@
      "preco": 3.45
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 73.3,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "Dív.líq/EBITDA > 3,5"
-     ],
-     "preco": 34.23
-    },
-    {
      "id": "SMTO3",
      "nome": "SMTO3",
      "grupo": "Alimentos Processados",
      "nota": 75.79,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2.6,
      "alertas": [],
      "preco": 32.73
-    },
-    {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 70.81,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 18.54
     }
    ]
   },
@@ -222,15 +222,26 @@
    "peso": 21.7,
    "ativos": [
     {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 63.65,
-     "posicao": 6,
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 71.61,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 4.3,
      "alertas": [],
-     "preco": 106
+     "preco": 113.53
+    },
+    {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.89,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 72.23
     },
     {
      "id": "GTWR11",
@@ -244,23 +255,12 @@
      "preco": 84.25
     },
     {
-     "id": "BRCO11",
-     "nome": "BRCO11",
-     "grupo": "Logística",
-     "nota": 71.61,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 113.53
-    },
-    {
      "id": "RVBI11",
      "nome": "RVBI11",
      "grupo": "Fundo de fundos",
      "nota": 68.68,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 73.31
@@ -271,7 +271,7 @@
      "grupo": "Papel (CRI)",
      "nota": 66.44,
      "posicao": 3,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.3,
      "alertas": [],
      "preco": 10.24
@@ -442,76 +442,40 @@
  },
  "mudancas": [
   {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "SOJA3",
-   "motivo": "caiu para #15 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "LJQQ3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "TGMA3",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "ALOS3",
-   "motivo": "caiu para #17 (fora do top 10)"
+   "motivo": "substituído por SMTO3 (nota 75.79 vs 64.54)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "SMTO3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "RECV3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "RBVA11",
-   "motivo": "caiu para #21 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "VGHF11",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "VILG11",
-   "motivo": "caiu para #19 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "BRCO11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "substituído por RVBI11 (nota 68.68 vs 55.2)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "RVBI11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "VILG11",
+   "motivo": "substituído por MXRF11 (nota 66.44 vs 55.53)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "MXRF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

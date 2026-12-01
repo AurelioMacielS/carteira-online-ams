@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,6 +32,17 @@
    "nome": "Ações",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 73.17,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 26.63
+    },
     {
      "id": "GMAT3",
      "nome": "GMAT3",
@@ -79,17 +90,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 25.47
-    },
-    {
-     "id": "SUZB3",
-     "nome": "SUZB3",
-     "grupo": "Madeira e Papel",
-     "nota": 61.88,
-     "posicao": 23,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 45.3
     }
    ]
   },
@@ -159,15 +159,41 @@
    "peso": 13,
    "ativos": [
     {
-     "id": "CSED3",
-     "nome": "CSED3",
-     "grupo": "Diversos",
-     "nota": 68.25,
-     "posicao": 6,
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 72.94,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 4.4
+    },
+    {
+     "id": "RECV3",
+     "nome": "RECV3",
+     "grupo": "Petróleo e Gás",
+     "nota": 65.55,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 4.93
+     "preco": 10.89
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 57.43,
+     "posicao": 30,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 39.1
     },
     {
      "id": "FIQE3",
@@ -181,17 +207,6 @@
      "preco": 4.87
     },
     {
-     "id": "EUCA4",
-     "nome": "EUCA4",
-     "grupo": "Madeira e Papel",
-     "nota": 54.08,
-     "posicao": 36,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 21.01
-    },
-    {
      "id": "FLRY3",
      "nome": "FLRY3",
      "grupo": "Saúde",
@@ -201,19 +216,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 19.68
-    },
-    {
-     "id": "POMO4",
-     "nome": "POMO4",
-     "grupo": "Material de Transporte",
-     "nota": 72.94,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 4.4
     }
    ]
   },
@@ -221,17 +223,6 @@
    "nome": "FIIs",
    "peso": 21.7,
    "ativos": [
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 66.93,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 7.47
-    },
     {
      "id": "TRXF11",
      "nome": "TRXF11",
@@ -257,6 +248,28 @@
      "preco": 7.04
     },
     {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.93,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 7.47
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 59.48,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 8.79
+    },
+    {
      "id": "GARE11",
      "nome": "GARE11",
      "grupo": "Logística",
@@ -268,17 +281,6 @@
       "um imóvel responde por mais da metade da receita"
      ],
      "preco": 8.44
-    },
-    {
-     "id": "GGRC11",
-     "nome": "GGRC11",
-     "grupo": "Logística",
-     "nota": 78.6,
-     "posicao": 1,
-     "situacao": "vaga",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 9.13
     }
    ]
   },
@@ -365,17 +367,6 @@
    "peso": 10.8,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 62.76,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.2,
-     "alertas": [],
-     "preco": 106.12
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -385,6 +376,17 @@
      "peso": 2.2,
      "alertas": [],
      "preco": 23.77
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 62.76,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 106.12
     },
     {
      "id": "JPMC34",
@@ -426,12 +428,6 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "SBSP3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
    "ativo": "RDOR3",
    "motivo": "saiu do ranking"
   },
@@ -439,24 +435,6 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "FLRY3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "POMO4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "VGHF11",
-   "motivo": "alertas: DY 12m > 15%: checar recorrência; desconto > 30%: investigar motivo"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "GGRC11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

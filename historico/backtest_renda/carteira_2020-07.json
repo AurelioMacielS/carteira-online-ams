@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -172,7 +172,7 @@
      "grupo": "Logística",
      "nota": 73.82,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 8.9,
      "alertas": [],
      "preco": 116.9
@@ -183,7 +183,7 @@
      "grupo": "Fundo de fundos",
      "nota": 65.92,
      "posicao": 4,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 8.9,
      "alertas": [],
      "preco": 114.55
@@ -252,26 +252,26 @@
   {
    "segmento": "FIIs",
    "tipo": "sai",
-   "ativo": "JSRE11",
-   "motivo": "caiu para #17 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
    "ativo": "XPLG11",
-   "motivo": "caiu para #24 (fora do top 10)"
+   "motivo": "substituído por XPIN11 (nota 73.82 vs 37.46)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "XPIN11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "JSRE11",
+   "motivo": "substituído por HFOF11 (nota 65.92 vs 48.08)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HFOF11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -32,39 +32,39 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "SAPR4",
-     "nome": "SAPR4",
-     "grupo": "Água e Saneamento",
-     "nota": 69.11,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 3.666667
-    },
-    {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 80.34,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 20.65
-    },
-    {
-     "id": "TRPL4",
-     "nome": "TRPL4",
+     "id": "TAEE11",
+     "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 78.76,
-     "posicao": 3,
-     "situacao": "vaga",
+     "nota": 61.58,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 22.95
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 62.55,
+     "posicao": 12,
+     "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
+      "receita caiu em 5 anos"
      ],
-     "preco": 16.28
+     "preco": 15.881422
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 57.09,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 17.97
     },
     {
      "id": "MPLU3",
@@ -78,15 +78,15 @@
      "preco": 36
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 74.99,
-     "posicao": 5,
+     "id": "CGAS5",
+     "nome": "CGAS5",
+     "grupo": "Gás",
+     "nota": 72.28,
+     "posicao": 6,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 22.67
+     "preco": 46.68
     }
    ]
   },
@@ -169,6 +169,28 @@
      "preco": 20.5
     },
     {
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 58.41,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.95
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 80.86,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 20.65
+    },
+    {
      "id": "MRVE3",
      "nome": "MRVE3",
      "grupo": "Construção Civil",
@@ -189,28 +211,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 28.9
-    },
-    {
-     "id": "SSBR3",
-     "nome": "SSBR3",
-     "grupo": "Comércio (varejo)",
-     "nota": 65.14,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 22.21
-    },
-    {
-     "id": "CGAS5",
-     "nome": "CGAS5",
-     "grupo": "Gás",
-     "nota": 62.91,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 46.68
     }
    ]
   },
@@ -327,26 +327,14 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "TAEE11",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "ativo": "SBSP3",
+   "motivo": "caiu para #38 (fora do top 30)"
   },
   {
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "BRML3",
-   "motivo": "caiu para #52 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "HGTX3",
-   "motivo": "caiu para #20 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "TRPL4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "caiu para #52 (fora do top 30)"
   },
   {
    "segmento": "Ações",
@@ -357,7 +345,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "GRND3",
+   "ativo": "CGAS5",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -388,36 +376,12 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "LEVE3",
-   "motivo": "caiu para #34 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "ENBR3",
-   "motivo": "caiu para #16 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "TOTS3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "caiu para #34 (fora do top 30)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "CVCB3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SSBR3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "CGAS5",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

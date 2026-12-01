@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,6 +44,17 @@
      "preco": 13.3675
     },
     {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 52.37,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.14
+    },
+    {
      "id": "TIMS3",
      "nome": "TIMS3",
      "grupo": "Telecomunicações",
@@ -57,28 +68,6 @@
      "preco": 12.4
     },
     {
-     "id": "ROMI3",
-     "nome": "ROMI3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 60.49,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 13.863636
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 52.37,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 11.14
-    },
-    {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
@@ -88,6 +77,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 13.43
+    },
+    {
+     "id": "STBP3",
+     "nome": "STBP3",
+     "grupo": "Transporte",
+     "nota": 42.24,
+     "posicao": 12,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 7.81
     }
    ]
   },
@@ -143,7 +143,7 @@
      "nota": 73.58,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 1,
+     "peso": 1.3,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
@@ -156,9 +156,20 @@
      "nota": 43.56,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 1,
+     "peso": 1.3,
      "alertas": [],
      "preco": 8.05
+    },
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 35.72,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1.3,
+     "alertas": [],
+     "preco": 13.863636
     },
     {
      "id": "MTRE3",
@@ -167,31 +178,9 @@
      "nota": 40.08,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 1,
+     "peso": 1.3,
      "alertas": [],
      "preco": 3.63
-    },
-    {
-     "id": "STBP3",
-     "nome": "STBP3",
-     "grupo": "Transporte",
-     "nota": 54.07,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 1,
-     "alertas": [],
-     "preco": 7.81
-    },
-    {
-     "id": "SHUL4",
-     "nome": "SHUL4",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 43.3,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 1,
-     "alertas": [],
-     "preco": 4.71
     }
    ]
   },
@@ -211,6 +200,17 @@
      "preco": 91.95
     },
     {
+     "id": "HGRU11",
+     "nome": "HGRU11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 63.12,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 122.19
+    },
+    {
      "id": "BRCO11",
      "nome": "BRCO11",
      "grupo": "Logística",
@@ -222,6 +222,17 @@
      "preco": 98.32
     },
     {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 54.42,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 66.26
+    },
+    {
      "id": "RECR11",
      "nome": "RECR11",
      "grupo": "Papel (CRI)",
@@ -231,30 +242,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 87.78
-    },
-    {
-     "id": "HSML11",
-     "nome": "HSML11",
-     "grupo": "Shoppings",
-     "nota": 60.93,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 81.84
-    },
-    {
-     "id": "VILG11",
-     "nome": "VILG11",
-     "grupo": "Logística",
-     "nota": 63.88,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 8,
-     "alertas": [],
-     "preco": 99.93
     }
    ]
   },
@@ -371,19 +358,19 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "TAEE11",
+   "ativo": "MYPK3",
    "motivo": "saiu do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "CMIG4",
+   "ativo": "EZTC3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "EZTC3",
+   "ativo": "STBP3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -397,24 +384,6 @@
    "tipo": "sai",
    "ativo": "GRND3",
    "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "MYPK3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "STBP3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SHUL4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

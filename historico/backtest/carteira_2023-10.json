@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -82,7 +82,7 @@
      "grupo": "Energia Elétrica",
      "nota": 75.37,
      "posicao": 8,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
      "preco": 13.73
@@ -155,6 +155,17 @@
    "peso": 13,
    "ativos": [
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 66.15,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 4.76
+    },
+    {
      "id": "BMOB3",
      "nome": "BMOB3",
      "grupo": "Tecnologia",
@@ -199,17 +210,6 @@
       "liquidez corrente < 1"
      ],
      "preco": 20.94
-    },
-    {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 73.77,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 22.72
     }
    ]
   },
@@ -240,6 +240,17 @@
      "preco": 87.25
     },
     {
+     "id": "IRDM11",
+     "nome": "IRDM11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.63,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4.3,
+     "alertas": [],
+     "preco": 78.95
+    },
+    {
      "id": "MALL11",
      "nome": "MALL11",
      "grupo": "Shoppings",
@@ -249,17 +260,6 @@
      "peso": 4.3,
      "alertas": [],
      "preco": 117.69
-    },
-    {
-     "id": "KNCR11",
-     "nome": "KNCR11",
-     "grupo": "Papel (CRI)",
-     "nota": 73.75,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.3,
-     "alertas": [],
-     "preco": 100.9
     },
     {
      "id": "RBRL11",
@@ -441,13 +441,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "AGRO3",
-   "motivo": "caiu para #25 (fora do top 10)"
+   "motivo": "substituído por AURE3 (nota 75.37 vs 61.51)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "AURE3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Bancos e seguros",
@@ -462,22 +462,10 @@
    "motivo": "destaque: nota 10+ pontos acima"
   },
   {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "JHSF3",
-   "motivo": "caiu para #14 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "BRAP4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "BCFF11",
-   "motivo": "caiu para #34 (fora do top 10)"
+   "motivo": "caiu para #34 (fora do top 30)"
   },
   {
    "segmento": "FIIs",

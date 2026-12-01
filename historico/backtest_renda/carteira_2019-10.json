@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -214,7 +214,7 @@
      "grupo": "Shoppings",
      "nota": 94.98,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 8.9,
      "alertas": [],
      "preco": 254.7
@@ -283,13 +283,13 @@
    "segmento": "FIIs",
    "tipo": "sai",
    "ativo": "VISC11",
-   "motivo": "caiu para #16 (fora do top 10)"
+   "motivo": "substituído por HGBS11 (nota 94.98 vs 5.02)"
   },
   {
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HGBS11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Renda fixa (Tesouro e fundos)",

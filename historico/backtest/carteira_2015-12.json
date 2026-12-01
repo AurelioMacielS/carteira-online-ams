@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -43,6 +43,17 @@
      "preco": 24
     },
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 67.6,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 17.62
+    },
+    {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
@@ -74,17 +85,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 4.183333
-    },
-    {
-     "id": "ALSC3",
-     "nome": "ALSC3",
-     "grupo": "Comércio (varejo)",
-     "nota": 66.96,
-     "posicao": 7,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 11.33
     }
    ]
   },
@@ -169,15 +169,37 @@
      "preco": 15.09
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 68.62,
-     "posicao": 9,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 69.53,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 17.62
+     "preco": 26.5
+    },
+    {
+     "id": "TOTS3",
+     "nome": "TOTS3",
+     "grupo": "Tecnologia",
+     "nota": 74.97,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 11.156667
+    },
+    {
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 60.38,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 8.26
     },
     {
      "id": "SEER3",
@@ -185,32 +207,10 @@
      "grupo": "Diversos",
      "nota": 79.29,
      "posicao": 1,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
      "preco": 8.65
-    },
-    {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 70.11,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 13.148009
-    },
-    {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 65.05,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 1.5925
     }
    ]
   },
@@ -267,15 +267,15 @@
  },
  "mudancas": [
   {
-   "segmento": "Ações",
+   "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "MPLU3",
    "motivo": "saiu do ranking"
   },
   {
-   "segmento": "Ações",
+   "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "ALSC3",
+   "ativo": "SEER3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

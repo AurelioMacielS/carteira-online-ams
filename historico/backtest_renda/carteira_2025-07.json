@@ -3,7 +3,7 @@
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -44,26 +44,15 @@
      "preco": 10.8
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 66.84,
-     "posicao": 8,
+     "id": "VBBR3",
+     "nome": "VBBR3",
+     "grupo": "Petróleo e Gás",
+     "nota": 63.11,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 8.93
-    },
-    {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 68.67,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 5.33
+     "preco": 21.66
     },
     {
      "id": "GRND3",
@@ -86,6 +75,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 22.72
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 68.67,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 5.33
     }
    ]
   },
@@ -177,6 +177,17 @@
      "preco": 25.61
     },
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 66.53,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 8.93
+    },
+    {
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
@@ -193,23 +204,10 @@
      "grupo": "Energia Elétrica",
      "nota": 77.87,
      "posicao": 1,
-     "situacao": "mantido",
+     "situacao": "destaque",
      "peso": 1,
      "alertas": [],
      "preco": 34.93
-    },
-    {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 71.84,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 11.72
     }
    ]
   },
@@ -227,6 +225,28 @@
      "peso": 8,
      "alertas": [],
      "preco": 9.52
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 58.52,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 86
+    },
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 57.86,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 110.2
     },
     {
      "id": "GGRC11",
@@ -249,28 +269,6 @@
      "peso": 8,
      "alertas": [],
      "preco": 85.31
-    },
-    {
-     "id": "PVBI11",
-     "nome": "PVBI11",
-     "grupo": "Lajes corporativas",
-     "nota": 71.46,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 76.18
-    },
-    {
-     "id": "CPTS11",
-     "nome": "CPTS11",
-     "grupo": "Papel (CRI)",
-     "nota": 67.43,
-     "posicao": 3,
-     "situacao": "vaga",
-     "peso": 8,
-     "alertas": [],
-     "preco": 7.47
     }
    ]
   },
@@ -318,28 +316,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "M1TA34",
-     "nome": "M1TA34",
-     "grupo": "Tecnologia",
-     "nota": 64.4,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 143.59
-    },
-    {
-     "id": "MELI34",
-     "nome": "MELI34",
-     "grupo": "Serviços Diversos",
-     "nota": 57.36,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 118.49
-    },
-    {
      "id": "NVDC34",
      "nome": "NVDC34",
      "grupo": "Tecnologia",
@@ -362,17 +338,39 @@
      "preco": 64.04
     },
     {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 64.4,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 143.59
+    },
+    {
      "id": "PEPB34",
      "nome": "PEPB34",
      "grupo": "Bebidas",
      "nota": 71.31,
      "posicao": 2,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 2,
      "alertas": [
       "liquidez corrente < 1"
      ],
      "preco": 48
+    },
+    {
+     "id": "UNHH34",
+     "nome": "UNHH34",
+     "grupo": "Previdência e Seguros",
+     "nota": 68.33,
+     "posicao": 3,
+     "situacao": "destaque",
+     "peso": 2,
+     "alertas": [],
+     "preco": 24.1
     }
    ]
   }
@@ -381,13 +379,25 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "VBBR3",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "ativo": "KEPL3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "MILS3",
+   "motivo": "saiu do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "ALOS3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "JHSF3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -406,25 +416,13 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "VULC3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "substituído por TAEE11 (nota 77.87 vs 63.87)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "ODPV3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "RECR11",
-   "motivo": "caiu para #11 (fora do top 10)"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "sai",
-   "ativo": "BRCO11",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "ativo": "TAEE11",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",
@@ -436,18 +434,6 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HSML11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "PVBI11",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "FIIs",
-   "tipo": "entra",
-   "ativo": "CPTS11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -466,13 +452,25 @@
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "sai",
    "ativo": "JPMC34",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "motivo": "substituído por PEPB34 (nota 71.31 vs 48.33)"
   },
   {
    "segmento": "Ações internacionais (BDRs)",
    "tipo": "entra",
    "ativo": "PEPB34",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "AMZO34",
+   "motivo": "substituído por UNHH34 (nota 68.33 vs 55.77)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "UNHH34",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

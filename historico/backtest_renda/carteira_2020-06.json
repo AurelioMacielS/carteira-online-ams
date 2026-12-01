@@ -3,7 +3,7 @@
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
-  "zona_permanencia": 10,
+  "zona_permanencia": 30,
   "margem_troca": 10,
   "margem_tesouro": 0.5,
   "rf_categorias": [
@@ -232,13 +232,13 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "HGTX3",
+   "ativo": "KLBN11",
    "motivo": "saiu do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "KLBN11",
+   "ativo": "HGTX3",
    "motivo": "saiu do ranking"
   },
   {
