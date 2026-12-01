@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { metricas } from "../motor/metricas.mjs";
-import { simular, carregarCarteiras } from "./simular.mjs";
+import { simular, carregarCarteiras, pesosComBdrs } from "./simular.mjs";
 
 const SELECAO = [
   ["oficial", "Sistema atual", {}],
@@ -26,7 +26,8 @@ const de = await import("./dados_em.mjs");
 const ctx = await de.contexto();
 const deps = { dyFiiNoMes: de.dyFiiNoMes, cotaFundoEm: de.cotaFundoEm, ultimaCotaFundo: de.ultimaCotaFundo };
 const perfis = JSON.parse(fs.readFileSync("config/perfis.json", "utf8")).perfis;
-const mod = perfis.moderado.pesos_segmento, arr = perfis.arrojado.pesos_segmento;
+const oficialMeses = carregarCarteiras();
+const mod = pesosComBdrs(perfis.moderado.pesos_segmento, oficialMeses), arr = pesosComBdrs(perfis.arrojado.pesos_segmento, oficialMeses);
 const resumo = (meses) => { const r = (f) => metricas(meses.filter(f)).carteira.acumulado;
   return { r2025: r((m) => m.mes < CORTE), r2026: r((m) => m.mes >= CORTE), total: metricas(meses).carteira }; };
 const out = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), capital: 100000, aporte: 2000, periodos: ROT, inicio: INICIO, selecao: [], alocacao: [] };
@@ -43,7 +44,7 @@ for (const [id, nome] of SELECAO) {
 // 2) variantes de alocação e de rebalanceamento (carteiras do sistema oficial)
 const oficial = carregarCarteiras();
 const arca15 = Object.fromEntries(Object.entries(arr).map(([k, w]) => [k, k === "fundos" ? 0.15 : w * 0.85]));
-const arca25 = { acoes: 0.125, bancos: 0.125, small: 0, fiis: 0.25, intl: 0.25, fundos: 0.25 };
+const arca25 = pesosComBdrs({ acoes: 0.125, bancos: 0.125, small: 0, fiis: 0.25, intl: 0.25, fundos: 0.25 }, oficialMeses);
 for (const [id, nome, op] of [
   ["moderado_rebal", "Moderado · rebalanceia vendendo e comprando (atual)", { freq: 3, pesosSeg: mod }],
   ["moderado_aportes", "Moderado · estilo AUVP: rebalanceia só com aportes", { freq: 3, pesosSeg: mod, modo: "aportes" }],

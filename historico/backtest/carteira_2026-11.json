@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -307,7 +308,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -316,7 +317,7 @@
      "nota": 85.7,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 466.5
     },
@@ -327,7 +328,7 @@
      "nota": 52.3,
      "posicao": 9,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 21.48
     },
@@ -338,7 +339,7 @@
      "nota": 29.5,
      "posicao": 11,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 30.15
     },
@@ -349,7 +350,7 @@
      "nota": 70.9,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 123.71
     },
@@ -360,9 +361,70 @@
      "nota": 57.6,
      "posicao": 7,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 153.29
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 59.85,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 119.78
+    },
+    {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 61.49,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 23.33
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 87.5,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 67.99
+    },
+    {
+     "id": "GSGI34",
+     "nome": "GSGI34",
+     "grupo": "Serviços Financeiros",
+     "nota": 56.25,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 161.19
+    },
+    {
+     "id": "FCXO34",
+     "nome": "FCXO34",
+     "grupo": "Mineração",
+     "nota": 74.79,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 113.51
     }
    ]
   }
@@ -384,6 +446,18 @@
    "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",
    "ativo": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "N1EM34",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "FCXO34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

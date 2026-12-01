@@ -46,10 +46,15 @@ const semSub = (l) => l.map(({ sub, ...r }) => r);
 csv("ranking_acoes.csv", semSub([...(R.acoes.lista || R.acoes.top), ...(R.acoes.lista_fin || R.acoes.financeiras)]));
 csv("ranking_small.csv", semSub(R.small.lista || R.small.top));
 csv("ranking_fiis.csv", R.fiis.lista || R.fiis.top);
+if (R.bdrs) csv("ranking_bdrs.csv", semSub(R.bdrs.lista));
 
 // Fase 2: perfis, risco, evidência dos critérios, simulações de custo/IR
 const lerOpc = (f) => (fs.existsSync(f) ? JSON.parse(ler(f)) : null);
-const PERF = lerOpc("config/perfis.json"), RISCO = lerOpc("historico/risco.json"), SIMS = lerOpc("historico/simulacoes.json");
+// com BDRs na carteira, o peso do exterior de cada perfil é dividido ao meio entre ETFs e BDRs (mesma regra de motor/carteira.mjs)
+const comBdrs = (pf) => { if (!pf || !CART.segmentos.bdrs) return pf;
+  return { ...pf, perfis: Object.fromEntries(Object.entries(pf.perfis).map(([k, p]) => [k, { ...p, pesos_segmento: p.pesos_segmento.bdrs != null ? p.pesos_segmento
+    : { ...p.pesos_segmento, intl: (p.pesos_segmento.intl || 0) / 2, bdrs: (p.pesos_segmento.intl || 0) / 2 } }])) }; };
+const PERF = comBdrs(lerOpc("config/perfis.json")), RISCO = lerOpc("historico/risco.json"), SIMS = lerOpc("historico/simulacoes.json");
 const FAT = lerOpc("historico/fatores.json");
 const FATR = FAT ? { datas: FAT.datas, corte: FAT.corte || "2026", universos: Object.fromEntries(Object.entries(FAT.universos).map(([u, ks]) => [u,
   Object.fromEntries(Object.entries(ks).map(([k, r]) => [k, { total: r.total, c25: r.calibracao_2025.media, v26: r.validacao_2026.media }]))])) } : null;

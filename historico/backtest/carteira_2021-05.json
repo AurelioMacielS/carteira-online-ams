@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -316,7 +317,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -325,7 +326,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 10.8,
+     "peso": 5.4,
      "alertas": [],
      "preco": 247
     },
@@ -336,9 +337,72 @@
      "nota": 0,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 10.8,
+     "peso": 5.4,
      "alertas": [],
      "preco": 10.9
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 61.25,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 83.7
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 55.24,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 57.15
+    },
+    {
+     "id": "ITLC34",
+     "nome": "ITLC34",
+     "grupo": "Tecnologia",
+     "nota": 60.51,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 51.96
+    },
+    {
+     "id": "GMCO34",
+     "nome": "GMCO34",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 65.83,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 77.65
+    },
+    {
+     "id": "GSGI34",
+     "nome": "GSGI34",
+     "grupo": "Serviços Financeiros",
+     "nota": 72.5,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 63.3
     }
    ]
   }
@@ -378,6 +442,18 @@
    "segmento": "Renda fixa (Tesouro e fundos)",
    "tipo": "entra",
    "ativo": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "VERZ34",
+   "motivo": "alertas: Dív.líq/PL > 2; receita caiu em 5 anos"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "GSGI34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

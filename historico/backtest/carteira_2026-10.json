@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -296,7 +297,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -305,7 +306,7 @@
      "nota": 84.6,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 447.37
     },
@@ -316,7 +317,7 @@
      "nota": 48.6,
      "posicao": 9,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 21.88
     },
@@ -327,7 +328,7 @@
      "nota": 24.1,
      "posicao": 11,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 30.86
     },
@@ -338,7 +339,7 @@
      "nota": 68.7,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 128.75
     },
@@ -349,9 +350,70 @@
      "nota": 54.4,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 147.81
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 59.65,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 135.17
+    },
+    {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 61.45,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 24.75
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 82.5,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 70.45
+    },
+    {
+     "id": "GSGI34",
+     "nome": "GSGI34",
+     "grupo": "Serviços Financeiros",
+     "nota": 70,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 155.33
+    },
+    {
+     "id": "N1EM34",
+     "nome": "N1EM34",
+     "grupo": "Mineração",
+     "nota": 69.16,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 597.65
     }
    ]
   }
@@ -415,6 +477,30 @@
    "segmento": "FIIs",
    "tipo": "entra",
    "ativo": "HSLG11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "JPMC34",
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "K1LA34",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "GSGI34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "N1EM34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

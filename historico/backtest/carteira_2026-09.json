@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -300,7 +301,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -309,7 +310,7 @@
      "nota": 85.7,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 449.35
     },
@@ -320,7 +321,7 @@
      "nota": 54.6,
      "posicao": 9,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 21.22
     },
@@ -331,7 +332,7 @@
      "nota": 31.9,
      "posicao": 11,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 29.57
     },
@@ -342,7 +343,7 @@
      "nota": 70.9,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 126.47
     },
@@ -353,9 +354,70 @@
      "nota": 55.3,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 150.49
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 62.76,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 106.12
+    },
+    {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 61.58,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 23.77
+    },
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 75,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 184.17
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 83.33,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 80.16
+    },
+    {
+     "id": "K1LA34",
+     "nome": "K1LA34",
+     "grupo": "Equipamentos",
+     "nota": 49.91,
+     "posicao": 20,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 45.35
     }
    ]
   }

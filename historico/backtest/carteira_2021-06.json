@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -316,7 +317,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -325,7 +326,7 @@
      "nota": 86.7,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 7.2,
+     "peso": 3.6,
      "alertas": [],
      "preco": 238
     },
@@ -336,7 +337,7 @@
      "nota": 11,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 7.2,
+     "peso": 3.6,
      "alertas": [],
      "preco": 10.33
     },
@@ -347,9 +348,72 @@
      "nota": 49,
      "posicao": 3,
      "situacao": "vaga",
-     "peso": 7.2,
+     "peso": 3.6,
      "alertas": [],
      "preco": 47.41
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 85.15
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 55.56,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 54.25
+    },
+    {
+     "id": "ITLC34",
+     "nome": "ITLC34",
+     "grupo": "Tecnologia",
+     "nota": 61.56,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 49.93
+    },
+    {
+     "id": "GMCO34",
+     "nome": "GMCO34",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 60.66,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 78.5
+    },
+    {
+     "id": "PFIZ34",
+     "nome": "PFIZ34",
+     "grupo": "Medicamentos",
+     "nota": 69.75,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 50.45
     }
    ]
   }
@@ -371,6 +435,18 @@
    "segmento": "Internacionais (ETFs)",
    "tipo": "entra",
    "ativo": "TECK11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "GSGI34",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "PFIZ34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

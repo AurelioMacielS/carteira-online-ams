@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -320,7 +321,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -329,7 +330,7 @@
      "nota": 92,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 235.65
     },
@@ -340,7 +341,7 @@
      "nota": 13.2,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 6.17
     },
@@ -351,7 +352,7 @@
      "nota": 56.2,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 41.42
     },
@@ -362,7 +363,7 @@
      "nota": 46.6,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 9.87
     },
@@ -373,9 +374,72 @@
      "nota": 20,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 9.65
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 73.75,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 65.19
+    },
+    {
+     "id": "MSCD34",
+     "nome": "MSCD34",
+     "grupo": "Serviços Diversos",
+     "nota": 60.86,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 55.53
+    },
+    {
+     "id": "FBOK34",
+     "nome": "FBOK34",
+     "grupo": "Tecnologia",
+     "nota": 65.06,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 37.95
+    },
+    {
+     "id": "CMCS34",
+     "nome": "CMCS34",
+     "grupo": "Telecomunicações",
+     "nota": 68.71,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 44.51
+    },
+    {
+     "id": "GSGI34",
+     "nome": "GSGI34",
+     "grupo": "Serviços Financeiros",
+     "nota": 88.75,
+     "posicao": 1,
+     "situacao": "destaque",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 52.583333
     }
    ]
   }
@@ -488,6 +552,18 @@
    "tipo": "entra",
    "ativo": "SANTANDER EQUILIBRIO ADVANCED RENDA FIXA REFERENCIADO DI CRÉDITO PRIVA",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "MSFT34",
+   "motivo": "substituído por GSGI34 (nota 88.75 vs 59.74)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "GSGI34",
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

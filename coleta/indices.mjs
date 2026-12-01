@@ -1,7 +1,7 @@
 // Índice IFIX oficial da B3 (fechamento diário), desde 2011. O IFIX é um índice de retorno total: considera os rendimentos
 // dos FIIs reinvestidos. Antes o sistema media o IFIX pelo ETF XFIX11, que só existe desde nov/2020 e distribui os
 // rendimentos (o preço sozinho subestima o índice).
-// uso: node coleta/indices.mjs   ->  dados/ifix.csv (data;valor)
+// uso: node coleta/indices.mjs   ->  dados/ifix.csv e dados/bdrx.csv (data;valor)
 import fs from "node:fs";
 
 const API = "https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/";
@@ -31,15 +31,14 @@ export async function serieIndice(indice, anoIni = 2011) {
 }
 
 if (process.argv[1]?.endsWith("indices.mjs")) {
-  const arq = "dados/ifix.csv";
-  const ant = fs.existsSync(arq) ? Object.fromEntries(fs.readFileSync(arq, "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(";")).map(([d, v]) => [d, +v])) : {};
-  let novo = {};
-  try { novo = await serieIndice("IFIX"); } catch (e) { console.log("FALHA ao baixar o IFIX:", String(e)); }
-  const s = { ...ant, ...novo };
-  const datas = Object.keys(s).sort();
-  if (!datas.length) { console.log("IFIX: sem dados"); process.exitCode = 1; }
-  else {
+  // IFIX (FIIs) e BDRX (BDRs não patrocinados): índices oficiais da B3, usados como referência de cada segmento
+  for (const [indice, arq, ini] of [["IFIX", "dados/ifix.csv", 2011], ["BDRX", "dados/bdrx.csv", 2012]]) {
+    const ant = fs.existsSync(arq) ? Object.fromEntries(fs.readFileSync(arq, "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(";")).map(([d, v]) => [d, +v])) : {};
+    let novo = {};
+    try { novo = await serieIndice(indice, ini); } catch (e) { console.log(`FALHA ao baixar o ${indice}:`, String(e)); }
+    const s = { ...ant, ...novo }, datas = Object.keys(s).sort();
+    if (!datas.length) { console.log(`${indice}: sem dados`); process.exitCode = 1; continue; }
     fs.writeFileSync(arq, ["data;valor", ...datas.map((d) => `${d};${s[d]}`)].join("\n") + "\n");
-    console.log(`IFIX: ${datas.length} dias (${datas[0]} a ${datas.at(-1)}), ${Object.keys(novo).length} nesta coleta`);
+    console.log(`${indice}: ${datas.length} dias (${datas[0]} a ${datas.at(-1)}), ${Object.keys(novo).length} nesta coleta`);
   }
 }

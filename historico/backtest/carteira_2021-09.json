@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -322,7 +323,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -331,7 +332,7 @@
      "nota": 92,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 254
     },
@@ -342,7 +343,7 @@
      "nota": 19.8,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 8.92
     },
@@ -353,7 +354,7 @@
      "nota": 56.2,
      "posicao": 3,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 50.45
     },
@@ -364,7 +365,7 @@
      "nota": 33.4,
      "posicao": 4,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 11.23
     },
@@ -375,9 +376,70 @@
      "nota": 26.6,
      "posicao": 5,
      "situacao": "mantido",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 10.89
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 87.5,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 82.79
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 66.53,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 65.36
+    },
+    {
+     "id": "PFIZ34",
+     "nome": "PFIZ34",
+     "grupo": "Medicamentos",
+     "nota": 55.61,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 59.59
+    },
+    {
+     "id": "MSCD34",
+     "nome": "MSCD34",
+     "grupo": "Serviços Diversos",
+     "nota": 65.31,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 57.8
+    },
+    {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 42.17,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 2.415
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -312,7 +313,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "SPXR11",
@@ -321,7 +322,7 @@
      "nota": 87.5,
      "posicao": 1,
      "situacao": "inicial",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 73.32
     },
@@ -332,7 +333,7 @@
      "nota": 74.6,
      "posicao": 4,
      "situacao": "inicial",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 118.2
     },
@@ -343,7 +344,7 @@
      "nota": 57.9,
      "posicao": 8,
      "situacao": "inicial",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 150.96
     },
@@ -354,7 +355,7 @@
      "nota": 53.3,
      "posicao": 9,
      "situacao": "inicial",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 20.64
     },
@@ -365,9 +366,70 @@
      "nota": 31.6,
      "posicao": 12,
      "situacao": "inicial",
-     "peso": 4.3,
+     "peso": 2.2,
      "alertas": [],
      "preco": 27.62
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 83.33,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 68.08
+    },
+    {
+     "id": "MUTC34",
+     "nome": "MUTC34",
+     "grupo": "Tecnologia",
+     "nota": 77.78,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 590
+    },
+    {
+     "id": "FCXO34",
+     "nome": "FCXO34",
+     "grupo": "Mineração",
+     "nota": 74.79,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 94.07
+    },
+    {
+     "id": "GSGI34",
+     "nome": "GSGI34",
+     "grupo": "Serviços Financeiros",
+     "nota": 66.67,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 150.51
+    },
+    {
+     "id": "ORCL34",
+     "nome": "ORCL34",
+     "grupo": "Tecnologia",
+     "nota": 65.37,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 97.62
     }
    ]
   }

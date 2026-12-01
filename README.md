@@ -30,6 +30,15 @@ Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no top
 - **Testes** (`testes/`, `node --test "testes/*.test.mjs"`) e **verificação de dados** (`motor/validar.mjs`): rodam em toda
   atualização; erro crítico impede a publicação e abre uma issue.
 
+## BDRs (ações estrangeiras na B3)
+
+- `coleta/bdr.mjs`: liga cada BDR da B3 à empresa na SEC (EUA) pelo nome (`config/bdr_manual.json` para nomes que mudaram) e baixa
+  os balanços oficiais (XBRL, 10-K/10-Q) e o preço em dólar, dividendos e desdobramentos (Yahoo Finance, fonte não oficial) → `dados/bdr_mapa.csv`.
+  A SEC exige um contato: variável `SEC_CONTATO` (segredo do GitHub) ou arquivo local `.sec_contato` (fora do git).
+- `backtest/bdr_em.mjs`: indicadores ponto no tempo (só balanços entregues até a data) nas mesmas colunas das ações; mesma nota e pesos.
+- Na carteira, o exterior de cada perfil é dividido ao meio entre ETFs e BDRs; BDRs só desde nov/2020 (liberação ao investidor comum).
+  Referência: índice BDRX da B3. Ficam de fora as empresas que só entregam 20-F (IFRS, outra moeda).
+
 ## Fase 2 (calibração, perfis, risco e custos)
 
 - `backtest/fatores.mjs`: poder de previsão (IC) de cada critério; no histórico longo, antes de 2020 x desde 2020 → `historico/fatores.json`. `backtest/calibrar.mjs` refaz os pesos pela regra da Fase 2 para qualquer período.

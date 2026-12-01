@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -22,8 +22,9 @@
    "bancos": 0.07945932099652167,
    "small": 0.13032171044760596,
    "fiis": 0.21693026433048695,
-   "intl": 0.21693026433048695,
-   "fundos": 0.2768991188983768
+   "intl": 0.10846513216524348,
+   "fundos": 0.2768991188983768,
+   "bdrs": 0.10846513216524348
   }
  },
  "segmentos": {
@@ -309,7 +310,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 21.7,
+   "peso": 10.8,
    "ativos": [
     {
      "id": "IVVB11",
@@ -318,9 +319,70 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 21.7,
+     "peso": 10.8,
      "alertas": [],
      "preco": 210
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10.8,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 50,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 63.46
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 72.77,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 48
+    },
+    {
+     "id": "AAPL34",
+     "nome": "AAPL34",
+     "grupo": "Tecnologia",
+     "nota": 51.69,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 64.3
+    },
+    {
+     "id": "N1EM34",
+     "nome": "N1EM34",
+     "grupo": "Mineração",
+     "nota": 50,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 319
+    },
+    {
+     "id": "MSCD34",
+     "nome": "MSCD34",
+     "grupo": "Serviços Diversos",
+     "nota": 60.96,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 60.046667
     }
    ]
   }
@@ -336,6 +398,18 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "ROMI3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "DISB34",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "MSCD34",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

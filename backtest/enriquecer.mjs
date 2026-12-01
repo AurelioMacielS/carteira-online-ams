@@ -6,7 +6,7 @@ import fs from "node:fs";
 import { painelPrecos, precoEm } from "../motor/pit.mjs";
 import { metricas, acumulado } from "../motor/metricas.mjs";
 
-export const REF_SEGMENTO = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "IFIX", fundos: "CDI", intl: "IVVB11" };
+export const REF_SEGMENTO = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "IFIX", fundos: "CDI", intl: "IVVB11", bdrs: "BDRX" };
 export async function enriquecer(arq = "historico/backtest.json", painel, dir = "historico/backtest") {
   painel ||= await painelPrecos();
   const bt = JSON.parse(fs.readFileSync(arq, "utf8"));

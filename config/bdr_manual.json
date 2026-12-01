@@ -1,0 +1,7 @@
+{
+  "_nota": "Emissor do BDR na B3 -> ticker na SEC, quando o nome mudou e não casa automaticamente (coleta/bdr.mjs).",
+  "FDMO": "F",
+  "GEOO": "GE",
+  "SLBG": "SLB",
+  "DOWB": "DOW"
+}

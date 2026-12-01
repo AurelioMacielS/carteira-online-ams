@@ -12,7 +12,7 @@ import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { lerProventos, retornoTotal, eventosSocietarios, ajustarProventos, lerIfix, precoEm } from "./pit.mjs";
-const IFIX = lerIfix();     // índice oficial da B3 (dados/ifix.csv)
+const INDICES = { IFIX: lerIfix(), BDRX: lerIfix("dados/bdrx.csv") };     // índices oficiais da B3 (dados/ifix.csv, dados/bdrx.csv)
 import { carregarTesouro, nivelTesouroEm } from "./tesouro.mjs";
 
 const status = JSON.parse(fs.readFileSync("dados/status.json", "utf8"));
@@ -96,7 +96,7 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
       // FIIs: rendimentos da B3 (valor por cota, data com no mês) quando houver; senão, o DY do informe da CVM
       const PA = provMes(a.id, mes), temProvFii = PA.some(([dt]) => dt >= fimDoMes(mesAnterior(mesAnterior(mes))));
       const r = k === "fiis" ? (temProvFii ? retornoTotal(x0, x1, PA, fimDoMes(mesAnterior(mes)), fimDoMes(mes)) : x1 / x0 - 1 + (dyFii[a.id] || 0))
-        : ["acoes", "bancos", "small"].includes(k) ? retornoTotal(x0, x1, PA, fimDoMes(mesAnterior(mes)), fimDoMes(mes))
+        : ["acoes", "bancos", "small", "bdrs"].includes(k) ? retornoTotal(x0, x1, PA, fimDoMes(mesAnterior(mes)), fimDoMes(mes))
         : x1 / x0 - 1;
       sr += a.peso * r; sw += a.peso;
     }
@@ -104,10 +104,10 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
     soma += sr; pesoOk += sw;
   }
   if (!pesoOk) continue;
-  const bench = (t) => { if (t === "IFIX") { const a = precoEm(IFIX, fimDoMes(mesAnterior(mes))), b = precoEm(IFIX, fimDoMes(mes)); return a > 0 && b > 0 ? b / a - 1 : null; }
+  const bench = (t) => { if (INDICES[t]) { const a = precoEm(INDICES[t], fimDoMes(mesAnterior(mes))), b = precoEm(INDICES[t], fimDoMes(mes)); return a > 0 && b > 0 ? b / a - 1 : null; }
     return p0[t] > 0 && p1[t] > 0 ? p1[t] / p0[t] - 1 : null; };
   // referência equivalente: mesmos pesos da carteira nos índices de cada segmento
-  const REF = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "IFIX", fundos: "CDI", intl: "IVVB11" };
+  const REF = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "IFIX", fundos: "CDI", intl: "IVVB11", bdrs: "BDRX" };
   let rs = 0, rw = 0;
   for (const [k, s] of Object.entries(cart.segmentos)) { const w = s.ativos.reduce((t, a) => t + a.peso, 0);
     const r = REF[k] === "CDI" ? cdi[mes] : bench(REF[k]); if (r == null || !Number.isFinite(r)) continue;

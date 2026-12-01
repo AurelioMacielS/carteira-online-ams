@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { contexto, gravarDados, dyFiiNoMes, cotaFundoEm, cdiPeriodo, ultimaCotaFundo } from "./dados_em.mjs";
+import { retornoBdr } from "./bdr_em.mjs";
 import { precoEm, retornoTotal } from "../motor/pit.mjs";
 import { metricas } from "../motor/metricas.mjs";
 
@@ -59,6 +60,7 @@ for (let i = 0; i < datas.length; i++) {
         const p0 = precoEm(ctx.painel[a.id], D), p1 = precoEm(ctx.painel[a.id], F);
         if (!(p0 > 0 && p1 > 0)) r = NaN;
         else if (k === "fiis") r = p1 / p0 - 1 + dyFiiNoMes(ctx, a.id, D.slice(0, 7), p0);
+        else if (k === "bdrs") r = retornoBdr(ctx, a.id, D, F);
         else r = retornoTotal(p0, p1, ctx.prov[a.id], D, F);
       }
       if (!Number.isFinite(r)) continue;

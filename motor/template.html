@@ -123,6 +123,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
         <li><strong>Sai</strong> quando cai para fora do top 10, some do ranking ou passa a ter 2+ alertas.</li>
         <li><strong>Troca por destaque</strong> só quando um novo ativo tem nota pelo menos 10 pontos acima do mais fraco da carteira. A margem evita trocas por oscilação pequena.</li>
         <li>Vaga aberta é preenchida pelo melhor ativo elegível do ranking. Cada troca fica registrada com o motivo.</li>
+        <li><strong>Exterior:</strong> o peso do exterior de cada perfil é dividido ao meio entre ETFs internacionais e BDRs de empresas (até 2 por setor). BDRs só a partir de nov/2020, quando foram liberados ao investidor comum (CVM); antes disso o exterior fica todo nos ETFs.</li>
       </ul></div>
     </div>
     <h3>Mudanças desta revisão</h3>
@@ -173,7 +174,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
 
   <section id="evidencia">
     <h2>Evidência de cada critério</h2>
-    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados com 2025. Recalibrar pela mesma regra só com 2012–2019 foi testado: rendeu mais antes de 2020, dentro da amostra (+199% x +170%), mas menos em 2020–2024, período fora da amostra para os dois (+52% x +59%); por isso os pesos atuais foram mantidos. No histórico longo, o período antes de 2020 serve de teste fora da amostra: ali a nota das ações grandes quase não ajudou (IC +0,003) e o valuation não ajudou (IC −0,003); baixa volatilidade, momento e saúde financeira foram os que mais ajudaram, e nas small caps a nota ajudou (IC +0,024). Depois de 2020, quase todos os grupos ajudaram.</p>
+    <p class="lead">Quanto cada critério previu o retorno do mês seguinte (IC: correlação entre a ordem pela nota e a ordem pelo retorno; 0 = nada, positivo = ajudou). Os pesos atuais foram calibrados com 2025. Recalibrar pela mesma regra só com 2012–2019 foi testado: rendeu mais antes de 2020, dentro da amostra (+199% x +170%), mas menos em 2020–2024, período fora da amostra para os dois (+61% x +75%); por isso os pesos atuais foram mantidos. No histórico longo, o período antes de 2020 serve de teste fora da amostra: ali a nota das ações grandes quase não ajudou (IC +0,003) e o valuation não ajudou (IC −0,003); baixa volatilidade, momento e saúde financeira foram os que mais ajudaram, e nas small caps a nota ajudou (IC +0,024). Depois de 2020, quase todos os grupos ajudaram.</p>
     <div class="tabs" id="evbtn" role="group" aria-label="Grupo de ativos"></div>
     <div class="tbl"><table id="evtab"></table></div>
     <p class="meta" id="evnota"></p>
@@ -198,7 +199,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
     <h3 id="vtit">Variantes testadas</h3>
     <div class="tbl"><table id="vsel"></table></div>
     <div class="tbl"><table id="valoc"></table></div>
-    <p class="crit">Resultado (jan/2012 a nov/2026, 179 meses): a regra ARCA (mínimo de 15% em renda fixa) segue adotada nos perfis. O rebalanceamento pelos aportes (AUVP) rendeu mais (+410% x +357%) e pagou cerca de metade do IR: é uma opção válida para quem faz aportes mensais. Ter 3 ativos por segmento em vez de 5 rendeu mais nos dois períodos (+408% x +357% depois de custos), com um pouco mais de risco; ainda não foi adotado, porque menos ativos concentra mais e o resultado precisa ser confirmado. O filtro estilo Bazin ficou praticamente empatado depois de custos (+363% x +357%, com mais giro) e o estilo Sardinha rendeu menos (+307%). Os pesos recalibrados com 2012–2019 renderam mais no total (+373%), mas só por causa do período usado para calibrar; em 2020–2026 renderam menos.</p>
+    <p class="crit">Resultado (jan/2012 a nov/2026, 179 meses): a regra ARCA (mínimo de 15% em renda fixa) segue adotada nos perfis. O rebalanceamento pelos aportes (AUVP) rendeu mais (+430% x +375%) e pagou cerca de metade do IR: é uma opção válida para quem faz aportes mensais. Ter 3 ativos por segmento em vez de 5 rendeu mais nos dois períodos (+420% x +375% depois de custos), com um pouco mais de risco; ainda não foi adotado, porque menos ativos concentra mais e o resultado precisa ser confirmado. O filtro estilo Bazin ficou praticamente empatado depois de custos (+382% x +375%, com mais giro) e o estilo Sardinha rendeu menos (+324%). Os pesos recalibrados com 2012–2019 renderam mais no total (+381%), mas só por causa do período usado para calibrar; em 2020–2026 renderam menos.</p>
     <p class="meta">Fontes: InfoMoney (método ARCA, 2021 e entrevista 2022), resumo do livro Me Poupe! (Voitto), AUVP (nosso processo), entrevista de Raul Sena (resumo de terceiros), Suno (guia de carteiras, preço-teto, Bazin), Rico (RICO11, carteira de dividendos), EQI (alocação recomendada out/2024). Cada pessoa ou casa pode ter critérios adicionais não públicos.</p>
   </section>
 
@@ -304,6 +305,7 @@ const notaCell = (n) => `<td class="n"><span class="bar" style="width:${Math.max
 const colsAcao = [["Ticker","papel","tk"],["Nota","nota","nota"],["Setor","setor","l"],["Selos (estilo Sardinha)","selos","selos"],["Teto Bazin","teto_bazin"],["Margem Bazin %","margem_bazin"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["F-Score","fscore"],["Altman Z''","altman"],["Dív.líq/EBITDA","dle"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
 const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","segmento","l"],["P/VP","pvp"],["DY 12m %","dy12"],["Vacância %","vacancia"],["Inadimpl. %","inadimplencia"],["Liq. R$ mi/dia","liq_mi"],["PL R$ mi","pl_mi"],["Vol. %","vol"],["Taxa % a.a.","taxa"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
 const colsFundo = [["Fundo","nome","l"],["Nota","nota","nota"],["Gestor","gestor","l"],["CNPJ","cnpj","l"],["Ret. 12m %","ret12"],["% CDI","pct_cdi"],["Vol. %","vol"],["Queda máx. %","mdd"],["Sharpe","sharpe"],["PL R$ mi","pl_mi"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
+const colsBdr = [["Ticker","papel","tk"],["Nota","nota","nota"],["Empresa","nome","l"],["Ticker EUA","ticker_us","l"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["Margem líq. %","mliq"],["Cresc. receita % a.a.","cresc5a"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
 const colsEtf = [["Ticker","ticker","tk"],["Nota","nota","nota"],["Índice","indice","l"],["Gestora","gestora","l"],["Taxa % a.a.","taxa"],["PL R$ mi","pl"],["Neg. R$ mi/dia","liq"],["Ret. 12m %","ret12"]];
 function table(cols, rows) {
   const h = `<tr><th>#</th>${cols.map(([t,,c]) => `<th class="${c === "l" || c === "al" ? "l" : ""}">${t}</th>`).join("")}</tr>`;
@@ -336,6 +338,8 @@ const TABS = [
     rows: (k) => k.startsWith("ETF: ") ? E[k.slice(5)].top.slice(0, 10) : D.fundos["Investimento no exterior"].top,
     cols: (k) => k.startsWith("ETF: ") ? colsEtf : colsFundo,
     univ: (k) => k.startsWith("ETF: ") ? `${E[k.slice(5)].elegiveis} de ${E[k.slice(5)].total} ETFs desse tipo passaram nos filtros. Liquidez: COTAHIST B3 ({{ETF_LIQ}}). Taxa e PL: base manual.` : `${D.fundos["Investimento no exterior"].n} fundos na categoria (CVM).` },
+  ...(D.bdrs ? [{ id: "bdrs", label: "BDRs (ações de fora)", crit: "Ações estrangeiras negociadas na B3 como BDR, com balanços oficiais entregues à SEC (EUA, 10-K/10-Q) e liquidez ≥ R$ 1 mi/dia. Mesma nota e mesmos pesos das ações brasileiras, comparando cada BDR com os do mesmo setor. P/L, P/VP e margens em dólar; liquidez, momento e volatilidade do próprio BDR, em reais.",
+    rows: () => D.bdrs.top, cols: colsBdr, univ: () => `Universo: ${D.bdrs.universo} BDRs de empresas que entregam 10-K à SEC. Preço lá fora e dividendos: Yahoo Finance (fonte não oficial). Empresas que só entregam 20-F (IFRS) ficam de fora.` }] : []),
 ];
 let cur = "acoes", sub = {};
 try { cur = localStorage.getItem("tab") || cur; } catch (e) {}

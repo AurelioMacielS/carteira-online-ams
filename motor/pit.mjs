@@ -20,12 +20,14 @@ export const ok = Number.isFinite;
 // ------------------------------------------------------------------ PREÇOS (COTAHIST)
 // Painel: ticker -> [{d:"YYYYMMDD", f:fechamento, v:volume R$, q:quantidade}] em ordem de data.
 // Guardado em cache/precos.json para não reler ~1 GB de texto a cada execução.
-const CODBDI = new Set(["02", "12", "14"]);          // lote-padrão, FII, ETF/certificados
+const CODBDI = new Set(["02", "12", "14", "34"]);    // lote-padrão, FII, ETF/certificados, BDR (código 34 desde nov/2022; antes vinham como 02)
 // Painel de preços: COTAHIST ajustado + índice IFIX oficial da B3 (dados/ifix.csv, coleta/indices.mjs) como a série "IFIX"
 export async function painelPrecos(op = {}) {
   const painel = await painelCotahist(op);
   const ifix = lerIfix();
   if (ifix.length) painel.IFIX = ifix;
+  const bdrx = lerIfix("dados/bdrx.csv");               // índice de BDRs da B3 (referência dos BDRs)
+  if (bdrx.length) painel.BDRX = bdrx;
   return painel;
 }
 export function lerIfix(arq = "dados/ifix.csv") {
@@ -36,7 +38,7 @@ export function lerIfix(arq = "dados/ifix.csv") {
 async function painelCotahist({ refazer = false } = {}) {
   // a assinatura inclui o Formulário de Referência (eventos societários oficiais): FRE novo refaz o ajuste dos preços
   const pastas = fs.existsSync(CACHE) ? fs.readdirSync(CACHE).filter((f) => /^(cotahist_(m)?\d{4,6}|fre_\d{4})$/.test(f)).map((f) => path.join(CACHE, f)) : [];
-  const assinatura = "ajuste-v2|" + pastas.map((p) => p + ":" + (fs.existsSync(path.join(p, ".ok")) ? fs.statSync(path.join(p, ".ok")).mtimeMs : 0)).sort().join("|");
+  const assinatura = "ajuste-v3|" + pastas.map((p) => p + ":" + (fs.existsSync(path.join(p, ".ok")) ? fs.statSync(path.join(p, ".ok")).mtimeMs : 0)).sort().join("|");
   const arq = path.join(CACHE, "precos.json");
   if (!refazer && fs.existsSync(arq)) {
     const j = JSON.parse(fs.readFileSync(arq, "utf8"));

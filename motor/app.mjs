@@ -16,7 +16,7 @@ const r4 = (x) => (x == null || !Number.isFinite(x) ? null : Math.round(x * 1e4)
 // carteira (pesos do perfil padrão; o app recalcula ao trocar de perfil)
 const carteira = Object.entries(C.segmentos).map(([k, s]) => ({ k, nome: s.nome, peso: s.peso,
   ativos: s.ativos.map((a) => ({ id: a.id, nome: a.nome, grupo: a.grupo, nota: r1(a.nota), situacao: a.situacao })) }));
-const perfis = PF ? Object.fromEntries(Object.entries(PF.perfis).filter(([k]) => k !== "iguais").map(([k, p]) => [k, { nome: p.nome, pesos: p.pesos_segmento,
+const perfis = PF ? Object.fromEntries(Object.entries(PF.perfis).filter(([k]) => k !== "iguais").map(([k, p]) => [k, { nome: p.nome, pesos: C.segmentos.bdrs && p.pesos_segmento.bdrs == null ? { ...p.pesos_segmento, intl: p.pesos_segmento.intl / 2, bdrs: p.pesos_segmento.intl / 2 } : p.pesos_segmento,
   vol: r4(p.volatilidade_hist), queda: r4(p.maior_queda) }])) : null;
 // respostas da pesquisa: top 10 por classe com 3 números-chave
 const ac = (l) => (l || []).slice(0, 10).map((x) => ({ t: x.papel, n: r1(x.nota), g: x.setor, a: x.alertas?.length || 0,
@@ -27,6 +27,7 @@ const pesquisa = [
   { id: "small", nome: "Small caps", itens: ac(R.small.top) },
   { id: "fiis", nome: "FIIs", itens: (R.fiis.top || []).slice(0, 10).map((x) => ({ t: x.papel, n: r1(x.nota), g: x.segmento, a: x.alertas?.length || 0,
     k: [["P/VP", x.pvp], ["DY", x.dy12, "%"], ["Vac.", x.vacancia, "%"]] })) },
+  ...(R.bdrs ? [{ id: "bdrs", nome: "BDRs (ações de fora)", itens: ac(R.bdrs.top).map((x, i) => ({ ...x, g: `${R.bdrs.top[i].ticker_us} · ${x.g}` })) }] : []),
   { id: "intl", nome: "Exterior (ETFs)", itens: (E["ações exterior"]?.top || []).slice(0, 10).map((x) => ({ t: x.ticker, n: r1(x.nota), g: x.indice, a: 0,
     k: [["Taxa", x.taxa, "%"], ["Liq. mi", x.liq], ["12m", x.ret12, "%"]] })) },
   { id: "rf", nome: "Renda fixa", itens: Object.values(R.tesouro || {}).map((x) => ({ t: x.nome, n: null, g: "Tesouro Direto", a: 0,

@@ -125,6 +125,26 @@ async function coletar(e) {
 }
 const todas = []; let falhas = [];
 for (const e of empresas) { const r = await coletar(e); todas.push(...r.out); if (r.falhou) falhas.push(e); await espera(300); }
+// BDRs (dados/bdr_mapa.csv): dividendos dos últimos ~12 meses em R$ por BDR, pela página de cada emissor na B3
+// (usados na rentabilidade mensal real; o backtest usa os dividendos da ação lá fora, que têm histórico longo)
+let nBdr = 0;
+if (fs.existsSync("dados/bdr_mapa.csv")) {
+  const porEmissor = {};
+  for (const l of fs.readFileSync("dados/bdr_mapa.csv", "utf8").trim().split(/\r?\n/).slice(1)) { const [bdr, e] = l.split(";"); (porEmissor[e] ||= []).push(bdr); }
+  for (const [e, ts] of Object.entries(porEmissor)) {
+    try {
+      const j = await get(`${API}/GetListedSupplementCompany/${q({ issuingCompany: e, language: "pt-br" })}`);
+      const x = Array.isArray(j) ? j[0] : j;
+      for (const r of x?.cashDividends || []) {
+        if (!/^BR[A-Z0-9]{4}BDR/.test(r.isinCode || r.assetIssued || "")) continue;
+        const data = (r.lastDatePrior || "").split("/").reverse().join("-"), valor = Number(String(r.rate).replace(/\./g, "").replace(",", "."));
+        if (data && valor > 0) for (const t of ts) { todas.push([t, data, valor, (r.label || "DIVIDENDO").trim()].join(";")); nBdr++; }
+      }
+    } catch { /* emissor sem página na B3 */ }
+    await espera(250);
+  }
+  console.log(`BDRs: ${nBdr} dividendos de ${Object.keys(porEmissor).length} emissores (B3, ~12 meses)`);
+}
 // FIIs: rendimentos dos últimos ~12 meses pela API de fundos da B3 (valor por cota e data com). Junta com o histórico já guardado.
 const fiis = [...new Set([...tickers].filter((t) => /11$/.test(t)))];
 const fiiTickers = new Set();

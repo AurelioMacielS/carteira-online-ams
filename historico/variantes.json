@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-01",
  "capital": 100000,
  "aporte": 2000,
  "periodos": [
@@ -12,116 +12,116 @@
    "id": "oficial",
    "nome": "Sistema atual",
    "r2025": 1.703627986165337,
-   "r2026": 1.0422996524748895,
+   "r2026": 1.2014083343404787,
    "total": {
-    "acumulado": 4.521618496566847,
-    "anualizado": 0.12136621652284663,
-    "volatilidade": 0.08914182854211733,
+    "acumulado": 4.951789181700536,
+    "anualizado": 0.12702014420718233,
+    "volatilidade": 0.0907530777957085,
     "maior_queda": -0.1621848082814178,
-    "sharpe": 0.2776116372329511
+    "sharpe": 0.32974675286370475
    },
-   "referencia": 3.31020465158585,
+   "referencia": 3.3592364922856905,
    "com_custos_ir": {
-    "acumulado": 3.568859619568002,
-    "final_liquido": 1245471.9701828002,
+    "acumulado": 3.751712224762513,
+    "final_liquido": 1295766.9773877172,
     "aportado": 456000,
-    "giro_anual": 5.523177144727314,
-    "ir_pago": 157442.5007986992,
-    "custos": 18583.595735579882
+    "giro_anual": 5.926253227216144,
+    "ir_pago": 172755.84512482552,
+    "custos": 20829.963584853933
    },
-   "n_ativos": 27
+   "n_ativos": 32
   },
   {
    "id": "sardinha",
    "nome": "Estilo Sardinha: sem estatais, lucro nos 5 anos, Dív.líq/EBITDA < 3",
    "r2025": 1.4580283233579419,
-   "r2026": 1.0686523745666348,
+   "r2026": 1.2295760838966268,
    "total": {
-    "acumulado": 4.084806127866452,
-    "anualizado": 0.11518778648748529,
-    "volatilidade": 0.0857252225643099,
+    "acumulado": 4.48036116329939,
+    "anualizado": 0.12080254141825564,
+    "volatilidade": 0.08736514362637406,
     "maior_queda": -0.15751124091357394,
-    "sharpe": 0.22098806092628423
+    "sharpe": 0.2760218457529072
    },
-   "referencia": 3.185213386650215,
+   "referencia": 3.23282335709409,
    "com_custos_ir": {
-    "acumulado": 3.068000222389049,
-    "final_liquido": 1204020.6970279326,
+    "acumulado": 3.235641958776543,
+    "final_liquido": 1253653.7688307653,
     "aportado": 456000,
-    "giro_anual": 5.104605077922071,
-    "ir_pago": 147559.40742642691,
-    "custos": 16445.23755092319
+    "giro_anual": 5.483882947349919,
+    "ir_pago": 162525.3294647834,
+    "custos": 18563.158009973977
    },
-   "n_ativos": 27
+   "n_ativos": 32
   },
   {
    "id": "bazin",
    "nome": "Estilo Bazin: ações e bancos com dividendo ≥ 6%",
    "r2025": 2.0264331563328555,
-   "r2026": 0.9543967609056234,
+   "r2026": 1.1080069380258943,
    "total": {
-    "acumulado": 4.914851157834318,
-    "anualizado": 0.12654987499663184,
-    "volatilidade": 0.08896082818135274,
+    "acumulado": 5.379742091021268,
+    "anualizado": 0.13227855485061468,
+    "volatilidade": 0.09026899640081817,
     "maior_queda": -0.154159081478901,
-    "sharpe": 0.3309027145426955
+    "sharpe": 0.38379963562798064
    },
-   "referencia": 3.319568782983846,
+   "referencia": 3.368445034974398,
    "com_custos_ir": {
-    "acumulado": 3.6292957511648973,
-    "final_liquido": 1239514.0038473515,
+    "acumulado": 3.8232055062239514,
+    "final_liquido": 1291589.2641861634,
     "aportado": 456000,
-    "giro_anual": 5.864662627112035,
-    "ir_pago": 156882.63551842445,
-    "custos": 19265.03944735322
+    "giro_anual": 6.277467958358099,
+    "ir_pago": 172622.0396388991,
+    "custos": 21544.479023049073
    },
-   "n_ativos": 27
+   "n_ativos": 32
   },
   {
    "id": "tres",
    "nome": "Menos ativos: 3 por segmento",
    "r2025": 1.866554650818836,
-   "r2026": 1.0979048885392357,
+   "r2026": 1.2598986546902298,
    "total": {
-    "acumulado": 5.013759015217714,
-    "anualizado": 0.12780301897718171,
-    "volatilidade": 0.09146154980640707,
+    "acumulado": 5.478122998981513,
+    "anualizado": 0.13344076515586445,
+    "volatilidade": 0.09162262256605375,
     "maior_queda": -0.1558295491405831,
-    "sharpe": 0.33664612788552345
+    "sharpe": 0.3906683673707056
    },
-   "referencia": 3.31020465158585,
+   "referencia": 3.3592364922856905,
    "com_custos_ir": {
-    "acumulado": 4.078499812454536,
-    "final_liquido": 1330729.5551024976,
+    "acumulado": 4.202840410720006,
+    "final_liquido": 1367398.1715798983,
     "aportado": 456000,
-    "giro_anual": 5.800186938693747,
-    "ir_pago": 168271.18586753783,
-    "custos": 19223.171910333644
+    "giro_anual": 6.1910592434569365,
+    "ir_pago": 183505.96557790748,
+    "custos": 21528.044883004783
    },
-   "n_ativos": 17
+   "n_ativos": 20
   },
   {
    "id": "pesos1219",
    "nome": "Pesos recalibrados só com 2012–2019 (regra da Fase 2)",
    "r2025": 1.9880903335532984,
-   "r2026": 0.9683532638338546,
+   "r2026": 1.0630768234524197,
    "total": {
-    "acumulado": 4.881617360680022,
-    "anualizado": 0.12612441795724938,
-    "volatilidade": 0.0867514007572737,
+    "acumulado": 5.16465991353602,
+    "anualizado": 0.12967833917556382,
+    "volatilidade": 0.08772611381268294,
     "maior_queda": -0.15627089130011151,
-    "sharpe": 0.33218761187214396
+    "sharpe": 0.36506007630301496
    },
-   "referencia": 3.31020465158585,
+   "referencia": 3.3592364922856905,
    "com_custos_ir": {
-    "acumulado": 3.7287159867984565,
-    "final_liquido": 1249692.2217112288,
+    "acumulado": 3.808562664418168,
+    "final_liquido": 1275036.0840803294,
     "aportado": 456000,
-    "giro_anual": 5.518303819541753,
-    "ir_pago": 160910.36301253128,
-    "custos": 18230.34511039272
+    "giro_anual": 5.833089007584148,
+    "ir_pago": 173450.0917286282,
+    "custos": 20113.196631619423
    },
-   "n_ativos": 27
+   "n_ativos": 32
   }
  ],
  "alocacao": [
@@ -129,71 +129,71 @@
    "id": "moderado_rebal",
    "nome": "Moderado · rebalanceia vendendo e comprando (atual)",
    "r2025": 1.6184655186461852,
-   "r2026": 0.7448614797609487,
-   "acumulado": 3.568859619568002,
-   "volatilidade": 0.08849692307743597,
+   "r2026": 0.8146934496274267,
+   "acumulado": 3.751712224762513,
+   "volatilidade": 0.09022180002767576,
    "maior_queda": -0.15945127798302372,
-   "final_liquido": 1245471.9701828002,
+   "final_liquido": 1295766.9773877172,
    "aportado": 456000,
-   "giro_anual": 5.523177144727314,
-   "ir_pago": 157442.5007986992,
-   "custos": 18583.595735579882
+   "giro_anual": 5.926253227216144,
+   "ir_pago": 172755.84512482552,
+   "custos": 20829.963584853933
   },
   {
    "id": "moderado_aportes",
    "nome": "Moderado · estilo AUVP: rebalanceia só com aportes",
    "r2025": 1.6338667696990008,
-   "r2026": 0.9372873996706321,
-   "acumulado": 4.102556905349065,
-   "volatilidade": 0.08973716807786894,
+   "r2026": 1.011573571310195,
+   "acumulado": 4.29821678427867,
+   "volatilidade": 0.08989343847823428,
    "maior_queda": -0.1512068420979208,
-   "final_liquido": 1305147.7344480318,
+   "final_liquido": 1354351.8654530807,
    "aportado": 456000,
-   "giro_anual": 3.325684121219289,
-   "ir_pago": 87651.512212302,
-   "custos": 11022.01214691919
+   "giro_anual": 3.606768597289051,
+   "ir_pago": 96552.23832918651,
+   "custos": 12394.09467548321
   },
   {
    "id": "arrojado",
    "nome": "Arrojado (0% em renda fixa)",
    "r2025": 1.78536916158974,
-   "r2026": 0.7386841049833037,
-   "acumulado": 3.8428770877667517,
-   "volatilidade": 0.10787744511825724,
+   "r2026": 0.8211077260718538,
+   "acumulado": 4.072457300133352,
+   "volatilidade": 0.10982916710470321,
    "maior_queda": -0.18408486793634082,
-   "final_liquido": 1292675.4406746293,
+   "final_liquido": 1354385.852627615,
    "aportado": 456000,
-   "giro_anual": 5.474156072587401,
-   "ir_pago": 163416.63173814846,
-   "custos": 22936.04563656958
+   "giro_anual": 5.96621588157588,
+   "ir_pago": 182286.4475174522,
+   "custos": 25821.223541165396
   },
   {
    "id": "arrojado_arca15",
    "nome": "Arrojado com mínimo de 15% em caixa (regra ARCA)",
    "r2025": 1.75344348259401,
-   "r2026": 0.73998366393987,
-   "acumulado": 3.7909466792952884,
-   "volatilidade": 0.10432144034074811,
+   "r2026": 0.8202544843113435,
+   "acumulado": 4.011967846489587,
+   "volatilidade": 0.10623784831203974,
    "maior_queda": -0.1798292769384804,
-   "final_liquido": 1284093.3469765352,
+   "final_liquido": 1343760.501545716,
    "aportado": 456000,
-   "giro_anual": 5.48203086061513,
-   "ir_pago": 162455.07552953518,
-   "custos": 22145.287127965046
+   "giro_anual": 5.958300318413836,
+   "ir_pago": 180690.98848222685,
+   "custos": 24913.129748127034
   },
   {
    "id": "arca25",
    "nome": "ARCA puro: 25% ações, 25% FIIs, 25% caixa, 25% exterior",
    "r2025": 1.7351371329660017,
-   "r2026": 0.7399577350208377,
-   "acumulado": 3.7590230108469083,
-   "volatilidade": 0.0831509376574503,
+   "r2026": 0.8217507854534414,
+   "acumulado": 3.982738220303684,
+   "volatilidade": 0.08481992367281554,
    "maior_queda": -0.1286105721259827,
-   "final_liquido": 1288346.1554409375,
+   "final_liquido": 1349537.6696354307,
    "aportado": 456000,
-   "giro_anual": 5.241181542049573,
-   "ir_pago": 163829.4923847734,
-   "custos": 14092.624398865362
+   "giro_anual": 5.715929504414392,
+   "ir_pago": 182613.1999901799,
+   "custos": 16677.301565195517
   }
  ]
 }

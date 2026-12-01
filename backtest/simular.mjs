@@ -13,9 +13,11 @@
 import fs from "node:fs";
 import { precoEm, retornoTotal } from "../motor/pit.mjs";
 import { metricas } from "../motor/metricas.mjs";
+import { retornoBdr } from "./bdr_em.mjs";
 
-const CUSTO = { acoes: 0.0003 + 0.0005, bancos: 0.0003 + 0.0005, small: 0.0003 + 0.0015, fiis: 0.0003 + 0.0010, intl: 0.0003 + 0.0005, fundos: 0 };
-const CATEGORIA_IR = { acoes: "acoes", bancos: "acoes", small: "acoes", intl: "etf", fiis: "fii", fundos: "fundo" };
+const CUSTO = { acoes: 0.0003 + 0.0005, bancos: 0.0003 + 0.0005, small: 0.0003 + 0.0015, fiis: 0.0003 + 0.0010, intl: 0.0003 + 0.0005, bdrs: 0.0003 + 0.0010, fundos: 0 };
+// BDR: 15% sobre o ganho, sem a isenção de R$ 20 mil (como ETF); dividendos já líquidos dos 30% retidos nos EUA
+const CATEGORIA_IR = { acoes: "acoes", bancos: "acoes", small: "acoes", intl: "etf", bdrs: "etf", fiis: "fii", fundos: "fundo" };
 const ALIQ = { acoes: 0.15, etf: 0.15, fii: 0.20, fundo: 0.15 };
 export const aliquotaJcp = (dataCom) => (dataCom >= "2026-01-01" ? 0.175 : 0.15);
 export const tabelaRegressiva = (meses) => (meses <= 6 ? 0.225 : meses <= 12 ? 0.20 : meses <= 24 ? 0.175 : 0.15);
@@ -25,6 +27,8 @@ export const irJcp = (lista, D, F, p0) => (p0 > 0 ? (lista || []).reduce((s, [d,
 // IR de renda fixa no resgate de uma fração: alíquota regressiva sobre o ganho econômico, menos o come-cotas já pago
 const irRendaFixa = (p, frac, meses) => Math.max(0, tabelaRegressiva(meses) * frac * (p.valor + p.ccPago - p.base) - frac * p.ccPago);
 
+// pesos de um perfil com BDRs: o exterior é dividido ao meio entre ETFs e BDRs (mesma regra de motor/carteira.mjs)
+export const pesosComBdrs = (p, meses) => (p && p.bdrs == null && meses.some((m) => m.cart.segmentos.bdrs) ? { ...p, intl: (p.intl || 0) / 2, bdrs: (p.intl || 0) / 2 } : p);
 export function carregarCarteiras(dir = "historico/backtest", arq = "historico/backtest.json") {
   const bt = JSON.parse(fs.readFileSync(arq, "utf8"));
   return bt.meses.map((m) => ({ ...m, cart: JSON.parse(fs.readFileSync(`${dir}/carteira_${m.mes}.json`, "utf8")) }));
@@ -39,6 +43,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
       const a = cotaFundoEm(ctx, id, D), b = cotaFundoEm(ctx, id, F); return a > 0 && b > 0 ? b / a - 1 : NaN; }
     const p0 = precoEm(ctx.painel[id], D), p1 = precoEm(ctx.painel[id], F);
     if (k === "fiis") return p0 > 0 && p1 > 0 ? p1 / p0 - 1 + dyFiiNoMes(ctx, id, D.slice(0, 7), p0) : NaN;
+    if (k === "bdrs") return retornoBdr(ctx, id, D, F);
     return retornoTotal(p0, p1, ctx.prov[id], D, F);
   };
   let pos = {};                      // id -> {k, valor, base}
@@ -64,13 +69,15 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     if (i > 0 && aporte > 0) { caixa += aporte; aportado += aporte; }
     const vAntes = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0) || capital;   // valor antes de operar (custos e IR entram no mês)
     // 1) rebalanceia no início do período (D) se for mês de revisão
+    // mês sem BDRs na carteira (antes de nov/2020 ou sem BDR elegível): a parte dos BDRs volta para os ETFs, como em motor/carteira.mjs
+    const pesoPerfil = (k, seg) => k === "intl" && !seg.bdrs?.ativos.length ? (pesosSeg.intl ?? 0) + (pesosSeg.bdrs ?? 0) : pesosSeg[k] ?? 0;
     if (i % freq === 0) {
       const total = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
       const seg = m.cart.segmentos;
-      const somaPesos = Object.keys(seg).reduce((s, k) => s + (seg[k].ativos.length ? (pesosSeg ? pesosSeg[k] ?? 0 : seg[k].peso) : 0), 0) || 1;
+      const somaPesos = Object.keys(seg).reduce((s, k) => s + (seg[k].ativos.length ? (pesosSeg ? pesoPerfil(k, seg) : seg[k].peso) : 0), 0) || 1;
       const alvo = {};
       alvoPesos = {};
-      for (const [k, s] of Object.entries(seg)) { const ws = (pesosSeg ? pesosSeg[k] ?? 0 : s.peso) / somaPesos;
+      for (const [k, s] of Object.entries(seg)) { const ws = (pesosSeg ? pesoPerfil(k, seg) : s.peso) / somaPesos;
         for (const a of s.ativos) { alvo[a.id] = { k, valor: total * ws / s.ativos.length }; alvoPesos[a.id] = { k, w: ws / s.ativos.length }; } }
       const venda = (id, p) => (modo === "aportes" ? (alvo[id] ? 0 : p.valor) : p.valor - (alvo[id]?.valor ?? 0));
       const vendasAcoes = Object.entries(pos).filter(([, p]) => CATEGORIA_IR[p.k] === "acoes").reduce((s, [id, p]) => s + Math.max(0, venda(id, p)), 0);
@@ -140,7 +147,7 @@ if (process.argv[1]?.endsWith("simular.mjs")) {
     ["Com custos e IR · rebalanceamento mensal", { freq: 1 }],
     ["Com custos e IR · trimestral", { freq: 3 }],
     ["Com custos e IR · semestral", { freq: 6 }],
-    ...Object.entries(perfis).map(([k, p]) => [`Perfil ${p.nome} · trimestral, com custos e IR`, { freq: 3, pesosSeg: p.pesos_segmento }]),
+    ...Object.entries(perfis).map(([k, p]) => [`Perfil ${p.nome} · trimestral, com custos e IR`, { freq: 3, pesosSeg: pesosComBdrs(p.pesos_segmento, meses) }]),
   ];
   const out = [];
   for (const [nome, op] of cenarios) {

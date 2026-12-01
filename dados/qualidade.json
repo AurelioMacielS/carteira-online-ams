@@ -1,5 +1,5 @@
 {
- "data": "2026-11-30",
+ "data": "2026-12-01",
  "ok": true,
  "criticos": [],
  "avisos": [
@@ -13,7 +13,7 @@
  "checks": {
   "acoes.linhas": 338,
   "fiis.linhas": 347,
-  "negociacao.linhas": 1041,
+  "negociacao.linhas": 1807,
   "fundamentos.linhas": 325,
   "acoes.pvp": {
    "avaliados": 161,

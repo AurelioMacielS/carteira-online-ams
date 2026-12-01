@@ -160,7 +160,7 @@ const mesBR = (m) => { const n = ["jan","fev","mar","abr","mai","jun","jul","ago
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 const lido = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
-const CORES = { acoes: "#0f6b4f", bancos: "#2f9e7a", small: "#7cc4a2", fiis: "#d39b34", intl: "#4f7cc2", fundos: "#8b9a91" };
+const CORES = { acoes: "#0f6b4f", bancos: "#2f9e7a", small: "#7cc4a2", fiis: "#d39b34", intl: "#4f7cc2", bdrs: "#8a6fd1", fundos: "#8b9a91" };
 const SIGLA = { acoes: "AÇ", bancos: "BC", small: "SC", fiis: "FII", intl: "EXT", fundos: "RF" };
 let A = null, perfil = lido("perfil"), classe = lido("classe") || "acoes", periodo = lido("periodo") || "tudo";
 let series = { c: true, r: true, i: true, f: false, d: true };
@@ -293,7 +293,7 @@ fetch("app.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {
   viewHero(); viewCarteira(); viewPesquisa(); viewGrafico(); ir(lido("aba") || "carteira");
 }).catch(() => { $("#hero").innerHTML = '<div class="lbl">Sem conexão e sem dados guardados ainda.</div>'; });
 // ---------------- instalação (PWA)
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612010127").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612011902").catch(() => {});
 let pedido = null;
 window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); pedido = e; $("#instalar").style.display = "block"; });
 $("#instalar").onclick = async () => { if (!pedido) return; pedido.prompt(); await pedido.userChoice; pedido = null; $("#instalar").style.display = "none"; };

@@ -160,7 +160,7 @@ const mesBR = (m) => { const n = ["jan","fev","mar","abr","mai","jun","jul","ago
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 const lido = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
-const CORES = { acoes: "#0f6b4f", bancos: "#2f9e7a", small: "#7cc4a2", fiis: "#d39b34", intl: "#4f7cc2", fundos: "#8b9a91" };
+const CORES = { acoes: "#0f6b4f", bancos: "#2f9e7a", small: "#7cc4a2", fiis: "#d39b34", intl: "#4f7cc2", bdrs: "#8a6fd1", fundos: "#8b9a91" };
 const SIGLA = { acoes: "AÇ", bancos: "BC", small: "SC", fiis: "FII", intl: "EXT", fundos: "RF" };
 let A = null, perfil = lido("perfil"), classe = lido("classe") || "acoes", periodo = lido("periodo") || "tudo";
 let series = { c: true, r: true, i: true, f: false, d: true };

@@ -7,6 +7,12 @@ const R = JSON.parse(fs.readFileSync(resF, "utf8"));
 const E = JSON.parse(fs.readFileSync(etfF, "utf8"));
 const anterior = antF && fs.existsSync(antF) ? JSON.parse(fs.readFileSync(antF, "utf8")) : null;
 
+// BDRs (ações estrangeiras) fazem parte da classe "exterior" dos perfis: o peso do exterior é dividido ao meio entre ETFs e BDRs.
+// Sem BDRs no ranking (ou SEM_BDRS=1), o exterior fica todo com os ETFs, como antes.
+function comBdrs(p) {
+  if (p.bdrs != null || !R.bdrs?.lista?.length || process.env.SEM_BDRS === "1") return p;
+  return { ...p, intl: (p.intl || 0) / 2, bdrs: (p.intl || 0) / 2 };
+}
 // ---------------------------------------------------------------- REGRAS (ajuste aqui)
 export const REGRAS = {
   max_por_segmento: Number(process.env.MAX_SEG) || 5,
@@ -26,7 +32,7 @@ export const REGRAS = {
   // PERFIL=conservador|moderado|arrojado|iguais escolhe outro perfil; PERFIL=nenhum força pesos iguais (usado nos testes)
   pesos_segmento: (() => { try { if (process.env.PERFIL === "nenhum") throw 0;
     const p = JSON.parse(fs.readFileSync(new URL("../config/perfis.json", import.meta.url), "utf8"));
-    return p.perfis[process.env.PERFIL || p.padrao].pesos_segmento; } catch { return { acoes: 1, bancos: 1, small: 1, fiis: 1, fundos: 1, intl: 1 }; } })(),
+    return comBdrs(p.perfis[process.env.PERFIL || p.padrao].pesos_segmento); } catch { return comBdrs({ acoes: 1, bancos: 1, small: 1, fiis: 1, fundos: 1, intl: 1 }); } })(),
 };
 const ALERTA_FUNDO_BLOQUEIA = /público restrito|poucos cotistas|comportamento de renda fixa/;
 const familiaEtf = (i) => /S&P ?500/i.test(i) ? "S&P 500" : /Nasdaq-100/i.test(i) ? "Nasdaq-100"
@@ -44,6 +50,7 @@ const SEG = {
   // lista preenchida abaixo (depende de elegivel)
   fundos: { nome: "Renda fixa (Tesouro e fundos)", lista: [], id: (r) => r.cnpj, grupo: (r) => r.categoria, maxGrupo: 1, ordenar: false },
   intl:   { nome: "Internacionais (ETFs)", lista: E["ações exterior"].top, id: (r) => r.ticker, grupo: (r) => familiaEtf(r.indice), maxGrupo: 1 },
+  ...(REGRAS.pesos_segmento.bdrs ? { bdrs: { nome: "Ações internacionais (BDRs)", lista: R.bdrs.lista, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 2 } } : {}),
 };
 
 // Renda fixa (Fase 3): Tesouro Selic sempre (âncora); em cada categoria, o melhor fundo só entra se rendeu em 12 meses

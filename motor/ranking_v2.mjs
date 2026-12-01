@@ -165,6 +165,12 @@ notaAcoes(sc, true);
 const listaSmall = sc.filter((r) => !r.fin && passaSardinha(r)).sort((a, b) => b.nota - a.nota).map(linhaAcao);
 const topSmall = listaSmall.slice(0, 10);
 
+// BDRs (ações estrangeiras na B3, balanços da SEC): mesma nota das ações, comparadas entre si por setor; liquidez mínima R$ 1 mi/dia
+const temBdrs = fs.existsSync(path.join(dir, "bdrs.csv"));
+const { d: bdrs, excl: bdrExcl } = temBdrs ? prepAcoes(readCsv("bdrs.csv"), 1e6) : { d: [], excl: {} };
+notaAcoes(bdrs);
+const listaBdrs = bdrs.sort((a, b) => b.nota - a.nota).map((r) => ({ ...linhaAcao(r), ticker_us: r.ticker_us, nome: r.nome }));
+
 // ------------------------------------------------------------------ FIIs
 const SEG = { "Papéis": "Papel (CRI)", "Imóveis Industriais e Logísticos": "Logística", "Lajes Corporativas": "Lajes corporativas",
   "Shoppings": "Shoppings", "Misto": "Híbrido/renda urbana", "Imóveis Comerciais - Outros": "Híbrido/renda urbana", "Varejo": "Híbrido/renda urbana",
@@ -247,6 +253,7 @@ fs.writeFileSync(outFile, JSON.stringify({
   cdi12: fj.cdi12, tesouro: fs.existsSync(path.join(dir, "tesouro.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "tesouro.json"), "utf8")).titulos : null, acoes: { universo: acoes.length, excluidas: excl, top: topAcoes, financeiras: topFin, lista: listaAcoes, lista_fin: listaFin },
   small: { criterio: smll ? `carteira SMLL B3 (${smll.size} tickers)` : "valor de mercado < R$ 10 bi (proxy)", universo: sc.length, top: topSmall, lista: listaSmall },
   fiis: { universo: f.length, excluidos: fExcl, top: topFiis, lista: [...f].sort((a, b) => b.nota - a.nota).map(linhaFii), segmentos: fiisPorSeg }, fundos,
+  ...(temBdrs ? { bdrs: { universo: bdrs.length, excluidas: bdrExcl, top: listaBdrs.slice(0, 10), lista: listaBdrs } } : {}),
   ...(COMPLETA ? { todas: {
     acoes: acoes.map((r) => ({ papel: r.papel, fin: r.fin, base: r.base, nota: r2(r.nota), alertas: r.alertas.length, sub: r.sub })),
     small: sc.filter((r) => !r.fin).map((r) => ({ papel: r.papel, base: r.base, nota: r2(r.nota), alertas: r.alertas.length, sub: r.sub })),
@@ -257,3 +264,4 @@ console.log("acoes", acoes.length, "small", sc.length, "fiis", f.length);
 console.log("TOP ações:", topAcoes.map((r) => `${r.papel} ${r.nota}`).join(", "));
 console.log("TOP small:", topSmall.map((r) => `${r.papel} ${r.nota} (${r.mcap_bi}bi)`).join(", "));
 console.log("TOP FIIs:", topFiis.map((r) => `${r.papel} ${r.nota}`).join(", "));
+if (temBdrs) console.log("TOP BDRs:", listaBdrs.slice(0, 10).map((r) => `${r.papel} ${r.nota}`).join(", "), `(${bdrs.length} no universo)`);
