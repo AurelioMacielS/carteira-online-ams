@@ -120,5 +120,5 @@ if (process.argv[1]?.endsWith("simular.mjs")) {
     const p = (x) => ((x * 100).toFixed(1) + "%").padStart(7);
     console.log(`${nome.padEnd(52)} acum ${p(r.metricas.carteira.acumulado)} | líquido de IR latente ${p(r.final_liquido / 100000 - 1)} | custos R$ ${r.custos.toFixed(0).padStart(5)} | IR pago R$ ${r.ir_pago.toFixed(0).padStart(5)} | giro ${(r.giro_anual * 100).toFixed(0)}%/ano`);
   }
-  fs.writeFileSync("historico/simulacoes.json", JSON.stringify({ gerado_em: new Date().toISOString().slice(0, 10), capital: 100000, cenarios: out }, null, 1));
+  fs.writeFileSync("historico/simulacoes.json", JSON.stringify({ gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), capital: 100000, cenarios: out }, null, 1));
 }

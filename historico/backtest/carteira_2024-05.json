@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,17 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 73.6,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 9.71
-    },
-    {
      "id": "MILS3",
      "nome": "MILS3",
      "grupo": "Diversos",
@@ -57,8 +46,8 @@
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 74.25,
-     "posicao": 6,
+     "nota": 73.09,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -71,7 +60,7 @@
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 75.74,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -82,11 +71,22 @@
      "nome": "LAVV3",
      "grupo": "Construção Civil",
      "nota": 72.88,
-     "posicao": 8,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 8.71
+    },
+    {
+     "id": "SOJA3",
+     "nome": "SOJA3",
+     "grupo": "Agropecuária",
+     "nota": 66.71,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 18.19
     }
    ]
   },
@@ -104,6 +104,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 9.56
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 77.86,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 12.6
     },
     {
      "id": "BBAS3",
@@ -130,17 +141,6 @@
      "preco": 32.2
     },
     {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 77.86,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 12.6
-    },
-    {
      "id": "CIEL3",
      "nome": "CIEL3",
      "grupo": "Serviços Financeiros",
@@ -159,6 +159,17 @@
    "nome": "Small caps",
    "peso": 12.9,
    "ativos": [
+    {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 81.22,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 9.71
+    },
     {
      "id": "TGMA3",
      "nome": "TGMA3",
@@ -204,17 +215,6 @@
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 35.22
-    },
-    {
-     "id": "RANI3",
-     "nome": "RANI3",
-     "grupo": "Madeira e Papel",
-     "nota": 66.73,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 9.01
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,33 +32,22 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 81.76,
-     "posicao": 2,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 84.06,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 41.46
-    },
-    {
-     "id": "MGLU3",
-     "nome": "MGLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 67.98,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 139.5
+     "preco": 30.57
     },
     {
      "id": "TRPL4",
      "nome": "TRPL4",
      "grupo": "Energia Elétrica",
-     "nota": 69.28,
-     "posicao": 10,
+     "nota": 77.76,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -69,22 +58,33 @@
      "nome": "TEND3",
      "grupo": "Construção Civil",
      "nota": 71.61,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 35.78
     },
     {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 72.88,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 18.828058
+    },
+    {
      "id": "BRAP4",
      "nome": "BRAP4",
      "grupo": "Mineração",
      "nota": 73.88,
-     "posicao": 4,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 37.01
+     "preco": 32.767365
     }
    ]
   },
@@ -96,19 +96,19 @@
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 70,
-     "posicao": 4,
+     "nota": 72.86,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 12.86
+     "preco": 11.149213
     },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
      "nota": 70.71,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -137,15 +137,15 @@
      "preco": 34.78
     },
     {
-     "id": "PSSA3",
-     "nome": "PSSA3",
+     "id": "WIZS3",
+     "nome": "WIZS3",
      "grupo": "Previdência e Seguros",
-     "nota": 58.75,
-     "posicao": 6,
+     "nota": 68.13,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 33.065
+     "preco": 15.62
     }
    ]
   },
@@ -154,15 +154,26 @@
    "peso": 12.9,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 79.46,
-     "posicao": 1,
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 77.46,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 30.57
+     "preco": 38.48
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 76.62,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 41.46
     },
     {
      "id": "LEVE3",
@@ -176,37 +187,26 @@
      "preco": 31.1
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 65.66,
-     "posicao": 12,
+     "id": "LCAM3",
+     "nome": "LCAM3",
+     "grupo": "Transporte",
+     "nota": 68.28,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 30.96
+     "preco": 23.61
     },
     {
      "id": "FESA4",
      "nome": "FESA4",
      "grupo": "Siderurgia e Metalurgia",
      "nota": 71.4,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 4.875
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 71.72,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 22.78
     }
    ]
   },
@@ -318,7 +318,7 @@
   {
    "segmento": "Bancos e seguros",
    "tipo": "entra",
-   "ativo": "PSSA3",
+   "ativo": "WIZS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,45 +32,45 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 76.87,
-     "posicao": 4,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 76.44,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 26
+    },
+    {
+     "id": "SAPR11",
+     "nome": "SAPR11",
+     "grupo": "Água e Saneamento",
+     "nota": 75.63,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 48.69
+     "preco": 24.67
     },
     {
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
      "nota": 74.62,
-     "posicao": 7,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 26.9
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 82.75,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 44.3
-    },
-    {
      "id": "QGEP3",
      "nome": "QGEP3",
      "grupo": "Petróleo e Gás",
-     "nota": 84.66,
+     "nota": 95.26,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
@@ -78,17 +78,15 @@
      "preco": 12.05
     },
     {
-     "id": "SAPR11",
-     "nome": "SAPR11",
-     "grupo": "Água e Saneamento",
-     "nota": 75.63,
-     "posicao": 5,
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 81.44,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 24.67
+     "alertas": [],
+     "preco": 26.785715
     }
    ]
   },
@@ -96,17 +94,6 @@
    "nome": "Bancos e seguros",
    "peso": 7.9,
    "ativos": [
-    {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 52.5,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 31.06
-    },
     {
      "id": "ITSA4",
      "nome": "ITSA4",
@@ -118,14 +105,14 @@
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 13.5
+     "preco": 11.704072
     },
     {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
      "nota": 82.5,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -141,6 +128,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 11.94
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 52.5,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 31.06
     },
     {
      "id": "ABCB4",
@@ -173,48 +171,48 @@
      "preco": 11.39
     },
     {
-     "id": "HAPV3",
-     "nome": "HAPV3",
-     "grupo": "Saúde",
-     "nota": 74.66,
-     "posicao": 2,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 83.89,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 102.72
+     "preco": 18.307352
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 65.78,
-     "posicao": 12,
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.63,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 9.14
-    },
-    {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 71.9,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 5.765
+     "preco": 44.7
     },
     {
      "id": "ESTC3",
      "nome": "ESTC3",
      "grupo": "Diversos",
-     "nota": 64.84,
-     "posicao": 16,
+     "nota": 75.7,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 31.1
+    },
+    {
+     "id": "HAPV3",
+     "nome": "HAPV3",
+     "grupo": "Saúde",
+     "nota": 70.32,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 102.72
     }
    ]
   },

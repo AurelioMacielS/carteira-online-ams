@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -43,15 +43,17 @@
      "preco": 4.63
     },
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 63.77,
-     "posicao": 19,
+     "id": "AZZA3",
+     "nome": "AZZA3",
+     "grupo": "Comércio (varejo)",
+     "nota": 40.41,
+     "posicao": 76,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [],
-     "preco": 10.9
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 14.86
     },
     {
      "id": "PETR4",
@@ -181,8 +183,8 @@
      "id": "EUCA4",
      "nome": "EUCA4",
      "grupo": "Madeira e Papel",
-     "nota": 55.89,
-     "posicao": 33,
+     "nota": 54.08,
+     "posicao": 36,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,39 +32,26 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 63.97,
-     "posicao": 6,
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 64.31,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.8,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 34.9
+     "alertas": [],
+     "preco": 21.875
     },
     {
      "id": "RAPT4",
      "nome": "RAPT4",
      "grupo": "Material de Transporte",
      "nota": 67.62,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 10.1
-    },
-    {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 66.74,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 21.05
+     "preco": 8.08
     },
     {
      "id": "PETR4",
@@ -78,11 +65,22 @@
      "preco": 21.29
     },
     {
+     "id": "EVEN3",
+     "nome": "EVEN3",
+     "grupo": "Construção Civil",
+     "nota": 57,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 7.13
+    },
+    {
      "id": "CPLE6",
      "nome": "CPLE6",
      "grupo": "Energia Elétrica",
-     "nota": 65.38,
-     "posicao": 5,
+     "nota": 56.29,
+     "posicao": 22,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
@@ -98,40 +96,40 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 40,
-     "posicao": 5,
+     "nota": 50,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 15.6
+     "preco": 10.483648
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 55.71,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 4.877171
     },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 33.57,
-     "posicao": 7,
+     "nota": 27.86,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
      "preco": 9.395
     },
     {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 61.43,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 9.06
-    },
-    {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 85.71,
+     "nota": 82.86,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
@@ -142,12 +140,12 @@
      "id": "BBDC4",
      "nome": "BBDC4",
      "grupo": "Bancos",
-     "nota": 43.57,
-     "posicao": 4,
+     "nota": 40.71,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 30.63
+     "preco": 10.991564
     }
    ]
   },
@@ -160,18 +158,29 @@
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 64.25,
-     "posicao": 8,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 55.89
+     "preco": 18.63
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 66.61,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 41.3
     },
     {
      "id": "ETER3",
      "nome": "ETER3",
      "grupo": "Construção e Engenharia",
      "nota": 69.64,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -182,7 +191,7 @@
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
      "nota": 71.12,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -192,23 +201,12 @@
      "id": "FLRY3",
      "nome": "FLRY3",
      "grupo": "Saúde",
-     "nota": 49.07,
-     "posicao": 27,
+     "nota": 45.46,
+     "posicao": 29,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 24.56
-    },
-    {
-     "id": "VLID3",
-     "nome": "VLID3",
-     "grupo": "Serviços Diversos",
-     "nota": 68.53,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 29.76
+     "preco": 12.28
     }
    ]
   },

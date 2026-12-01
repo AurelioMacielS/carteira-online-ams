@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,11 +32,24 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 64.21,
+     "posicao": 21,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 24.43
+    },
+    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 82.65,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -54,33 +67,22 @@
      "preco": 11.1
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 74.32,
-     "posicao": 7,
+     "id": "BOAS3",
+     "nome": "BOAS3",
+     "grupo": "Tecnologia",
+     "nota": 80.17,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 39.43
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 83.79,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 43.97
+     "preco": 5.16
     },
     {
      "id": "LOGG3",
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
      "nota": 71.05,
-     "posicao": 11,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -93,26 +95,26 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 72.5,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 23.04
-    },
-    {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
      "nota": 88.75,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 9.121374
+    },
+    {
+     "id": "WIZS3",
+     "nome": "WIZS3",
+     "grupo": "Previdência e Seguros",
+     "nota": 93.75,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 10.02
+     "preco": 7.21
     },
     {
      "id": "B3SA3",
@@ -126,15 +128,15 @@
      "preco": 14.58
     },
     {
-     "id": "WIZS3",
-     "nome": "WIZS3",
+     "id": "BBSE3",
+     "nome": "BBSE3",
      "grupo": "Previdência e Seguros",
-     "nota": 76.25,
-     "posicao": 2,
+     "nota": 67.5,
+     "posicao": 3,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 7.21
+     "preco": 23.04
     },
     {
      "id": "SANB11",
@@ -157,8 +159,8 @@
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 75.84,
-     "posicao": 4,
+     "nota": 75.12,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -168,25 +170,14 @@
      "id": "UNIP6",
      "nome": "UNIP6",
      "grupo": "Químicos",
-     "nota": 65.9,
-     "posicao": 17,
+     "nota": 64.35,
+     "posicao": 23,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
       "DY > 15%: provável dividendo extraordinário"
      ],
-     "preco": 94.95
-    },
-    {
-     "id": "ALUP11",
-     "nome": "ALUP11",
-     "grupo": "Energia Elétrica",
-     "nota": 67.35,
-     "posicao": 14,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 25.76
+     "preco": 86.318183
     },
     {
      "id": "TASA4",
@@ -200,15 +191,28 @@
      "preco": 22.39
     },
     {
-     "id": "BOAS3",
-     "nome": "BOAS3",
-     "grupo": "Tecnologia",
-     "nota": 72.75,
-     "posicao": 6,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 83.21,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 5.16
+     "preco": 39.976149
+    },
+    {
+     "id": "CESP6",
+     "nome": "CESP6",
+     "grupo": "Energia Elétrica",
+     "nota": 69.83,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 22.79
     }
    ]
   },
@@ -370,7 +374,7 @@
   {
    "segmento": "Bancos e seguros",
    "tipo": "entra",
-   "ativo": "WIZS3",
+   "ativo": "BBSE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

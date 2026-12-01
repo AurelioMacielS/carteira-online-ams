@@ -10,7 +10,7 @@ import { execFileSync } from "node:child_process";
 
 const DADOS = "dados", statusPath = path.join(DADOS, "status.json");
 const status = fs.existsSync(statusPath) ? JSON.parse(fs.readFileSync(statusPath, "utf8")) : {};
-const hoje = new Date().toISOString().slice(0, 10);
+const hoje = new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" });
 const CVM = "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC";
 
 async function baixarZip(url, dir) {

@@ -60,7 +60,7 @@ if (process.argv[1]?.endsWith("fatores.mjs")) {
     process.stdout.write(".");
   }
   console.log();
-  const out = { gerado_em: new Date().toISOString().slice(0, 10), datas: [datas[0], datas.at(-1)], corte: CORTE, universos: {} };
+  const out = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), datas: [datas[0], datas.at(-1)], corte: CORTE, universos: {} };
   for (const [u, ks] of Object.entries(ic)) {
     out.universos[u] = {};
     // CORTE (AAAA): meses antes do corte = calibração; a partir dele = validação (padrão 2026; no histórico longo, 2020)

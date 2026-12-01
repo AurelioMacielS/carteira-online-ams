@@ -115,7 +115,7 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
 }
 const meses = [...feitos.values()].sort((a, b) => a.mes.localeCompare(b.mes));
 const acum = (k) => meses.reduce((s, m) => (m[k] == null ? s : s * (1 + m[k])), 1) - 1;
-const out = { atualizado: new Date().toISOString().slice(0, 10), meses,
+const out = { atualizado: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), meses,
   acumulado: { carteira: acum("carteira"), ibov_bova11: acum("ibov_bova11"), ifix_xfix11: acum("ifix_xfix11"), cdi: acum("cdi") },
   notas: ["Ações: preço + dividendos/JCP; ETFs: preço.", "FIIs: preço + rendimento do último informe mensal da CVM.",
     "Fundos: variação da cota (líquida de taxas).", "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.", "Não considera custos de corretagem nem impostos."] };

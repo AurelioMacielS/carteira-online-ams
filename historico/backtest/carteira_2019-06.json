@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,6 +32,17 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 81.3,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 28.675325
+    },
+    {
      "id": "VIVT4",
      "nome": "VIVT4",
      "grupo": "Telecomunicações",
@@ -43,28 +54,6 @@
      "preco": 48.05
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 64.03,
-     "posicao": 16,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 19.5
-    },
-    {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 81.3,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 36.8
-    },
-    {
      "id": "TUPY3",
      "nome": "TUPY3",
      "grupo": "Material de Transporte",
@@ -74,6 +63,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 19.64
+    },
+    {
+     "id": "TEND3",
+     "nome": "TEND3",
+     "grupo": "Construção Civil",
+     "nota": 70.11,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 20.43
     },
     {
      "id": "SAPR11",
@@ -95,17 +95,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 52.5,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 29.84
-    },
-    {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
@@ -114,7 +103,7 @@
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 12.39
+     "preco": 10.741738
     },
     {
      "id": "CIEL3",
@@ -130,10 +119,21 @@
      "preco": 6.7
     },
     {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 47.5,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 29.84
+    },
+    {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
-     "nota": 60,
+     "nota": 62.86,
      "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
@@ -162,7 +162,7 @@
      "nome": "ECOR3",
      "grupo": "Transporte",
      "nota": 63.48,
-     "posicao": 13,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -171,50 +171,50 @@
      "preco": 9.46
     },
     {
-     "id": "HAPV3",
-     "nome": "HAPV3",
-     "grupo": "Saúde",
-     "nota": 70.9,
-     "posicao": 4,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 53.55,
+     "posicao": 31,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 110.34
+     "preco": 16.117082
+    },
+    {
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 76.89,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 47.65
+    },
+    {
+     "id": "ESTC3",
+     "nome": "ESTC3",
+     "grupo": "Diversos",
+     "nota": 74.28,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 29.45
     },
     {
      "id": "TRPL4",
      "nome": "TRPL4",
      "grupo": "Energia Elétrica",
-     "nota": 74.92,
-     "posicao": 2,
+     "nota": 81.12,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
       "P/L < 3: lucro possivelmente não recorrente"
      ],
      "preco": 22.6
-    },
-    {
-     "id": "TEND3",
-     "nome": "TEND3",
-     "grupo": "Construção Civil",
-     "nota": 67.39,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 20.43
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 77.03,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 22.83
     }
    ]
   },

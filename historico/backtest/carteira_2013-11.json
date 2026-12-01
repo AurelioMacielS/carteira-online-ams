@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -40,53 +40,51 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 105.07
+     "preco": 35.023333
     },
     {
-     "id": "FLRY3",
-     "nome": "FLRY3",
-     "grupo": "Saúde",
-     "nota": 66.76,
-     "posicao": 9,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 77.82,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 17.35
+     "preco": 20.3
+    },
+    {
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 71.43,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 22.4
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 39.15,
+     "posicao": 54,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 8.05
     },
     {
      "id": "BRML3",
      "nome": "BRML3",
      "grupo": "Comércio (varejo)",
-     "nota": 73.97,
-     "posicao": 3,
+     "nota": 69.73,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 21.7
-    },
-    {
-     "id": "DIRR3",
-     "nome": "DIRR3",
-     "grupo": "Construção Civil",
-     "nota": 68.43,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 4.333333
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 67.9,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 19.93
+     "preco": 13.910256
     }
    ]
   },
@@ -95,37 +93,15 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "PSSA3",
-     "nome": "PSSA3",
-     "grupo": "Previdência e Seguros",
-     "nota": 34.29,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 14.075
-    },
-    {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 58.57,
+     "nota": 52.86,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 9.65
-    },
-    {
-     "id": "CIEL3",
-     "nome": "CIEL3",
-     "grupo": "Serviços Financeiros",
-     "nota": 41.43,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 34
+     "preco": 5.714257
     },
     {
      "id": "BBAS3",
@@ -142,12 +118,34 @@
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 82.14,
+     "nota": 79.29,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
      "preco": 16.15
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 34.29,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 14.075
+    },
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 44.29,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 13.122291
     }
    ]
   },
@@ -156,33 +154,33 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 77.56,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 20.3
-    },
-    {
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
      "nota": 70.7,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 21.72
     },
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 80.06,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 8.654504
+    },
+    {
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
      "nota": 73.88,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -192,8 +190,8 @@
      "id": "UCAS3",
      "nome": "UCAS3",
      "grupo": "Utilidades Domésticas",
-     "nota": 76.27,
-     "posicao": 2,
+     "nota": 75.21,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -204,7 +202,7 @@
      "nome": "POMO4",
      "grupo": "Material de Transporte",
      "nota": 72,
-     "posicao": 4,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],

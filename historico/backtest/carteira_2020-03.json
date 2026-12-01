@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,35 +32,22 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 77.34,
-     "posicao": 2,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 84.06,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 34.25
-    },
-    {
-     "id": "MGLU3",
-     "nome": "MGLU3",
-     "grupo": "Comércio (varejo)",
-     "nota": 38.12,
-     "posicao": 78,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [
-      "F-Score ≤ 2: fundamentos piorando"
-     ],
-     "preco": 126.3
+     "preco": 25.8
     },
     {
      "id": "TRPL4",
      "nome": "TRPL4",
      "grupo": "Energia Elétrica",
-     "nota": 69.26,
-     "posicao": 10,
+     "nota": 77.61,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -70,23 +57,34 @@
      "id": "TEND3",
      "nome": "TEND3",
      "grupo": "Construção Civil",
-     "nota": 71.43,
-     "posicao": 7,
+     "nota": 69.61,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 35.07
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 70.08,
-     "posicao": 9,
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 74.03,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 33.39
+     "preco": 16.670848
+    },
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 66.45,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 29.562343
     }
    ]
   },
@@ -105,7 +103,7 @@
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 12.01
+     "preco": 10.41229
     },
     {
      "id": "BBSE3",
@@ -119,15 +117,15 @@
      "preco": 31.85
     },
     {
-     "id": "PSSA3",
-     "nome": "PSSA3",
+     "id": "WIZS3",
+     "nome": "WIZS3",
      "grupo": "Previdência e Seguros",
-     "nota": 43.75,
-     "posicao": 7,
+     "nota": 55.31,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 30.49
+     "preco": 14.1
     },
     {
      "id": "ITUB4",
@@ -144,7 +142,7 @@
      "id": "BMGB4",
      "nome": "BMGB4",
      "grupo": "Bancos",
-     "nota": 67.5,
+     "nota": 65,
      "posicao": 3,
      "situacao": "vaga",
      "peso": 1.6,
@@ -158,59 +156,59 @@
    "peso": 12.9,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 79.46,
-     "posicao": 1,
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 73.5,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 25.8
+     "preco": 32.78
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 73.81,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 34.25
     },
     {
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
      "nota": 70.95,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 26.95
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 64.68,
-     "posicao": 13,
+     "id": "LCAM3",
+     "nome": "LCAM3",
+     "grupo": "Transporte",
+     "nota": 68.99,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 29.99
+     "preco": 21.16
     },
     {
      "id": "FESA4",
      "nome": "FESA4",
      "grupo": "Siderurgia e Metalurgia",
-     "nota": 70.69,
-     "posicao": 5,
+     "nota": 67.07,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 4.46
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 71.04,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 20.17
     }
    ]
   },

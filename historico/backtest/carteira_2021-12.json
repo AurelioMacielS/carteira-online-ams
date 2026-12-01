@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,6 +32,19 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 73.74,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 23.3
+    },
+    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -47,46 +60,35 @@
      "nome": "SEER3",
      "grupo": "Diversos",
      "nota": 75.54,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 10.34
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 78.62,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 36.03
-    },
-    {
-     "id": "VALE3",
-     "nome": "VALE3",
-     "grupo": "Mineração",
-     "nota": 67.16,
-     "posicao": 18,
+     "id": "CARD3",
+     "nome": "CARD3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 76.14,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
+      "receita caiu em 5 anos"
      ],
-     "preco": 69.95
+     "preco": 12.58
     },
     {
-     "id": "ALLD3",
-     "nome": "ALLD3",
-     "grupo": "Comércio (varejo)",
-     "nota": 68,
-     "posicao": 14,
+     "id": "PARD3",
+     "nome": "PARD3",
+     "grupo": "Saúde",
+     "nota": 70.24,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 16.21
+     "preco": 19.33
     }
    ]
   },
@@ -95,22 +97,11 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 66.25,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 20.88
-    },
-    {
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 2.5,
-     "posicao": 15,
+     "nota": 0,
+     "posicao": 16,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -125,7 +116,7 @@
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 9.67
+     "preco": 8.383584
     },
     {
      "id": "BBAS3",
@@ -152,6 +143,17 @@
       "receita caiu em 5 anos"
      ],
      "preco": 10.1
+    },
+    {
+     "id": "WIZS3",
+     "nome": "WIZS3",
+     "grupo": "Previdência e Seguros",
+     "nota": 81.25,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 8.19
     }
    ]
   },
@@ -163,8 +165,8 @@
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 74.94,
-     "posicao": 4,
+     "nota": 74.22,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -179,18 +181,7 @@
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 89.09
-    },
-    {
-     "id": "ALUP11",
-     "nome": "ALUP11",
-     "grupo": "Energia Elétrica",
-     "nota": 73.16,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 24.16
+     "preco": 80.99091
     },
     {
      "id": "TASA4",
@@ -204,15 +195,28 @@
      "preco": 22.25
     },
     {
-     "id": "BMOB3",
-     "nome": "BMOB3",
-     "grupo": "Tecnologia",
-     "nota": 59.45,
-     "posicao": 33,
-     "situacao": "mantido",
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 83.89,
+     "posicao": 1,
+     "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
-     "preco": 14.4
+     "preco": 31.721724
+    },
+    {
+     "id": "CESP6",
+     "nome": "CESP6",
+     "grupo": "Energia Elétrica",
+     "nota": 74.32,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 23.77
     }
    ]
   },
@@ -360,5 +364,30 @@
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "TAEE11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "AGRO3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "SLCE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "CESP6",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

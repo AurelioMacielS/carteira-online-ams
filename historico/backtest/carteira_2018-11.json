@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,28 +32,39 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 79.49,
-     "posicao": 7,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 74.83,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 25.24
+    },
+    {
+     "id": "SAPR11",
+     "nome": "SAPR11",
+     "grupo": "Água e Saneamento",
+     "nota": 88.83,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 43.22
+     "preco": 17.216667
     },
     {
      "id": "EZTC3",
      "nome": "EZTC3",
      "grupo": "Construção Civil",
      "nota": 76.01,
-     "posicao": 8,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.98
+     "preco": 19.783714
     },
     {
      "id": "LEVE3",
@@ -67,22 +78,11 @@
      "preco": 21.48
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 82.75,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 57.08
-    },
-    {
      "id": "QGEP3",
      "nome": "QGEP3",
      "grupo": "Petróleo e Gás",
-     "nota": 84.66,
-     "posicao": 2,
+     "nota": 91.02,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -95,17 +95,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 72.5,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 26.48
-    },
-    {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
@@ -116,7 +105,18 @@
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 11.24
+     "preco": 9.744724
+    },
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 52.5,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 22.954426
     },
     {
      "id": "BRSR6",
@@ -141,15 +141,15 @@
      "preco": 13.2
     },
     {
-     "id": "ABCB4",
-     "nome": "ABCB4",
-     "grupo": "Bancos",
-     "nota": 65.83,
-     "posicao": 5,
-     "situacao": "vaga",
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 72.5,
+     "posicao": 3,
+     "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 16.17
+     "preco": 26.48
     }
    ]
   },
@@ -158,22 +158,22 @@
    "peso": 12.9,
    "ativos": [
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 69.79,
-     "posicao": 9,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 73.66,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 15.59
+     "preco": 14.4
     },
     {
      "id": "ECOR3",
      "nome": "ECOR3",
      "grupo": "Transporte",
-     "nota": 75.13,
-     "posicao": 4,
+     "nota": 72.42,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -182,39 +182,37 @@
      "preco": 9.45
     },
     {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 86.83,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 23.588796
+    },
+    {
      "id": "TUPY3",
      "nome": "TUPY3",
      "grupo": "Material de Transporte",
      "nota": 70.87,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 17.5
     },
     {
-     "id": "MPLU3",
-     "nome": "MPLU3",
+     "id": "SMLS3",
+     "nome": "SMLS3",
      "grupo": "Comércio (varejo)",
-     "nota": 61.08,
-     "posicao": 20,
+     "nota": 72.64,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 25.24
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 66.73,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 22.26
+     "preco": 37.25
     }
    ]
   },
@@ -318,18 +316,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Bancos e seguros",
-   "tipo": "sai",
-   "ativo": "WIZS3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Bancos e seguros",
-   "tipo": "entra",
-   "ativo": "ABCB4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

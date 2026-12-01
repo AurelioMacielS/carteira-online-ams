@@ -56,7 +56,7 @@ if (ext && acoes) {
     else if (grandes.length) avisos.push(`conferência ${campo}: ${grandes.length} ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: ${checks[`cruzada_${campo}`].exemplos.join(", ")})`);
   }
 }
-const out = { data: new Date().toISOString().slice(0, 10), ok: !criticos.length, criticos, avisos, checks };
+const out = { data: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), ok: !criticos.length, criticos, avisos, checks };
 fs.writeFileSync(path.join(dir, "qualidade.json"), JSON.stringify(out, null, 1));
 console.log(`qualidade: ${criticos.length} crítico(s), ${avisos.length} aviso(s)`);
 for (const c of criticos) console.log("  CRÍTICO:", c);

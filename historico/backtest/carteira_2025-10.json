@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -379,7 +379,7 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "ALOS3",
-   "motivo": "caiu para #32 (fora do top 10)"
+   "motivo": "caiu para #31 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -390,20 +390,20 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "BRAP4",
+   "ativo": "VLID3",
    "motivo": "caiu para #15 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "VLID3",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "ativo": "BRAP4",
+   "motivo": "caiu para #16 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "RECV3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "ativo": "ODPV3",
+   "motivo": "caiu para #11 (fora do top 10)"
   },
   {
    "segmento": "Small caps",

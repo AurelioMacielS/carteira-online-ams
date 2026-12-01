@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -43,17 +43,6 @@
      "preco": 16.41
     },
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 74.15,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.93
-    },
-    {
      "id": "MILS3",
      "nome": "MILS3",
      "grupo": "Diversos",
@@ -63,6 +52,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 13.58
+    },
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 87.18,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 18.82
     },
     {
      "id": "VULC3",
@@ -79,8 +79,8 @@
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 71.43,
-     "posicao": 8,
+     "nota": 70.45,
+     "posicao": 9,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
@@ -104,6 +104,17 @@
      "preco": 10.37
     },
     {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 78.33,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 13.35
+    },
+    {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
@@ -124,17 +135,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 33.65
-    },
-    {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 78.33,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 13.35
     },
     {
      "id": "CIEL3",
@@ -167,6 +167,17 @@
      "preco": 14
     },
     {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 81.39,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 10.93
+    },
+    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
@@ -187,17 +198,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 21.72
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 76.5,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 18.82
     },
     {
      "id": "FIQE3",
@@ -351,8 +351,20 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
+   "ativo": "AURE3",
+   "motivo": "caiu para #16 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
    "ativo": "JHSF3",
-   "motivo": "caiu para #29 (fora do top 10)"
+   "motivo": "caiu para #30 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "SLCE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",
@@ -370,7 +382,7 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "BRAP4",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "Small caps",

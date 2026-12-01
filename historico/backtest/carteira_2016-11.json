@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,33 +32,44 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 72.05,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 20.75
-    },
-    {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
-     "nota": 71.53,
-     "posicao": 4,
+     "nota": 80.44,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
      "preco": 43.28
     },
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 68.79,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 13.637397
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 72.05,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 20.75
+    },
+    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
      "nota": 67.71,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
@@ -68,25 +79,12 @@
      "id": "WEGE3",
      "nome": "WEGE3",
      "grupo": "Máquinas e Equipamentos",
-     "nota": 66.81,
-     "posicao": 9,
+     "nota": 62.56,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 8.8
-    },
-    {
-     "id": "SBSP3",
-     "nome": "SBSP3",
-     "grupo": "Água e Saneamento",
-     "nota": 69.04,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 2.8,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 6.74
+     "preco": 6.769231
     }
    ]
   },
@@ -106,17 +104,6 @@
      "preco": 15.135
     },
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 72.5,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 32.14
-    },
-    {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
@@ -131,12 +118,12 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 70,
+     "nota": 72.5,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 19.27
+     "preco": 15.418692
     },
     {
      "id": "BBAS3",
@@ -148,6 +135,17 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 14.645
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 72.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 32.14
     }
    ]
   },
@@ -156,22 +154,11 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 72.97,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 16.53
-    },
-    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 69.43,
-     "posicao": 6,
+     "nota": 65.82,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -189,28 +176,37 @@
      "preco": 22.13
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 64.75,
-     "posicao": 10,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 59.8,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 4.5,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 20.54
+     "alertas": [],
+     "preco": 19.36
     },
     {
-     "id": "TOTS3",
-     "nome": "TOTS3",
-     "grupo": "Tecnologia",
-     "nota": 61.51,
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 67.91,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 12.36
+    },
+    {
+     "id": "CPLE6",
+     "nome": "CPLE6",
+     "grupo": "Energia Elétrica",
+     "nota": 59.97,
      "posicao": 11,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 9.653333
+     "preco": 3.655
     }
    ]
   },
@@ -243,18 +239,6 @@
   }
  },
  "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "SAPR4",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "SBSP3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
   {
    "segmento": "Internacionais (ETFs)",
    "tipo": "sai",

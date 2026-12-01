@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,26 +32,28 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 66.24,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 15.25
+    },
+    {
      "id": "RANI3",
      "nome": "RANI3",
      "grupo": "Madeira e Papel",
-     "nota": 70.15,
-     "posicao": 10,
+     "nota": 68.88,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 7.8
-    },
-    {
-     "id": "CEAB3",
-     "nome": "CEAB3",
-     "grupo": "Comércio (varejo)",
-     "nota": 62.61,
-     "posicao": 23,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 11.32
     },
     {
      "id": "GMAT3",
@@ -65,15 +67,15 @@
      "preco": 4.34
     },
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 70.22,
-     "posicao": 9,
+     "id": "AZZA3",
+     "nome": "AZZA3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.12,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 12.55
+     "preco": 21.62
     },
     {
      "id": "PETR4",
@@ -160,7 +162,7 @@
      "nome": "POMO4",
      "grupo": "Material de Transporte",
      "nota": 67.75,
-     "posicao": 10,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -184,7 +186,7 @@
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
      "nota": 65.53,
-     "posicao": 15,
+     "posicao": 16,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -206,7 +208,7 @@
      "nome": "CSED3",
      "grupo": "Diversos",
      "nota": 73.4,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],

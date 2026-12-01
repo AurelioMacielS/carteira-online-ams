@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -46,8 +46,8 @@
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
-     "nota": 72.9,
-     "posicao": 3,
+     "nota": 71.63,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -65,26 +65,28 @@
      "preco": 36.99
     },
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 73.46,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 11.2
+    },
+    {
      "id": "RANI3",
      "nome": "RANI3",
      "grupo": "Madeira e Papel",
-     "nota": 70.99,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 8.68
-    },
-    {
-     "id": "CEAB3",
-     "nome": "CEAB3",
-     "grupo": "Comércio (varejo)",
-     "nota": 68.62,
+     "nota": 69.72,
      "posicao": 7,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 12.76
+     "preco": 8.68
     }
    ]
   },
@@ -158,7 +160,7 @@
      "nome": "POMO4",
      "grupo": "Material de Transporte",
      "nota": 69.02,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -193,7 +195,7 @@
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
      "nota": 76.51,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
@@ -204,7 +206,7 @@
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
      "nota": 68.01,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
@@ -379,24 +381,24 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "GRND3",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "motivo": "caiu para #15 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "KEPL3",
-   "motivo": "caiu para #20 (fora do top 10)"
+   "motivo": "caiu para #22 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "RANI3",
+   "ativo": "ODPV3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "CEAB3",
+   "ativo": "RANI3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -415,7 +417,7 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "VULC3",
-   "motivo": "caiu para #20 (fora do top 10)"
+   "motivo": "caiu para #19 (fora do top 10)"
   },
   {
    "segmento": "Small caps",

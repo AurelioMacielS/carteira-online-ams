@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,26 +32,15 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 64.85,
-     "posicao": 8,
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 63.52,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 21.78
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 70.56,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 4.208
+     "preco": 19.5
     },
     {
      "id": "VALE3",
@@ -65,11 +54,22 @@
      "preco": 37.15
     },
     {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 74.08,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 40.46
+    },
+    {
      "id": "VIVT4",
      "nome": "VIVT4",
      "grupo": "Telecomunicações",
      "nota": 63.05,
-     "posicao": 13,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [
@@ -82,11 +82,11 @@
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
      "nota": 73.38,
-     "posicao": 2,
-     "situacao": "vaga",
+     "posicao": 3,
+     "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 32
+     "preco": 29.090909
     }
    ]
   },
@@ -98,18 +98,29 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
+     "nota": 63.57,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 8.400359
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
      "nota": 47.86,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 12.5
+     "preco": 5.173247
     },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 41.43,
+     "nota": 38.57,
      "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
@@ -117,21 +128,10 @@
      "preco": 8.95
     },
     {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 53.57,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 9.61
-    },
-    {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 82.14,
+     "nota": 79.29,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
@@ -171,28 +171,17 @@
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
      "nota": 67.42,
-     "posicao": 5,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 11.57
     },
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 66.85,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 13.55
-    },
-    {
      "id": "QGEP3",
      "nome": "QGEP3",
      "grupo": "Petróleo e Gás",
-     "nota": 76.33,
+     "nota": 81.75,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
@@ -200,17 +189,26 @@
      "preco": 9.01
     },
     {
-     "id": "STBP11",
-     "nome": "STBP11",
-     "grupo": "Transporte",
-     "nota": 74.01,
-     "posicao": 2,
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 61.43,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 4.5,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 31.63
+     "alertas": [],
+     "preco": 13.55
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 69.65,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 9.299386
     }
    ]
   },
@@ -242,18 +240,5 @@
    "ativos": []
   }
  },
- "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "LPSB3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "VLID3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

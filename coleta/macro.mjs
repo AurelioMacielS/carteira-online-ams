@@ -4,7 +4,7 @@ import fs from "node:fs";
 
 const sgs = async (s) => { const r = await fetch(`https://api.bcb.gov.br/dados/serie/bcdata.sgs.${s}/dados/ultimos/1?formato=json`);
   const j = await r.json(); return { valor: Number(j[0].valor), data: j[0].data.split("/").reverse().join("-") }; };
-const out = { atualizado: new Date().toISOString().slice(0, 10), fonte: "Banco Central do Brasil (SGS e Boletim Focus)" };
+const out = { atualizado: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), fonte: "Banco Central do Brasil (SGS e Boletim Focus)" };
 try {
   out.selic_meta = await sgs(432);            // % a.a.
   out.ipca_12m = await sgs(13522);            // % acumulado em 12 meses

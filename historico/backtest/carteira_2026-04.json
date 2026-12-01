@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -32,26 +32,28 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 72.54,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 13.43
+    },
+    {
      "id": "RANI3",
      "nome": "RANI3",
      "grupo": "Madeira e Papel",
-     "nota": 74.12,
-     "posicao": 4,
+     "nota": 72.85,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 9.77
-    },
-    {
-     "id": "CEAB3",
-     "nome": "CEAB3",
-     "grupo": "Comércio (varejo)",
-     "nota": 71.59,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 12.1
     },
     {
      "id": "GMAT3",
@@ -65,22 +67,22 @@
      "preco": 4.7
     },
     {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 73.73,
-     "posicao": 5,
+     "id": "AZZA3",
+     "nome": "AZZA3",
+     "grupo": "Comércio (varejo)",
+     "nota": 74.29,
+     "posicao": 2,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 9.27
+     "preco": 25.7
     },
     {
      "id": "PETR4",
      "nome": "PETR4",
      "grupo": "Petróleo e Gás",
      "nota": 73.41,
-     "posicao": 6,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [
@@ -160,7 +162,7 @@
      "nome": "POMO4",
      "grupo": "Material de Transporte",
      "nota": 71.15,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -184,7 +186,7 @@
      "nome": "SHUL4",
      "grupo": "Máquinas e Equipamentos",
      "nota": 69,
-     "posicao": 8,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -206,7 +208,7 @@
      "nome": "CSED3",
      "grupo": "Diversos",
      "nota": 75.53,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
@@ -387,13 +389,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "LAVV3",
-   "motivo": "caiu para #33 (fora do top 10)"
+   "motivo": "caiu para #36 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "TGMA3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -404,7 +406,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "JHSF3",
+   "ativo": "AZZA3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

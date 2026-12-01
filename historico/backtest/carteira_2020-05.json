@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,22 +32,44 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 69.94,
-     "posicao": 10,
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 76.44,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.4
+     "preco": 19.43
+    },
+    {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 65.7,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 21.272728
+    },
+    {
+     "id": "PARD3",
+     "nome": "PARD3",
+     "grupo": "Saúde",
+     "nota": 74.95,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 19.45
     },
     {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
-     "nota": 74.47,
-     "posicao": 4,
+     "nota": 72.65,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -59,7 +81,7 @@
      "id": "CEAB3",
      "nome": "CEAB3",
      "grupo": "Comércio (varejo)",
-     "nota": 71.69,
+     "nota": 70.42,
      "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
@@ -67,28 +89,6 @@
       "P/L < 3: lucro possivelmente não recorrente"
      ],
      "preco": 9.45
-    },
-    {
-     "id": "ENAT3",
-     "nome": "ENAT3",
-     "grupo": "Petróleo e Gás",
-     "nota": 75.87,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 9.13
-    },
-    {
-     "id": "PARD3",
-     "nome": "PARD3",
-     "grupo": "Saúde",
-     "nota": 71.77,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 19.45
     }
    ]
   },
@@ -107,7 +107,7 @@
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 9
+     "preco": 7.802715
     },
     {
      "id": "BBSE3",
@@ -123,15 +123,15 @@
      "preco": 26.55
     },
     {
-     "id": "PSSA3",
-     "nome": "PSSA3",
+     "id": "WIZS3",
+     "nome": "WIZS3",
      "grupo": "Previdência e Seguros",
-     "nota": 65,
-     "posicao": 4,
+     "nota": 69.5,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 22.645
+     "preco": 9.12
     },
     {
      "id": "BMGB4",
@@ -165,8 +165,8 @@
      "id": "CVCB3",
      "nome": "CVCB3",
      "grupo": "Viagens e Lazer",
-     "nota": 68.64,
-     "posicao": 5,
+     "nota": 75.88,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -177,44 +177,44 @@
      "nome": "ROMI3",
      "grupo": "Máquinas e Equipamentos",
      "nota": 51.06,
-     "posicao": 33,
+     "posicao": 34,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 11.15
+     "preco": 7.898465
     },
     {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 73.04,
-     "posicao": 1,
+     "nota": 71.68,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 4.16
     },
     {
-     "id": "ALUP11",
-     "nome": "ALUP11",
-     "grupo": "Energia Elétrica",
-     "nota": 66.44,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 22.57
-    },
-    {
      "id": "TUPY3",
      "nome": "TUPY3",
      "grupo": "Material de Transporte",
      "nota": 69.14,
-     "posicao": 4,
-     "situacao": "vaga",
+     "posicao": 5,
+     "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 14.8
+    },
+    {
+     "id": "MYPK3",
+     "nome": "MYPK3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 66.9,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 12.71
     }
    ]
   },
@@ -328,7 +328,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "TUPY3",
+   "ativo": "MYPK3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

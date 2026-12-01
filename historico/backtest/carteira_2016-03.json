@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -35,34 +35,12 @@
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
-     "nota": 56.23,
-     "posicao": 18,
+     "nota": 51.99,
+     "posicao": 21,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 63.44
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 65.9,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 18.86
-    },
-    {
-     "id": "LREN3",
-     "nome": "LREN3",
-     "grupo": "Comércio (varejo)",
-     "nota": 59.31,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 18
+     "preco": 21.146667
     },
     {
      "id": "ESTC3",
@@ -76,6 +54,17 @@
      "preco": 12.76
     },
     {
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 60.22,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.73
+    },
+    {
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
@@ -85,6 +74,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 10.5
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 85.4,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 26.6
     }
    ]
   },
@@ -92,6 +92,19 @@
    "nome": "Bancos e seguros",
    "peso": 10,
    "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 78.57,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 4.886549
+    },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
@@ -104,39 +117,26 @@
      "preco": 11.815
     },
     {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 78.57,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 6.82
-    },
-    {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 39.64,
-     "posicao": 6,
+     "id": "BVMF3",
+     "nome": "BVMF3",
+     "grupo": "Serviços Financeiros",
+     "nota": 27.14,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 24.12
+     "preco": 11.62
     },
     {
      "id": "ITUB4",
      "nome": "ITUB4",
      "grupo": "Bancos",
-     "nota": 68.57,
+     "nota": 65.71,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 25.4
+     "preco": 15.393939
     },
     {
      "id": "SANB11",
@@ -156,22 +156,11 @@
    "peso": 16.4,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 79.68,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 13.4
-    },
-    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 75.67,
-     "posicao": 2,
+     "nota": 72.05,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -182,7 +171,7 @@
      "nome": "CGAS5",
      "grupo": "Gás",
      "nota": 58.19,
-     "posicao": 17,
+     "posicao": 16,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [
@@ -191,15 +180,15 @@
      "preco": 35.35
     },
     {
-     "id": "CVCB3",
-     "nome": "CVCB3",
-     "grupo": "Viagens e Lazer",
-     "nota": 57.51,
-     "posicao": 18,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 67.72,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 13.19
+     "preco": 9.486309
     },
     {
      "id": "LEVE3",
@@ -207,10 +196,21 @@
      "grupo": "Automóveis e Motocicletas",
      "nota": 73.75,
      "posicao": 3,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
      "preco": 24.9
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.82,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 13.24
     }
    ]
   },
@@ -256,6 +256,18 @@
  },
  "mudancas": [
   {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "EZTC3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "MPLU3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
    "ativo": "BBAS3",
@@ -265,6 +277,30 @@
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "SANB11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "TAEE11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "LREN3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "LEVE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "HGTX3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -40,29 +40,29 @@
      "situacao": "inicial",
      "peso": 2.8,
      "alertas": [],
-     "preco": 31.69
+     "preco": 28.057222
+    },
+    {
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 73.64,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 18.13
     },
     {
      "id": "RAPT4",
      "nome": "RAPT4",
      "grupo": "Material de Transporte",
      "nota": 73.54,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "inicial",
      "peso": 2.8,
      "alertas": [],
-     "preco": 8.52
-    },
-    {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 72.49,
-     "posicao": 4,
-     "situacao": "inicial",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 15.79
+     "preco": 6.816
     },
     {
      "id": "PETR4",
@@ -76,15 +76,15 @@
      "preco": 21.49
     },
     {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 69.19,
-     "posicao": 7,
+     "id": "EVEN3",
+     "nome": "EVEN3",
+     "grupo": "Construção Civil",
+     "nota": 69.75,
+     "posicao": 6,
      "situacao": "inicial",
      "peso": 2.8,
      "alertas": [],
-     "preco": 26
+     "preco": 6.18
     }
    ]
   },
@@ -107,45 +107,45 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 75,
+     "nota": 91.67,
      "posicao": 2,
      "situacao": "inicial",
      "peso": 2.8,
      "alertas": [],
-     "preco": 15.1
-    },
-    {
-     "id": "PSSA3",
-     "nome": "PSSA3",
-     "grupo": "Previdência e Seguros",
-     "nota": 58.33,
-     "posicao": 3,
-     "situacao": "inicial",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 10.65
+     "preco": 9.974457
     },
     {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
      "nota": 51.25,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 5.520218
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 48.75,
      "posicao": 4,
      "situacao": "inicial",
      "peso": 2.8,
      "alertas": [],
-     "preco": 11.28
+     "preco": 20
     },
     {
-     "id": "CIEL3",
-     "nome": "CIEL3",
-     "grupo": "Serviços Financeiros",
-     "nota": 50,
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 45,
      "posicao": 5,
      "situacao": "inicial",
      "peso": 2.8,
      "alertas": [],
-     "preco": 24.1
+     "preco": 10.65
     }
    ]
   },
@@ -157,7 +157,7 @@
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 74.84,
+     "nota": 73.75,
      "posicao": 1,
      "situacao": "inicial",
      "peso": 4.5,
@@ -165,44 +165,44 @@
      "preco": 5.48
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 68.88,
-     "posicao": 4,
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 72.04,
+     "posicao": 2,
      "situacao": "inicial",
      "peso": 4.5,
      "alertas": [],
-     "preco": 17.91
+     "preco": 13
     },
     {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 68.39,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 15.9
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 65.82,
      "posicao": 5,
      "situacao": "inicial",
      "peso": 4.5,
      "alertas": [],
-     "preco": 47.7
-    },
-    {
-     "id": "SSBR3",
-     "nome": "SSBR3",
-     "grupo": "Comércio (varejo)",
-     "nota": 66.29,
-     "posicao": 6,
-     "situacao": "inicial",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 24
+     "preco": 32.25
     },
     {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 63.06,
-     "posicao": 10,
+     "nota": 65.78,
+     "posicao": 6,
      "situacao": "inicial",
      "peso": 4.5,
      "alertas": [],

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -65,26 +65,28 @@
      "preco": 39.45
     },
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 69.33,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 14.64
+    },
+    {
      "id": "RANI3",
      "nome": "RANI3",
      "grupo": "Madeira e Papel",
-     "nota": 64.11,
-     "posicao": 22,
+     "nota": 62.7,
+     "posicao": 23,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 9.84
-    },
-    {
-     "id": "CEAB3",
-     "nome": "CEAB3",
-     "grupo": "Comércio (varejo)",
-     "nota": 75.59,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 12.94
     }
    ]
   },
@@ -158,7 +160,7 @@
      "nome": "POMO4",
      "grupo": "Material de Transporte",
      "nota": 74.65,
-     "posicao": 4,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -169,7 +171,7 @@
      "nome": "RECV3",
      "grupo": "Petróleo e Gás",
      "nota": 83.92,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -180,7 +182,7 @@
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
      "nota": 74.03,
-     "posicao": 5,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -202,7 +204,7 @@
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
      "nota": 73.75,
-     "posicao": 7,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],

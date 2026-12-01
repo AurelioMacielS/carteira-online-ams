@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -165,22 +165,11 @@
      "preco": 34.93
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 72.64,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 15.7
-    },
-    {
      "id": "VLID3",
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
      "nota": 72.15,
-     "posicao": 6,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -191,7 +180,7 @@
      "nome": "FIQE3",
      "grupo": "Telecomunicações",
      "nota": 71.43,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -207,6 +196,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 7.96
+    },
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 72.04,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 15.7
     }
    ]
   },
@@ -383,7 +383,7 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "JHSF3",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "caiu para #11 (fora do top 10)"
   },
   {
    "segmento": "Ações",
@@ -420,6 +420,18 @@
    "tipo": "entra",
    "ativo": "ITSA4",
    "motivo": "destaque: nota 10+ pontos acima"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "GOAU4",
+   "motivo": "caiu para #17 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "BRAP4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "FIIs",

@@ -15,6 +15,6 @@ const info = gravarDados(ctx, D, tmp);
 for (const f of ["acoes.csv", "fundamentos.csv", "negociacao.csv", "fiis.csv", "fii_cvm.csv", "fundos_top.json", "etfs.csv", "tesouro.json"])
   fs.copyFileSync(path.join(tmp, f), path.join("dados", f));
 const st = JSON.parse(fs.readFileSync("dados/status.json", "utf8"));
-st.motor_pit = { ok: true, data: new Date().toISOString().slice(0, 10), data_base: D, ...info };
+st.motor_pit = { ok: true, data: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), data_base: D, ...info };
 fs.writeFileSync("dados/status.json", JSON.stringify(st, null, 1));
 console.log(`dados montados para ${D}:`, info);

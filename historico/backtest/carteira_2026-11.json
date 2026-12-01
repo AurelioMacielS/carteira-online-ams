@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -67,6 +67,17 @@
      "preco": 23.51
     },
     {
+     "id": "RDOR3",
+     "nome": "RDOR3",
+     "grupo": "Saúde",
+     "nota": 65.78,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 31.68
+    },
+    {
      "id": "ISAE4",
      "nome": "ISAE4",
      "grupo": "Energia Elétrica",
@@ -76,17 +87,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 24.76
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 70.34,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 30.26
     }
    ]
   },
@@ -206,7 +206,7 @@
      "nome": "KEPL3",
      "grupo": "Máquinas e Equipamentos",
      "nota": 64.36,
-     "posicao": 15,
+     "posicao": 16,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],

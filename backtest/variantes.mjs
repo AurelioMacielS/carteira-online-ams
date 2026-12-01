@@ -28,7 +28,7 @@ const perfis = JSON.parse(fs.readFileSync("config/perfis.json", "utf8")).perfis;
 const mod = perfis.moderado.pesos_segmento, arr = perfis.arrojado.pesos_segmento;
 const resumo = (meses) => { const r = (f) => metricas(meses.filter(f)).carteira.acumulado;
   return { r2025: r((m) => m.mes < CORTE), r2026: r((m) => m.mes >= CORTE), total: metricas(meses).carteira }; };
-const out = { gerado_em: new Date().toISOString().slice(0, 10), capital: 100000, aporte: 2000, periodos: ROT, inicio: INICIO, selecao: [], alocacao: [] };
+const out = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), capital: 100000, aporte: 2000, periodos: ROT, inicio: INICIO, selecao: [], alocacao: [] };
 // 1) variantes de seleção: backtest (antes de custos) + simulação com custos, IR, trimestral, perfil Moderado, aportes de R$ 2 mil
 for (const [id, nome] of SELECAO) {
   const dir = id === "oficial" ? "historico/backtest" : `saida/var_${id}`, arq = id === "oficial" ? "historico/backtest.json" : `saida/var_${id}.json`;
@@ -58,7 +58,7 @@ for (const [id, nome, op] of [
 }
 fs.writeFileSync("historico/variantes.json", JSON.stringify(out, null, 1));
 const p = (x) => (x == null ? "  –  " : ((x >= 0 ? "+" : "") + (x * 100).toFixed(1) + "%").padStart(7));
-console.log("\nSELEÇÃO (backtest, antes de custos)        2025     2026    total   vol   queda | c/ custos+IR+aportes: retorno  líquido final  giro/ano  ativos");
+console.log(`\nSELEÇÃO (backtest, antes de custos)        ${ROT[0]}  ${ROT[1]}    total   vol   queda | c/ custos+IR+aportes: retorno  líquido final  giro/ano  ativos`);
 for (const v of out.selecao) console.log(`${v.nome.slice(0, 44).padEnd(44)} ${p(v.r2025)} ${p(v.r2026)} ${p(v.total.acumulado)} ${p(v.total.volatilidade)} ${p(v.total.maior_queda)} | ${p(v.com_custos_ir.acumulado)}   R$ ${v.com_custos_ir.final_liquido.toFixed(0)} (aportado ${v.com_custos_ir.aportado})  ${(v.com_custos_ir.giro_anual * 100).toFixed(0)}%  ${v.n_ativos}`);
-console.log("\nALOCAÇÃO / REBALANCEAMENTO (c/ custos, IR, aportes de R$ 2 mil)  2025     2026    total   vol    queda   líquido final   IR pago  giro");
+console.log(`\nALOCAÇÃO / REBALANCEAMENTO (c/ custos, IR, aportes de R$ 2 mil)  ${ROT[0]}  ${ROT[1]}    total   vol    queda   líquido final   IR pago  giro`);
 for (const v of out.alocacao) console.log(`${v.nome.slice(0, 56).padEnd(56)} ${p(v.r2025)} ${p(v.r2026)} ${p(v.acumulado)} ${p(v.volatilidade)} ${p(v.maior_queda)}  R$ ${v.final_liquido.toFixed(0)}  R$ ${v.ir_pago.toFixed(0)}  ${(v.giro_anual * 100).toFixed(0)}%`);

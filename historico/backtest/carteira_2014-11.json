@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,54 +32,6 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 72.13,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 96.36
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 66.92,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 18.4
-    },
-    {
-     "id": "ECOR3",
-     "nome": "ECOR3",
-     "grupo": "Transporte",
-     "nota": 69.49,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 11.08
-    },
-    {
-     "id": "VVAR11",
-     "nome": "VVAR11",
-     "grupo": "Comércio (varejo)",
-     "nota": 68.68,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 23.84
-    },
-    {
      "id": "ODPV3",
      "nome": "ODPV3",
      "grupo": "Saúde",
@@ -88,7 +40,51 @@
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 8.95
+     "preco": 8.364775
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 70.68,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 15.552757
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.37,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 17.49
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.27,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 34.75
+    },
+    {
+     "id": "ABEV3",
+     "nome": "ABEV3",
+     "grupo": "Bebidas",
+     "nota": 70.3,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 16.4
     }
    ]
   },
@@ -96,6 +92,17 @@
    "nome": "Bancos e seguros",
    "peso": 10,
    "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 50,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 6.442011
+    },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
@@ -106,17 +113,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 14.85
-    },
-    {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 50,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 9.89
     },
     {
      "id": "BRSR6",
@@ -133,12 +129,12 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 48.33,
-     "posicao": 5,
+     "nota": 51.67,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 13.16
+     "preco": 10.529838
     },
     {
      "id": "BBAS3",
@@ -162,55 +158,55 @@
      "nome": "STBP11",
      "grupo": "Transporte",
      "nota": 71.08,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 15.8
     },
     {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 70.48,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 25
+    },
+    {
      "id": "LPSB3",
      "nome": "LPSB3",
      "grupo": "Exploração de Imóveis",
      "nota": 55.2,
-     "posicao": 23,
+     "posicao": 22,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 8.5
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 69.53,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 21.2
-    },
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 61.83,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 17.49
-    },
-    {
      "id": "GOAU4",
      "nome": "GOAU4",
      "grupo": "Siderurgia e Metalurgia",
      "nota": 70.74,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 3.3,
      "alertas": [],
      "preco": 13.4
+    },
+    {
+     "id": "SSBR3",
+     "nome": "SSBR3",
+     "grupo": "Comércio (varejo)",
+     "nota": 67.19,
+     "posicao": 8,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 17.9
     }
    ]
   },
@@ -258,13 +254,25 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "BRML3",
+   "ativo": "CMIG4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "KLBN11",
    "motivo": "saiu do ranking"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "GOAU4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "SSBR3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

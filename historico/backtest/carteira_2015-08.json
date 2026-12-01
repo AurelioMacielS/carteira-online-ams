@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,26 +32,50 @@
    "peso": 10,
    "ativos": [
     {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 68.62,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 41.25
+    },
+    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
-     "nota": 68.11,
+     "nota": 63.87,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 25.766667
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 84.32,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 10.876299
+    },
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 73.47,
      "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
-     "preco": 77.3
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 73.76,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 20.95
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 6.255477
     },
     {
      "id": "VIVT4",
@@ -65,28 +89,6 @@
       "liquidez corrente < 1"
      ],
      "preco": 45.13
-    },
-    {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 62.54,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 7.7
-    },
-    {
-     "id": "ANIM3",
-     "nome": "ANIM3",
-     "grupo": "Diversos",
-     "nota": 67.48,
-     "posicao": 6,
-     "situacao": "vaga",
-     "peso": 2,
-     "alertas": [],
-     "preco": 5.283333
     }
    ]
   },
@@ -94,6 +96,19 @@
    "nome": "Bancos e seguros",
    "peso": 10,
    "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 65,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 6.018623
+    },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
@@ -106,24 +121,11 @@
      "preco": 19.465
     },
     {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 65,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 8.4
-    },
-    {
      "id": "BBSE3",
      "nome": "BBSE3",
      "grupo": "Previdência e Seguros",
-     "nota": 66.67,
-     "posicao": 3,
+     "nota": 60,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
@@ -158,59 +160,59 @@
    "peso": 16.4,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 74.14,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 13.85
-    },
-    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 70.25,
-     "posicao": 4,
+     "nota": 78.39,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 11.83
     },
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 76.22,
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 77.6,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
+     "preco": 20.95
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 70.36,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 10.392882
+    },
+    {
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 64.71,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 7.7
+    },
+    {
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 76.22,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
      "preco": 10.8
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 67.58,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 20.65
-    },
-    {
-     "id": "CGAS5",
-     "nome": "CGAS5",
-     "grupo": "Gás",
-     "nota": 68.75,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 41.38
     }
    ]
   },
@@ -254,18 +256,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "GRND3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "ANIM3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

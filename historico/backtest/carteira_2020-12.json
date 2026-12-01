@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,11 +32,22 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 73.03,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 27.2
+    },
+    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
      "nota": 72.27,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -49,7 +60,7 @@
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 78.55,
-     "posicao": 1,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -59,34 +70,23 @@
      "id": "SMLS3",
      "nome": "SMLS3",
      "grupo": "Comércio (varejo)",
-     "nota": 75.6,
-     "posicao": 2,
+     "nota": 83.23,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 19.89
     },
     {
-     "id": "TRPL4",
-     "nome": "TRPL4",
-     "grupo": "Energia Elétrica",
-     "nota": 63.48,
-     "posicao": 17,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 69.98,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 27.2
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 74.42,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 14.4
+     "preco": 12.234067
     }
    ]
   },
@@ -106,21 +106,21 @@
      "preco": 28.56
     },
     {
-     "id": "PSSA3",
-     "nome": "PSSA3",
+     "id": "WIZS3",
+     "nome": "WIZS3",
      "grupo": "Previdência e Seguros",
-     "nota": 55,
-     "posicao": 7,
+     "nota": 74.5,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.7
+     "preco": 8.82
     },
     {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 66.25,
+     "nota": 68.75,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
@@ -141,15 +141,15 @@
      "preco": 16.93
     },
     {
-     "id": "WIZS3",
-     "nome": "WIZS3",
+     "id": "PSSA3",
+     "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 68.5,
-     "posicao": 3,
+     "nota": 55,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 8.82
+     "preco": 23.7
     }
    ]
   },
@@ -162,40 +162,18 @@
      "nome": "JHSF3",
      "grupo": "Construção Civil",
      "nota": 75.77,
-     "posicao": 1,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 7.34
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 62.72,
-     "posicao": 15,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 13.09
-    },
-    {
-     "id": "FESA4",
-     "nome": "FESA4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 41.01,
-     "posicao": 48,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 4.7475
-    },
-    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 63.02,
-     "posicao": 14,
+     "nota": 69.8,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -204,15 +182,37 @@
      "preco": 17.39
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 67.76,
-     "posicao": 5,
+     "id": "CARD3",
+     "nome": "CARD3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 70.65,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 14.64
+    },
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 37.39,
+     "posicao": 54,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 4.7475
+    },
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 67.51,
+     "posicao": 7,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
-     "preco": 39.31
+     "preco": 10.132231
     }
    ]
   },
@@ -324,7 +324,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "UNIP6",
+   "ativo": "ROMI3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

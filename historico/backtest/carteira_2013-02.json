@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,15 +32,15 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 63.56,
-     "posicao": 12,
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 73.78,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 25.9
+     "preco": 18.08
     },
     {
      "id": "VALE3",
@@ -62,7 +62,7 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 42.45
+     "preco": 38.590909
     },
     {
      "id": "MDIA3",
@@ -73,18 +73,18 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 79.01
+     "preco": 26.336667
     },
     {
-     "id": "PETR4",
-     "nome": "PETR4",
-     "grupo": "Petróleo e Gás",
-     "nota": 73.78,
-     "posicao": 5,
-     "situacao": "mantido",
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 78.46,
+     "posicao": 2,
+     "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 18.08
+     "preco": 17.52
     }
    ]
   },
@@ -96,18 +96,29 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 37.5,
-     "posicao": 5,
+     "nota": 55.83,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 18.62
+     "preco": 12.513174
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 49.17,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 5.426257
     },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 32.5,
+     "nota": 25.83,
      "posicao": 6,
      "situacao": "mantido",
      "peso": 2.8,
@@ -115,21 +126,10 @@
      "preco": 11.95
     },
     {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 55.83,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 10.08
-    },
-    {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 75.83,
+     "nota": 72.5,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
@@ -140,7 +140,7 @@
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
-     "nota": 95.83,
+     "nota": 92.5,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
@@ -154,15 +154,15 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 72.52,
-     "posicao": 4,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 71.34,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 17.52
+     "preco": 9.486309
     },
     {
      "id": "STBP11",
@@ -178,21 +178,21 @@
      "preco": 32
     },
     {
-     "id": "SSBR3",
-     "nome": "SSBR3",
-     "grupo": "Comércio (varejo)",
-     "nota": 60.46,
-     "posicao": 19,
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 66.13,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 30.55
+     "preco": 8.75
     },
     {
      "id": "QGEP3",
      "nome": "QGEP3",
      "grupo": "Petróleo e Gás",
-     "nota": 79.94,
+     "nota": 85.37,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
@@ -200,17 +200,15 @@
      "preco": 13.69
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 69.2,
-     "posicao": 5,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.56,
+     "posicao": 6,
      "situacao": "vaga",
      "peso": 4.5,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 30.89
+     "alertas": [],
+     "preco": 37.88
     }
    ]
   },
@@ -244,6 +242,18 @@
  },
  "mudancas": [
   {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "SSBR3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "GRND3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "ETER3",
@@ -252,7 +262,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "BRAP4",
+   "ativo": "HGTX3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

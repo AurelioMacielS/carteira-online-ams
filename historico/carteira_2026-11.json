@@ -32,26 +32,26 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "ISAE4",
-     "nome": "ISAE4",
-     "grupo": "Energia Elétrica",
-     "nota": 78.71,
-     "posicao": 1,
-     "situacao": "inicial",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 26.77
-    },
-    {
      "id": "POMO4",
      "nome": "POMO4",
      "grupo": "Material de Transporte",
      "nota": 76.79,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "inicial",
      "peso": 1.6,
      "alertas": [],
      "preco": 3.78
+    },
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 76.17,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 26.77
     },
     {
      "id": "GMAT3",
@@ -168,7 +168,7 @@
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 68.24,
+     "nota": 67.03,
      "posicao": 6,
      "situacao": "inicial",
      "peso": 2.6,

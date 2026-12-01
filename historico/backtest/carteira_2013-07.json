@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -32,6 +32,17 @@
    "peso": 13.8,
    "ativos": [
     {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 68.86,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 16.18
+    },
+    {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
@@ -40,51 +51,40 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 83.5
+     "preco": 27.833333
     },
     {
-     "id": "PETR4",
-     "nome": "PETR4",
-     "grupo": "Petróleo e Gás",
-     "nota": 68.86,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 76.67,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 20.26
+    },
+    {
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 69.87,
      "posicao": 6,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 16.18
+     "preco": 23.85
     },
     {
-     "id": "FLRY3",
-     "nome": "FLRY3",
-     "grupo": "Saúde",
-     "nota": 71.48,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 18.2
-    },
-    {
-     "id": "LEVE3",
-     "nome": "LEVE3",
-     "grupo": "Automóveis e Motocicletas",
-     "nota": 72.32,
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 73.8,
      "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 24.77
-    },
-    {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 68.11,
-     "posicao": 7,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 50.4
+     "preco": 8.375
     }
    ]
   },
@@ -93,37 +93,15 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "PSSA3",
-     "nome": "PSSA3",
-     "grupo": "Previdência e Seguros",
-     "nota": 37.14,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 11.85
-    },
-    {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 61.43,
+     "nota": 55.71,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 8.29
-    },
-    {
-     "id": "CIEL3",
-     "nome": "CIEL3",
-     "grupo": "Serviços Financeiros",
-     "nota": 35.71,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 28
+     "preco": 4.908932
     },
     {
      "id": "BBAS3",
@@ -146,6 +124,28 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 15.13
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 34.29,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 11.85
+    },
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 49.29,
+     "posicao": 4,
+     "situacao": "destaque",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 10.465827
     }
    ]
   },
@@ -154,33 +154,33 @@
    "peso": 22.6,
    "ativos": [
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 69.29,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 20.26
-    },
-    {
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
      "nota": 75.83,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 29.16
     },
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 71.63,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 8.598428
+    },
+    {
      "id": "LIGT3",
      "nome": "LIGT3",
      "grupo": "Energia Elétrica",
-     "nota": 70.2,
-     "posicao": 5,
+     "nota": 81.06,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -202,7 +202,7 @@
      "nome": "ETER3",
      "grupo": "Construção e Engenharia",
      "nota": 80.13,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "destaque",
      "peso": 4.5,
      "alertas": [],
@@ -243,19 +243,31 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "MILS3",
-   "motivo": "caiu para #22 (fora do top 10)"
+   "motivo": "caiu para #23 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "VIVT4",
+   "ativo": "TRPL4",
    "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "CIEL3",
+   "motivo": "substituído por SULA11 (nota 49.29 vs 30)"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "SULA11",
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "ODPV3",
-   "motivo": "substituído por TOTS3 (nota 83.94 vs 62.59)"
+   "ativo": "HGTX3",
+   "motivo": "substituído por TOTS3 (nota 83.94 vs 61.31)"
   },
   {
    "segmento": "Small caps",
@@ -267,7 +279,7 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "SCAR3",
-   "motivo": "substituído por ETER3 (nota 80.13 vs 66.34)"
+   "motivo": "substituído por ETER3 (nota 80.13 vs 64.99)"
   },
   {
    "segmento": "Small caps",

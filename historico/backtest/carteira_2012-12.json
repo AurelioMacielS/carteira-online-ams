@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,15 +32,15 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 65.22,
-     "posicao": 9,
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 73.78,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 25.82
+     "preco": 18.66
     },
     {
      "id": "VALE3",
@@ -54,6 +54,17 @@
      "preco": 37.6
     },
     {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.57,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 47.84
+    },
+    {
      "id": "VLID3",
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
@@ -62,7 +73,7 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 39
+     "preco": 35.454545
     },
     {
      "id": "CSMG3",
@@ -73,18 +84,7 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 45
-    },
-    {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 67.49,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 71.23
+     "preco": 15
     }
    ]
   },
@@ -96,34 +96,34 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 40,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 15.5
-    },
-    {
-     "id": "PSSA3",
-     "nome": "PSSA3",
-     "grupo": "Previdência e Seguros",
-     "nota": 41.43,
+     "nota": 52.86,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 11.265
+     "preco": 10.416445
     },
     {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 58.57,
+     "nota": 52.86,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 9.63
+     "preco": 5.184013
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 38.57,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 11.265
     },
     {
      "id": "BRSR6",
@@ -158,7 +158,7 @@
      "nome": "ETER3",
      "grupo": "Construção e Engenharia",
      "nota": 78.08,
-     "posicao": 1,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -176,11 +176,22 @@
      "preco": 15.15
     },
     {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 69.23,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 10.093806
+    },
+    {
      "id": "STBP11",
      "nome": "STBP11",
      "grupo": "Transporte",
      "nota": 77.9,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [
@@ -189,26 +200,15 @@
      "preco": 27
     },
     {
-     "id": "SSBR3",
-     "nome": "SSBR3",
-     "grupo": "Comércio (varejo)",
-     "nota": 64.9,
-     "posicao": 10,
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 78.22,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 30.5
-    },
-    {
-     "id": "DASA3",
-     "nome": "DASA3",
-     "grupo": "Saúde",
-     "nota": 54.65,
-     "posicao": 19,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 6.21
+     "preco": 7.8125
     }
    ]
   },

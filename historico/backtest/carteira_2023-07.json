@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -54,17 +54,15 @@
      "preco": 18.61
     },
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 83.76,
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 85.58,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 9.46
+     "alertas": [],
+     "preco": 24.65
     },
     {
      "id": "MILS3",
@@ -82,8 +80,8 @@
      "nome": "AGRO3",
      "grupo": "Agropecuária",
      "nota": 83,
-     "posicao": 4,
-     "situacao": "vaga",
+     "posicao": 5,
+     "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
      "preco": 24.51
@@ -104,6 +102,17 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 9.64
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 60,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 15
     },
     {
      "id": "BBAS3",
@@ -139,17 +148,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 30.77
-    },
-    {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 60,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 15
     }
    ]
   },
@@ -169,6 +167,30 @@
      "preco": 14.19
     },
     {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 76.61,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 5.09
+    },
+    {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 86.29,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 9.46
+    },
+    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
@@ -178,17 +200,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 21.9
-    },
-    {
-     "id": "JHSF3",
-     "nome": "JHSF3",
-     "grupo": "Construção Civil",
-     "nota": 76.61,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 5.09
     },
     {
      "id": "RECV3",
@@ -202,17 +213,6 @@
       "liquidez corrente < 1"
      ],
      "preco": 19.17
-    },
-    {
-     "id": "SBFG3",
-     "nome": "SBFG3",
-     "grupo": "Comércio (varejo)",
-     "nota": 72.72,
-     "posicao": 9,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 13.29
     }
    ]
   },
@@ -350,25 +350,13 @@
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "BOAS3",
-   "motivo": "caiu para #24 (fora do top 10)"
+   "motivo": "substituído por AGRO3 (nota 83 vs 72.78)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "AGRO3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "SLCE3",
-   "motivo": "caiu para #18 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SBFG3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   },
   {
    "segmento": "FIIs",

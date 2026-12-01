@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,6 +32,17 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 81.96,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 27
+    },
+    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
@@ -43,48 +54,39 @@
      "preco": 21.1
     },
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 81.25,
-     "posicao": 2,
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 67.85,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [],
-     "preco": 12.89
-    },
-    {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 79.32,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 41.8
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 21.43
     },
     {
      "id": "ODPV3",
      "nome": "ODPV3",
      "grupo": "Saúde",
-     "nota": 73.33,
-     "posicao": 8,
+     "nota": 79.69,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 12.77
+     "preco": 11.934991
     },
     {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 73.3,
-     "posicao": 9,
+     "id": "SEER3",
+     "nome": "SEER3",
+     "grupo": "Diversos",
+     "nota": 78.71,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 48.79
+     "preco": 12.89
     }
    ]
   },
@@ -97,7 +99,7 @@
      "nome": "BBSE3",
      "grupo": "Previdência e Seguros",
      "nota": 55.63,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -107,8 +109,8 @@
      "id": "WIZS3",
      "nome": "WIZS3",
      "grupo": "Previdência e Seguros",
-     "nota": 51.88,
-     "posicao": 9,
+     "nota": 59.38,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -118,8 +120,8 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 70,
-     "posicao": 1,
+     "nota": 67.5,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -134,14 +136,14 @@
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 10.06
+     "preco": 8.721701
     },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
      "nota": 69.38,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -167,17 +169,6 @@
      "preco": 6.83
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 73.02,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 77.63
-    },
-    {
      "id": "RAPT4",
      "nome": "RAPT4",
      "grupo": "Material de Transporte",
@@ -187,6 +178,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 13.91
+    },
+    {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 73.02,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 70.572728
     },
     {
      "id": "SHUL4",
@@ -200,17 +202,15 @@
      "preco": 5.49
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 70.07,
-     "posicao": 10,
-     "situacao": "mantido",
+     "id": "GPCP3",
+     "nome": "GPCP3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 71.52,
+     "posicao": 8,
+     "situacao": "vaga",
      "peso": 2.6,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 8.17
+     "alertas": [],
+     "preco": 34.7
     }
    ]
   },
@@ -321,5 +321,18 @@
    ]
   }
  },
- "mudancas": []
+ "mudancas": [
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "TAEE11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "GPCP3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
 }

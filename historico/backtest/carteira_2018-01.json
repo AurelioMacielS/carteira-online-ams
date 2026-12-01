@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -36,31 +36,42 @@
      "nome": "SAPR4",
      "grupo": "Água e Saneamento",
      "nota": 68.29,
-     "posicao": 9,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 11.7
+     "preco": 3.9
     },
     {
      "id": "TRPL4",
      "nome": "TRPL4",
      "grupo": "Energia Elétrica",
-     "nota": 77.37,
-     "posicao": 2,
+     "nota": 81.61,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 16.725
     },
     {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 78.51,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 35
+    },
+    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 77.09,
-     "posicao": 3,
+     "nota": 73.91,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -71,24 +82,11 @@
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 69.73,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 52.1
-    },
-    {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 70.56,
-     "posicao": 5,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 48.62
     }
    ]
   },
@@ -100,8 +98,8 @@
      "id": "BBSE3",
      "nome": "BBSE3",
      "grupo": "Previdência e Seguros",
-     "nota": 48.75,
-     "posicao": 8,
+     "nota": 43.75,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -122,7 +120,7 @@
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 62.5,
+     "nota": 57.5,
      "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
@@ -134,7 +132,7 @@
      "nome": "ABCB4",
      "grupo": "Bancos",
      "nota": 87.5,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -144,8 +142,8 @@
      "id": "CIEL3",
      "nome": "CIEL3",
      "grupo": "Serviços Financeiros",
-     "nota": 100,
-     "posicao": 1,
+     "nota": 80,
+     "posicao": 2,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
@@ -161,7 +159,7 @@
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 79.5,
+     "nota": 74.22,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2.6,
@@ -169,26 +167,15 @@
      "preco": 31.3
     },
     {
-     "id": "ALUP11",
-     "nome": "ALUP11",
+     "id": "TAEE11",
+     "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 68.52,
-     "posicao": 5,
+     "nota": 71.1,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 18.45
-    },
-    {
-     "id": "FLRY3",
-     "nome": "FLRY3",
-     "grupo": "Saúde",
-     "nota": 64.95,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 29.61
+     "preco": 21.34
     },
     {
      "id": "FESA4",
@@ -212,7 +199,18 @@
      "alertas": [
       "Dív.líq/EBITDA > 3,5"
      ],
-     "preco": 26.67
+     "preco": 11.021605
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 66.64,
+     "posicao": 9,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 31
     }
    ]
   },
@@ -318,22 +316,10 @@
  },
  "mudancas": [
   {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "TEND3",
-   "motivo": "caiu para #12 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "VIVT4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
    "ativo": "SULA11",
-   "motivo": "caiu para #12 (fora do top 10)"
+   "motivo": "caiu para #11 (fora do top 10)"
   },
   {
    "segmento": "Bancos e seguros",
@@ -344,13 +330,25 @@
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "ALPA4",
-   "motivo": "caiu para #29 (fora do top 10)"
+   "ativo": "MRVE3",
+   "motivo": "caiu para #20 (fora do top 10)"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "FLRY3",
+   "motivo": "caiu para #12 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "SLCE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "QUAL3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

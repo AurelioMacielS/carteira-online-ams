@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -36,11 +36,22 @@
      "nome": "BRAP4",
      "grupo": "Mineração",
      "nota": 74.74,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 31.138293
+    },
+    {
+     "id": "NATU3",
+     "nome": "NATU3",
+     "grupo": "Medicamentos",
+     "nota": 73.64,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 35.17
+     "preco": 18.71
     },
     {
      "id": "RAPT4",
@@ -51,18 +62,7 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 9.31
-    },
-    {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 76.54,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 17.74
+     "preco": 7.448
     },
     {
      "id": "PETR4",
@@ -76,15 +76,15 @@
      "preco": 24.57
     },
     {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 66.26,
+     "id": "EVEN3",
+     "nome": "EVEN3",
+     "grupo": "Construção Civil",
+     "nota": 69.75,
      "posicao": 7,
-     "situacao": "vaga",
+     "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 4.055
+     "preco": 7.2
     }
    ]
   },
@@ -96,7 +96,7 @@
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
-     "nota": 96.43,
+     "nota": 93.57,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2.8,
@@ -107,45 +107,45 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 59.29,
+     "nota": 77.86,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 17.6
-    },
-    {
-     "id": "PSSA3",
-     "nome": "PSSA3",
-     "grupo": "Previdência e Seguros",
-     "nota": 33.57,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 10.385
+     "preco": 11.625857
     },
     {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 55,
+     "nota": 49.29,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 11.44
+     "preco": 5.598519
     },
     {
-     "id": "CIEL3",
-     "nome": "CIEL3",
-     "grupo": "Serviços Financeiros",
-     "nota": 44.29,
-     "posicao": 6,
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 51.43,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 26.025
+     "preco": 20.12
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 30.71,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 10.385
     }
    ]
   },
@@ -158,51 +158,51 @@
      "nome": "JHSF3",
      "grupo": "Construção Civil",
      "nota": 73.03,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 5.67
     },
     {
-     "id": "GOAU4",
-     "nome": "GOAU4",
-     "grupo": "Siderurgia e Metalurgia",
-     "nota": 61.16,
-     "posicao": 15,
+     "id": "LPSB3",
+     "nome": "LPSB3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 70.4,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 21
+     "preco": 16.08
     },
     {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 71.89,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 46.28
+     "preco": 15.426667
     },
     {
-     "id": "SSBR3",
-     "nome": "SSBR3",
+     "id": "MPLU3",
+     "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
      "nota": 66.9,
      "posicao": 9,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 23.89
+     "preco": 30.72
     },
     {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 60.83,
-     "posicao": 17,
+     "nota": 64.71,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -238,18 +238,5 @@
    "ativos": []
   }
  },
- "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "LPSB3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "CPLE6",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

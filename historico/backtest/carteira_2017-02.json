@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -35,7 +35,7 @@
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 72.05,
+     "nota": 71.25,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
@@ -47,46 +47,46 @@
      "nome": "SAPR4",
      "grupo": "Água e Saneamento",
      "nota": 73.72,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 14.1
+     "preco": 4.7
     },
     {
      "id": "BRML3",
      "nome": "BRML3",
      "grupo": "Comércio (varejo)",
-     "nota": 66.22,
-     "posicao": 7,
+     "nota": 63.04,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 14.67
+     "preco": 12.225
     },
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 67.27,
-     "posicao": 6,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 68.35,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 46.67
+     "preco": 20.61
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 67.58,
-     "posicao": 5,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 70.89,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 2,
      "alertas": [],
-     "preco": 12.76
+     "preco": 15.5
     }
    ]
   },
@@ -106,17 +106,6 @@
      "preco": 13.14
     },
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 67.5,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 27.91
-    },
-    {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
@@ -131,12 +120,12 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 70,
+     "nota": 72.5,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 18.59
+     "preco": 14.874597
     },
     {
      "id": "BBAS3",
@@ -148,6 +137,17 @@
      "peso": 2,
      "alertas": [],
      "preco": 15.555
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 67.5,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 27.91
     }
    ]
   },
@@ -156,22 +156,11 @@
    "peso": 16.4,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 65.62,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 18.26
-    },
-    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 67.08,
-     "posicao": 6,
+     "nota": 61.65,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -189,24 +178,33 @@
      "preco": 21.27
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 65.95,
-     "posicao": 7,
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 78.35,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 3.3,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 20.61
+     "alertas": [],
+     "preco": 12.76
+    },
+    {
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 59.09,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 14.05
     },
     {
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
-     "nota": 61.51,
-     "posicao": 11,
+     "nota": 58.32,
+     "posicao": 13,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -264,7 +262,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "MRVE3",
+   "ativo": "HGTX3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

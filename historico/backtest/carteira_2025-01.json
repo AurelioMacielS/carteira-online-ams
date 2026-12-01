@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -36,7 +36,7 @@
      "nome": "MILS3",
      "grupo": "Diversos",
      "nota": 76.3,
-     "posicao": 5,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -46,8 +46,8 @@
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 79.37,
-     "posicao": 1,
+     "nota": 77.06,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -58,7 +58,7 @@
      "nome": "LAVV3",
      "grupo": "Construção Civil",
      "nota": 77.26,
-     "posicao": 3,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -68,23 +68,23 @@
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
-     "nota": 78.78,
-     "posicao": 2,
+     "nota": 75.59,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 20.05
     },
     {
-     "id": "SOJA3",
-     "nome": "SOJA3",
-     "grupo": "Agropecuária",
-     "nota": 76.86,
-     "posicao": 4,
-     "situacao": "vaga",
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 69.88,
+     "posicao": 9,
+     "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 10.4
+     "preco": 16.58
     }
    ]
   },
@@ -92,6 +92,17 @@
    "nome": "Bancos e seguros",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 56.88,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 10.2
+    },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
@@ -115,17 +126,6 @@
      "preco": 36.18
     },
     {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 56.88,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.2
-    },
-    {
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
@@ -140,7 +140,7 @@
      "id": "ABCB4",
      "nome": "ABCB4",
      "grupo": "Bancos",
-     "nota": 71.25,
+     "nota": 73.75,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
@@ -158,24 +158,13 @@
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
      "nota": 70.2,
-     "posicao": 9,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
       "Dív.líq/EBITDA > 3,5"
      ],
      "preco": 32.86
-    },
-    {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 76.8,
-     "posicao": 1,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 16.58
     },
     {
      "id": "CSMG3",
@@ -200,11 +189,22 @@
      "preco": 24.3
     },
     {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 71.06,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 10.25
+    },
+    {
      "id": "HYPE3",
      "nome": "HYPE3",
      "grupo": "Comércio e Distribuição",
      "nota": 70.61,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
@@ -376,16 +376,10 @@
  },
  "mudancas": [
   {
-   "segmento": "Ações",
+   "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "KEPL3",
-   "motivo": "caiu para #23 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "SOJA3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "caiu para #26 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -397,13 +391,13 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "RECV3",
-   "motivo": "caiu para #20 (fora do top 10)"
+   "motivo": "caiu para #21 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "TGMA3",
-   "motivo": "caiu para #15 (fora do top 10)"
+   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -415,6 +409,12 @@
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "VLID3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "GOAU4",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

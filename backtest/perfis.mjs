@@ -124,7 +124,7 @@ if (process.argv[1]?.endsWith("perfis.mjs")) {
     const c = p.pesos_classe;
     p.pesos_segmento = { acoes: c.acoes / 2, bancos: c.acoes / 2, small: c.small, fiis: c.fiis, intl: c.intl, fundos: c.rf };
   }
-  const out = { gerado_em: new Date().toISOString().slice(0, 10), periodo: [R[0].mes, R.at(-1).mes], metodo: "paridade de risco entre classes + renda fixa até a volatilidade-alvo",
+  const out = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), periodo: [R[0].mes, R.at(-1).mes], metodo: "paridade de risco entre classes + renda fixa até a volatilidade-alvo",
     proxies: { ...TICKERS, fiis: "XFIX11 (antes de nov/2020: cesta de 12 FIIs grandes + 0,6% a.m.)", rf: "CDI (BCB 4391)" }, volatilidade_classes: Object.fromEntries(classes.map((k) => [k, Math.sqrt(cov[k + k])])),
     correlacoes: Object.fromEntries(classes.map((a) => [a, Object.fromEntries(classes.map((b) => [b, cov[a + b] / Math.sqrt(cov[a + a] * cov[b + b])]))])),
     paridade_risco: w, perfis, padrao: "moderado",

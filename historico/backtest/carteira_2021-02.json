@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,11 +32,22 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 75.72,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 26.35
+    },
+    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
-     "nota": 72.27,
-     "posicao": 6,
+     "nota": 69.73,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -49,7 +60,7 @@
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 78.55,
-     "posicao": 1,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -59,34 +70,23 @@
      "id": "SMLS3",
      "nome": "SMLS3",
      "grupo": "Comércio (varejo)",
-     "nota": 73.97,
-     "posicao": 4,
+     "nota": 82.65,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 21.47
     },
     {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 76.13,
-     "posicao": 3,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 69.98,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 14.71
-    },
-    {
-     "id": "VIVT3",
-     "nome": "VIVT3",
-     "grupo": "Telecomunicações",
-     "nota": 68.75,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 22.6
+     "preco": 13.243448
     }
    ]
   },
@@ -106,10 +106,21 @@
      "preco": 27.66
     },
     {
+     "id": "WIZS3",
+     "nome": "WIZS3",
+     "grupo": "Previdência e Seguros",
+     "nota": 73.13,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 7.67
+    },
+    {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 66.25,
+     "nota": 68.75,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
@@ -130,26 +141,15 @@
      "preco": 16.93
     },
     {
-     "id": "WIZS3",
-     "nome": "WIZS3",
+     "id": "SULA11",
+     "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 65.63,
+     "nota": 67.5,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 7.67
-    },
-    {
-     "id": "SULA11",
-     "nome": "SULA11",
-     "grupo": "Previdência e Seguros",
-     "nota": 70,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 39.91
+     "preco": 37.634699
     }
    ]
   },
@@ -161,8 +161,8 @@
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 74.28,
-     "posicao": 2,
+     "nota": 73.38,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -172,8 +172,8 @@
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 66.84,
-     "posicao": 9,
+     "nota": 73.62,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
@@ -182,37 +182,37 @@
      "preco": 17.26
     },
     {
-     "id": "UNIP6",
-     "nome": "UNIP6",
-     "grupo": "Químicos",
-     "nota": 67.9,
-     "posicao": 5,
+     "id": "CARD3",
+     "nome": "CARD3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 71.8,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 50
+     "preco": 15.18
+    },
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 68.23,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.123967
     },
     {
      "id": "MULT3",
      "nome": "MULT3",
      "grupo": "Exploração de Imóveis",
      "nota": 69.11,
-     "posicao": 4,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 21.2
-    },
-    {
-     "id": "RAPT4",
-     "nome": "RAPT4",
-     "grupo": "Material de Transporte",
-     "nota": 66.54,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 13.91
     }
    ]
   },

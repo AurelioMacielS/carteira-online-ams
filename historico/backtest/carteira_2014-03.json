@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -40,7 +40,31 @@
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 81.9
+     "preco": 27.3
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 69.4,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 13.8
+    },
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 67.13,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 8.899477
     },
     {
      "id": "FLRY3",
@@ -48,47 +72,21 @@
      "grupo": "Saúde",
      "nota": 85.69,
      "posicao": 1,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 20
+     "preco": 10
     },
     {
-     "id": "BRML3",
-     "nome": "BRML3",
+     "id": "MPLU3",
+     "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
-     "nota": 68.32,
+     "nota": 67.5,
      "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 17.96
-    },
-    {
-     "id": "CMIG4",
-     "nome": "CMIG4",
-     "grupo": "Energia Elétrica",
-     "nota": 68.04,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 13.43
-    },
-    {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 56.73,
-     "posicao": 16,
-     "situacao": "mantido",
+     "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 42.98
+     "preco": 25.66
     }
    ]
   },
@@ -96,6 +94,17 @@
    "nome": "Bancos e seguros",
    "peso": 13.8,
    "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 57.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 5.027362
+    },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
@@ -108,48 +117,37 @@
      "preco": 16.24
     },
     {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 62.5,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 8.49
-    },
-    {
-     "id": "CIEL3",
-     "nome": "CIEL3",
+     "id": "BVMF3",
+     "nome": "BVMF3",
      "grupo": "Serviços Financeiros",
-     "nota": 38.75,
-     "posicao": 4,
-     "situacao": "mantido",
+     "nota": 47.5,
+     "posicao": 3,
+     "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 31.75
+     "preco": 10.07
     },
     {
      "id": "BBSE3",
      "nome": "BBSE3",
      "grupo": "Previdência e Seguros",
-     "nota": 48.75,
-     "posicao": 3,
+     "nota": 43.75,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
      "preco": 23.3
     },
     {
-     "id": "BVMF3",
-     "nome": "BVMF3",
+     "id": "CIEL3",
+     "nome": "CIEL3",
      "grupo": "Serviços Financeiros",
-     "nota": 27.5,
+     "nota": 28.75,
      "posicao": 5,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 10.07
+     "preco": 18.373843
     }
    ]
   },
@@ -157,17 +155,6 @@
    "nome": "Small caps",
    "peso": 22.6,
    "ativos": [
-    {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 71.26,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 13.8
-    },
     {
      "id": "STBP11",
      "nome": "STBP11",
@@ -185,8 +172,8 @@
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
-     "nota": 59.2,
-     "posicao": 19,
+     "nota": 53.77,
+     "posicao": 26,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -196,23 +183,34 @@
      "id": "LPSB3",
      "nome": "LPSB3",
      "grupo": "Exploração de Imóveis",
-     "nota": 63.18,
-     "posicao": 12,
+     "nota": 64.24,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 12.04
     },
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 66.86,
-     "posicao": 7,
+     "id": "LEVE3",
+     "nome": "LEVE3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 65.77,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 23.8
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 72.73,
+     "posicao": 2,
      "situacao": "vaga",
      "peso": 4.5,
      "alertas": [],
-     "preco": 25.91
+     "preco": 24.9
     }
    ]
   },
@@ -246,6 +244,30 @@
  },
  "mudancas": [
   {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "NATU3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "VALE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "FLRY3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "MPLU3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
    "ativo": "BBAS3",
@@ -259,6 +281,18 @@
   },
   {
    "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "SULA11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BVMF3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "BBSE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
@@ -266,7 +300,7 @@
   {
    "segmento": "Bancos e seguros",
    "tipo": "entra",
-   "ativo": "BVMF3",
+   "ativo": "CIEL3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -278,7 +312,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "EZTC3",
+   "ativo": "HGTX3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

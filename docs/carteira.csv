@@ -1,6 +1,6 @@
 ﻿segmento;ativo;id;grupo;nota;posicao_ranking;peso_pct;preco;situacao;alertas
-Ações;ISAE4;ISAE4;Energia Elétrica;78,71;1;1,6;26,77;inicial;
-Ações;POMO4;POMO4;Material de Transporte;76,79;2;1,6;3,78;inicial;
+Ações;POMO4;POMO4;Material de Transporte;76,79;1;1,6;3,78;inicial;
+Ações;ISAE4;ISAE4;Energia Elétrica;76,17;2;1,6;26,77;inicial;
 Ações;GMAT3;GMAT3;Comércio e Distribuição;74,45;3;1,6;4,54;inicial;
 Ações;RECV3;RECV3;Petróleo e Gás;70,5;5;1,6;10,54;inicial;
 Ações;LEVE3;LEVE3;Automóveis e Motocicletas;70,33;6;1,6;32,31;inicial;
@@ -10,7 +10,7 @@ Bancos e seguros;BBSE3;BBSE3;Previdência e Seguros;72,5;3;1,6;37,34;inicial;
 Bancos e seguros;BMGB4;BMGB4;Bancos;71,11;4;1,6;5,22;inicial;
 Bancos e seguros;WIZC3;WIZC3;Previdência e Seguros;66,25;5;1,6;6,36;inicial;
 Small caps;LREN3;LREN3;Comércio (varejo);73,64;3;2,6;10,4;inicial;
-Small caps;JHSF3;JHSF3;Construção Civil;68,24;6;2,6;11;inicial;
+Small caps;JHSF3;JHSF3;Construção Civil;67,03;6;2,6;11;inicial;
 Small caps;MILS3;MILS3;Diversos;66,85;7;2,6;16,4;inicial;
 Small caps;CSMG3;CSMG3;Água e Saneamento;66,45;8;2,6;62,9;inicial;
 Small caps;BMOB3;BMOB3;Tecnologia;66,23;10;2,6;27,77;inicial;

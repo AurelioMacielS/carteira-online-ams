@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,11 +32,22 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 78.77,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 23.51
+    },
+    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
-     "nota": 80.79,
-     "posicao": 2,
+     "nota": 77.61,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -59,34 +70,23 @@
      "id": "SMLS3",
      "nome": "SMLS3",
      "grupo": "Comércio (varejo)",
-     "nota": 74.65,
-     "posicao": 5,
+     "nota": 82.29,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 14.43
     },
     {
-     "id": "TRPL4",
-     "nome": "TRPL4",
-     "grupo": "Energia Elétrica",
-     "nota": 68.31,
-     "posicao": 14,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 77.86,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.51
-    },
-    {
-     "id": "SEER3",
-     "nome": "SEER3",
-     "grupo": "Diversos",
-     "nota": 77.57,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 13.3
+     "preco": 11.785454
     }
    ]
   },
@@ -108,15 +108,15 @@
      "preco": 23.68
     },
     {
-     "id": "PSSA3",
-     "nome": "PSSA3",
+     "id": "WIZS3",
+     "nome": "WIZS3",
      "grupo": "Previdência e Seguros",
-     "nota": 76,
-     "posicao": 2,
+     "nota": 74.5,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 23.71
+     "preco": 8.94
     },
     {
      "id": "BRSR6",
@@ -143,15 +143,15 @@
      "preco": 14.9
     },
     {
-     "id": "WIZS3",
-     "nome": "WIZS3",
+     "id": "PSSA3",
+     "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 68.5,
-     "posicao": 4,
+     "nota": 76,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 8.94
+     "preco": 23.71
     }
    ]
   },
@@ -171,15 +171,28 @@
      "preco": 6.43
     },
     {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 70.11,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 75.8,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 2.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 15.91
+    },
+    {
+     "id": "CARD3",
+     "nome": "CARD3",
+     "grupo": "Holdings Diversificadas",
+     "nota": 69.94,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.6,
      "alertas": [],
-     "preco": 12.61
+     "preco": 13.05
     },
     {
      "id": "FESA4",
@@ -193,24 +206,11 @@
      "preco": 4.545
     },
     {
-     "id": "HGTX3",
-     "nome": "HGTX3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 69.29,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "receita caiu em 5 anos"
-     ],
-     "preco": 15.91
-    },
-    {
      "id": "MULT3",
      "nome": "MULT3",
      "grupo": "Exploração de Imóveis",
      "nota": 69.11,
-     "posicao": 7,
+     "posicao": 8,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],

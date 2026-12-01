@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -36,7 +36,7 @@
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 79.25,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -54,17 +54,26 @@
      "preco": 19.88
     },
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 82.02,
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 65.42,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 18.64
+    },
+    {
+     "id": "BOAS3",
+     "nome": "BOAS3",
+     "grupo": "Tecnologia",
+     "nota": 83.45,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 7.21
+     "alertas": [],
+     "preco": 7.52
     },
     {
      "id": "MILS3",
@@ -76,17 +85,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 9.15
-    },
-    {
-     "id": "BOAS3",
-     "nome": "BOAS3",
-     "grupo": "Tecnologia",
-     "nota": 75.49,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 7.52
     }
    ]
   },
@@ -98,12 +96,23 @@
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 62.14,
+     "nota": 65,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 8.68
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 59.29,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 10.64
     },
     {
      "id": "BBAS3",
@@ -139,17 +148,6 @@
       "receita caiu em 5 anos"
      ],
      "preco": 5.46
-    },
-    {
-     "id": "ABCB4",
-     "nome": "ABCB4",
-     "grupo": "Bancos",
-     "nota": 72.86,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 16.72
     }
    ]
   },
@@ -169,17 +167,6 @@
      "preco": 13.67
     },
     {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 82.89,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 18.84
-    },
-    {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
@@ -191,6 +178,30 @@
      "preco": 3.88
     },
     {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 80.46,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 7.21
+    },
+    {
+     "id": "TGMA3",
+     "nome": "TGMA3",
+     "grupo": "Transporte",
+     "nota": 82.89,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 18.84
+    },
+    {
      "id": "RECV3",
      "nome": "RECV3",
      "grupo": "Petróleo e Gás",
@@ -200,17 +211,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 19.68
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 69.74,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 43.5
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,22 +32,11 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 63.75,
-     "posicao": 23,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.15
-    },
-    {
      "id": "MILS3",
      "nome": "MILS3",
      "grupo": "Diversos",
      "nota": 72.02,
-     "posicao": 5,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -58,7 +47,7 @@
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
      "nota": 68.12,
-     "posicao": 12,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -71,7 +60,7 @@
      "nome": "LAVV3",
      "grupo": "Construção Civil",
      "nota": 74.12,
-     "posicao": 4,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -81,12 +70,25 @@
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
-     "nota": 84.68,
+     "nota": 81.5,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 25.01
+    },
+    {
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 68.51,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 19.64
     }
    ]
   },
@@ -94,6 +96,17 @@
    "nome": "Bancos e seguros",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 79.29,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 11.25
+    },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
@@ -115,17 +128,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 34.27
-    },
-    {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 79.29,
-     "posicao": 2,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 11.25
     },
     {
      "id": "PSSA3",
@@ -155,6 +157,17 @@
    "nome": "Small caps",
    "peso": 12.9,
    "ativos": [
+    {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 61.69,
+     "posicao": 27,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 10.15
+    },
     {
      "id": "FIQE3",
      "nome": "FIQE3",
@@ -191,24 +204,11 @@
      "preco": 16.98
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 71.67,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 19.64
-    },
-    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
      "nota": 65.34,
-     "posicao": 20,
+     "posicao": 19,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],

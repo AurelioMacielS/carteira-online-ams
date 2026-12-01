@@ -6,6 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import readline from "node:readline";
+import { eventosCvm } from "./eventos_cvm.mjs";
 
 export const CACHE = "cache";
 const arquivos = (pasta, re) => (fs.existsSync(pasta) ? fs.readdirSync(pasta).filter((f) => re.test(f)).map((f) => path.join(pasta, f)) : []);
@@ -21,15 +22,16 @@ export const ok = Number.isFinite;
 // Guardado em cache/precos.json para não reler ~1 GB de texto a cada execução.
 const CODBDI = new Set(["02", "12", "14"]);          // lote-padrão, FII, ETF/certificados
 export async function painelPrecos({ refazer = false } = {}) {
-  const pastas = fs.existsSync(CACHE) ? fs.readdirSync(CACHE).filter((f) => /^cotahist_(m)?\d{4,6}$/.test(f)).map((f) => path.join(CACHE, f)) : [];
-  const assinatura = pastas.map((p) => p + ":" + (fs.existsSync(path.join(p, ".ok")) ? fs.statSync(path.join(p, ".ok")).mtimeMs : 0)).sort().join("|");
+  // a assinatura inclui o Formulário de Referência (eventos societários oficiais): FRE novo refaz o ajuste dos preços
+  const pastas = fs.existsSync(CACHE) ? fs.readdirSync(CACHE).filter((f) => /^(cotahist_(m)?\d{4,6}|fre_\d{4})$/.test(f)).map((f) => path.join(CACHE, f)) : [];
+  const assinatura = "ajuste-v2|" + pastas.map((p) => p + ":" + (fs.existsSync(path.join(p, ".ok")) ? fs.statSync(path.join(p, ".ok")).mtimeMs : 0)).sort().join("|");
   const arq = path.join(CACHE, "precos.json");
   if (!refazer && fs.existsSync(arq)) {
     const j = JSON.parse(fs.readFileSync(arq, "utf8"));
     if (j.assinatura === assinatura) return j.painel;
   }
   const visto = new Set(), painel = {};
-  for (const p of pastas.sort()) {
+  for (const p of pastas.filter((x) => /cotahist/.test(x)).sort()) {
     for (const f of arquivos(p, /\.txt$/i)) {
       for await (const l of linhas(f)) {
         if (!l.startsWith("01") || l.slice(24, 27) !== "010" || !CODBDI.has(l.slice(10, 12))) continue;
@@ -41,14 +43,31 @@ export async function painelPrecos({ refazer = false } = {}) {
     }
   }
   for (const s of Object.values(painel)) s.sort((a, b) => (a[0] < b[0] ? -1 : 1));
-  const eventos = ajustarEventos(painel);
+  const eventos = ajustarEventos(painel, await eventosCvm(CACHE));
   fs.writeFileSync(arq, JSON.stringify({ assinatura, painel, eventos }));
   return painel;
 }
 // Desdobramentos/grupamentos: o COTAHIST não ajusta preços. Um salto diário de preço (x < 0,6 ou > 1,6) acompanhado de
 // salto inverso na quantidade negociada (mediana de 10 pregões antes/depois) é tratado como evento societário:
 // os preços anteriores são multiplicados pelo fator e as quantidades divididas (o volume em R$ não muda).
-export function ajustarEventos(painel) {
+// Antes disso, os eventos oficiais da CVM (inclusive bonificações pequenas, como 10%): a data ex de cada um é o primeiro
+// pregão, do dia seguinte à aprovação até 180 dias depois, em que o preço salta na proporção do evento (tolerância até 5%).
+export function ajustarEventos(painel, cvm = {}) {
+  const eventos = {};
+  let nCvm = 0, semData = 0;
+  const dia = (iso, delta) => new Date(Date.parse(iso) + delta * 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+  for (const [t, lista] of Object.entries(cvm)) {
+    const s = painel[t]; if (!s?.length) continue;
+    for (const { aprov, k } of lista) {
+      const ini = dia(aprov, 1), fim = dia(aprov, 180), tol = Math.min(0.05, 0.5 * Math.abs(1 - 1 / k));
+      const i = s.findIndex((x, j) => j > 0 && x[0] >= ini && x[0] <= fim && s[j - 1][1] > 0 && Math.abs((x[1] / s[j - 1][1]) * k - 1) < tol);
+      if (i < 0 || (eventos[t] || []).some(([d]) => d === s[i][0])) { if (s.some((x) => x[0] >= ini && x[0] <= fim)) semData++; continue; }
+      const f = 1 / k;                                         // fator aplicado ao preço anterior
+      for (let j = 0; j < i; j++) { s[j][1] *= f; s[j][3] /= f; }
+      (eventos[t] ||= []).push([s[i][0], f]); nCvm++;
+    }
+  }
+  if (nCvm || semData) console.log(`eventos societários (CVM): ${nCvm} aplicados; ${semData} sem salto de preço correspondente`);
   const med = (a) => { const s = [...a].sort((x, y) => x - y); return s[Math.floor(s.length / 2)] || 0; };
   const NICE = [2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 100];
   // dias de mercado agitado (BOVA11 com variação > 6% no dia): quedas fortes nesses dias são reais, não desdobramentos
@@ -56,7 +75,6 @@ export function ajustarEventos(painel) {
   const agitado = new Set();
   const bv = painel.BOVA11 || [];
   for (let i = 1; i < bv.length; i++) if (Math.abs(bv[i][1] / bv[i - 1][1] - 1) > 0.06) agitado.add(bv[i][0]);
-  const eventos = {};
   for (const [t, s] of Object.entries(painel)) {
     for (let i = 1; i < s.length; i++) {
       const g = s[i][1] / s[i - 1][1];
@@ -74,6 +92,7 @@ export function ajustarEventos(painel) {
       (eventos[t] ||= []).push([s[i][0], f]);
     }
   }
+  for (const l of Object.values(eventos)) l.sort((a, b) => (a[0] < b[0] ? -1 : 1));
   return eventos;
 }
 export function eventosSocietarios() {

@@ -12,7 +12,7 @@ import path from "node:path";
 const DADOS = "dados";
 const statusPath = path.join(DADOS, "status.json");
 const status = fs.existsSync(statusPath) ? JSON.parse(fs.readFileSync(statusPath, "utf8")) : {};
-const hoje = new Date().toISOString().slice(0, 10);
+const hoje = new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" });
 
 async function tentar(nome, fn) {
   try { const info = await fn(); status[nome] = { ok: true, data: hoje, ...info }; console.log(`[ok] ${nome}`, info || ""); }

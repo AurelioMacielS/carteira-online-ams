@@ -11,7 +11,7 @@ const [resF, cartF] = process.argv.slice(2);
 const R = JSON.parse(fs.readFileSync(resF, "utf8")), C = JSON.parse(fs.readFileSync(cartF, "utf8"));
 const painel = await painelPrecos();
 const docs = await demonstracoes();
-const hoje = new Date().toISOString().slice(0, 10);
+const hoje = new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" });
 const notasHist = fs.existsSync("historico/notas.json") ? JSON.parse(fs.readFileSync("historico/notas.json", "utf8")) : {};
 const empresas = {};
 if (fs.existsSync("dados/empresas.csv")) for (const l of fs.readFileSync("dados/empresas.csv", "utf8").trim().split(/\r?\n/).slice(1)) { const [t, cnpj, cvm, nome] = l.split(";"); empresas[t] = { cnpj, nome }; }

@@ -36,7 +36,7 @@ const pesquisa = [
 const reais = new Set(REAL.meses.map((m) => m.mes));          // mês real substitui o simulado de mesmo nome
 const meses = [...(BT ? BT.meses.filter((m) => !reais.has(m.mes)).map((m) => ({ ...m, simulado: true })) : []), ...REAL.meses].sort((a, b) => a.mes.localeCompare(b.mes))
   .map((m) => ({ m: m.mes, s: m.simulado ? 1 : 0, c: r4(m.carteira), r: r4(m.referencia), i: r4(m.ibov_bova11), f: r4(m.ifix_xfix11), d: r4(m.cdi) }));
-const app = { gerado_em: new Date().toISOString().slice(0, 10), base: R.gerado_em, revisao_completa: C.revisao_completa !== false,
+const app = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), base: R.gerado_em, revisao_completa: C.revisao_completa !== false,
   mudancas: (C.mudancas || []).map((x) => ({ seg: x.segmento, tipo: x.tipo, ativo: x.ativo, motivo: x.motivo })),
   carteira, perfis, perfis_periodo: PF?.periodo, padrao: PF?.padrao || "moderado", pesquisa, meses, inicio_simulacao: BT?.inicio, fim_simulacao: BT?.fim };
 fs.mkdirSync("docs", { recursive: true });

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -67,15 +67,15 @@
      "preco": 13.5
     },
     {
-     "id": "MILS3",
-     "nome": "MILS3",
-     "grupo": "Diversos",
-     "nota": 76.34,
-     "posicao": 4,
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 75.36,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 11.43
+     "preco": 17.01
     },
     {
      "id": "LOGG3",
@@ -99,7 +99,7 @@
      "nome": "ITSA4",
      "grupo": "Bancos",
      "nota": 76.25,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -109,8 +109,8 @@
      "id": "WIZS3",
      "nome": "WIZS3",
      "grupo": "Previdência e Seguros",
-     "nota": 73.75,
-     "posicao": 4,
+     "nota": 88.75,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -134,7 +134,7 @@
      "nome": "BBAS3",
      "grupo": "Bancos",
      "nota": 86.88,
-     "posicao": 1,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -147,7 +147,7 @@
      "nome": "CXSE3",
      "grupo": "Previdência e Seguros",
      "nota": 73.75,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "destaque",
      "peso": 1.6,
      "alertas": [],
@@ -208,15 +208,15 @@
      "preco": 4.15
     },
     {
-     "id": "TGMA3",
-     "nome": "TGMA3",
-     "grupo": "Transporte",
-     "nota": 75.6,
-     "posicao": 7,
+     "id": "MILS3",
+     "nome": "MILS3",
+     "grupo": "Diversos",
+     "nota": 76.29,
+     "posicao": 5,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
-     "preco": 19.38
+     "preco": 11.43
     }
    ]
   },
@@ -379,7 +379,7 @@
    "segmento": "Bancos e seguros",
    "tipo": "sai",
    "ativo": "BBSE3",
-   "motivo": "substituído por CXSE3 (nota 73.75 vs 57.5)"
+   "motivo": "substituído por CXSE3 (nota 73.75 vs 52.5)"
   },
   {
    "segmento": "Bancos e seguros",
@@ -391,13 +391,13 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "JHSF3",
-   "motivo": "caiu para #11 (fora do top 10)"
+   "motivo": "caiu para #12 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "ALUP11",
-   "motivo": "caiu para #31 (fora do top 10)"
+   "motivo": "caiu para #29 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -408,7 +408,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "TGMA3",
+   "ativo": "MILS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

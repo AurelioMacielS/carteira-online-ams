@@ -29,8 +29,40 @@ else {
   // volume total no período >= R$ 100 mi (~R$ 200 mil/dia): suficiente para entrar em algum filtro de liquidez
   tickers = new Set(Object.entries(vol).filter(([, v]) => v >= 1e8).map(([t]) => t));
 }
-const empresas = new Set([...tickers].map((t) => t.slice(0, 4)));
+// EMPRESAS=AAAA,BBBB: recoleta só esses emissores (o resto do arquivo é mantido); EMPRESAS=deslistadas: ver abaixo
+const SO = process.env.EMPRESAS ? new Set(process.env.EMPRESAS.split(/[,\s]+/).filter(Boolean)) : null;
+const empresas = new Set([...tickers].map((t) => t.slice(0, 4)).filter((e) => !SO || SO.has(e)));
 console.log(`${tickers.size} tickers, ${empresas.size} empresas`);
+
+// período em que cada ticker negociou e nome de pregão de cada época (campo NOMRES do COTAHIST: ex. "TRAN PAULIST" para TRPL4,
+// "SUL AMERICA" para SULA11). Empresas que saíram da bolsa ou trocaram de código não estão na lista atual da B3; pelo nome
+// antigo a API ainda devolve o histórico. Um provento só vale para o ticker se a data com cai no período em que ele negociou
+// (± 45 dias), o que também descarta homônimos antigos.
+const dia = (ymd, delta) => new Date(Date.parse(`${ymd.slice(0, 4)}-${ymd.slice(4, 6)}-${ymd.slice(6, 8)}`) + delta * 864e5).toISOString().slice(0, 10);
+const periodo = {}, nomesCot = {};
+{
+  const { painelPrecos, CACHE } = await import("../motor/pit.mjs");
+  const pn = await painelPrecos();
+  // quem já negociava no primeiro ano baixado não tem início conhecido (o DY de 3 anos de 2012 usa proventos de 2009)
+  const inicioPainel = (pn.BOVA11?.[0]?.[0] < (pn.PETR4?.[0]?.[0] || "9") ? pn.BOVA11[0][0] : pn.PETR4?.[0]?.[0]) || "19000101";
+  for (const t of tickers) { const s = pn[t]; if (s?.length) periodo[t] = [s[0][0] <= dia(inicioPainel, 20).replace(/-/g, "") ? "19000101" : s[0][0], s.at(-1)[0]]; }
+  const readline = (await import("node:readline")).default;
+  for (const d of fs.readdirSync(CACHE).filter((f) => /^cotahist_\d{4}$/.test(f))) {
+    for (const f of fs.readdirSync(path.join(CACHE, d)).filter((x) => /\.txt$/i.test(x))) {
+      const rl = readline.createInterface({ input: fs.createReadStream(path.join(CACHE, d, f), "latin1"), crlfDelay: Infinity });
+      for await (const l of rl) {
+        if (!l.startsWith("01") || l.slice(24, 27) !== "010") continue;
+        const t = l.slice(12, 24).trim(); if (!tickers.has(t)) continue;
+        const nome = l.slice(27, 39).trim(); if (nome) (nomesCot[t.slice(0, 4)] ||= new Set()).add(nome);
+      }
+    }
+  }
+}
+// emissores da mesma companhia (CNPJ) em épocas diferentes: TRPL e ISAE, por exemplo
+const irmaos = {};
+{ const { tickersPorCnpj } = await import("../motor/eventos_cvm.mjs");
+  for (const ts of Object.values(await tickersPorCnpj())) { const es = new Set([...ts].map((t) => t.slice(0, 4))); for (const e of es) for (const x of es) (irmaos[e] ||= new Set()).add(x); } }
+const negociava = (t, data) => periodo[t] && data >= dia(periodo[t][0], -45) && data <= dia(periodo[t][1], 45);
 
 // 2) emissor (4 letras) -> nome de pregão, pela lista de empresas da B3
 const nomePregao = {};
@@ -39,38 +71,46 @@ for (let p = 1; ; p++) {
   for (const c of j.results || []) if (c.issuingCompany && !nomePregao[c.issuingCompany]) nomePregao[c.issuingCompany] = c.tradingName.trim();
   if (p >= (j.page?.totalPages || 0)) break;
 }
+// EMPRESAS=deslistadas: só os emissores fora da lista atual da B3 (empresas que saíram da bolsa ou trocaram de código)
+if (SO?.has("deslistadas")) for (const e of [...tickers].map((t) => t.slice(0, 4))) if (!nomePregao[e]) empresas.add(e);
 
 // 3) proventos de cada empresa
 const SUF = { ON: ["3"], PN: ["4"], PNA: ["5"], PNB: ["6"], PNC: ["7"], UNT: ["11"] };
 const CLASSE = { ACNOR: "3", ACNPR: "4", ACNPA: "5", ACNPB: "6", ACNPC: "7", CDAM: "11" };
-const recente = new Date(Date.now() - 5 * 365 * 864e5).toISOString().slice(0, 10);
 // proventos de uma empresa: busca por nome (histórico longo) + complemento pelo código do emissor (~12 meses)
 async function coletar(e) {
   const out = []; let falhou = false;
   const nome = nomePregao[e];
-  if (nome) try {
-    // a API não encontra nomes com "/" (ex.: "AMBEV S/A"): tenta o nome original, depois sem "S/A", "S.A." e símbolos
-    const limpo = nome.replace(/\bS\s*[/.]?\s*A\.?$/i, "").replace(/[/.]/g, " ").replace(/\s+/g, " ").trim();
-    let alvo = null;
-    for (const cand of [...new Set([nome, limpo, limpo.split(" ")[0]])]) {
-      const t = await get(`${API}/GetListedCashDividends/${q({ language: "pt-br", pageNumber: 1, pageSize: 1, tradingName: cand })}`);
-      if (t.page?.totalRecords > 0) { alvo = cand; break; }
-    }
-    for (let p = 1; alvo; p++) {
-      const j = await get(`${API}/GetListedCashDividends/${q({ language: "pt-br", pageNumber: p, pageSize: 120, tradingName: alvo })}`);
-      for (const r of j.results || []) {
-        const data = (r.lastDatePriorEx || "").split("/").reverse().join("-");
-        const valor = Number(String(r.valueCash).replace(/\./g, "").replace(",", "."));
-        if (!data || !(valor > 0)) continue;
-        for (const s of SUF[(r.typeStock || "").trim().toUpperCase()] || []) if (tickers.has(e + s)) out.push([e + s, data, valor, (r.corporateAction || "").trim()].join(";"));
+  // nome atual (lista da B3) e nomes de pregão do COTAHIST (inclui empresas que saíram da bolsa)
+  const nomes = [...new Set([nome, ...(nomesCot[e] || [])].filter(Boolean).map((n) => n.toUpperCase()))];
+  {
+    for (const nm of nomes) {
+      // a API não encontra nomes com "/" (ex.: "AMBEV S/A"): tenta o nome original, depois sem "S/A", "S.A." e símbolos
+      const limpo = nm.replace(/\bS\s*[/.]?\s*A\.?$/i, "").replace(/[/.]/g, " ").replace(/\s+/g, " ").trim();
+      // todas as grafias que a API reconhece ("KLABIN S/A" não acha nada, "KLABIN S.A" acha 2000–2025, "KLABIN" acha só um
+      // homônimo de 2001): junta o resultado de todas; o período de negociação do ticker descarta o que não é dele
+      const cands = [...new Set([nm, nm.replace(/\//g, "."), nm.replace(/\//g, ""), limpo, nm === nome?.toUpperCase() ? limpo.split(" ")[0] : limpo])];
+      for (const alvo of cands) try {
+        const t = await get(`${API}/GetListedCashDividends/${q({ language: "pt-br", pageNumber: 1, pageSize: 1, tradingName: alvo })}`);
+        if (!(t.page?.totalRecords > 0)) continue;
+      for (let p = 1; ; p++) {
+        const j = await get(`${API}/GetListedCashDividends/${q({ language: "pt-br", pageNumber: p, pageSize: 120, tradingName: alvo })}`);
+        for (const r of j.results || []) {
+          const data = (r.lastDatePriorEx || "").split("/").reverse().join("-");
+          const valor = Number(String(r.valueCash).replace(/\./g, "").replace(",", "."));
+          if (!data || !(valor > 0)) continue;
+          // vale para o ticker (deste emissor ou de outro código da mesma companhia) que negociava na data com
+          for (const s of SUF[(r.typeStock || "").trim().toUpperCase()] || [])
+            for (const em of irmaos[e] || [e]) if (tickers.has(em + s) && negociava(em + s, data)) out.push([em + s, data, valor, (r.corporateAction || "").trim()].join(";"));
+        }
+        if (p >= (j.page?.totalPages || 0)) break;
+        await espera(250);
       }
-      if (p >= (j.page?.totalPages || 0)) break;
-      await espera(250);
+      } catch { falhou = true; }
     }
-    // homônimo antigo (ex.: "KLABIN" só com registros de 2001): nenhum registro dos últimos 5 anos -> é outra empresa
-    if (out.length && !out.some((l) => l.split(";")[1] >= recente)) out.length = 0;
-  } catch { falhou = true; }
-  try {
+  }
+  // complemento pelo código do emissor: só existe para quem está listado hoje (empresas que saíram da bolsa dão erro)
+  if (nome) try {
     const j = await get(`${API}/GetListedSupplementCompany/${q({ issuingCompany: e, language: "pt-br" })}`);
     const x = Array.isArray(j) ? j[0] : j;
     for (const r of x?.cashDividends || []) {
@@ -114,11 +154,12 @@ if (falhas.length) {
 const arq = path.join("dados", "proventos.csv");
 const anteriores = fs.existsSync(arq) ? fs.readFileSync(arq, "utf8").trim().split(/\r?\n/).slice(1) : [];
 const vistos = new Map();
-for (const l of [...todas, ...anteriores]) { const [t, d, v] = l.split(";"); if (!t || !d) continue; const k = `${t};${d};${(+v).toFixed(6)}`; if (!vistos.has(k)) vistos.set(k, l); }
+// registros antigos de um ticker fora do período em que ele negociou (ex.: histórico da TRPL4 gravado como ISAE4) saem
+for (const l of [...todas, ...anteriores]) { const [t, d, v] = l.split(";"); if (!t || !d || (periodo[t] && !negociava(t, d))) continue; const k = `${t};${d};${(+v).toFixed(6)}`; if (!vistos.has(k)) vistos.set(k, l); }
 const linhas = ["ticker;data_com;valor;tipo", ...[...vistos.values()].sort()];
 fs.writeFileSync(arq, linhas.join("\n") + "\n");
 const comDados = new Set(linhas.slice(1).map((l) => l.slice(0, 4)));
 console.log(`proventos: ${linhas.length - 1} registros (${todas.length} nesta coleta) de ${comDados.size} empresas; requisições com erro: ${erros}; empresas sem resposta: ${falhas.length}${falhas.length ? " (" + falhas.slice(0, 10).join(", ") + ")" : ""}`);
 const st = fs.existsSync("dados/status.json") ? JSON.parse(fs.readFileSync("dados/status.json", "utf8")) : {};
-st.proventos = { ok: falhas.length < empresas.size * 0.1, data: new Date().toISOString().slice(0, 10), registros: linhas.length - 1, empresas: comDados.size, sem_resposta: falhas.length };
+st.proventos = { ok: falhas.length < (SO ? 10 : empresas.size * 0.1), data: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), registros: linhas.length - 1, empresas: comDados.size, sem_resposta: falhas.length };
 fs.writeFileSync("dados/status.json", JSON.stringify(st, null, 1));

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -36,7 +36,7 @@
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 78.27,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -54,15 +54,15 @@
      "preco": 16
     },
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 78.41,
-     "posicao": 5,
+     "id": "ALSO3",
+     "nome": "ALSO3",
+     "grupo": "Comércio (varejo)",
+     "nota": 83.31,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 11.58
+     "preco": 22.59
     },
     {
      "id": "MILS3",
@@ -76,15 +76,15 @@
      "preco": 12.12
     },
     {
-     "id": "ALSO3",
-     "nome": "ALSO3",
-     "grupo": "Comércio (varejo)",
-     "nota": 78.01,
-     "posicao": 7,
+     "id": "AURE3",
+     "nome": "AURE3",
+     "grupo": "Energia Elétrica",
+     "nota": 75.37,
+     "posicao": 8,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 22.59
+     "preco": 13.73
     }
    ]
   },
@@ -96,12 +96,23 @@
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 60,
+     "nota": 63.33,
      "posicao": 4,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 9.05
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 70.83,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 12.31
     },
     {
      "id": "BBAS3",
@@ -124,17 +135,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 31.21
-    },
-    {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 70.83,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 12.31
     },
     {
      "id": "WIZC3",
@@ -165,6 +165,17 @@
      "preco": 11.86
     },
     {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 81.39,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 11.58
+    },
+    {
      "id": "TGMA3",
      "nome": "TGMA3",
      "grupo": "Transporte",
@@ -192,23 +203,12 @@
      "id": "BRAP4",
      "nome": "BRAP4",
      "grupo": "Mineração",
-     "nota": 74.68,
+     "nota": 73.77,
      "posicao": 6,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [],
      "preco": 22.72
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 70.88,
-     "posicao": 8,
-     "situacao": "vaga",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 39.39
     }
    ]
   },
@@ -362,7 +362,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "ALSO3",
+   "ativo": "AURE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -381,24 +381,12 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "JHSF3",
-   "motivo": "caiu para #13 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "SBFG3",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "motivo": "caiu para #14 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "BRAP4",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "SLCE3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

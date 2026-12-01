@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -32,26 +32,15 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 66.2,
-     "posicao": 6,
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 62.73,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 20.62
-    },
-    {
-     "id": "CPLE6",
-     "nome": "CPLE6",
-     "grupo": "Energia Elétrica",
-     "nota": 65.38,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 4.42
+     "preco": 18.25
     },
     {
      "id": "VALE3",
@@ -65,26 +54,37 @@
      "preco": 40.13
     },
     {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 72.76,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 38.1
+    },
+    {
      "id": "VIVT4",
      "nome": "VIVT4",
      "grupo": "Telecomunicações",
      "nota": 71.99,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
      "preco": 49.98
     },
     {
-     "id": "LPSB3",
-     "nome": "LPSB3",
-     "grupo": "Exploração de Imóveis",
-     "nota": 68.2,
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 70.75,
      "posicao": 4,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 33.5
+     "preco": 27.272727
     }
    ]
   },
@@ -96,12 +96,23 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 32.14,
-     "posicao": 7,
+     "nota": 42.14,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 15.6
+     "preco": 10.483648
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 55.71,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 4.575713
     },
     {
      "id": "PSSA3",
@@ -113,17 +124,6 @@
      "peso": 2.8,
      "alertas": [],
      "preco": 8.555
-    },
-    {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 61.43,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 8.5
     },
     {
      "id": "BRSR6",
@@ -158,7 +158,7 @@
      "nome": "ETER3",
      "grupo": "Construção e Engenharia",
      "nota": 73.08,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
@@ -169,46 +169,44 @@
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
      "nota": 72.07,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
      "preco": 10.5
     },
     {
+     "id": "QGEP3",
+     "nome": "QGEP3",
+     "grupo": "Petróleo e Gás",
+     "nota": 81.75,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4.5,
+     "alertas": [],
+     "preco": 7.33
+    },
+    {
      "id": "ENBR3",
      "nome": "ENBR3",
      "grupo": "Energia Elétrica",
-     "nota": 83.82,
-     "posicao": 1,
+     "nota": 78.39,
+     "posicao": 2,
      "situacao": "vaga",
      "peso": 4.5,
      "alertas": [],
      "preco": 12.89
     },
     {
-     "id": "QGEP3",
-     "nome": "QGEP3",
-     "grupo": "Petróleo e Gás",
-     "nota": 76.33,
-     "posicao": 2,
-     "situacao": "vaga",
-     "peso": 4.5,
-     "alertas": [],
-     "preco": 7.33
-    },
-    {
-     "id": "STBP11",
-     "nome": "STBP11",
-     "grupo": "Transporte",
-     "nota": 74.01,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 75.32,
      "posicao": 3,
      "situacao": "vaga",
      "peso": 4.5,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 30.6
+     "alertas": [],
+     "preco": 9.533039
     }
    ]
   },
@@ -244,25 +242,37 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "BRAP4",
-   "motivo": "caiu para #14 (fora do top 10)"
+   "ativo": "NATU3",
+   "motivo": "caiu para #13 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "sai",
    "ativo": "RAPT4",
-   "motivo": "caiu para #18 (fora do top 10)"
+   "motivo": "caiu para #17 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "PETR4",
-   "motivo": "caiu para #13 (fora do top 10)"
+   "ativo": "EVEN3",
+   "motivo": "caiu para #23 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "CPLE6",
+   "motivo": "caiu para #22 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
    "ativo": "VALE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "HGTX3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -274,14 +284,14 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "LPSB3",
+   "ativo": "VLID3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Bancos e seguros",
    "tipo": "sai",
    "ativo": "BBDC4",
-   "motivo": "substituído por BBAS3 (nota 96.43 vs 35.71)"
+   "motivo": "substituído por BBAS3 (nota 96.43 vs 32.86)"
   },
   {
    "segmento": "Bancos e seguros",
@@ -299,13 +309,7 @@
    "segmento": "Small caps",
    "tipo": "sai",
    "ativo": "FLRY3",
-   "motivo": "caiu para #27 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "VLID3",
-   "motivo": "caiu para #17 (fora do top 10)"
+   "motivo": "caiu para #30 (fora do top 10)"
   },
   {
    "segmento": "Small caps",
@@ -316,13 +320,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "QGEP3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "STBP11",
+   "ativo": "ODPV3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

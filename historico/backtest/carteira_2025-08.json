@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -165,22 +165,11 @@
      "preco": 33.36
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 69.08,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 15.74
-    },
-    {
      "id": "VLID3",
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
      "nota": 72.15,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -191,24 +180,35 @@
      "nome": "POMO4",
      "grupo": "Material de Transporte",
      "nota": 71.32,
-     "posicao": 6,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 8.26
     },
     {
-     "id": "RECV3",
-     "nome": "RECV3",
-     "grupo": "Petróleo e Gás",
-     "nota": 71,
-     "posicao": 7,
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 68.4,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 15.74
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 73.43,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 2.6,
      "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
+      "liquidez corrente < 1"
      ],
-     "preco": 13.42
+     "preco": 12.01
     }
    ]
   },
@@ -386,7 +386,7 @@
   {
    "segmento": "Small caps",
    "tipo": "entra",
-   "ativo": "RECV3",
+   "ativo": "ODPV3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

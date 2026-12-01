@@ -46,11 +46,11 @@
   "tickers": 424
  },
  "proventos": {
-  "ok": false,
+  "ok": true,
   "data": "2026-11-30",
-  "registros": 14068,
-  "empresas": 222,
-  "sem_resposta": 108
+  "registros": 21781,
+  "empresas": 827,
+  "sem_resposta": 0
  },
  "motor_pit": {
   "ok": true,

@@ -75,7 +75,7 @@ for (let i = 0; i < datas.length; i++) {
   const p = (x) => (x == null ? "  –  " : ((x >= 0 ? "+" : "") + (x * 100).toFixed(2) + "%").padStart(7));
   console.log(`${mesCart}${mes.parcial ? "*" : " "} carteira ${p(mes.carteira)} | Ibov ${p(mes.ibov_bova11)} | IFIX ${p(mes.ifix_xfix11)} | CDI ${p(mes.cdi)} | trocas ${String(C.mudancas.length).padStart(2)} | cobertura ${(mes.cobertura * 100).toFixed(0)}% | ações ${info.acoes} FIIs ${info.fiis} small ${info.smll}`);
 }
-const out = { gerado_em: new Date().toISOString().slice(0, 10), inicio: meses[0]?.mes, fim: meses.at(-1)?.mes, ultimo_pregao: ultPregao, meses,
+const out = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), inicio: meses[0]?.mes, fim: meses.at(-1)?.mes, ultimo_pregao: ultPregao, meses,
   metricas: metricas(meses),
   notas: ["Simulação: regras atuais aplicadas ao passado, só com dados publicados até cada data (balanços pela data de entrega à CVM).",
     "Retorno total: ações com dividendos/JCP (data com no mês), FIIs com rendimento informado à CVM, fundos pela cota, ETFs pelo preço.",

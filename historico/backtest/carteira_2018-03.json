@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -35,8 +35,8 @@
      "id": "TRPL4",
      "nome": "TRPL4",
      "grupo": "Energia Elétrica",
-     "nota": 63.8,
-     "posicao": 19,
+     "nota": 69.36,
+     "posicao": 10,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -45,11 +45,22 @@
      "preco": 16.6775
     },
     {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 77.69,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 34.43
+    },
+    {
      "id": "GRND3",
      "nome": "GRND3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 75.69,
-     "posicao": 3,
+     "nota": 72.51,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -60,37 +71,24 @@
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 69.73,
-     "posicao": 8,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 59.83
     },
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 67.93,
-     "posicao": 10,
-     "situacao": "mantido",
+     "id": "SAPR11",
+     "nome": "SAPR11",
+     "grupo": "Água e Saneamento",
+     "nota": 74.62,
+     "posicao": 3,
+     "situacao": "vaga",
      "peso": 1.6,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 50.65
-    },
-    {
-     "id": "PRIO3",
-     "nome": "PRIO3",
-     "grupo": "Petróleo e Gás",
-     "nota": 74.94,
-     "posicao": 4,
-     "situacao": "vaga",
-     "peso": 1.6,
-     "alertas": [
-      "P/L < 3: lucro possivelmente não recorrente"
-     ],
-     "preco": 1.45
+     "preco": 17.833333
     }
    ]
   },
@@ -103,7 +101,7 @@
      "nome": "BBSE3",
      "grupo": "Previdência e Seguros",
      "nota": 48.75,
-     "posicao": 5,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -113,8 +111,8 @@
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 45,
-     "posicao": 6,
+     "nota": 40,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -131,7 +129,7 @@
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 13.12
+     "preco": 10.340568
     },
     {
      "id": "ITUB4",
@@ -142,18 +140,18 @@
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 50.38
+     "preco": 33.586667
     },
     {
-     "id": "IRBR3",
-     "nome": "IRBR3",
+     "id": "SULA11",
+     "nome": "SULA11",
      "grupo": "Previdência e Seguros",
      "nota": 60,
      "posicao": 3,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 38.7
+     "preco": 19.761169
     }
    ]
   },
@@ -165,41 +163,19 @@
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 76.79,
-     "posicao": 1,
+     "nota": 73.28,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 31
     },
     {
-     "id": "ALUP11",
-     "nome": "ALUP11",
-     "grupo": "Energia Elétrica",
-     "nota": 67.28,
-     "posicao": 8,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 18.2
-    },
-    {
-     "id": "FLRY3",
-     "nome": "FLRY3",
-     "grupo": "Saúde",
-     "nota": 64.95,
-     "posicao": 12,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 27.13
-    },
-    {
      "id": "FESA4",
      "nome": "FESA4",
      "grupo": "Siderurgia e Metalurgia",
      "nota": 74.27,
-     "posicao": 3,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -210,13 +186,37 @@
      "nome": "SLCE3",
      "grupo": "Agropecuária",
      "nota": 75.26,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [
       "Dív.líq/EBITDA > 3,5"
      ],
-     "preco": 34.72
+     "preco": 14.348336
+    },
+    {
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 65.31,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 28.75
+    },
+    {
+     "id": "ECOR3",
+     "nome": "ECOR3",
+     "grupo": "Transporte",
+     "nota": 70.5,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.6,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 10.05
     }
    ]
   },
@@ -330,7 +330,7 @@
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "PRIO3",
+   "ativo": "SAPR11",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -366,7 +366,19 @@
   {
    "segmento": "Bancos e seguros",
    "tipo": "entra",
-   "ativo": "IRBR3",
+   "ativo": "SULA11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "TAEE11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "ECOR3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   }
  ]

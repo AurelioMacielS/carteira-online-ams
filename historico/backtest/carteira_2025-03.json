@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -46,7 +46,7 @@
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 80.16,
+     "nota": 79.18,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 1.6,
@@ -68,23 +68,23 @@
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
-     "nota": 50.9,
-     "posicao": 44,
+     "nota": 47.71,
+     "posicao": 54,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 22.46
     },
     {
-     "id": "FLRY3",
-     "nome": "FLRY3",
-     "grupo": "Saúde",
-     "nota": 73.45,
-     "posicao": 6,
-     "situacao": "vaga",
+     "id": "BRAP4",
+     "nome": "BRAP4",
+     "grupo": "Mineração",
+     "nota": 70.3,
+     "posicao": 9,
+     "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 11.09
+     "preco": 16.6
     }
    ]
   },
@@ -92,6 +92,17 @@
    "nome": "Bancos e seguros",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 59.29,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 10.8
+    },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
@@ -113,17 +124,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 37.84
-    },
-    {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 59.29,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.8
     },
     {
      "id": "PSSA3",
@@ -167,17 +167,6 @@
      "preco": 32.79
     },
     {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 75.21,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 16.6
-    },
-    {
      "id": "CSMG3",
      "nome": "CSMG3",
      "grupo": "Água e Saneamento",
@@ -198,6 +187,17 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 25.72
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 66.61,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 9.17
     },
     {
      "id": "HYPE3",
@@ -376,18 +376,5 @@
    ]
   }
  },
- "mudancas": [
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "SOJA3",
-   "motivo": "saiu do ranking"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "entra",
-   "ativo": "FLRY3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  }
- ]
+ "mudancas": []
 }

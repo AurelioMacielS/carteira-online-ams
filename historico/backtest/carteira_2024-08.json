@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,17 +32,6 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "KEPL3",
-     "nome": "KEPL3",
-     "grupo": "Máquinas e Equipamentos",
-     "nota": 75.04,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 10.58
-    },
-    {
      "id": "MILS3",
      "nome": "MILS3",
      "grupo": "Diversos",
@@ -57,8 +46,8 @@
      "id": "CMIG4",
      "nome": "CMIG4",
      "grupo": "Energia Elétrica",
-     "nota": 79.23,
-     "posicao": 3,
+     "nota": 78.07,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -79,12 +68,23 @@
      "id": "LAVV3",
      "nome": "LAVV3",
      "grupo": "Construção Civil",
-     "nota": 79.34,
-     "posicao": 2,
+     "nota": 77.52,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 8.91
+    },
+    {
+     "id": "LJQQ3",
+     "nome": "LJQQ3",
+     "grupo": "Comércio (varejo)",
+     "nota": 68.27,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 3.91
     }
    ]
   },
@@ -92,6 +92,17 @@
    "nome": "Bancos e seguros",
    "peso": 7.9,
    "ativos": [
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 63.57,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 11.44
+    },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
@@ -115,17 +126,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 35.17
-    },
-    {
-     "id": "BRSR6",
-     "nome": "BRSR6",
-     "grupo": "Bancos",
-     "nota": 63.57,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 11.44
     },
     {
      "id": "CIEL3",
@@ -157,6 +157,17 @@
    "nome": "Small caps",
    "peso": 12.9,
    "ativos": [
+    {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 80.86,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 10.58
+    },
     {
      "id": "FIQE3",
      "nome": "FIQE3",
@@ -202,19 +213,6 @@
      "peso": 2.6,
      "alertas": [],
      "preco": 20.66
-    },
-    {
-     "id": "BRAP4",
-     "nome": "BRAP4",
-     "grupo": "Mineração",
-     "nota": 66.28,
-     "posicao": 13,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [
-      "DY > 15%: provável dividendo extraordinário"
-     ],
-     "preco": 18.52
     }
    ]
   },

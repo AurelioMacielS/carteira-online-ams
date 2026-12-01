@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -35,8 +35,8 @@
      "id": "TAEE11",
      "nome": "TAEE11",
      "grupo": "Energia Elétrica",
-     "nota": 73.82,
-     "posicao": 6,
+     "nota": 73.02,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -51,42 +51,42 @@
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 14.4
+     "preco": 4.8
     },
     {
      "id": "BRML3",
      "nome": "BRML3",
      "grupo": "Comércio (varejo)",
-     "nota": 64.63,
-     "posicao": 10,
+     "nota": 61.45,
+     "posicao": 11,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 14.92
+     "preco": 12.433333
     },
     {
-     "id": "VIVT4",
-     "nome": "VIVT4",
-     "grupo": "Telecomunicações",
-     "nota": 67.93,
-     "posicao": 9,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 71.5,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 45.91
+     "preco": 19.71
     },
     {
-     "id": "MRVE3",
-     "nome": "MRVE3",
-     "grupo": "Construção Civil",
-     "nota": 69.05,
-     "posicao": 8,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 59.21,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 14.28
+     "preco": 17.41
     }
    ]
   },
@@ -106,6 +106,17 @@
      "preco": 14.45
     },
     {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 53.13,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 15.538713
+    },
+    {
      "id": "BBSE3",
      "nome": "BBSE3",
      "grupo": "Previdência e Seguros",
@@ -115,17 +126,6 @@
      "peso": 1.6,
      "alertas": [],
      "preco": 28.62
-    },
-    {
-     "id": "SULA11",
-     "nome": "SULA11",
-     "grupo": "Previdência e Seguros",
-     "nota": 51.88,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 19.42
     },
     {
      "id": "ITSA4",
@@ -138,18 +138,18 @@
      "alertas": [
       "receita caiu em 5 anos"
      ],
-     "preco": 10.04
+     "preco": 7.913056
     },
     {
      "id": "BBDC4",
      "nome": "BBDC4",
      "grupo": "Bancos",
-     "nota": 70.63,
+     "nota": 68.13,
      "posicao": 2,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 33.42
+     "preco": 17.41348
     }
    ]
   },
@@ -158,22 +158,11 @@
    "peso": 12.9,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 65.62,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 19.22
-    },
-    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 69.74,
-     "posicao": 6,
+     "nota": 64.31,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -191,24 +180,33 @@
      "preco": 21.89
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 68.42,
-     "posicao": 8,
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 76.76,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
-     "alertas": [
-      "liquidez corrente < 1"
-     ],
-     "preco": 19.71
+     "alertas": [],
+     "preco": 14.28
+    },
+    {
+     "id": "ENBR3",
+     "nome": "ENBR3",
+     "grupo": "Energia Elétrica",
+     "nota": 44.69,
+     "posicao": 30,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [],
+     "preco": 13.73
     },
     {
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
-     "nota": 64.35,
-     "posicao": 10,
+     "nota": 61.15,
+     "posicao": 12,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -32,11 +32,22 @@
    "peso": 7.9,
    "ativos": [
     {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 74.47,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 24.31
+    },
+    {
      "id": "SAPR11",
      "nome": "SAPR11",
      "grupo": "Água e Saneamento",
      "nota": 80.34,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
@@ -47,40 +58,29 @@
      "nome": "SEER3",
      "grupo": "Diversos",
      "nota": 74.36,
-     "posicao": 6,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
      "preco": 10.49
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 78.57,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 36.37
-    },
-    {
-     "id": "SLCE3",
-     "nome": "SLCE3",
-     "grupo": "Agropecuária",
-     "nota": 83.29,
-     "posicao": 1,
+     "id": "BOAS3",
+     "nome": "BOAS3",
+     "grupo": "Tecnologia",
+     "nota": 80.53,
+     "posicao": 2,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
-     "preco": 45.03
+     "preco": 6
     },
     {
      "id": "LOGG3",
      "nome": "LOGG3",
      "grupo": "Exploração de Imóveis",
      "nota": 80.14,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
@@ -93,33 +93,22 @@
    "peso": 7.9,
    "ativos": [
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 66.25,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 1.6,
-     "alertas": [],
-     "preco": 20.75
-    },
-    {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
      "nota": 81.25,
-     "posicao": 1,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [],
-     "preco": 8.93
+     "preco": 8.129128
     },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
      "nota": 70,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -132,7 +121,7 @@
      "nome": "BRSR6",
      "grupo": "Bancos",
      "nota": 63.75,
-     "posicao": 7,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1.6,
      "alertas": [
@@ -141,11 +130,22 @@
      "preco": 9.65
     },
     {
+     "id": "WIZS3",
+     "nome": "WIZS3",
+     "grupo": "Previdência e Seguros",
+     "nota": 86.25,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1.6,
+     "alertas": [],
+     "preco": 7.96
+    },
+    {
      "id": "B3SA3",
      "nome": "B3SA3",
      "grupo": "Serviços Financeiros",
      "nota": 80,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "vaga",
      "peso": 1.6,
      "alertas": [],
@@ -161,8 +161,8 @@
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 74.16,
-     "posicao": 5,
+     "nota": 73.44,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
@@ -173,44 +173,46 @@
      "nome": "UNIP6",
      "grupo": "Químicos",
      "nota": 75.4,
-     "posicao": 4,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 103.24
-    },
-    {
-     "id": "ALUP11",
-     "nome": "ALUP11",
-     "grupo": "Energia Elétrica",
-     "nota": 69.97,
-     "posicao": 10,
-     "situacao": "mantido",
-     "peso": 2.6,
-     "alertas": [],
-     "preco": 24.1
+     "preco": 93.854547
     },
     {
      "id": "TASA4",
      "nome": "TASA4",
      "grupo": "Máquinas e Equipamentos",
      "nota": 76.29,
-     "posicao": 2,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
      "preco": 24.66
     },
     {
-     "id": "BOAS3",
-     "nome": "BOAS3",
-     "grupo": "Tecnologia",
-     "nota": 71.97,
-     "posicao": 7,
-     "situacao": "vaga",
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 83.92,
+     "posicao": 1,
+     "situacao": "mantido",
      "peso": 2.6,
      "alertas": [],
-     "preco": 6
+     "preco": 37.218062
+    },
+    {
+     "id": "CESP6",
+     "nome": "CESP6",
+     "grupo": "Energia Elétrica",
+     "nota": 72.81,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.6,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 21.51
     }
    ]
   },
@@ -362,19 +364,19 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
-   "ativo": "VALE3",
-   "motivo": "caiu para #31 (fora do top 10)"
-  },
-  {
-   "segmento": "Ações",
-   "tipo": "sai",
-   "ativo": "ALLD3",
+   "ativo": "CARD3",
    "motivo": "saiu do ranking"
   },
   {
    "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "PARD3",
+   "motivo": "caiu para #12 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "SLCE3",
+   "ativo": "BOAS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
@@ -393,18 +395,6 @@
    "segmento": "Bancos e seguros",
    "tipo": "entra",
    "ativo": "B3SA3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "sai",
-   "ativo": "BMOB3",
-   "motivo": "caiu para #26 (fora do top 10)"
-  },
-  {
-   "segmento": "Small caps",
-   "tipo": "entra",
-   "ativo": "BOAS3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {

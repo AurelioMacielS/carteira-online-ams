@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,59 +32,59 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
+     "id": "ENBR3",
+     "nome": "ENBR3",
      "grupo": "Energia Elétrica",
-     "nota": 78.34,
-     "posicao": 1,
+     "nota": 65.71,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 25.9
+     "preco": 14.38
     },
     {
      "id": "MPLU3",
      "nome": "MPLU3",
      "grupo": "Comércio (varejo)",
-     "nota": 72.7,
-     "posicao": 3,
+     "nota": 82.25,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
      "preco": 42.77
     },
     {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 74.07,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 14.685159
+    },
+    {
      "id": "TIMP3",
      "nome": "TIMP3",
      "grupo": "Telecomunicações",
-     "nota": 52.16,
-     "posicao": 27,
+     "nota": 54.28,
+     "posicao": 23,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
      "preco": 8.31
     },
     {
-     "id": "BRFS3",
-     "nome": "BRFS3",
-     "grupo": "Alimentos Processados",
-     "nota": 60,
-     "posicao": 11,
+     "id": "QUAL3",
+     "nome": "QUAL3",
+     "grupo": "Saúde",
+     "nota": 63.77,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 54.3
-    },
-    {
-     "id": "ALPA4",
-     "nome": "ALPA4",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 57.37,
-     "posicao": 16,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 11.5
+     "preco": 21.5
     }
    ]
   },
@@ -104,17 +104,6 @@
      "preco": 14.05
     },
     {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 67.5,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 30.14
-    },
-    {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
@@ -129,23 +118,36 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 70,
+     "nota": 72.5,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 17.24
+     "preco": 13.794408
     },
     {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
-     "nota": 91,
+     "nota": 86,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2,
-     "alertas": [],
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
      "preco": 10.525
+    },
+    {
+     "id": "BBSE3",
+     "nome": "BBSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 67.5,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 30.14
     }
    ]
   },
@@ -154,22 +156,11 @@
    "peso": 16.4,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 75.48,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 17.8
-    },
-    {
      "id": "SEER3",
      "nome": "SEER3",
      "grupo": "Diversos",
-     "nota": 61.66,
-     "posicao": 13,
+     "nota": 58.05,
+     "posicao": 20,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -180,33 +171,44 @@
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
      "nota": 69,
-     "posicao": 7,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 26.7
     },
     {
-     "id": "ENBR3",
-     "nome": "ENBR3",
-     "grupo": "Energia Elétrica",
-     "nota": 65.3,
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 64.89,
      "posicao": 11,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 14.38
+     "preco": 18.5
     },
     {
-     "id": "QUAL3",
-     "nome": "QUAL3",
-     "grupo": "Saúde",
-     "nota": 69.81,
-     "posicao": 6,
+     "id": "MRVE3",
+     "nome": "MRVE3",
+     "grupo": "Construção Civil",
+     "nota": 65.71,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
-     "preco": 21.5
+     "preco": 13.55
+    },
+    {
+     "id": "SAPR4",
+     "nome": "SAPR4",
+     "grupo": "Água e Saneamento",
+     "nota": 72.93,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 1.96
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -32,15 +32,15 @@
    "peso": 13.8,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 65.15,
-     "posicao": 9,
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 73.78,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 25.7
+     "preco": 19.52
     },
     {
      "id": "VALE3",
@@ -58,33 +58,33 @@
      "nome": "VLID3",
      "grupo": "Serviços Diversos",
      "nota": 71.16,
-     "posicao": 6,
+     "posicao": 8,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 45.5
+     "preco": 41.363636
+    },
+    {
+     "id": "SSBR3",
+     "nome": "SSBR3",
+     "grupo": "Comércio (varejo)",
+     "nota": 75.28,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 32.25
     },
     {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
      "nota": 73.85,
-     "posicao": 3,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 78.09
-    },
-    {
-     "id": "PETR4",
-     "nome": "PETR4",
-     "grupo": "Petróleo e Gás",
-     "nota": 73.78,
      "posicao": 4,
      "situacao": "vaga",
      "peso": 2.8,
      "alertas": [],
-     "preco": 19.52
+     "preco": 26.03
     }
    ]
   },
@@ -96,34 +96,34 @@
      "id": "SULA11",
      "nome": "SULA11",
      "grupo": "Previdência e Seguros",
-     "nota": 40,
-     "posicao": 5,
+     "nota": 44.29,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 17.7
-    },
-    {
-     "id": "PSSA3",
-     "nome": "PSSA3",
-     "grupo": "Previdência e Seguros",
-     "nota": 30.71,
-     "posicao": 7,
-     "situacao": "mantido",
-     "peso": 2.8,
-     "alertas": [],
-     "preco": 11.745
+     "preco": 11.894908
     },
     {
      "id": "ITSA4",
      "nome": "ITSA4",
      "grupo": "Bancos",
-     "nota": 64.29,
+     "nota": 61.43,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 2.8,
      "alertas": [],
-     "preco": 9.69
+     "preco": 5.216312
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 33.57,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 11.745
     },
     {
      "id": "BRSR6",
@@ -165,15 +165,15 @@
      "preco": 4.05
     },
     {
-     "id": "GRND3",
-     "nome": "GRND3",
-     "grupo": "Tecidos e Vestuário",
-     "nota": 71.77,
-     "posicao": 4,
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 72.94,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 16.49
+     "preco": 10.028384
     },
     {
      "id": "STBP11",
@@ -189,23 +189,23 @@
      "preco": 29.2
     },
     {
-     "id": "SSBR3",
-     "nome": "SSBR3",
-     "grupo": "Comércio (varejo)",
-     "nota": 67.82,
-     "posicao": 6,
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 77.16,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 4.5,
      "alertas": [],
-     "preco": 32.25
+     "preco": 8.2475
     },
     {
      "id": "QGEP3",
      "nome": "QGEP3",
      "grupo": "Petróleo e Gás",
-     "nota": 79.94,
+     "nota": 85.37,
      "posicao": 1,
-     "situacao": "vaga",
+     "situacao": "destaque",
      "peso": 4.5,
      "alertas": [],
      "preco": 13.12
@@ -244,26 +244,38 @@
   {
    "segmento": "Ações",
    "tipo": "sai",
+   "ativo": "HGTX3",
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
    "ativo": "CSMG3",
-   "motivo": "caiu para #36 (fora do top 10)"
+   "motivo": "caiu para #35 (fora do top 10)"
   },
   {
    "segmento": "Ações",
    "tipo": "entra",
-   "ativo": "PETR4",
+   "ativo": "SSBR3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "MDIA3",
    "motivo": "vaga aberta: melhor elegível do ranking"
   },
   {
    "segmento": "Small caps",
    "tipo": "sai",
-   "ativo": "DASA3",
-   "motivo": "caiu para #21 (fora do top 10)"
+   "ativo": "GRND3",
+   "motivo": "substituído por QGEP3 (nota 85.37 vs 71.77)"
   },
   {
    "segmento": "Small caps",
    "tipo": "entra",
    "ativo": "QGEP3",
-   "motivo": "vaga aberta: melhor elegível do ranking"
+   "motivo": "destaque: nota 10+ pontos acima"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-11-30",
+ "data_ranking": "2026-12-01",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -32,33 +32,44 @@
    "peso": 10,
    "ativos": [
     {
-     "id": "MDIA3",
-     "nome": "MDIA3",
-     "grupo": "Alimentos Processados",
-     "nota": 75.28,
-     "posicao": 3,
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 76.09,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 82.8
+     "preco": 13.93
     },
     {
-     "id": "TAEE11",
-     "nome": "TAEE11",
-     "grupo": "Energia Elétrica",
-     "nota": 74.3,
-     "posicao": 4,
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 65.93,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 19.62
+     "preco": 34.75
+    },
+    {
+     "id": "ABEV3",
+     "nome": "ABEV3",
+     "grupo": "Bebidas",
+     "nota": 64,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 17.63
     },
     {
      "id": "ECOR3",
      "nome": "ECOR3",
      "grupo": "Transporte",
      "nota": 68.32,
-     "posicao": 7,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [
@@ -67,26 +78,15 @@
      "preco": 10.37
     },
     {
-     "id": "VVAR11",
-     "nome": "VVAR11",
-     "grupo": "Comércio (varejo)",
-     "nota": 70.81,
-     "posicao": 6,
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 71.04,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 17.65
-    },
-    {
-     "id": "ODPV3",
-     "nome": "ODPV3",
-     "grupo": "Saúde",
-     "nota": 64.2,
-     "posicao": 9,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 10.33
+     "preco": 27.6
     }
    ]
   },
@@ -95,26 +95,26 @@
    "peso": 10,
    "ativos": [
     {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 51.25,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 5.953486
+    },
+    {
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 87.5,
+     "nota": 82.5,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
      "preco": 13.55
-    },
-    {
-     "id": "ITSA4",
-     "nome": "ITSA4",
-     "grupo": "Bancos",
-     "nota": 51.25,
-     "posicao": 5,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 9.14
     },
     {
      "id": "BRSR6",
@@ -128,6 +128,17 @@
      "preco": 12.2
     },
     {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 52.5,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 9.129594
+    },
+    {
      "id": "BBAS3",
      "nome": "BBAS3",
      "grupo": "Bancos",
@@ -137,17 +148,6 @@
      "peso": 2,
      "alertas": [],
      "preco": 10.33
-    },
-    {
-     "id": "BBSE3",
-     "nome": "BBSE3",
-     "grupo": "Previdência e Seguros",
-     "nota": 61.25,
-     "posicao": 4,
-     "situacao": "mantido",
-     "peso": 2,
-     "alertas": [],
-     "preco": 29.4
     }
    ]
   },
@@ -156,33 +156,33 @@
    "peso": 16.4,
    "ativos": [
     {
-     "id": "EZTC3",
-     "nome": "EZTC3",
-     "grupo": "Construção Civil",
-     "nota": 68.23,
-     "posicao": 6,
-     "situacao": "mantido",
-     "peso": 3.3,
-     "alertas": [],
-     "preco": 16.5
-    },
-    {
      "id": "HGTX3",
      "nome": "HGTX3",
      "grupo": "Tecidos e Vestuário",
-     "nota": 69.25,
-     "posicao": 5,
+     "nota": 75.77,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
      "preco": 18.19
     },
     {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 72.3,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 19.62
+    },
+    {
      "id": "TOTS3",
      "nome": "TOTS3",
      "grupo": "Tecnologia",
-     "nota": 63.14,
-     "posicao": 13,
+     "nota": 55.9,
+     "posicao": 31,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
@@ -203,8 +203,8 @@
      "id": "LEVE3",
      "nome": "LEVE3",
      "grupo": "Automóveis e Motocicletas",
-     "nota": 62.63,
-     "posicao": 14,
+     "nota": 62.23,
+     "posicao": 15,
      "situacao": "mantido",
      "peso": 3.3,
      "alertas": [],
