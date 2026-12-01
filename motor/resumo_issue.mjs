@@ -20,7 +20,7 @@ L.push("", "## Carteira", "");
 for (const s of Object.values(C.segmentos)) L.push(`- **${s.nome}** (${s.peso}%): ${s.ativos.map((a) => a.nome.length > 30 ? a.nome.slice(0, 30) + "…" : a.nome).join(", ")}`);
 const ult = D.meses?.at(-1);
 if (ult) {
-  L.push("", `## Rentabilidade de ${ult.mes}`, "", "| Carteira | Ibovespa (BOVA11) | IFIX (XFIX11) | CDI |", "|---|---|---|---|",
+  L.push("", `## Rentabilidade de ${ult.mes}`, "", "| Carteira | Ibovespa (BOVA11) | IFIX | CDI |", "|---|---|---|---|",
     `| ${pct(ult.carteira)} | ${pct(ult.ibov_bova11)} | ${pct(ult.ifix_xfix11)} | ${pct(ult.cdi)} |`,
     "", `Acumulado desde o início: carteira ${pct(D.acumulado.carteira)} · Ibovespa ${pct(D.acumulado.ibov_bova11)} · IFIX ${pct(D.acumulado.ifix_xfix11)} · CDI ${pct(D.acumulado.cdi)}`);
 }

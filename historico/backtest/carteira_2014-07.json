@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-12-01",
+ "data_ranking": "2026-11-30",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -18,18 +18,18 @@
    10
   ],
   "pesos_segmento": {
-   "acoes": 0.07852216707694783,
-   "bancos": 0.07852216707694783,
-   "small": 0.1291103872602338,
-   "fiis": 0.21461604106059706,
-   "intl": 0.21461604106059706,
-   "fundos": 0.2846131964646764
+   "acoes": 0.07945932099652167,
+   "bancos": 0.07945932099652167,
+   "small": 0.13032171044760596,
+   "fiis": 0.21693026433048695,
+   "intl": 0.21693026433048695,
+   "fundos": 0.2768991188983768
   }
  },
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 13.8,
+   "peso": 14,
    "ativos": [
     {
      "id": "MDIA3",
@@ -90,7 +90,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 13.8,
+   "peso": 14,
    "ativos": [
     {
      "id": "ITSA4",
@@ -151,7 +151,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 22.6,
+   "peso": 23,
    "ativos": [
     {
      "id": "STBP11",
@@ -160,7 +160,7 @@
      "nota": 76.05,
      "posicao": 2,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [
       "liquidez corrente < 1"
      ],
@@ -173,7 +173,7 @@
      "nota": 65.56,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 22.99
     },
@@ -184,7 +184,7 @@
      "nota": 68.18,
      "posicao": 6,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 22.24
     },
@@ -195,7 +195,7 @@
      "nota": 75.08,
      "posicao": 3,
      "situacao": "vaga",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 15.63
     },
@@ -206,7 +206,7 @@
      "nota": 68.31,
      "posicao": 5,
      "situacao": "vaga",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 29.25
     }
@@ -219,7 +219,7 @@
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 49.9,
+   "peso": 48.9,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2017",
@@ -228,7 +228,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 49.9,
+     "peso": 48.9,
      "alertas": [],
      "preco": null
     }

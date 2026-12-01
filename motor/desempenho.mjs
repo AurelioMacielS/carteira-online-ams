@@ -6,12 +6,13 @@
 //  - ações: preço + dividendos/JCP com data com no mês (dados/proventos.csv, API de proventos da B3); ETFs: preço
 //  - FIIs: variação de preço + rendimento do mês informado à CVM (último informe disponível)
 //  - fundos: variação da cota (informe diário CVM), que já é líquida de taxas
-//  - Ibovespa ≈ BOVA11 e IFIX ≈ XFIX11 (ETFs que reinvestem os proventos); CDI do Banco Central (série 4391)
+//  - Ibovespa ≈ BOVA11 (ETF que reinveste os proventos); IFIX = índice oficial da B3 (retorno total); CDI do Banco Central (série 4391)
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { lerProventos, retornoTotal, eventosSocietarios, ajustarProventos } from "./pit.mjs";
+import { lerProventos, retornoTotal, eventosSocietarios, ajustarProventos, lerIfix, precoEm } from "./pit.mjs";
+const IFIX = lerIfix();     // índice oficial da B3 (dados/ifix.csv)
 import { carregarTesouro, nivelTesouroEm } from "./tesouro.mjs";
 
 const status = JSON.parse(fs.readFileSync("dados/status.json", "utf8"));
@@ -103,14 +104,15 @@ for (const [mes, cart] of Object.entries(carteiras).sort()) {
     soma += sr; pesoOk += sw;
   }
   if (!pesoOk) continue;
-  const bench = (t) => (p0[t] > 0 && p1[t] > 0 ? p1[t] / p0[t] - 1 : null);
+  const bench = (t) => { if (t === "IFIX") { const a = precoEm(IFIX, fimDoMes(mesAnterior(mes))), b = precoEm(IFIX, fimDoMes(mes)); return a > 0 && b > 0 ? b / a - 1 : null; }
+    return p0[t] > 0 && p1[t] > 0 ? p1[t] / p0[t] - 1 : null; };
   // referência equivalente: mesmos pesos da carteira nos índices de cada segmento
-  const REF = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "XFIX11", fundos: "CDI", intl: "IVVB11" };
+  const REF = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "IFIX", fundos: "CDI", intl: "IVVB11" };
   let rs = 0, rw = 0;
   for (const [k, s] of Object.entries(cart.segmentos)) { const w = s.ativos.reduce((t, a) => t + a.peso, 0);
     const r = REF[k] === "CDI" ? cdi[mes] : bench(REF[k]); if (r == null || !Number.isFinite(r)) continue;
     if (segs[k]) segs[k].referencia = r; rs += w * r; rw += w; }
-  feitos.set(mes, { mes, carteira: soma / pesoOk, referencia: rw ? rs / rw : null, cobertura: pesoOk / pesoTot, ibov_bova11: bench("BOVA11"), ifix_xfix11: bench("XFIX11"),
+  feitos.set(mes, { mes, carteira: soma / pesoOk, referencia: rw ? rs / rw : null, cobertura: pesoOk / pesoTot, ibov_bova11: bench("BOVA11"), ifix_xfix11: bench("IFIX"),
     cdi: cdi[mes] ?? null, segmentos: segs });
 }
 const meses = [...feitos.values()].sort((a, b) => a.mes.localeCompare(b.mes));
@@ -118,6 +120,6 @@ const acum = (k) => meses.reduce((s, m) => (m[k] == null ? s : s * (1 + m[k])), 
 const out = { atualizado: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), meses,
   acumulado: { carteira: acum("carteira"), ibov_bova11: acum("ibov_bova11"), ifix_xfix11: acum("ifix_xfix11"), cdi: acum("cdi") },
   notas: ["Ações: preço + dividendos/JCP; ETFs: preço.", "FIIs: preço + rendimento do último informe mensal da CVM.",
-    "Fundos: variação da cota (líquida de taxas).", "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.", "Não considera custos de corretagem nem impostos."] };
+    "Fundos: variação da cota (líquida de taxas).", "Ibovespa medido pelo ETF BOVA11; IFIX pelo índice oficial da B3 (retorno total).", "Não considera custos de corretagem nem impostos."] };
 fs.writeFileSync(arq, JSON.stringify(out, null, 1));
 console.log(`desempenho: ${meses.length} mês(es) calculado(s)`, meses.length ? out.acumulado : "(o primeiro sai depois do fechamento do mês da primeira carteira)");

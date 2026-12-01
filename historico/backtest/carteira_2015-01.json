@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-12-01",
+ "data_ranking": "2026-11-30",
  "revisao_completa": true,
  "regras": {
   "max_por_segmento": 5,
@@ -18,18 +18,18 @@
    10
   ],
   "pesos_segmento": {
-   "acoes": 0.07852216707694783,
-   "bancos": 0.07852216707694783,
-   "small": 0.1291103872602338,
-   "fiis": 0.21461604106059706,
-   "intl": 0.21461604106059706,
-   "fundos": 0.2846131964646764
+   "acoes": 0.07945932099652167,
+   "bancos": 0.07945932099652167,
+   "small": 0.13032171044760596,
+   "fiis": 0.21693026433048695,
+   "intl": 0.21693026433048695,
+   "fundos": 0.2768991188983768
   }
  },
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 10,
+   "peso": 10.1,
    "ativos": [
     {
      "id": "GRND3",
@@ -92,7 +92,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 10,
+   "peso": 10.1,
    "ativos": [
     {
      "id": "ITSA4",
@@ -153,7 +153,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 16.4,
+   "peso": 16.6,
    "ativos": [
     {
      "id": "HGTX3",
@@ -221,7 +221,7 @@
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 36.2,
+   "peso": 35.4,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2017",
@@ -230,7 +230,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 36.2,
+     "peso": 35.4,
      "alertas": [],
      "preco": null
     }
@@ -238,7 +238,7 @@
   },
   "intl": {
    "nome": "Internacionais (ETFs)",
-   "peso": 27.3,
+   "peso": 27.7,
    "ativos": [
     {
      "id": "IVVB11",
@@ -247,7 +247,7 @@
      "nota": 50,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 27.3,
+     "peso": 27.7,
      "alertas": [],
      "preco": 55.39
     }

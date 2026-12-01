@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01",
+ "gerado_em": "2026-11-30",
  "inicio": "2012-01",
  "fim": "2026-11",
  "ultimo_pregao": "2026-11-27",
@@ -9,10 +9,10 @@
    "de": "2011-12-31",
    "ate": "2012-01-31",
    "parcial": false,
-   "carteira": 0.05149412079867512,
+   "carteira": 0.052176149954454625,
    "cobertura": 1,
    "ibov_bova11": 0.11057520543051091,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.030332420671364657,
    "cdi": 0.008853011335214322,
    "segmentos": {
     "acoes": {
@@ -43,17 +43,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.05340947645704734
+   "referencia": 0.05419875763983998
   },
   {
    "mes": "2012-02",
    "de": "2012-01-31",
    "ate": "2012-02-29",
    "parcial": false,
-   "carteira": 0.04124844473531905,
+   "carteira": 0.04188833290668314,
    "cobertura": 1,
    "ibov_bova11": 0.04133826604471591,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.04648334346859029,
    "cdi": 0.007415946132578899,
    "segmentos": {
     "acoes": {
@@ -68,7 +68,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.10128770232988349,
+     "retorno": 0.10128770232988347,
      "referencia": 0.08752941176470586
     },
     "fundos": {
@@ -84,17 +84,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.034856708898423565
+   "referencia": 0.035368245102336215
   },
   {
    "mes": "2012-03",
    "de": "2012-02-29",
    "ate": "2012-03-31",
    "parcial": false,
-   "carteira": 0.004043212600065537,
+   "carteira": 0.004095926805589269,
    "cobertura": 1,
    "ibov_bova11": -0.01853568118628357,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.0406533835364542,
    "cdi": 0.008082997820865412,
    "segmentos": {
     "acoes": {
@@ -125,17 +125,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.004357030289303218
+   "referencia": 0.004307072475209426
   },
   {
    "mes": "2012-04",
    "de": "2012-03-31",
    "ate": "2012-04-30",
    "parcial": false,
-   "carteira": 0.010511183238379029,
+   "carteira": 0.010879875577667583,
    "cobertura": 1,
    "ibov_bova11": -0.041548630783758256,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.014342538055534204,
    "cdi": 0.006999081703227716,
    "segmentos": {
     "acoes": {
@@ -150,7 +150,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07821345170046001,
+     "retorno": 0.07821345170046,
      "referencia": -0.003098591549295704
     },
     "fundos": {
@@ -166,17 +166,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.008666495521026451
+   "referencia": -0.008932674397309277
   },
   {
    "mes": "2012-05",
    "de": "2012-04-30",
    "ate": "2012-05-31",
    "parcial": false,
-   "carteira": -0.005714048516681914,
+   "carteira": -0.005631992798873649,
    "cobertura": 1,
    "ibov_bova11": -0.11986863711001638,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.03512688058519675,
    "cdi": 0.007324825465300666,
    "segmentos": {
     "acoes": {
@@ -191,7 +191,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.03661241475594082,
+     "retorno": 0.03661241475594081,
      "referencia": -0.1523029104266742
     },
     "fundos": {
@@ -207,17 +207,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.06378532836324463
+   "referencia": -0.0650761242606683
   },
   {
    "mes": "2012-06",
    "de": "2012-05-31",
    "ate": "2012-06-30",
    "parcial": false,
-   "carteira": 0.0042612108161618496,
+   "carteira": 0.004201824411263737,
    "cobertura": 1,
    "ibov_bova11": -0.0033582089552238736,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.03967565913611093,
    "cdi": 0.006385819851558061,
    "segmentos": {
     "acoes": {
@@ -232,7 +232,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.0037064794733391083,
+     "retorno": -0.003706479473339106,
      "referencia": 0.05716666666666659
     },
     "fundos": {
@@ -248,17 +248,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.015164160940012321
+   "referencia": 0.015346046780062584
   },
   {
    "mes": "2012-07",
    "de": "2012-06-30",
    "ate": "2012-07-31",
    "parcial": false,
-   "carteira": 0.027502028871807045,
+   "carteira": 0.027939814582960486,
    "cobertura": 1,
    "ibov_bova11": 0.03144889554473984,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.05946366381938084,
    "cdi": 0.006754136133780175,
    "segmentos": {
     "acoes": {
@@ -273,7 +273,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.07055897823829681,
+     "retorno": 0.0705589782382968,
      "referencia": 0.02096799621630141
     },
     "fundos": {
@@ -289,17 +289,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.016772204041946678
+   "referencia": 0.016948050502197182
   },
   {
    "mes": "2012-08",
    "de": "2012-07-31",
    "ate": "2012-08-31",
    "parcial": false,
-   "carteira": 0.027417098145907846,
+   "carteira": 0.02781107052155978,
    "cobertura": 1,
    "ibov_bova11": 0.019056261343012748,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.004259400112437639,
    "cdi": 0.006865562605562481,
    "segmentos": {
     "acoes": {
@@ -314,7 +314,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06432541824046695,
+     "retorno": 0.06432541824046693,
      "referencia": 0.07828906732550944
     },
     "fundos": {
@@ -330,17 +330,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.026352420665746584
+   "referencia": 0.026726225000030825
   },
   {
    "mes": "2012-09",
    "de": "2012-08-31",
    "ate": "2012-09-30",
    "parcial": false,
-   "carteira": 0.01592144605142642,
+   "carteira": 0.015933097138904846,
    "cobertura": 1,
    "ibov_bova11": 0.0356188780053428,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.017595366354258735,
    "cdi": 0.005371841472767924,
    "segmentos": {
     "acoes": {
@@ -355,7 +355,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.0036183987388790583,
+     "retorno": -0.0036183987388790605,
      "referencia": 0.028784190176142088
     },
     "fundos": {
@@ -371,17 +371,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01899758861557834
+   "referencia": 0.019239719781974154
   },
   {
    "mes": "2012-10",
    "de": "2012-09-30",
    "ate": "2012-10-31",
    "parcial": false,
-   "carteira": -0.0066818769970293495,
+   "carteira": -0.007000270198098313,
    "cobertura": 1,
    "ibov_bova11": -0.036285468615649186,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.020515665796344673,
    "cdi": 0.006072902289131266,
    "segmentos": {
     "acoes": {
@@ -396,7 +396,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.044993256889618256,
+     "retorno": -0.04499325688961826,
      "referencia": -0.006124721603563477
     },
     "fundos": {
@@ -412,17 +412,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.008360237940107913
+   "referencia": -0.008607575537353538
   },
   {
    "mes": "2012-11",
    "de": "2012-10-31",
    "ate": "2012-11-30",
    "parcial": false,
-   "carteira": -0.003739684774756775,
+   "carteira": -0.0039274545876947795,
    "cobertura": 1,
    "ibov_bova11": 0.008208422555317618,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.0039651599059025155,
    "cdi": 0.0054449227496455865,
    "segmentos": {
     "acoes": {
@@ -437,7 +437,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.023100100750118476,
+     "retorno": -0.02310010075011848,
      "referencia": -0.006442577030812413
     },
     "fundos": {
@@ -453,17 +453,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.003522995672704501
+   "referencia": 0.0034826154384171868
   },
   {
    "mes": "2012-12",
    "de": "2012-11-30",
    "ate": "2012-12-31",
    "parcial": false,
-   "carteira": 0.03352035755314147,
+   "carteira": 0.03393748462945794,
    "cobertura": 1,
    "ibov_bova11": 0.05646017699115036,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.044353875155988653,
    "cdi": 0.005342390061951363,
    "segmentos": {
     "acoes": {
@@ -478,7 +478,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.05994697392258292,
+     "retorno": 0.05994697392258293,
      "referencia": 0.06427967296306747
     },
     "fundos": {
@@ -494,17 +494,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.032743324255868615
+   "referencia": 0.03323884192124307
   },
   {
    "mes": "2013-01",
    "de": "2012-12-31",
    "ate": "2013-01-31",
    "parcial": false,
-   "carteira": 0.00958155508017406,
+   "carteira": 0.00975262995501009,
    "cobertura": 1,
    "ibov_bova11": -0.016753224995811666,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.02569056910775802,
    "cdi": 0.005866372510562767,
    "segmentos": {
     "acoes": {
@@ -535,17 +535,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0010668940504995172
+   "referencia": -0.0011836954372615824
   },
   {
    "mes": "2013-02",
    "de": "2013-01-31",
    "ate": "2013-02-28",
    "parcial": false,
-   "carteira": -0.003109081213892227,
+   "carteira": -0.0033749518433706547,
    "cobertura": 1,
    "ibov_bova11": -0.04344862838643715,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.009840372793971763,
    "cdi": 0.004815787621320178,
    "segmentos": {
     "acoes": {
@@ -576,17 +576,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.009161671292564129
+   "referencia": -0.009394783492014539
   },
   {
    "mes": "2013-03",
    "de": "2013-02-28",
    "ate": "2013-03-31",
    "parcial": false,
-   "carteira": 0.0060632334610573446,
+   "carteira": 0.005820366119377932,
    "cobertura": 1,
    "ibov_bova11": -0.018525115781973578,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.011615390392269886,
    "cdi": 0.005377055735255043,
    "segmentos": {
     "acoes": {
@@ -617,17 +617,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.01132735293404388
+   "referencia": -0.011635866805113845
   },
   {
    "mes": "2013-04",
    "de": "2013-03-31",
    "ate": "2013-04-30",
    "parcial": false,
-   "carteira": 0.02244437115612478,
+   "carteira": 0.022822329972740682,
    "cobertura": 1,
    "ibov_bova11": -0.011796733212341204,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.019198135906592695,
    "cdi": 0.006008402637849075,
    "segmentos": {
     "acoes": {
@@ -642,7 +642,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06574673626464672,
+     "retorno": 0.06574673626464674,
      "referencia": -0.0020587427944003256
     },
     "fundos": {
@@ -658,17 +658,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0007222590627911665
+   "referencia": -0.0008393265788382527
   },
   {
    "mes": "2013-05",
    "de": "2013-04-30",
    "ate": "2013-05-31",
    "parcial": false,
-   "carteira": -0.0034531718418717144,
+   "carteira": -0.0037520612848660696,
    "cobertura": 1,
    "ibov_bova11": -0.03673094582185488,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.00023240800516455273,
    "cdi": 0.00584866710955434,
    "segmentos": {
     "acoes": {
@@ -683,7 +683,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.04470753502256944,
+     "retorno": -0.04470753502256943,
      "referencia": -0.01911704029707051
     },
     "fundos": {
@@ -699,17 +699,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.011528179087215052
+   "referencia": -0.011833419301174682
   },
   {
    "mes": "2013-06",
    "de": "2013-05-31",
    "ate": "2013-06-30",
    "parcial": false,
-   "carteira": -0.04488229754804421,
+   "carteira": -0.04568161351985753,
    "cobertura": 1,
    "ibov_bova11": -0.11344137273593902,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.07202974131254192,
    "cdi": 0.005919379792715729,
    "segmentos": {
     "acoes": {
@@ -724,7 +724,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.10308045339348065,
+     "retorno": -0.10308045339348067,
      "referencia": -0.09856982613572618
     },
     "fundos": {
@@ -740,17 +740,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.05058224681840973
+   "referencia": -0.05159165931795991
   },
   {
    "mes": "2013-07",
    "de": "2013-06-30",
    "ate": "2013-07-31",
    "parcial": false,
-   "carteira": 0.015703612374061454,
+   "carteira": 0.01578888231424179,
    "cobertura": 1,
    "ibov_bova11": 0.017634408602150486,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.007407355886935307,
    "cdi": 0.00708798623698681,
    "segmentos": {
     "acoes": {
@@ -765,7 +765,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.015401149109466017,
+     "retorno": 0.015401149109466014,
      "referencia": 0.00015554518587634902
     },
     "fundos": {
@@ -781,17 +781,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.008430724394063943
+   "referencia": 0.00844788295419444
   },
   {
    "mes": "2013-08",
    "de": "2013-07-31",
    "ate": "2013-08-31",
    "parcial": false,
-   "carteira": -0.006854311385063331,
+   "carteira": -0.007141947194166173,
    "cobertura": 1,
    "ibov_bova11": 0.04606931530008462,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.03646530400599812,
    "cdi": 0.006957961801975943,
    "segmentos": {
     "acoes": {
@@ -806,7 +806,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.037435458449635986,
+     "retorno": -0.03743545844963598,
      "referencia": -0.012130637636080799
     },
     "fundos": {
@@ -822,17 +822,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.013432197658596495
+   "referencia": 0.013525330279170515
   },
   {
    "mes": "2013-09",
    "de": "2013-08-31",
    "ate": "2013-09-30",
    "parcial": false,
-   "carteira": 0.04262952418550311,
+   "carteira": 0.04309113318418871,
    "cobertura": 1,
    "ibov_bova11": 0.03616161616161606,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.01880631531485677,
    "cdi": 0.006991410738331982,
    "segmentos": {
     "acoes": {
@@ -847,7 +847,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.06353213152385326,
+     "retorno": 0.06353213152385323,
      "referencia": 0.04880352644836283
     },
     "fundos": {
@@ -863,17 +863,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.024474442553809886
+   "referencia": 0.024793657116536826
   },
   {
    "mes": "2013-10",
    "de": "2013-09-30",
    "ate": "2013-10-31",
    "parcial": false,
-   "carteira": 0.0026779688290132974,
+   "carteira": 0.0024008115566225073,
    "cobertura": 1,
    "ibov_bova11": 0.027490738935465053,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.015825201830212743,
    "cdi": 0.008033685199359653,
    "segmentos": {
     "acoes": {
@@ -888,7 +888,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.04287466092953404,
+     "retorno": -0.04287466092953405,
      "referencia": -0.009906934854398197
     },
     "fundos": {
@@ -904,17 +904,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.0093479376459289
+   "referencia": 0.009356640588493994
   },
   {
    "mes": "2013-11",
    "de": "2013-10-31",
    "ate": "2013-11-30",
    "parcial": false,
-   "carteira": -0.019877919810193073,
+   "carteira": -0.020186211656681056,
    "cobertura": 1,
    "ibov_bova11": -0.026944971537001927,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.008031761647108282,
    "cdi": 0.007105239649528361,
    "segmentos": {
     "acoes": {
@@ -945,17 +945,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0060780636434229155
+   "referencia": -0.006308093484042671
   },
   {
    "mes": "2013-12",
    "de": "2013-11-30",
    "ate": "2013-12-31",
    "parcial": false,
-   "carteira": -0.015860420969032295,
+   "carteira": -0.016187501379196143,
    "cobertura": 1,
    "ibov_bova11": -0.020280811232449292,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.026188840168027916,
    "cdi": 0.0078038536153630655,
    "segmentos": {
     "acoes": {
@@ -986,17 +986,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0056420132745176555
+   "referencia": -0.005882509743959425
   },
   {
    "mes": "2014-01",
    "de": "2013-12-31",
    "ate": "2014-01-31",
    "parcial": false,
-   "carteira": -0.049015991825505104,
+   "carteira": -0.04994596838381286,
    "cobertura": 1,
    "ibov_bova11": -0.07523885350318471,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.06740379719211465,
    "cdi": 0.008397794696763494,
    "segmentos": {
     "acoes": {
@@ -1011,7 +1011,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.12015090167277644,
+     "retorno": -0.12015090167277641,
      "referencia": -0.0833593019632285
     },
     "fundos": {
@@ -1027,17 +1027,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.035379247009873764
+   "referencia": -0.036169165991708635
   },
   {
    "mes": "2014-02",
    "de": "2014-01-31",
    "ate": "2014-02-28",
    "parcial": false,
-   "carteira": 0.0004543690288846393,
+   "carteira": 0.00021388227683162176,
    "cobertura": 1,
    "ibov_bova11": -0.00817907877744306,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.037736732083242464,
    "cdi": 0.007826750272535987,
    "segmentos": {
     "acoes": {
@@ -1068,17 +1068,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.001039941613503477
+   "referencia": -0.001200760898426435
   },
   {
    "mes": "2014-03",
    "de": "2014-02-28",
    "ate": "2014-03-31",
    "parcial": false,
-   "carteira": 0.04489905284488795,
+   "carteira": 0.04545890641126048,
    "cobertura": 1,
    "ibov_bova11": 0.06532118055555558,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.004246779212579321,
    "cdi": 0.007599512285523025,
    "segmentos": {
     "acoes": {
@@ -1093,7 +1093,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.08195323255145968,
+     "retorno": 0.08195323255145967,
      "referencia": 0.04283502494409075
     },
     "fundos": {
@@ -1109,17 +1109,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.031470048053120724
+   "referencia": 0.031890037838155354
   },
   {
    "mes": "2014-04",
    "de": "2014-03-31",
    "ate": "2014-04-30",
    "parcial": false,
-   "carteira": 0.004468752099559224,
+   "carteira": 0.004217176397255116,
    "cobertura": 1,
    "ibov_bova11": 0.024444897127724463,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.010994932900222354,
    "cdi": 0.00815449904239851,
    "segmentos": {
     "acoes": {
@@ -1150,17 +1150,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.00890562831221504
+   "referencia": 0.008906022300934898
   },
   {
    "mes": "2014-05",
    "de": "2014-04-30",
    "ate": "2014-05-31",
    "parcial": false,
-   "carteira": 0.013462975902376658,
+   "carteira": 0.013610007216962811,
    "cobertura": 1,
    "ibov_bova11": -0.006164247365281428,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.013688590127039602,
    "cdi": 0.0085829347025701,
    "segmentos": {
     "acoes": {
@@ -1191,17 +1191,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.004795023631529082
+   "referencia": 0.004733326999857639
   },
   {
    "mes": "2014-06",
    "de": "2014-05-31",
    "ate": "2014-06-30",
    "parcial": false,
-   "carteira": 0.01720528066733381,
+   "carteira": 0.017274938333185826,
    "cobertura": 1,
    "ibov_bova11": 0.03421368547418968,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.0134234069746213,
    "cdi": 0.00817400924059175,
    "segmentos": {
     "acoes": {
@@ -1216,7 +1216,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.01234325815757793,
+     "retorno": 0.012343258157577926,
      "referencia": 0.024876441515650605
     },
     "fundos": {
@@ -1232,17 +1232,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.019124758825643032
+   "referencia": 0.01931782182184396
   },
   {
    "mes": "2014-07",
    "de": "2014-06-30",
    "ate": "2014-07-31",
    "parcial": false,
-   "carteira": -0.010273878196769361,
+   "carteira": -0.01075211285214956,
    "cobertura": 1,
    "ibov_bova11": 0.05107370864770755,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.015703033229319097,
    "cdi": 0.009404189181517753,
    "segmentos": {
     "acoes": {
@@ -1257,7 +1257,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.06660692723543829,
+     "retorno": -0.06660692723543828,
      "referencia": -0.03247066388040509
     },
     "fundos": {
@@ -1273,17 +1273,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.011439224726646444
+   "referencia": 0.011442476715342466
   },
   {
    "mes": "2014-08",
    "de": "2014-07-31",
    "ate": "2014-08-31",
    "parcial": false,
-   "carteira": 0.06623270716946626,
+   "carteira": 0.0670559667129127,
    "cobertura": 1,
    "ibov_bova11": 0.09865635928584582,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.0026110031076611584,
    "cdi": 0.00859527480455613,
    "segmentos": {
     "acoes": {
@@ -1298,7 +1298,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": 0.11526373943381363,
+     "retorno": 0.11526373943381364,
      "referencia": 0.07360026582488799
     },
     "fundos": {
@@ -1314,17 +1314,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.04810375361317846
+   "referencia": 0.04880373485404305
   },
   {
    "mes": "2014-09",
    "de": "2014-08-31",
    "ate": "2014-09-30",
    "parcial": false,
-   "carteira": -0.04346811725095542,
+   "carteira": -0.04423887098871375,
    "cobertura": 1,
    "ibov_bova11": -0.11811023622047245,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.005901917769443266,
    "cdi": 0.009005823511426536,
    "segmentos": {
     "acoes": {
@@ -1339,7 +1339,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.0931686795278732,
+     "retorno": -0.09316867952787318,
      "referencia": -0.0933147632311978
     },
     "fundos": {
@@ -1355,17 +1355,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.049144511243655604
+   "referencia": -0.0501795935814016
   },
   {
    "mes": "2014-10",
    "de": "2014-09-30",
    "ate": "2014-10-31",
    "parcial": false,
-   "carteira": 0.010612575519895605,
+   "carteira": 0.010702689710813174,
    "cobertura": 1,
    "ibov_bova11": 0.006458966565349389,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.013352656461053547,
    "cdi": 0.009448030786096018,
    "segmentos": {
     "acoes": {
@@ -1401,17 +1401,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.010426692241610438
+   "referencia": 0.010454097093919562
   },
   {
    "mes": "2014-11",
    "de": "2014-10-31",
    "ate": "2014-11-30",
    "parcial": false,
-   "carteira": 0.035381830126435074,
+   "carteira": 0.03574966552635607,
    "cobertura": 1,
    "ibov_bova11": 0.0032087580218951306,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.029198693723885172,
    "cdi": 0.008378554598101662,
    "segmentos": {
     "acoes": {
@@ -1447,17 +1447,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.022513106424132356
+   "referencia": 0.022730988859027024
   },
   {
    "mes": "2014-12",
    "de": "2014-11-30",
    "ate": "2014-12-31",
    "parcial": false,
-   "carteira": -0.024246295560122148,
+   "carteira": -0.024312369830832754,
    "cobertura": 1,
    "ibov_bova11": -0.08673565380997172,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.01820772524623393,
    "cdi": 0.009558455495306095,
    "segmentos": {
     "acoes": {
@@ -1493,17 +1493,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.018558026721519145
+   "referencia": -0.01884708977117742
   },
   {
    "mes": "2015-01",
    "de": "2014-12-31",
    "ate": "2015-01-31",
    "parcial": false,
-   "carteira": -0.034421453002610417,
+   "carteira": -0.03468351364729389,
    "cobertura": 1,
    "ibov_bova11": -0.060362587556654246,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.02643784786641934,
    "cdi": 0.009293490253520886,
    "segmentos": {
     "acoes": {
@@ -1539,17 +1539,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.03165644693994664
+   "referencia": -0.03213982851837121
   },
   {
    "mes": "2015-02",
    "de": "2015-01-31",
    "ate": "2015-02-28",
    "parcial": false,
-   "carteira": 0.049141883567326475,
+   "carteira": 0.0497404718395859,
    "cobertura": 1,
    "ibov_bova11": 0.09647007235255423,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.00192411410579707,
    "cdi": 0.0081852915698577,
    "segmentos": {
     "acoes": {
@@ -1585,17 +1585,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.06347608281579924
+   "referencia": 0.06418400883493529
   },
   {
    "mes": "2015-03",
    "de": "2015-02-28",
    "ate": "2015-03-31",
    "parcial": false,
-   "carteira": 0.0356353764480282,
+   "carteira": 0.036082160004226455,
    "cobertura": 1,
    "ibov_bova11": -0.010197960407918427,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.015911845890961063,
    "cdi": 0.010361244114270196,
    "segmentos": {
     "acoes": {
@@ -1620,7 +1620,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.09647829647829644,
+     "retorno": 0.09647829647829641,
      "referencia": 0.09647829647829642
     }
    },
@@ -1631,17 +1631,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.02950419174827304
+   "referencia": 0.029804496613250072
   },
   {
    "mes": "2015-04",
    "de": "2015-03-31",
    "ate": "2015-04-30",
    "parcial": false,
-   "carteira": 0.01819257446740971,
+   "carteira": 0.018008748553366385,
    "cobertura": 1,
    "ibov_bova11": 0.10343434343434343,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.03667920720078932,
    "cdi": 0.009482741535211003,
    "segmentos": {
     "acoes": {
@@ -1677,17 +1677,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01650971452862399
+   "referencia": 0.016517363576371718
   },
   {
    "mes": "2015-05",
    "de": "2015-04-30",
    "ate": "2015-05-31",
    "parcial": false,
-   "carteira": 0.007596487493748563,
+   "carteira": 0.007836920901310562,
    "cobertura": 1,
    "ibov_bova11": -0.059868180153789696,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.014659356076331731,
    "cdi": 0.0098383851613566,
    "segmentos": {
     "acoes": {
@@ -1723,17 +1723,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.007615156510536319
+   "referencia": 0.007660186906198342
   },
   {
    "mes": "2015-06",
    "de": "2015-05-31",
    "ate": "2015-06-30",
    "parcial": false,
-   "carteira": -0.009299953957726042,
+   "carteira": -0.009596976039626488,
    "cobertura": 1,
    "ibov_bova11": 0.0021421616358325846,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.030277805211845976,
    "cdi": 0.010658271946613729,
    "segmentos": {
     "acoes": {
@@ -1769,17 +1769,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.009860527470367404
+   "referencia": -0.010143480985506206
   },
   {
    "mes": "2015-07",
    "de": "2015-06-30",
    "ate": "2015-07-31",
    "parcial": false,
-   "carteira": 0.02338032429409381,
+   "carteira": 0.023869021256885187,
    "cobertura": 1,
    "ibov_bova11": -0.0406140691799457,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.007032031003930239,
    "cdi": 0.01177313530540025,
    "segmentos": {
     "acoes": {
@@ -1804,7 +1804,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.12152671755725188,
+     "retorno": 0.12152671755725186,
      "referencia": 0.12152671755725186
     }
    },
@@ -1815,17 +1815,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.02318531834676248
+   "referencia": 0.023421202489974532
   },
   {
    "mes": "2015-08",
    "de": "2015-07-31",
    "ate": "2015-08-31",
    "parcial": false,
-   "carteira": -0.03558383207842566,
+   "carteira": -0.03583425506501902,
    "cobertura": 1,
    "ibov_bova11": -0.08162851934373094,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.008573973468957719,
    "cdi": 0.011074797767651967,
    "segmentos": {
     "acoes": {
@@ -1861,17 +1861,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.02822306903150798
+   "referencia": -0.028672297501857392
   },
   {
    "mes": "2015-09",
    "de": "2015-08-31",
    "ate": "2015-09-30",
    "parcial": false,
-   "carteira": -0.005647067061506421,
+   "carteira": -0.005488417962034151,
    "cobertura": 1,
    "ibov_bova11": -0.042126157917953266,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.039571503031300415,
    "cdi": 0.011074797767651967,
    "segmentos": {
     "acoes": {
@@ -1907,17 +1907,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.00898901996770481
+   "referencia": 0.009024533029687146
   },
   {
    "mes": "2015-10",
    "de": "2015-09-30",
    "ate": "2015-10-31",
    "parcial": false,
-   "carteira": 0.0483426554074385,
+   "carteira": 0.048675523789177805,
    "cobertura": 1,
    "ibov_bova11": 0.02233479161869667,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.021243626911926494,
    "cdi": 0.01107727360465649,
    "segmentos": {
     "acoes": {
@@ -1953,17 +1953,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.03289133052276084
+   "referencia": 0.03318284504053457
   },
   {
    "mes": "2015-11",
    "de": "2015-10-31",
    "ate": "2015-11-30",
    "parcial": false,
-   "carteira": -0.005548339718970263,
+   "carteira": -0.005603541800342267,
    "cobertura": 1,
    "ibov_bova11": -0.015765765765765716,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.015725403273736616,
    "cdi": 0.010551726062739464,
    "segmentos": {
     "acoes": {
@@ -1988,7 +1988,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.012621359223300878,
+     "retorno": 0.012621359223300875,
      "referencia": 0.012621359223300876
     }
    },
@@ -1999,17 +1999,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.0007216004569669831
+   "referencia": 0.0006146760209393728
   },
   {
    "mes": "2015-12",
    "de": "2015-11-30",
    "ate": "2015-12-31",
    "parcial": false,
-   "carteira": 0.0026523378770703858,
+   "carteira": 0.0025882146368397126,
    "cobertura": 1,
    "ibov_bova11": -0.035926773455377536,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.030048325141464716,
    "cdi": 0.01161300302184487,
    "segmentos": {
     "acoes": {
@@ -2045,17 +2045,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.009491765002619248
+   "referencia": -0.009733148461793975
   },
   {
    "mes": "2016-01",
    "de": "2015-12-31",
    "ate": "2016-01-31",
    "parcial": false,
-   "carteira": -0.020663689939717247,
+   "carteira": -0.021048764030569683,
    "cobertura": 1,
    "ibov_bova11": -0.06978400189888456,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.061078345788887156,
    "cdi": 0.010549251512649294,
    "segmentos": {
     "acoes": {
@@ -2091,17 +2091,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.040118458515165045
+   "referencia": -0.04074467124159431
   },
   {
    "mes": "2016-02",
    "de": "2016-01-31",
    "ate": "2016-02-29",
    "parcial": false,
-   "carteira": 0.02570548820040538,
+   "carteira": 0.025768862999531413,
    "cobertura": 1,
    "ibov_bova11": 0.05766777239091625,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.028799274348992654,
    "cdi": 0.010014792075630607,
    "segmentos": {
     "acoes": {
@@ -2137,17 +2137,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.026309517237002394
+   "referencia": 0.02648717663806736
   },
   {
    "mes": "2016-03",
    "de": "2016-02-29",
    "ate": "2016-03-31",
    "parcial": false,
-   "carteira": 0.031310165394834916,
+   "carteira": 0.03114883042033688,
    "cobertura": 1,
    "ibov_bova11": 0.17346200241254506,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.09162044010139225,
    "cdi": 0.011605217717308935,
    "segmentos": {
     "acoes": {
@@ -2183,17 +2183,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.04476165843817721
+   "referencia": 0.045054612282834916
   },
   {
    "mes": "2016-04",
    "de": "2016-03-31",
    "ate": "2016-04-30",
    "parcial": false,
-   "carteira": 0.01013001240171374,
+   "carteira": 0.00992438924526175,
    "cobertura": 1,
    "ibov_bova11": 0.07216282894736836,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.04605081608615191,
    "cdi": 0.010544655935701419,
    "segmentos": {
     "acoes": {
@@ -2229,17 +2229,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01611887436220086
+   "referencia": 0.01612553806379748
   },
   {
    "mes": "2016-05",
    "de": "2016-04-30",
    "ate": "2016-05-31",
    "parcial": false,
-   "carteira": 0.010425478916627595,
+   "carteira": 0.010662288646678708,
    "cobertura": 1,
    "ibov_bova11": -0.09837008628954924,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.03744120656041483,
    "cdi": 0.011074797767651967,
    "segmentos": {
     "acoes": {
@@ -2275,17 +2275,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.005092568062306054
+   "referencia": -0.005202392103982708
   },
   {
    "mes": "2016-06",
    "de": "2016-05-31",
    "ate": "2016-06-30",
    "parcial": false,
-   "carteira": 0.003932476337270479,
+   "carteira": 0.0034102204978200875,
    "cobertura": 1,
    "ibov_bova11": 0.06125053168864314,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.01600138926790562,
    "cdi": 0.011605217717308935,
    "segmentos": {
     "acoes": {
@@ -2321,17 +2321,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.001691661528375852
+   "referencia": 0.0014666696052651692
   },
   {
    "mes": "2016-07",
    "de": "2016-06-30",
    "ate": "2016-07-31",
    "parcial": false,
-   "carteira": 0.0813334569633011,
+   "carteira": 0.08176094388556805,
    "cobertura": 1,
    "ibov_bova11": 0.1158316633266534,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.05971944132441265,
    "cdi": 0.011074797767651967,
    "segmentos": {
     "acoes": {
@@ -2367,17 +2367,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.06395158372658546
+   "referencia": 0.06457454892124494
   },
   {
    "mes": "2016-08",
    "de": "2016-07-31",
    "ate": "2016-08-31",
    "parcial": false,
-   "carteira": 0.00647811136390907,
+   "carteira": 0.006396350139050217,
    "cobertura": 1,
    "ibov_bova11": 0.004489942528735691,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.017926370543609016,
    "cdi": 0.012135915930575614,
    "segmentos": {
     "acoes": {
@@ -2413,17 +2413,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.004545219828526514
+   "referencia": 0.004446016619356328
   },
   {
    "mes": "2016-09",
    "de": "2016-08-31",
    "ate": "2016-09-30",
    "parcial": false,
-   "carteira": 0.00667699584788607,
+   "carteira": 0.00662579406362813,
    "cobertura": 1,
    "ibov_bova11": 0.01126408010012514,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.027694936930921177,
    "cdi": 0.011074797767651967,
    "segmentos": {
     "acoes": {
@@ -2459,17 +2459,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.006956796659692039
+   "referencia": 0.006900168819602965
   },
   {
    "mes": "2016-10",
    "de": "2016-09-30",
    "ate": "2016-10-31",
    "parcial": false,
-   "carteira": 0.027777313731548122,
+   "carteira": 0.02767442458430472,
    "cobertura": 1,
    "ibov_bova11": 0.11209335219236194,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.03847361030808627,
    "cdi": 0.010474361045558434,
    "segmentos": {
     "acoes": {
@@ -2505,17 +2505,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.028902643483516222
+   "referencia": 0.029053791650686382
   },
   {
    "mes": "2016-11",
    "de": "2016-10-31",
    "ate": "2016-11-30",
    "parcial": false,
-   "carteira": -0.043863314326581956,
+   "carteira": -0.04466674290709406,
    "cobertura": 1,
    "ibov_bova11": -0.04610492845786962,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.025870662594383642,
    "cdi": 0.010368927878631196,
    "segmentos": {
     "acoes": {
@@ -2530,7 +2530,7 @@
     },
     "small": {
      "nome": "Small caps",
-     "retorno": -0.09610249062645544,
+     "retorno": -0.09610249062645541,
      "referencia": -0.07563025210084029
     },
     "fundos": {
@@ -2546,17 +2546,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.024618683534190763
+   "referencia": -0.02525919141015626
   },
   {
    "mes": "2016-12",
    "de": "2016-11-30",
    "ate": "2016-12-31",
    "parcial": false,
-   "carteira": -0.008385762989548675,
+   "carteira": -0.008578254495114707,
    "cobertura": 1,
    "ibov_bova11": -0.029333333333333322,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.014958114014794743,
    "cdi": 0.011217581886066474,
    "segmentos": {
     "acoes": {
@@ -2592,17 +2592,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.009439515648800734
+   "referencia": -0.009693292851923765
   },
   {
    "mes": "2017-01",
    "de": "2016-12-31",
    "ate": "2017-01-31",
    "parcial": false,
-   "carteira": 0.033771774071782536,
+   "carteira": 0.0337361011211401,
    "cobertura": 1,
    "ibov_bova11": 0.07125686813186816,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.03758426695126604,
    "cdi": 0.010845645344202737,
    "segmentos": {
     "acoes": {
@@ -2638,17 +2638,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.031860071424993586
+   "referencia": 0.03206837231935604
   },
   {
    "mes": "2017-02",
    "de": "2017-01-31",
    "ate": "2017-02-28",
    "parcial": false,
-   "carteira": 0.025393641564765694,
+   "carteira": 0.025539520494815435,
    "cobertura": 1,
    "ibov_bova11": 0.03381952235935248,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.04867446464291425,
    "cdi": 0.008638119199916305,
    "segmentos": {
     "acoes": {
@@ -2684,17 +2684,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.026535971061833512
+   "referencia": 0.026756242368853773
   },
   {
    "mes": "2017-03",
    "de": "2017-02-28",
    "ate": "2017-03-31",
    "parcial": false,
-   "carteira": 0.002928007338380557,
+   "carteira": 0.002863427520198471,
    "cobertura": 1,
    "ibov_bova11": -0.026666666666666616,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.0019469061443373459,
    "cdi": 0.010504070439588453,
    "segmentos": {
     "acoes": {
@@ -2714,7 +2714,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.012526734917487495
+     "retorno": -0.012526734917487495,
+     "referencia": 0.0019469061443373459
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -2734,17 +2735,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.004017357507021386
+   "referencia": -0.0028408913357104914
   },
   {
    "mes": "2017-04",
    "de": "2017-03-31",
    "ate": "2017-04-30",
    "parcial": false,
-   "carteira": 0.020729746270044307,
+   "carteira": 0.020854467848640725,
    "cobertura": 1,
    "ibov_bova11": 0.006530742274609702,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.0014954668660622783,
    "cdi": 0.00785293106814855,
    "segmentos": {
     "acoes": {
@@ -2764,7 +2765,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.006046743210329058
+     "retorno": -0.006046743210329058,
+     "referencia": 0.0014954668660622783
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -2784,17 +2786,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01828773858144236
+   "referencia": 0.014765587217921426
   },
   {
    "mes": "2017-05",
    "de": "2017-04-30",
    "ate": "2017-05-31",
    "parcial": false,
-   "carteira": 0.01502717407943747,
+   "carteira": 0.015103257025839366,
    "cobertura": 1,
    "ibov_bova11": -0.041620509574299636,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.010265982267848806,
    "cdi": 0.00925556088908075,
    "segmentos": {
     "acoes": {
@@ -2814,16 +2816,17 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.038503559329154016
+     "retorno": 0.038503559329154016,
+     "referencia": 0.010265982267848806
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.00955468906542456,
+     "retorno": 0.009554689065424558,
      "referencia": 0.00925556088908075
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.03117870722433458,
+     "retorno": 0.031178707224334582,
      "referencia": 0.03117870722433458
     }
    },
@@ -2834,17 +2837,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.002200287490731511
+   "referencia": 0.003943588596605123
   },
   {
    "mes": "2017-06",
    "de": "2017-05-31",
    "ate": "2017-06-30",
    "parcial": false,
-   "carteira": 0.010485447836152288,
-   "cobertura": 1,
+   "carteira": 0.010540761317108915,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.006109643328930048,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.008455086908958354,
    "cdi": 0.008081074457169546,
    "segmentos": {
     "acoes": {
@@ -2864,7 +2867,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.004729696957028101
+     "retorno": -0.004729696957028101,
+     "referencia": 0.008455086908958354
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -2884,17 +2888,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01280909760996547
+   "referencia": 0.011926006272348882
   },
   {
    "mes": "2017-07",
    "de": "2017-06-30",
    "ate": "2017-07-31",
    "parcial": false,
-   "carteira": 0.0034693424692373025,
-   "cobertura": 1,
+   "carteira": 0.0033441470916747967,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.04579025110782875,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.0038329138823800513,
    "cdi": 0.00797161253489631,
    "segmentos": {
     "acoes": {
@@ -2914,7 +2918,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.019090757387996753
+     "retorno": -0.019090757387996753,
+     "referencia": -0.0038329138823800513
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -2934,17 +2939,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01470610486254031
+   "referencia": 0.010691594166902805
   },
   {
    "mes": "2017-08",
    "de": "2017-07-31",
    "ate": "2017-08-31",
    "parcial": false,
-   "carteira": 0.01923105146651255,
+   "carteira": 0.019303125077089475,
    "cobertura": 1,
    "ibov_bova11": 0.07360326428123032,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.008619730034507889,
    "cdi": 0.008014550514662266,
    "segmentos": {
     "acoes": {
@@ -2964,7 +2969,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.016831231718822563
+     "retorno": 0.016831231718822563,
+     "referencia": 0.008619730034507889
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -2984,17 +2990,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.034609948719390334
+   "referencia": 0.029180176622265703
   },
   {
    "mes": "2017-09",
    "de": "2017-08-31",
    "ate": "2017-09-30",
    "parcial": false,
-   "carteira": 0.031765546326605124,
+   "carteira": 0.031957396107701916,
    "cobertura": 1,
    "ibov_bova11": 0.04633825464113439,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.06576295585412684,
    "cdi": 0.006377195761535948,
    "segmentos": {
     "acoes": {
@@ -3014,7 +3020,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.07767683473174905
+     "retorno": 0.07767683473174905,
+     "referencia": 0.06576295585412684
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3023,7 +3030,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.02581438229870936,
+     "retorno": 0.025814382298709363,
      "referencia": 0.02581438229870936
     }
    },
@@ -3034,17 +3041,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.024286962300352544
+   "referencia": 0.03345276550629112
   },
   {
    "mes": "2017-10",
    "de": "2017-09-30",
    "ate": "2017-10-31",
    "parcial": false,
-   "carteira": 0.009270244591058225,
+   "carteira": 0.009382991153552579,
    "cobertura": 1,
    "ibov_bova11": 0.002654372729812726,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.0023412350014631045,
    "cdi": 0.006431483845478869,
    "segmentos": {
     "acoes": {
@@ -3064,7 +3071,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0055644550459729115
+     "retorno": 0.0055644550459729115,
+     "referencia": 0.0023412350014631045
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3073,7 +3081,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.05524266027561419,
+     "retorno": 0.055242660275614204,
      "referencia": 0.0552426602756142
     }
    },
@@ -3084,17 +3092,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01586293212612914
+   "referencia": 0.01305150543175947
   },
   {
    "mes": "2017-11",
    "de": "2017-10-31",
    "ate": "2017-11-30",
    "parcial": false,
-   "carteira": -0.00505382978690625,
-   "cobertura": 1,
+   "carteira": -0.005073151731366528,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.033022154103385715,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.005915777653003995,
    "cdi": 0.0056744384671512105,
    "segmentos": {
     "acoes": {
@@ -3114,7 +3122,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.016378674915764457
+     "retorno": -0.016378674915764457,
+     "referencia": -0.005915777653003995
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3134,17 +3143,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0016005720612563596
+   "referencia": -0.0025639528378972086
   },
   {
    "mes": "2017-12",
    "de": "2017-11-30",
    "ate": "2017-12-31",
    "parcial": false,
-   "carteira": 0.03938448556573842,
-   "cobertura": 1,
+   "carteira": 0.03964635133123038,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06368876080691632,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.006045872720371603,
    "cdi": 0.0053765626815935885,
    "segmentos": {
     "acoes": {
@@ -3164,7 +3173,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.00782083866185776
+     "retorno": 0.00782083866185776,
+     "referencia": 0.006045872720371603
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3184,17 +3194,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.0364032046681272
+   "referencia": 0.03009179255743358
   },
   {
    "mes": "2018-01",
    "de": "2017-12-31",
    "ate": "2018-01-31",
    "parcial": false,
-   "carteira": 0.0293076616142708,
-   "cobertura": 1,
+   "carteira": 0.029454029536070937,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.11081007856949343,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.02639616251807797,
    "cdi": 0.00583386199996716,
    "segmentos": {
     "acoes": {
@@ -3214,7 +3224,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.028158309495343082
+     "retorno": 0.028158309495343082,
+     "referencia": 0.02639616251807797
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3234,17 +3245,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.033130169221512296
+   "referencia": 0.03184276475847274
   },
   {
    "mes": "2018-02",
    "de": "2018-01-31",
    "ate": "2018-02-28",
    "parcial": false,
-   "carteira": -0.0015910890551783174,
-   "cobertura": 1,
+   "carteira": -0.0016754899206168836,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0060975609756097615,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.011456177277560542,
    "cdi": 0.004649326857776526,
    "segmentos": {
     "acoes": {
@@ -3264,7 +3275,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.007463864865452641
+     "retorno": 0.007463864865452641,
+     "referencia": 0.011456177277560542
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3284,17 +3296,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.003087791207971372
+   "referencia": -0.0000239069429164018
   },
   {
    "mes": "2018-03",
    "de": "2018-02-28",
    "ate": "2018-03-31",
    "parcial": false,
-   "carteira": -0.017415146696692495,
-   "cobertura": 1,
+   "carteira": -0.017581605553273264,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.0008484848484847651,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.019957515109824797,
    "cdi": 0.005315638694022962,
    "segmentos": {
     "acoes": {
@@ -3314,11 +3326,12 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.018273986620001913
+     "retorno": 0.018273986620001913,
+     "referencia": 0.019957515109824797
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005187392716762496,
+     "retorno": 0.005187392716762495,
      "referencia": 0.005315638694022962
     },
     "intl": {
@@ -3334,17 +3347,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0008226111702441062
+   "referencia": 0.0036253791388890415
   },
   {
    "mes": "2018-04",
    "de": "2018-03-31",
    "ate": "2018-04-30",
    "parcial": false,
-   "carteira": 0.022308364568849874,
-   "cobertura": 1,
+   "carteira": 0.022531700429790864,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.009098629139876246,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.008606428735037364,
    "cdi": 0.0051751405821482965,
    "segmentos": {
     "acoes": {
@@ -3364,7 +3377,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0016024500732073582
+     "retorno": 0.0016024500732073582,
+     "referencia": -0.008606428735037364
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3384,17 +3398,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.02496677898812416
+   "referencia": 0.017909108781698782
   },
   {
    "mes": "2018-05",
    "de": "2018-04-30",
    "ate": "2018-05-31",
    "parcial": false,
-   "carteira": -0.00817812634169708,
+   "carteira": -0.008065084501767142,
    "cobertura": 1,
    "ibov_bova11": -0.10952151959605694,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.052685848753877385,
    "cdi": 0.0051751405821482965,
    "segmentos": {
     "acoes": {
@@ -3414,7 +3428,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.03241065215446277
+     "retorno": -0.03241065215446277,
+     "referencia": -0.052685848753877385
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3434,17 +3449,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.011098592147563008
+   "referencia": -0.02014059626368436
   },
   {
    "mes": "2018-06",
    "de": "2018-05-31",
    "ate": "2018-06-30",
    "parcial": false,
-   "carteira": -0.009931822552725829,
-   "cobertura": 1,
+   "carteira": -0.009964236020160182,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.05022276225192379,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.040147056830961536,
    "cdi": 0.0051751405821482965,
    "segmentos": {
     "acoes": {
@@ -3464,7 +3479,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.034763610520074845
+     "retorno": -0.034763610520074845,
+     "referencia": -0.040147056830961536
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3484,17 +3500,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0050115918475076935
+   "referencia": -0.01267934003356483
   },
   {
    "mes": "2018-07",
    "de": "2018-06-30",
    "ate": "2018-07-31",
    "parcial": false,
-   "carteira": 0.019841043410746648,
-   "cobertura": 1,
+   "carteira": 0.019928265858460532,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.08670931058990772,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.013753870187557027,
    "cdi": 0.005422242786957465,
    "segmentos": {
     "acoes": {
@@ -3514,11 +3530,12 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.015763516859673584
+     "retorno": 0.015763516859673584,
+     "referencia": 0.013753870187557027
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005295185706094774,
+     "retorno": 0.005295185706094773,
      "referencia": 0.005422242786957465
     },
     "intl": {
@@ -3534,17 +3551,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.029308202036070027
+   "referencia": 0.026095225134682466
   },
   {
    "mes": "2018-08",
    "de": "2018-07-31",
    "ate": "2018-08-31",
    "parcial": false,
-   "carteira": 0.015566312256724847,
-   "cobertura": 1,
+   "carteira": 0.01585977310374495,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.030477436232831945,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.006985541553528596,
    "cdi": 0.005669405736901778,
    "segmentos": {
     "acoes": {
@@ -3564,11 +3581,12 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.0078043826666292
+     "retorno": -0.0078043826666292,
+     "referencia": -0.006985541553528596
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.005545032465988031,
+     "retorno": 0.00554503246598803,
      "referencia": 0.005669405736901778
     },
     "intl": {
@@ -3584,17 +3602,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.022469196032985004
+   "referencia": 0.016340951797548024
   },
   {
    "mes": "2018-09",
    "de": "2018-08-31",
    "ate": "2018-09-30",
    "parcial": false,
-   "carteira": 0.0036437695219202443,
-   "cobertura": 1,
+   "carteira": 0.0036116047002654954,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.033594171613599455,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.0021454613443021575,
    "cdi": 0.00468111834822138,
    "segmentos": {
     "acoes": {
@@ -3614,7 +3632,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0038028587453014535
+     "retorno": 0.0038028587453014535,
+     "referencia": -0.0021454613443021575
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3634,17 +3653,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.003152048900675764
+   "referencia": 0.0019444057709676675
   },
   {
    "mes": "2018-10",
    "de": "2018-09-30",
    "ate": "2018-10-31",
    "parcial": false,
-   "carteira": -0.004732277942577771,
-   "cobertura": 1,
+   "carteira": -0.005081627049602645,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.09750685289126748,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.05042134897250805,
    "cdi": 0.0054304249443855035,
    "segmentos": {
     "acoes": {
@@ -3664,7 +3683,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.05216044410640328
+     "retorno": 0.05216044410640328,
+     "referencia": 0.05042134897250805
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3684,17 +3704,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.0041367485427973695
+   "referencia": 0.01401537372736452
   },
   {
    "mes": "2018-11",
    "de": "2018-10-31",
    "ate": "2018-11-30",
    "parcial": false,
-   "carteira": 0.024052945501901457,
-   "cobertura": 1,
+   "carteira": 0.024270390703258215,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.027235965746907675,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.025877945996566343,
    "cdi": 0.004935533773950285,
    "segmentos": {
     "acoes": {
@@ -3714,7 +3734,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01867730297687785
+     "retorno": 0.01867730297687785,
+     "referencia": 0.025877945996566343
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3734,17 +3755,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.031484088564391055
+   "referencia": 0.030550917600551054
   },
   {
    "mes": "2018-12",
    "de": "2018-11-30",
    "ate": "2018-12-31",
    "parcial": false,
-   "carteira": -0.01741481408276397,
-   "cobertura": 1,
+   "carteira": -0.017736633603933887,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.020493226814866428,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.022217102517735565,
    "cdi": 0.004935533773950285,
    "segmentos": {
     "acoes": {
@@ -3764,7 +3785,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.00529215385850886
+     "retorno": 0.00529215385850886,
+     "referencia": 0.022217102517735565
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3784,17 +3806,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.024987785350429056
+   "referencia": -0.015067191147891576
   },
   {
    "mes": "2019-01",
    "de": "2018-12-31",
    "ate": "2019-01-31",
    "parcial": false,
-   "carteira": 0.04857935469369066,
-   "cobertura": 1,
+   "carteira": 0.04886227228280124,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.11111111111111116,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.024706687815478023,
    "cdi": 0.0054304249443855035,
    "segmentos": {
     "acoes": {
@@ -3814,7 +3836,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.009700955743852546
+     "retorno": 0.009700955743852546,
+     "referencia": 0.024706687815478023
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3834,17 +3857,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.04464940989164016
+   "referencia": 0.040627837435431746
   },
   {
    "mes": "2019-02",
    "de": "2019-01-31",
    "ate": "2019-02-28",
    "parcial": false,
-   "carteira": 0.014423383690834134,
-   "cobertura": 1,
+   "carteira": 0.014600442917037356,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02287234042553199,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.010320829650287022,
    "cdi": 0.004935533773950285,
    "segmentos": {
     "acoes": {
@@ -3864,7 +3887,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.01770057685242465
+     "retorno": 0.01770057685242465,
+     "referencia": 0.010320829650287022
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3884,17 +3908,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.011466419840215599
+   "referencia": 0.011344079602484427
   },
   {
    "mes": "2019-03",
    "de": "2019-02-28",
    "ate": "2019-03-31",
    "parcial": false,
-   "carteira": 0.0043700169865794735,
-   "cobertura": 1,
+   "carteira": 0.004482533513496949,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.0004354926510614643,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.01986806650893791,
    "cdi": 0.004688179544146465,
    "segmentos": {
     "acoes": {
@@ -3914,7 +3938,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.002740173884856186
+     "retorno": -0.002740173884856186,
+     "referencia": 0.01986806650893791
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3923,7 +3948,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.062022471910112335,
+     "retorno": 0.06202247191011234,
      "referencia": 0.06202247191011234
     }
    },
@@ -3934,17 +3959,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.019115968004200734
+   "referencia": 0.019465069053284583
   },
   {
    "mes": "2019-04",
    "de": "2019-03-31",
    "ate": "2019-04-30",
    "parcial": false,
-   "carteira": 0.014629679805580513,
-   "cobertura": 1,
+   "carteira": 0.014755392988259645,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.011654503866681099,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.010278179409004773,
    "cdi": 0.005182948902365592,
    "segmentos": {
     "acoes": {
@@ -3964,7 +3989,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.008411662722683816
+     "retorno": 0.008411662722683816,
+     "referencia": 0.010278179409004773
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -3984,17 +4010,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.017463529539345487
+   "referencia": 0.016042817744129766
   },
   {
    "mes": "2019-05",
    "de": "2019-04-30",
    "ate": "2019-05-31",
    "parcial": false,
-   "carteira": 0.0009001555457428103,
-   "cobertura": 1,
+   "carteira": 0.0007362660715812038,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.007644272179156086,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.017636389005162734,
    "cdi": 0.0054304249443855035,
    "segmentos": {
     "acoes": {
@@ -4014,7 +4040,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.009330712919086092
+     "retorno": 0.009330712919086092,
+     "referencia": 0.017636389005162734
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4034,17 +4061,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.01082625385320363
+   "referencia": -0.004850031564013346
   },
   {
    "mes": "2019-06",
    "de": "2019-05-31",
    "ate": "2019-06-30",
    "parcial": false,
-   "carteira": 0.027094798752859965,
-   "cobertura": 1,
+   "carteira": 0.02730215637950648,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.037610855860668924,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.028757898530569648,
    "cdi": 0.004688179544146465,
    "segmentos": {
     "acoes": {
@@ -4064,7 +4091,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.018795529843328638
+     "retorno": 0.018795529843328638,
+     "referencia": 0.028757898530569648
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4084,17 +4112,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.031804739514002436
+   "referencia": 0.031415786682684806
   },
   {
    "mes": "2019-07",
    "de": "2019-06-30",
    "ate": "2019-07-31",
    "parcial": false,
-   "carteira": 0.011072493570471869,
-   "cobertura": 1,
+   "carteira": 0.011118401205698257,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.008958912573370448,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.012737519515631623,
    "cdi": 0.005677961915006913,
    "segmentos": {
     "acoes": {
@@ -4114,7 +4142,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.02659727134124684
+     "retorno": 0.02659727134124684,
+     "referencia": 0.012737519515631623
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4134,17 +4163,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.017594300116148667
+   "referencia": 0.016669750067480785
   },
   {
    "mes": "2019-08",
    "de": "2019-07-31",
    "ate": "2019-08-31",
    "parcial": false,
-   "carteira": 0.01696693578071471,
-   "cobertura": 1,
+   "carteira": 0.01716155481105491,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.003776280873647675,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.0010753698934030664,
    "cdi": 0.005017194899630484,
    "segmentos": {
     "acoes": {
@@ -4164,11 +4193,12 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.004568242675761092
+     "retorno": 0.004568242675761092,
+     "referencia": -0.0010753698934030664
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.004874136219838121,
+     "retorno": 0.00487413621983812,
      "referencia": 0.005017194899630484
     },
     "intl": {
@@ -4184,17 +4214,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.020895223619672113
+   "referencia": 0.016330332249731176
   },
   {
    "mes": "2019-09",
    "de": "2019-08-31",
    "ate": "2019-09-30",
    "parcial": false,
-   "carteira": 0.013058064293756345,
-   "cobertura": 1,
+   "carteira": 0.013150708851847182,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03483249667042321,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.010377575102853642,
    "cdi": 0.004637599908109413,
    "segmentos": {
     "acoes": {
@@ -4214,7 +4244,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.016655103765690127
+     "retorno": 0.016655103765690127,
+     "referencia": 0.010377575102853642
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4234,17 +4265,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01744083806922404
+   "referencia": 0.01601865182866003
   },
   {
    "mes": "2019-10",
    "de": "2019-09-30",
    "ate": "2019-10-31",
    "parcial": false,
-   "carteira": 0.01027402401076694,
-   "cobertura": 1,
+   "carteira": 0.010263311901307087,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0219780219780219,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.04013024073673921,
    "cdi": 0.004792640983502183,
    "segmentos": {
     "acoes": {
@@ -4264,7 +4295,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.03588235103207474
+     "retorno": 0.03588235103207474,
+     "referencia": 0.04013024073673921
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4284,17 +4316,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.005383227403832492
+   "referencia": 0.012908920231199059
   },
   {
    "mes": "2019-11",
    "de": "2019-10-31",
    "ate": "2019-11-30",
    "parcial": false,
-   "carteira": 0.04379426070022193,
-   "cobertura": 1,
+   "carteira": 0.04423746579524823,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.010849559236655981,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.03520082522081114,
    "cdi": 0.0038038559813271533,
    "segmentos": {
     "acoes": {
@@ -4314,7 +4346,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.057948054625763835
+     "retorno": 0.057948054625763835,
+     "referencia": 0.03520082522081114
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4334,17 +4367,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.040120559494430684
+   "referencia": 0.03948045483571192
   },
   {
    "mes": "2019-12",
    "de": "2019-11-30",
    "ate": "2019-12-31",
    "parcial": false,
-   "carteira": 0.057741592703702875,
-   "cobertura": 1,
+   "carteira": 0.057992663225516224,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06593195975083854,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.1063295343671502,
    "cdi": 0.0037470387078872847,
    "segmentos": {
     "acoes": {
@@ -4364,7 +4397,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.11397795380914211
+     "retorno": 0.11397795380914211,
+     "referencia": 0.1063295343671502
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4384,17 +4418,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.025901612352610844
+   "referencia": 0.04352926756175023
   },
   {
    "mes": "2020-01",
    "de": "2019-12-31",
    "ate": "2020-01-31",
    "parcial": false,
-   "carteira": 0.01288641625479993,
-   "cobertura": 1,
+   "carteira": 0.013069020282309052,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.020947586082891267,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.03762220179010367,
    "cdi": 0.0037663336752904453,
    "segmentos": {
     "acoes": {
@@ -4414,7 +4448,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.026075574933056987
+     "retorno": -0.026075574933056987,
+     "referencia": -0.03762220179010367
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4434,17 +4469,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01621667573179167
+   "referencia": 0.004711922385877768
   },
   {
    "mes": "2020-02",
    "de": "2020-01-31",
    "ate": "2020-02-29",
    "parcial": false,
-   "carteira": -0.038531752603391235,
-   "cobertura": 1,
+   "carteira": -0.03887161701783112,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.07621671258034901,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.03687347267716956,
    "cdi": 0.00293728631555501,
    "segmentos": {
     "acoes": {
@@ -4464,7 +4499,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.012423830307288315
+     "retorno": -0.012423830307288315,
+     "referencia": -0.03687347267716956
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4484,17 +4520,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.03948318917678254
+   "referencia": -0.03930635459448178
   },
   {
    "mes": "2020-03",
    "de": "2020-02-29",
    "ate": "2020-03-31",
    "parcial": false,
-   "carteira": -0.12102883176053178,
-   "cobertura": 1,
+   "carteira": -0.12173855829548251,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.31063618290258455,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.1584818190099906,
    "cdi": 0.0033836914846629984,
    "segmentos": {
     "acoes": {
@@ -4514,7 +4550,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.1569550500468436
+     "retorno": -0.1569550500468436,
+     "referencia": -0.1584818190099906
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4534,17 +4571,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.11667167918776836
+   "referencia": -0.12669652103402024
   },
   {
    "mes": "2020-04",
    "de": "2020-03-31",
    "ate": "2020-04-30",
    "parcial": false,
-   "carteira": 0.09836592375638568,
-   "cobertura": 1,
+   "carteira": 0.09929555663718806,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.11333813987022356,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.04391163145022259,
    "cdi": 0.0028492490278402283,
    "segmentos": {
     "acoes": {
@@ -4564,7 +4601,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.06457287338368983
+     "retorno": 0.06457287338368983,
+     "referencia": 0.04391163145022259
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4584,17 +4622,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.09705962985871171
+   "referencia": 0.08648512130418619
   },
   {
    "mes": "2020-05",
    "de": "2020-04-30",
    "ate": "2020-05-31",
    "parcial": false,
-   "carteira": 0.012958337389580632,
-   "cobertura": 1,
+   "carteira": 0.013078210347575092,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0898847299572596,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.020763398652645204,
    "cdi": 0.0023580961930711464,
    "segmentos": {
     "acoes": {
@@ -4614,7 +4652,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.00047416609591860063
+     "retorno": 0.00047416609591860063,
+     "referencia": 0.020763398652645204
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4623,7 +4662,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.03020527859237543,
+     "retorno": 0.030205278592375425,
      "referencia": 0.03020527859237543
     }
    },
@@ -4634,17 +4673,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.03481933554127242
+   "referencia": 0.03202883088259599
   },
   {
    "mes": "2020-06",
    "de": "2020-05-31",
    "ate": "2020-06-30",
    "parcial": false,
-   "carteira": 0.06419956468788042,
-   "cobertura": 1,
+   "carteira": 0.06463830778356953,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.08877005347593592,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.05591342825321344,
    "cdi": 0.0021233217736713605,
    "segmentos": {
     "acoes": {
@@ -4664,7 +4703,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.03674599153858504
+     "retorno": 0.03674599153858504,
+     "referencia": 0.05591342825321344
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4684,17 +4724,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.050804310915414
+   "referencia": 0.05235962730198076
   },
   {
    "mes": "2020-07",
    "de": "2020-06-30",
    "ate": "2020-07-31",
    "parcial": false,
-   "carteira": 0.024280210478623603,
-   "cobertura": 1,
+   "carteira": 0.024433102656374234,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.08371534599432451,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.026070099918753753,
    "cdi": 0.0019434641302638056,
    "segmentos": {
     "acoes": {
@@ -4714,7 +4754,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.008519006835046906
+     "retorno": -0.008519006835046906,
+     "referencia": -0.026070099918753753
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4734,17 +4775,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.03596671041760809
+   "referencia": 0.022772005023007427
   },
   {
    "mes": "2020-08",
    "de": "2020-07-31",
    "ate": "2020-08-31",
    "parcial": false,
-   "carteira": 0.011104787638862577,
-   "cobertura": 1,
+   "carteira": 0.011415618145652093,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.03615671265988518,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.017920910900362852,
    "cdi": 0.001598895978929482,
    "segmentos": {
     "acoes": {
@@ -4764,7 +4805,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.001712062525175582
+     "retorno": -0.001712062525175582,
+     "referencia": 0.017920910900362852
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4784,17 +4826,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.025449105697307343
+   "referencia": 0.02416726392860291
   },
   {
    "mes": "2020-09",
    "de": "2020-08-31",
    "ate": "2020-09-30",
    "parcial": false,
-   "carteira": -0.016075621350741802,
-   "cobertura": 1,
+   "carteira": -0.016196096062213918,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.048589341692790056,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.004593652277056881,
    "cdi": 0.0015696620595304633,
    "segmentos": {
     "acoes": {
@@ -4814,7 +4856,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0034407088003118843
+     "retorno": 0.0034407088003118843,
+     "referencia": 0.004593652277056881
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4823,7 +4866,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": -0.015302920588945335,
+     "retorno": -0.015302920588945333,
      "referencia": -0.015302920588945335
     }
    },
@@ -4834,17 +4877,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.02135080035869164
+   "referencia": -0.015914041413788625
   },
   {
    "mes": "2020-10",
    "de": "2020-09-30",
    "ate": "2020-10-31",
    "parcial": false,
-   "carteira": -0.006863047454420048,
-   "cobertura": 1,
+   "carteira": -0.006926570046189565,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.004283360790774293,
-   "ifix_xfix11": null,
+   "ifix_xfix11": -0.010061254866040703,
    "cdi": 0.0015696620595304633,
    "segmentos": {
     "acoes": {
@@ -4864,7 +4907,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": -0.01922315677030224
+     "retorno": -0.01922315677030224,
+     "referencia": -0.010061254866040703
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4884,17 +4928,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.005927498510926921
+   "referencia": -0.006904334294907969
   },
   {
    "mes": "2020-11",
    "de": "2020-10-31",
    "ate": "2020-11-30",
    "parcial": false,
-   "carteira": 0.05171913727332667,
-   "cobertura": 1,
+   "carteira": 0.0520932722531478,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.15817339510258122,
-   "ifix_xfix11": null,
+   "ifix_xfix11": 0.015107924070031364,
    "cdi": 0.0014948604084066286,
    "segmentos": {
     "acoes": {
@@ -4914,7 +4958,8 @@
     },
     "fiis": {
      "nome": "FIIs",
-     "retorno": 0.0279220856043771
+     "retorno": 0.0279220856043771,
+     "referencia": 0.015107924070031364
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4934,17 +4979,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.07101299479242551
+   "referencia": 0.05946152408648797
   },
   {
    "mes": "2020-12",
    "de": "2020-11-30",
    "ate": "2020-12-31",
    "parcial": false,
-   "carteira": 0.03162465994941541,
-   "cobertura": 1,
+   "carteira": 0.03179526523863221,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.09190476190476193,
-   "ifix_xfix11": 0.006889763779527547,
+   "ifix_xfix11": 0.021929387301677705,
    "cdi": 0.0016444692975896569,
    "segmentos": {
     "acoes": {
@@ -4965,7 +5010,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.03433175055359226,
-     "referencia": 0.006889763779527547
+     "referencia": 0.021929387301677705
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -4985,17 +5030,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.025217559416847966
+   "referencia": 0.02862910354359784
   },
   {
    "mes": "2021-01",
    "de": "2020-12-31",
    "ate": "2021-01-31",
    "parcial": false,
-   "carteira": -0.005814727241247628,
-   "cobertura": 1,
+   "carteira": -0.005769256843804403,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.03567378979502833,
-   "ifix_xfix11": 0.0009775171065493637,
+   "ifix_xfix11": 0.0032402487674858538,
    "cdi": 0.0014948604084066286,
    "segmentos": {
     "acoes": {
@@ -5016,7 +5061,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.0010640798357998077,
-     "referencia": 0.0009775171065493637
+     "referencia": 0.0032402487674858538
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5036,17 +5081,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.00014144555209162442
+   "referencia": 0.0006790833162480065
   },
   {
    "mes": "2021-02",
    "de": "2021-01-31",
    "ate": "2021-02-28",
    "parcial": false,
-   "carteira": 0.0020845734785177993,
-   "cobertura": 1,
+   "carteira": 0.002155993076412712,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.044952966714905895,
-   "ifix_xfix11": 0.005859375,
+   "ifix_xfix11": 0.0024588028963865582,
    "cdi": 0.0013452738652959262,
    "segmentos": {
     "acoes": {
@@ -5067,7 +5112,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.01206741940245129,
-     "referencia": 0.005859375
+     "referencia": 0.0024588028963865582
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5076,7 +5121,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": 0.030947323704333066,
+     "retorno": 0.03094732370433306,
      "referencia": 0.050000000000000044
     }
    },
@@ -5087,17 +5132,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.0024675110673656395
+   "referencia": 0.001815447796043775
   },
   {
    "mes": "2021-03",
    "de": "2021-02-28",
    "ate": "2021-03-31",
    "parcial": false,
-   "carteira": 0.019144775578185818,
-   "cobertura": 1,
+   "carteira": 0.01924223024970889,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06089591817406936,
-   "ifix_xfix11": -0.014563106796116498,
+   "ifix_xfix11": -0.013774324188558618,
    "cdi": 0.0020107988327939808,
    "segmentos": {
     "acoes": {
@@ -5118,7 +5163,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.03593844475446353,
-     "referencia": -0.014563106796116498
+     "referencia": -0.013774324188558618
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5127,7 +5172,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": -0.00046125159475285187,
+     "retorno": -0.00046125159475285594,
      "referencia": 0.05281385281385287
     }
    },
@@ -5138,17 +5183,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.025458770605606768
+   "referencia": 0.025822061251671632
   },
   {
    "mes": "2021-04",
    "de": "2021-03-31",
    "ate": "2021-04-30",
    "parcial": false,
-   "carteira": 0.01180129400116318,
-   "cobertura": 1,
+   "carteira": 0.01183925426305446,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.021246206034636783,
-   "ifix_xfix11": 0,
+   "ifix_xfix11": 0.005051338885825096,
    "cdi": 0.0020778480243350828,
    "segmentos": {
     "acoes": {
@@ -5169,7 +5214,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.018068225499883003,
-     "referencia": 0
+     "referencia": 0.005051338885825096
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5178,7 +5223,7 @@
     },
     "intl": {
      "nome": "Internacionais (ETFs)",
-     "retorno": -0.008602761756876633,
+     "retorno": -0.00860276175687663,
      "referencia": 0.015625
     }
    },
@@ -5189,17 +5234,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.013387910794517925
+   "referencia": 0.014587376819635801
   },
   {
    "mes": "2021-05",
    "de": "2021-04-30",
    "ate": "2021-05-31",
    "parcial": false,
-   "carteira": 0.01535973039918129,
-   "cobertura": 1,
+   "carteira": 0.015341717723073063,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.059877622377622286,
-   "ifix_xfix11": 0.002955665024630516,
+   "ifix_xfix11": -0.015619593520088126,
    "cdi": 0.0027032626398217907,
    "segmentos": {
     "acoes": {
@@ -5220,11 +5265,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.011493215430116123,
-     "referencia": 0.002955665024630516
+     "referencia": -0.015619593520088126
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.0026755260257356195,
+     "retorno": 0.002675526025735619,
      "referencia": 0.0027032626398217907
     },
     "intl": {
@@ -5240,17 +5285,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.011145068205195351
+   "referencia": 0.007118116587213209
   },
   {
    "mes": "2021-06",
    "de": "2021-05-31",
    "ate": "2021-06-30",
    "parcial": false,
-   "carteira": 0.010813417087509282,
-   "cobertura": 0.9999999999999999,
+   "carteira": 0.010875476266914177,
+   "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.00461855670103084,
-   "ifix_xfix11": -0.03241650294695486,
+   "ifix_xfix11": -0.021860775583533942,
    "cdi": 0.003077789683316512,
    "segmentos": {
     "acoes": {
@@ -5271,7 +5316,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.006298425430411868,
-     "referencia": -0.03241650294695486
+     "referencia": -0.021860775583533942
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5291,17 +5336,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.009758857359332984
+   "referencia": -0.007626797895724205
   },
   {
    "mes": "2021-07",
    "de": "2021-06-30",
    "ate": "2021-07-31",
    "parcial": false,
-   "carteira": 0.0035461991746494493,
+   "carteira": 0.003536409883118226,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.03858468106066826,
-   "ifix_xfix11": 0.029441624365482255,
+   "ifix_xfix11": 0.025129859994409864,
    "cdi": 0.003556161780191802,
    "segmentos": {
     "acoes": {
@@ -5322,7 +5367,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.02273352951395928,
-     "referencia": 0.029441624365482255
+     "referencia": 0.025129859994409864
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5342,17 +5387,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.010680167017216536
+   "referencia": 0.009905095252900698
   },
   {
    "mes": "2021-08",
    "de": "2021-07-31",
    "ate": "2021-08-31",
    "parcial": false,
-   "carteira": -0.0049915480731295946,
+   "carteira": -0.005070403387841766,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02587311075057641,
-   "ifix_xfix11": -0.0335305719921104,
+   "ifix_xfix11": -0.026301998498647228,
    "cdi": 0.004279524773424859,
    "segmentos": {
     "acoes": {
@@ -5373,7 +5418,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.023764834995008463,
-     "referencia": -0.0335305719921104
+     "referencia": -0.026301998498647228
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5393,17 +5438,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.011895192120969256
+   "referencia": -0.010471567247789207
   },
   {
    "mes": "2021-09",
    "de": "2021-08-31",
    "ate": "2021-09-30",
    "parcial": false,
-   "carteira": -0.023086216559373072,
+   "carteira": -0.02331130634804274,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.06653225806451613,
-   "ifix_xfix11": -0.003061224489796066,
+   "ifix_xfix11": -0.012426177523055859,
    "cdi": 0.0044199933223521,
    "segmentos": {
     "acoes": {
@@ -5424,7 +5469,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.020027989698443806,
-     "referencia": -0.003061224489796066
+     "referencia": -0.012426177523055859
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5444,17 +5489,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.017479011526523567
+   "referencia": -0.01966494050213643
   },
   {
    "mes": "2021-10",
    "de": "2021-09-30",
    "ate": "2021-10-31",
    "parcial": false,
-   "carteira": 0.004968779887886559,
+   "carteira": 0.0049622112068462695,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.06394966663536472,
-   "ifix_xfix11": -0.03070624360286578,
+   "ifix_xfix11": -0.014725647814351595,
    "cdi": 0.004859961025168724,
    "segmentos": {
     "acoes": {
@@ -5475,7 +5520,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.009873724579551388,
-     "referencia": -0.03070624360286578
+     "referencia": -0.014725647814351595
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5495,17 +5540,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.008100210940862024
+   "referencia": -0.004661126090726713
   },
   {
    "mes": "2021-11",
    "de": "2021-10-31",
    "ate": "2021-11-30",
    "parcial": false,
-   "carteira": -0.013652016985231016,
+   "carteira": -0.013810435134345609,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.013342696629213613,
-   "ifix_xfix11": -0.05596620908130956,
+   "ifix_xfix11": -0.03635711295820121,
    "cdi": 0.005867490939004627,
    "segmentos": {
     "acoes": {
@@ -5526,7 +5571,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.036785213310726886,
-     "referencia": -0.05596620908130956
+     "referencia": -0.03635711295820121
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5546,17 +5591,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0170799662521419
+   "referencia": -0.01306979168473652
   },
   {
    "mes": "2021-12",
    "de": "2021-11-30",
    "ate": "2021-12-31",
    "parcial": false,
-   "carteira": 0.043896038700836366,
+   "carteira": 0.044189854505161365,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.02491103202846978,
-   "ifix_xfix11": 0.11409395973154379,
+   "ifix_xfix11": 0.08780251318647214,
    "cdi": 0.007690830818633421,
    "segmentos": {
     "acoes": {
@@ -5577,7 +5622,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.11168610374517397,
-     "referencia": 0.11409395973154379
+     "referencia": 0.08780251318647214
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5597,17 +5642,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.045872002157349163
+   "referencia": 0.040599870089522136
   },
   {
    "mes": "2022-01",
    "de": "2021-12-31",
    "ate": "2022-01-31",
    "parcial": false,
-   "carteira": -0.0044179845976025514,
+   "carteira": -0.004521113385886226,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0712301587301587,
-   "ifix_xfix11": -0.015060240963855498,
+   "ifix_xfix11": -0.009936572791545806,
    "cdi": 0.007322703246089635,
    "segmentos": {
     "acoes": {
@@ -5628,7 +5673,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.013684459361571508,
-     "referencia": -0.015060240963855498
+     "referencia": -0.009936572791545806
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5648,17 +5693,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.009950012924287068
+   "referencia": -0.009149187926218126
   },
   {
    "mes": "2022-02",
    "de": "2022-01-31",
    "ate": "2022-02-28",
    "parcial": false,
-   "carteira": -0.021575908905707826,
+   "carteira": -0.021814929134182745,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.008520096314132308,
-   "ifix_xfix11": -0.021406727828746308,
+   "ifix_xfix11": -0.012881177707676161,
    "cdi": 0.007550409870388908,
    "segmentos": {
     "acoes": {
@@ -5679,7 +5724,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.002347336432908126,
-     "referencia": -0.021406727828746308
+     "referencia": -0.012881177707676161
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5699,17 +5744,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.01993803777077712
+   "referencia": -0.01841488058030427
   },
   {
    "mes": "2022-03",
    "de": "2022-02-28",
    "ate": "2022-03-31",
    "parcial": false,
-   "carteira": 0.032095153564370205,
+   "carteira": 0.03227772358107944,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06152433425160697,
-   "ifix_xfix11": 0.015625,
+   "ifix_xfix11": 0.014161939332032025,
    "cdi": 0.009270538628930902,
    "segmentos": {
     "acoes": {
@@ -5730,7 +5775,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.01624811496819643,
-     "referencia": 0.015625
+     "referencia": 0.014161939332032025
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5750,17 +5795,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01856019083382435
+   "referencia": 0.018264089492337234
   },
   {
    "mes": "2022-04",
    "de": "2022-03-31",
    "ate": "2022-04-30",
    "parcial": false,
-   "carteira": -0.022502690623725997,
+   "carteira": -0.022730325339974395,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.10553633217993075,
-   "ifix_xfix11": 0.0010256410256410664,
+   "ifix_xfix11": 0.011903006147548467,
    "cdi": 0.00834320523721388,
    "segmentos": {
     "acoes": {
@@ -5781,7 +5826,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.023536755847129946,
-     "referencia": 0.0010256410256410664
+     "referencia": 0.011903006147548467
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5801,17 +5846,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.03557224898046798
+   "referencia": -0.03356478807008721
   },
   {
    "mes": "2022-05",
    "de": "2022-04-30",
    "ate": "2022-05-31",
    "parcial": false,
-   "carteira": -0.002221931902547257,
+   "carteira": -0.0023279568333638167,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0365570599613152,
-   "ifix_xfix11": 0.016393442622950838,
+   "ifix_xfix11": 0.0026270324841985992,
    "cdi": 0.010345923015313563,
    "segmentos": {
     "acoes": {
@@ -5832,11 +5877,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.010327392128661272,
-     "referencia": 0.016393442622950838
+     "referencia": 0.0026270324841985992
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010991425100466579,
+     "retorno": 0.010991425100466577,
      "referencia": 0.010345923015313563
     },
     "intl": {
@@ -5852,17 +5897,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.001519705392574193
+   "referencia": -0.0016135903922180786
   },
   {
    "mes": "2022-06",
    "de": "2022-05-31",
    "ate": "2022-06-30",
    "parcial": false,
-   "carteira": -0.019417955174983036,
-   "cobertura": 0.9999999999999997,
+   "carteira": -0.019657367331505093,
+   "cobertura": 1,
    "ibov_bova11": -0.1136406045904087,
-   "ifix_xfix11": 0.006048387096774244,
+   "ifix_xfix11": -0.008803559715648168,
    "cdi": 0.010153156089369508,
    "segmentos": {
     "acoes": {
@@ -5883,11 +5928,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.00005859117105142637,
-     "referencia": 0.006048387096774244
+     "referencia": -0.008803559715648168
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010448711351143558,
+     "retorno": 0.010448711351143556,
      "referencia": 0.010153156089369508
     },
     "intl": {
@@ -5903,17 +5948,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.032699510245296604
+   "referencia": -0.0362370443034562
   },
   {
    "mes": "2022-07",
    "de": "2022-06-30",
    "ate": "2022-07-31",
    "parcial": false,
-   "carteira": 0.03443640148440256,
-   "cobertura": 0.9999999999999997,
+   "carteira": 0.03462809795280393,
+   "cobertura": 1,
    "ibov_bova11": 0.045263157894736894,
-   "ifix_xfix11": -0.004008016032064243,
+   "ifix_xfix11": 0.006610340461149944,
    "cdi": 0.010348424349291951,
    "segmentos": {
     "acoes": {
@@ -5934,7 +5979,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.0185967878760666,
-     "referencia": -0.004008016032064243
+     "referencia": 0.006610340461149944
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -5954,17 +5999,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.032935473970593654
+   "referencia": 0.03546177003521533
   },
   {
    "mes": "2022-08",
    "de": "2022-07-31",
    "ate": "2022-08-31",
    "parcial": false,
-   "carteira": 0.03022028418605467,
+   "carteira": 0.030366399387443156,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06576032225579054,
-   "ifix_xfix11": 0.0533199195171028,
+   "ifix_xfix11": 0.05761344657261658,
    "cdi": 0.011693612800063313,
    "segmentos": {
     "acoes": {
@@ -5985,7 +6030,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.04997313007236936,
-     "referencia": 0.0533199195171028
+     "referencia": 0.05761344657261658
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6005,17 +6050,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.03236632086562503
+   "referencia": 0.033453369346028154
   },
   {
    "mes": "2022-09",
    "de": "2022-08-31",
    "ate": "2022-09-30",
    "parcial": false,
-   "carteira": -0.011217180447363632,
+   "carteira": -0.011396431239979935,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.005952943399792021,
-   "ifix_xfix11": -0.0009551098376312517,
+   "ifix_xfix11": 0.00489545498835775,
    "cdi": 0.010719822473548524,
    "segmentos": {
     "acoes": {
@@ -6036,7 +6081,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.006389675205688688,
-     "referencia": -0.0009551098376312517
+     "referencia": 0.00489545498835775
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6056,17 +6101,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.009724474753023666
+   "referencia": -0.008694067553731035
   },
   {
    "mes": "2022-10",
    "de": "2022-09-30",
    "ate": "2022-10-31",
    "parcial": false,
-   "carteira": 0.01361171291734973,
+   "carteira": 0.013636602575807307,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.05344730415179422,
-   "ifix_xfix11": 0.003824091778202643,
+   "ifix_xfix11": 0.00021733315500860328,
    "cdi": 0.010206758664957682,
    "segmentos": {
     "acoes": {
@@ -6087,7 +6132,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.021145971027028476,
-     "referencia": 0.003824091778202643
+     "referencia": 0.00021733315500860328
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6107,17 +6152,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.027545561482954214
+   "referencia": 0.02690097676036711
   },
   {
    "mes": "2022-11",
    "de": "2022-10-31",
    "ate": "2022-11-30",
    "parcial": false,
-   "carteira": -0.00893204213258409,
+   "carteira": -0.009084791864275788,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.03183236736513606,
-   "ifix_xfix11": -0.040000000000000036,
+   "ifix_xfix11": -0.04153169867455575,
    "cdi": 0.010206758664957682,
    "segmentos": {
     "acoes": {
@@ -6138,7 +6183,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.0688265211994668,
-     "referencia": -0.040000000000000036
+     "referencia": -0.04153169867455575
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6158,17 +6203,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.01235168798374805
+   "referencia": -0.012876445532755165
   },
   {
    "mes": "2022-12",
    "de": "2022-11-30",
    "ate": "2022-12-31",
    "parcial": false,
-   "carteira": -0.010211195663429857,
+   "carteira": -0.010380134652247266,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02422177196537112,
-   "ifix_xfix11": 0.0009920634920634885,
+   "ifix_xfix11": -0.000027901688400944202,
    "cdi": 0.011233146856986398,
    "segmentos": {
     "acoes": {
@@ -6189,11 +6234,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.01110558779189414,
-     "referencia": 0.0009920634920634885
+     "referencia": -0.000027901688400944202
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010842825817939827,
+     "retorno": 0.010842825817939826,
      "referencia": 0.011233146856986398
     },
     "intl": {
@@ -6209,17 +6254,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.012456181568645332
+   "referencia": -0.012908562457496168
   },
   {
    "mes": "2023-01",
    "de": "2022-12-31",
    "ate": "2023-01-31",
    "parcial": false,
-   "carteira": 0.018710318561767462,
+   "carteira": 0.018765991041826535,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03671543180745629,
-   "ifix_xfix11": -0.01684836471754214,
+   "ifix_xfix11": -0.016040430674577055,
    "cdi": 0.011233146856986398,
    "segmentos": {
     "acoes": {
@@ -6240,7 +6285,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.016760063710444903,
-     "referencia": -0.01684836471754214
+     "referencia": -0.016040430674577055
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6260,17 +6305,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.012315843613950819
+   "referencia": 0.012463395721725036
   },
   {
    "mes": "2023-02",
    "de": "2023-01-31",
    "ate": "2023-02-28",
    "parcial": false,
-   "carteira": -0.017354527757446073,
+   "carteira": -0.017566553867833987,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.07911507647487248,
-   "ifix_xfix11": 0.003024193548387011,
+   "ifix_xfix11": -0.0045194495842106885,
    "cdi": 0.009181412243290277,
    "segmentos": {
     "acoes": {
@@ -6291,7 +6336,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.024919796476052778,
-     "referencia": 0.003024193548387011
+     "referencia": -0.0045194495842106885
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6311,17 +6356,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.022525547960015012
+   "referencia": -0.02440115699172346
   },
   {
    "mes": "2023-03",
    "de": "2023-02-28",
    "ate": "2023-03-31",
    "parcial": false,
-   "carteira": -0.005990521528498457,
+   "carteira": -0.006132593095022043,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02629757785467135,
-   "ifix_xfix11": -0.02713567839195974,
+   "ifix_xfix11": -0.016888679991026834,
    "cdi": 0.01174673194761211,
    "segmentos": {
     "acoes": {
@@ -6342,7 +6387,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.0014471562208339408,
-     "referencia": -0.02713567839195974
+     "referencia": -0.016888679991026834
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6362,17 +6407,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.006993811375902912
+   "referencia": -0.004939571503030386
   },
   {
    "mes": "2023-04",
    "de": "2023-03-31",
    "ate": "2023-04-30",
    "parcial": false,
-   "carteira": 0.017950879459571502,
+   "carteira": 0.018027421344050693,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.024469489288252655,
-   "ifix_xfix11": 0.04855371900826455,
+   "ifix_xfix11": 0.035230499536393234,
    "cdi": 0.009181412243290277,
    "segmentos": {
     "acoes": {
@@ -6393,7 +6438,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.07253726122906855,
-     "referencia": 0.04855371900826455
+     "referencia": 0.035230499536393234
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6413,17 +6458,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.018618013507406637
+   "referencia": 0.01581702064455225
   },
   {
    "mes": "2023-05",
    "de": "2023-04-30",
    "ate": "2023-05-31",
    "parcial": false,
-   "carteira": 0.046261262384451156,
+   "carteira": 0.046533712148218734,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.039048562933597486,
-   "ifix_xfix11": 0.06206896551724128,
+   "ifix_xfix11": 0.054309835107741566,
    "cdi": 0.011233146856986398,
    "segmentos": {
     "acoes": {
@@ -6444,7 +6489,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.06282833762577643,
-     "referencia": 0.06206896551724128
+     "referencia": 0.054309835107741566
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6464,17 +6509,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.04257463667475212
+   "referencia": 0.041211220008464486
   },
   {
    "mes": "2023-06",
    "de": "2023-05-31",
    "ate": "2023-06-30",
    "parcial": false,
-   "carteira": 0.03631253465881652,
+   "carteira": 0.036516086502651854,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.08899275085845093,
-   "ifix_xfix11": 0.03710575139146566,
+   "ifix_xfix11": 0.047075454792829596,
    "cdi": 0.010719822473548524,
    "segmentos": {
     "acoes": {
@@ -6495,7 +6540,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.06913607560928929,
-     "referencia": 0.03710575139146566
+     "referencia": 0.047075454792829596
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6515,17 +6560,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.038412669597801
+   "referencia": 0.04078886358225454
   },
   {
    "mes": "2023-07",
    "de": "2023-06-30",
    "ate": "2023-07-31",
    "parcial": false,
-   "carteira": 0.025897993105843994,
-   "cobertura": 0.9999999999999997,
+   "carteira": 0.02602164689122562,
+   "cobertura": 1,
    "ibov_bova11": 0.03310852237890871,
-   "ifix_xfix11": 0.013416815742397059,
+   "ifix_xfix11": 0.013266483272694973,
    "cdi": 0.010719822473548524,
    "segmentos": {
     "acoes": {
@@ -6546,7 +6591,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.013753413668864362,
-     "referencia": 0.013416815742397059
+     "referencia": 0.013266483272694973
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6566,17 +6611,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.019314382628607435
+   "referencia": 0.019350717530279886
   },
   {
    "mes": "2023-08",
    "de": "2023-07-31",
    "ate": "2023-08-31",
    "parcial": false,
-   "carteira": 0.005727019020661951,
+   "carteira": 0.005676184857242543,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.04781687155574399,
-   "ifix_xfix11": 0.008826125330979595,
+   "ifix_xfix11": 0.0048886831520278395,
    "cdi": 0.011374956476198017,
    "segmentos": {
     "acoes": {
@@ -6597,7 +6642,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.030328063171442213,
-     "referencia": 0.008826125330979595
+     "referencia": 0.0048886831520278395
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6617,17 +6662,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.005325949981468688
+   "referencia": -0.006282417022756567
   },
   {
    "mes": "2023-09",
    "de": "2023-08-31",
    "ate": "2023-09-30",
    "parcial": false,
-   "carteira": -0.004936614858394427,
+   "carteira": -0.005056111747078622,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.0074792983705813665,
-   "ifix_xfix11": 0,
+   "ifix_xfix11": 0.002013813453020985,
    "cdi": 0.009729017544111374,
    "segmentos": {
     "acoes": {
@@ -6648,7 +6693,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.0005717955309212504,
-     "referencia": 0
+     "referencia": 0.002013813453020985
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6668,17 +6713,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0068929087637325396
+   "referencia": -0.006650300235125485
   },
   {
    "mes": "2023-10",
    "de": "2023-09-30",
    "ate": "2023-10-31",
    "parcial": false,
-   "carteira": -0.015067400683771407,
+   "carteira": -0.015267289175872995,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.031197525408749427,
-   "ifix_xfix11": -0.013998250218722696,
+   "ifix_xfix11": -0.019749757709798588,
    "cdi": 0.009975672238483169,
    "segmentos": {
     "acoes": {
@@ -6699,11 +6744,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.015476143647836354,
-     "referencia": -0.013998250218722696
+     "referencia": -0.019749757709798588
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.009843702644389163,
+     "retorno": 0.009843702644389161,
      "referencia": 0.009975672238483169
     },
     "intl": {
@@ -6719,17 +6764,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.018813663268721775
+   "referencia": -0.020340828888755377
   },
   {
    "mes": "2023-11",
    "de": "2023-10-31",
    "ate": "2023-11-30",
    "parcial": false,
-   "carteira": 0.04425174059157938,
-   "cobertura": 0.9999999999999997,
+   "carteira": 0.044536459745085716,
+   "cobertura": 1,
    "ibov_bova11": 0.12725779967159268,
-   "ifix_xfix11": 0.0026619343389531203,
+   "ifix_xfix11": 0.0066102607979212635,
    "cdi": 0.009159878255821985,
    "segmentos": {
     "acoes": {
@@ -6750,7 +6795,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.004435359941195302,
-     "referencia": 0.0026619343389531203
+     "referencia": 0.0066102607979212635
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6770,17 +6815,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.054244872495964686
+   "referencia": 0.055460823674766575
   },
   {
    "mes": "2023-12",
    "de": "2023-11-30",
    "ate": "2023-12-31",
    "parcial": false,
-   "carteira": 0.04241436427851076,
-   "cobertura": 0.9999999999999997,
+   "carteira": 0.042686963115542764,
+   "cobertura": 1,
    "ibov_bova11": 0.055191389495832244,
-   "ifix_xfix11": 0.04247787610619458,
+   "ifix_xfix11": 0.042457878963406914,
    "cdi": 0.008945247967375058,
    "segmentos": {
     "acoes": {
@@ -6801,7 +6846,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.05262168005915182,
-     "referencia": 0.04247787610619458
+     "referencia": 0.042457878963406914
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6821,17 +6866,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.03545113498600019
+   "referencia": 0.03569455219097411
   },
   {
    "mes": "2024-01",
    "de": "2023-12-31",
    "ate": "2024-01-31",
    "parcial": false,
-   "carteira": -0.007928978150115487,
-   "cobertura": 0.9999999999999997,
+   "carteira": -0.008073699396625672,
+   "cobertura": 1,
    "ibov_bova11": -0.049390290666462056,
-   "ifix_xfix11": 0.005093378607809784,
+   "ifix_xfix11": 0.0066678142071552315,
    "cdi": 0.00966690174365814,
    "segmentos": {
     "acoes": {
@@ -6852,7 +6897,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.009147504087036438,
-     "referencia": 0.005093378607809784
+     "referencia": 0.0066678142071552315
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6872,17 +6917,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.00420870867506255
+   "referencia": -0.003936943956419158
   },
   {
    "mes": "2024-02",
    "de": "2024-01-31",
    "ate": "2024-02-29",
    "parcial": false,
-   "carteira": 0.025123065086119667,
-   "cobertura": 0.9999999999999997,
+   "carteira": 0.02526115411504036,
+   "cobertura": 1,
    "ibov_bova11": 0.010488100040338733,
-   "ifix_xfix11": 0.008445945945945832,
+   "ifix_xfix11": 0.007946578831321771,
    "cdi": 0.008002004357681836,
    "segmentos": {
     "acoes": {
@@ -6903,7 +6948,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.01050689543654851,
-     "referencia": 0.008445945945945832
+     "referencia": 0.007946578831321771
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6923,17 +6968,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.017552664726514896
+   "referencia": 0.01755968409064423
   },
   {
    "mes": "2024-03",
    "de": "2024-02-29",
    "ate": "2024-03-31",
    "parcial": false,
-   "carteira": 0.01422721274707333,
-   "cobertura": 0.9999999999999997,
+   "carteira": 0.014275499084033808,
+   "cobertura": 1,
    "ibov_bova11": -0.007345309381237564,
-   "ifix_xfix11": 0.012562814070351758,
+   "ifix_xfix11": 0.014330357142857242,
    "cdi": 0.008316737660555074,
    "segmentos": {
     "acoes": {
@@ -6954,7 +6999,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.008910077851407327,
-     "referencia": 0.012562814070351758
+     "referencia": 0.014330357142857242
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -6974,17 +7019,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01570328103378599
+   "referencia": 0.01619833009380732
   },
   {
    "mes": "2024-04",
    "de": "2024-03-31",
    "ate": "2024-04-30",
    "parcial": false,
-   "carteira": -0.013218568726156527,
-   "cobertura": 0.9999999999999997,
+   "carteira": -0.01339688496884469,
+   "cobertura": 1,
    "ibov_bova11": -0.015684066596959756,
-   "ifix_xfix11": -0.005789909015715522,
+   "ifix_xfix11": -0.007734401361442433,
    "cdi": 0.008874331113757794,
    "segmentos": {
     "acoes": {
@@ -7005,7 +7050,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.004918171106973953,
-     "referencia": -0.005789909015715522
+     "referencia": -0.007734401361442433
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7025,17 +7070,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.012404219620384021
+   "referencia": -0.013035510959914143
   },
   {
    "mes": "2024-05",
    "de": "2024-04-30",
    "ate": "2024-05-31",
    "parcial": false,
-   "carteira": 0.01336204578716644,
+   "carteira": 0.013403498965917618,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.030397123713024943,
-   "ifix_xfix11": -0.0016638935108153063,
+   "ifix_xfix11": 0.0001626357639001874,
    "cdi": 0.008324420253383646,
    "segmentos": {
     "acoes": {
@@ -7056,7 +7101,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.005654127173841629,
-     "referencia": -0.0016638935108153063
+     "referencia": 0.0001626357639001874
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7076,17 +7121,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.005249977959805612
+   "referencia": 0.0056746799546786315
   },
   {
    "mes": "2024-06",
    "de": "2024-05-31",
    "ate": "2024-06-30",
    "parcial": false,
-   "carteira": 0.026001207378576814,
+   "carteira": 0.02614336472478989,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.014495196359346041,
-   "ifix_xfix11": -0.010833333333333361,
+   "ifix_xfix11": -0.010350822211841582,
    "cdi": 0.007883369678362895,
    "segmentos": {
     "acoes": {
@@ -7107,7 +7152,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.001045585793264777,
-     "referencia": -0.010833333333333361
+     "referencia": -0.010350822211841582
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7127,17 +7172,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.023666251086482026
+   "referencia": 0.02395843393126733
   },
   {
    "mes": "2024-07",
    "de": "2024-06-30",
    "ate": "2024-07-31",
    "parcial": false,
-   "carteira": 0.014647667831546828,
+   "carteira": 0.014693481923473974,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.030403721548430074,
-   "ifix_xfix11": 0.004212299915754114,
+   "ifix_xfix11": 0.005213110150478206,
    "cdi": 0.009071223424248709,
    "segmentos": {
     "acoes": {
@@ -7158,7 +7203,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.01329845877225286,
-     "referencia": 0.004212299915754114
+     "referencia": 0.005213110150478206
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7178,17 +7223,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01598370609865677
+   "referencia": 0.016252528485025987
   },
   {
    "mes": "2024-08",
    "de": "2024-07-31",
    "ate": "2024-08-31",
    "parcial": false,
-   "carteira": 0.018582508109953398,
+   "carteira": 0.018659016162222448,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06900999677523378,
-   "ifix_xfix11": 0.007550335570469802,
+   "ifix_xfix11": 0.00855033612895939,
    "cdi": 0.008675116705918473,
    "segmentos": {
     "acoes": {
@@ -7209,7 +7254,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.00009798256797180736,
-     "referencia": 0.007550335570469802
+     "referencia": 0.00855033612895939
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7229,17 +7274,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.02496276354705461
+   "referencia": 0.025285151747074377
   },
   {
    "mes": "2024-09",
    "de": "2024-08-31",
    "ate": "2024-09-30",
    "parcial": false,
-   "carteira": -0.0169627819507645,
+   "carteira": -0.017165349009992614,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.031447963800904866,
-   "ifix_xfix11": -0.026644462947543746,
+   "ifix_xfix11": -0.02580778241074988,
    "cdi": 0.00835157409379228,
    "segmentos": {
     "acoes": {
@@ -7260,7 +7305,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.023172010589965136,
-     "referencia": -0.026644462947543746
+     "referencia": -0.02580778241074988
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7280,17 +7325,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.01737978009472453
+   "referencia": -0.017445793563259347
   },
   {
    "mes": "2024-10",
    "de": "2024-09-30",
    "ate": "2024-10-31",
    "parcial": false,
-   "carteira": 0.011441791618874268,
+   "carteira": 0.011459162550190687,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.016896363777933465,
-   "ifix_xfix11": -0.027373823781009388,
+   "ifix_xfix11": -0.030590114247860622,
    "cdi": 0.009279575755079428,
    "segmentos": {
     "acoes": {
@@ -7311,7 +7356,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.01961696939308412,
-     "referencia": -0.027373823781009388
+     "referencia": -0.030590114247860622
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7331,17 +7376,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.004688213261943934
+   "referencia": 0.00397477296347876
   },
   {
    "mes": "2024-11",
    "de": "2024-10-31",
    "ate": "2024-11-30",
    "parcial": false,
-   "carteira": 0.01733015922274065,
+   "carteira": 0.01740325537990391,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.031205449073340774,
-   "ifix_xfix11": -0.024626209322779147,
+   "ifix_xfix11": -0.02106501416607387,
    "cdi": 0.007929903920274706,
    "segmentos": {
     "acoes": {
@@ -7362,7 +7407,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.009060379065119722,
-     "referencia": -0.024626209322779147
+     "referencia": -0.02106501416607387
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7382,17 +7427,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.0067986386969789685
+   "referencia": 0.007625494772819691
   },
   {
    "mes": "2024-12",
    "de": "2024-11-30",
    "ate": "2024-12-31",
    "parcial": false,
-   "carteira": -0.0038388100433463506,
+   "carteira": -0.0039348638653449175,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.04128515369522556,
-   "ifix_xfix11": 0.0009017132551847329,
+   "ifix_xfix11": -0.006709526890699924,
    "cdi": 0.0093143107189948,
    "segmentos": {
     "acoes": {
@@ -7413,11 +7458,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.010649226184871753,
-     "referencia": 0.0009017132551847329
+     "referencia": -0.006709526890699924
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.006791146257828284,
+     "retorno": 0.006791146257828286,
      "referencia": 0.0093143107189948
     },
     "intl": {
@@ -7433,17 +7478,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.01125152018372317
+   "referencia": -0.013066336858679018
   },
   {
    "mes": "2025-01",
    "de": "2024-12-31",
    "ate": "2025-01-31",
    "parcial": false,
-   "carteira": -0.0012093831926578038,
+   "carteira": -0.0013220925684174292,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.04886160143259155,
-   "ifix_xfix11": -0.02972972972972976,
+   "ifix_xfix11": -0.030693647554135062,
    "cdi": 0.010132013564148279,
    "segmentos": {
     "acoes": {
@@ -7464,7 +7509,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.036992823497383316,
-     "referencia": -0.02972972972972976
+     "referencia": -0.030693647554135062
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7484,17 +7529,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.005239568809480214
+   "referencia": 0.004902202928902513
   },
   {
    "mes": "2025-02",
    "de": "2025-01-31",
    "ate": "2025-02-28",
    "parcial": false,
-   "carteira": 0.006355697571978444,
+   "carteira": 0.0063166576085401435,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.02430894308943088,
-   "ifix_xfix11": 0.028783658310120863,
+   "ifix_xfix11": 0.03338707488172998,
    "cdi": 0.009853222624513602,
    "segmentos": {
     "acoes": {
@@ -7515,7 +7560,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.02460793070954493,
-     "referencia": 0.028783658310120863
+     "referencia": 0.03338707488172998
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7535,17 +7580,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0009963463773161561
+   "referencia": -0.00006965889461617571
   },
   {
    "mes": "2025-03",
    "de": "2025-02-28",
    "ate": "2025-03-31",
    "parcial": false,
-   "carteira": -0.0035495923968262844,
+   "carteira": -0.0036751813430764397,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06074493792183988,
-   "ifix_xfix11": 0.05866425992779778,
+   "ifix_xfix11": 0.061384343324320634,
    "cdi": 0.009640295622482142,
    "segmentos": {
     "acoes": {
@@ -7566,11 +7611,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.057478637801673164,
-     "referencia": 0.05866425992779778
+     "referencia": 0.061384343324320634
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010348917654857607,
+     "retorno": 0.010348917654857608,
      "referencia": 0.009640295622482142
     },
     "intl": {
@@ -7586,17 +7631,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.014884061535949636
+   "referencia": 0.015453025119066011
   },
   {
    "mes": "2025-04",
    "de": "2025-03-31",
    "ate": "2025-04-30",
    "parcial": false,
-   "carteira": 0.041438631605567,
+   "carteira": 0.041715403662366965,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03401413982717982,
-   "ifix_xfix11": 0.03324808184143202,
+   "ifix_xfix11": 0.030068606648174345,
    "cdi": 0.010558796236773471,
    "segmentos": {
     "acoes": {
@@ -7617,7 +7662,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.061131773816100084,
-     "referencia": 0.03324808184143202
+     "referencia": 0.030068606648174345
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7637,17 +7682,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.024033782903614104
+   "referencia": 0.023459626636839162
   },
   {
    "mes": "2025-05",
    "de": "2025-04-30",
    "ate": "2025-05-31",
    "parcial": false,
-   "carteira": 0.030472638102207517,
+   "carteira": 0.030638081732941455,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.017929043531110134,
-   "ifix_xfix11": 0.00990099009900991,
+   "ifix_xfix11": 0.01442255568155515,
    "cdi": 0.011387758548166316,
    "segmentos": {
     "acoes": {
@@ -7668,7 +7713,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.01445635298704509,
-     "referencia": 0.00990099009900991
+     "referencia": 0.01442255568155515
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7688,17 +7733,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.030783900919908083
+   "referencia": 0.03198582595514492
   },
   {
    "mes": "2025-06",
    "de": "2025-05-31",
    "ate": "2025-06-30",
    "parcial": false,
-   "carteira": 0.012567665911610891,
+   "carteira": 0.012578268562554317,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.013881632957683188,
-   "ifix_xfix11": 0.007352941176470562,
+   "ifix_xfix11": 0.006308619758342848,
    "cdi": 0.010970512720405834,
    "segmentos": {
     "acoes": {
@@ -7719,11 +7764,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.012478016326452252,
-     "referencia": 0.007352941176470562
+     "referencia": 0.006308619758342848
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011394305873871616,
+     "retorno": 0.011394305873871618,
      "referencia": 0.010970512720405834
     },
     "intl": {
@@ -7739,17 +7784,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.008011381523277433
+   "referencia": 0.007743369264038198
   },
   {
    "mes": "2025-07",
    "de": "2025-06-30",
    "ate": "2025-07-31",
    "parcial": false,
-   "carteira": -0.0032934199584010765,
+   "carteira": -0.00344162638994921,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.04394552815605446,
-   "ifix_xfix11": -0.013787510137875048,
+   "ifix_xfix11": -0.013603079422579545,
    "cdi": 0.01275732508747951,
    "segmentos": {
     "acoes": {
@@ -7770,7 +7815,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.019406780694098676,
-     "referencia": -0.013787510137875048
+     "referencia": -0.013603079422579545
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7790,17 +7835,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.003206510571414916
+   "referencia": -0.003264302448954407
   },
   {
    "mes": "2025-08",
    "de": "2025-07-31",
    "ate": "2025-08-31",
    "parcial": false,
-   "carteira": 0.025985759577278826,
+   "carteira": 0.026114428637565825,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06636895595934722,
-   "ifix_xfix11": 0.011513157894736947,
+   "ifix_xfix11": 0.011634336132790857,
    "cdi": 0.011641561387977895,
    "segmentos": {
     "acoes": {
@@ -7821,11 +7866,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.029451176284034184,
-     "referencia": 0.011513157894736947
+     "referencia": 0.011634336132790857
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011746383572184715,
+     "retorno": 0.011746383572184717,
      "referencia": 0.011641561387977895
     },
     "intl": {
@@ -7841,17 +7886,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.020964359760965206
+   "referencia": 0.021016652647510153
   },
   {
    "mes": "2025-09",
    "de": "2025-08-31",
    "ate": "2025-09-30",
    "parcial": false,
-   "carteira": 0.02379537565404813,
+   "carteira": 0.023895976772506333,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03422382671480162,
-   "ifix_xfix11": 0.034146341463414664,
+   "ifix_xfix11": 0.03252827670321823,
    "cdi": 0.012199289497186738,
    "segmentos": {
     "acoes": {
@@ -7872,7 +7917,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.033810570078116185,
-     "referencia": 0.034146341463414664
+     "referencia": 0.03252827670321823
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7892,17 +7937,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.022119202586918286
+   "referencia": 0.021855940581905476
   },
   {
    "mes": "2025-10",
    "de": "2025-09-30",
    "ate": "2025-10-31",
    "parcial": false,
-   "carteira": 0.021237340293783838,
+   "carteira": 0.021318776064172453,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.022130689751465926,
-   "ifix_xfix11": 0.002358490566037652,
+   "ifix_xfix11": 0.0011533832575554293,
    "cdi": 0.01275732508747951,
    "segmentos": {
     "acoes": {
@@ -7923,7 +7968,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.00011978825996852204,
-     "referencia": 0.002358490566037652
+     "referencia": 0.0011533832575554293
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -7943,17 +7988,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.015343627709377274
+   "referencia": 0.015101806830953737
   },
   {
    "mes": "2025-11",
    "de": "2025-10-31",
    "ate": "2025-11-30",
    "parcial": false,
-   "carteira": 0.012339463014196462,
+   "carteira": 0.012355757456282144,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.06447647018646263,
-   "ifix_xfix11": 0.015686274509803866,
+   "ifix_xfix11": 0.01859705363453723,
    "cdi": 0.010527026935209127,
    "segmentos": {
     "acoes": {
@@ -7974,11 +8019,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.008830493786172221,
-     "referencia": 0.015686274509803866
+     "referencia": 0.01859705363453723
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010536211423380978,
+     "retorno": 0.010536211423380976,
      "referencia": 0.010527026935209127
     },
     "intl": {
@@ -7994,17 +8039,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.02288561759508124
+   "referencia": 0.023581349464793174
   },
   {
    "mes": "2025-12",
    "de": "2025-11-30",
    "ate": "2025-12-31",
    "parcial": false,
-   "carteira": 0.01618144124616916,
+   "carteira": 0.016219672346525858,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.013795316008982983,
-   "ifix_xfix11": 0.03011583011583019,
+   "ifix_xfix11": 0.03138992626509052,
    "cdi": 0.012199289497186738,
    "segmentos": {
     "acoes": {
@@ -8025,7 +8070,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.027064543176168496,
-     "referencia": 0.03011583011583019
+     "referencia": 0.03138992626509052
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8045,17 +8090,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.01448505814516965
+   "referencia": 0.014797042077328005
   },
   {
    "mes": "2026-01",
    "de": "2025-12-31",
    "ate": "2026-01-31",
    "parcial": false,
-   "carteira": 0.022888395651788705,
+   "carteira": 0.022984376459213807,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.1278481012658228,
-   "ifix_xfix11": 0.020989505247376306,
+   "ifix_xfix11": 0.02269482506072351,
    "cdi": 0.011641561387977895,
    "segmentos": {
     "acoes": {
@@ -8076,7 +8121,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.022226690210728657,
-     "referencia": 0.020989505247376306
+     "referencia": 0.02269482506072351
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8096,17 +8141,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.034115178609554285
+   "referencia": 0.034573932606675364
   },
   {
    "mes": "2026-02",
    "de": "2026-01-31",
    "ate": "2026-02-28",
    "parcial": false,
-   "carteira": 0.013222165788723397,
+   "carteira": 0.013250397514885525,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.03905723905723901,
-   "ifix_xfix11": 0.011747430249632984,
+   "ifix_xfix11": 0.013209047420480236,
    "cdi": 0.009970220253081363,
    "segmentos": {
     "acoes": {
@@ -8127,7 +8172,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.01861557511013779,
-     "referencia": 0.011747430249632984
+     "referencia": 0.013209047420480236
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8147,17 +8192,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.006935264941990177
+   "referencia": 0.007170352360743308
   },
   {
    "mes": "2026-03",
    "de": "2026-02-28",
    "ate": "2026-03-31",
    "parcial": false,
-   "carteira": -0.008520784247956492,
+   "carteira": -0.008702277737066904,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.004752646359904911,
-   "ifix_xfix11": -0.013062409288824406,
+   "ifix_xfix11": -0.010587961625668663,
    "cdi": 0.012120535925043807,
    "segmentos": {
     "acoes": {
@@ -8178,7 +8223,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.0027834300398703097,
-     "referencia": -0.013062409288824406
+     "referencia": -0.010587961625668663
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8198,17 +8243,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.015581673796501447
+   "referencia": -0.015348482159817068
   },
   {
    "mes": "2026-04",
    "de": "2026-03-31",
    "ate": "2026-04-30",
    "parcial": false,
-   "carteira": 0.016989959104876367,
+   "carteira": 0.017046301655918656,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.0010310397221618972,
-   "ifix_xfix11": 0.019852941176470518,
+   "ifix_xfix11": 0.015331075267983607,
    "cdi": 0.010900584045334005,
    "segmentos": {
     "acoes": {
@@ -8229,11 +8274,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.0021524782563213524,
-     "referencia": 0.019852941176470518
+     "referencia": 0.015331075267983607
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.010754716789529809,
+     "retorno": 0.01075471678952981,
      "referencia": 0.010900584045334005
     },
     "intl": {
@@ -8249,17 +8294,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.015264021589828838
+   "referencia": 0.01436242019146639
   },
   {
    "mes": "2026-05",
    "de": "2026-04-30",
    "ate": "2026-05-31",
    "parcial": false,
-   "carteira": 0.002730954829892481,
+   "carteira": 0.002653719436948175,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.07246455538052043,
-   "ifix_xfix11": -0.013698630136986245,
+   "ifix_xfix11": -0.013331094096302398,
    "cdi": 0.010734353626207227,
    "segmentos": {
     "acoes": {
@@ -8280,11 +8325,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.02284393864408117,
-     "referencia": -0.013698630136986245
+     "referencia": -0.013331094096302398
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011278338315728664,
+     "retorno": 0.011278338315728666,
      "referencia": 0.010734353626207227
     },
     "intl": {
@@ -8300,17 +8345,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0017442869718023574
+   "referencia": -0.0016855502674269847
   },
   {
    "mes": "2026-06",
    "de": "2026-05-31",
    "ate": "2026-06-30",
    "parcial": false,
-   "carteira": -0.0062498874960457635,
+   "carteira": -0.006410092730410953,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.009956076134699732,
-   "ifix_xfix11": -0.010964912280701733,
+   "ifix_xfix11": -0.012103096824774506,
    "cdi": 0.011195038983485839,
    "segmentos": {
     "acoes": {
@@ -8331,7 +8376,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.011718792695884502,
-     "referencia": -0.010964912280701733
+     "referencia": -0.012103096824774506
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8351,17 +8396,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.0016125677962023103
+   "referencia": -0.0019789717355634417
   },
   {
    "mes": "2026-07",
    "de": "2026-06-30",
    "ate": "2026-07-31",
    "parcial": false,
-   "carteira": 0.002490633063060122,
+   "carteira": 0.0024126494475407746,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.035314995563442864,
-   "ifix_xfix11": -0.005173688100517215,
+   "ifix_xfix11": -0.0031509506368471163,
    "cdi": 0.012152202899923692,
    "segmentos": {
     "acoes": {
@@ -8382,7 +8427,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.000985531540299383,
-     "referencia": -0.005173688100517215
+     "referencia": -0.0031509506368471163
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8402,17 +8447,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.003468838490894353
+   "referencia": 0.0037708260052593365
   },
   {
    "mes": "2026-08",
    "de": "2026-07-31",
    "ate": "2026-08-31",
    "parcial": false,
-   "carteira": 0.0107503377740744,
+   "carteira": 0.010747787984406535,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.0013712718546452507,
-   "ifix_xfix11": -0.008915304606240793,
+   "ifix_xfix11": -0.014594659711092306,
    "cdi": 0.010931229193014591,
    "segmentos": {
     "acoes": {
@@ -8433,11 +8478,11 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.030130373611052825,
-     "referencia": -0.008915304606240793
+     "referencia": -0.014594659711092306
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
-     "retorno": 0.011068105311431875,
+     "retorno": 0.011068105311431873,
      "referencia": 0.010931229193014591
     },
     "intl": {
@@ -8453,17 +8498,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.010133934680441747
+   "referencia": 0.008912826744108909
   },
   {
    "mes": "2026-09",
    "de": "2026-08-31",
    "ate": "2026-09-30",
    "parcial": false,
-   "carteira": 0.024415200982098366,
+   "carteira": 0.024528678564846765,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": 0.05320974939924472,
-   "ifix_xfix11": -0.008995502248875464,
+   "ifix_xfix11": -0.0020118050701740664,
    "cdi": 0.010816725728604037,
    "segmentos": {
     "acoes": {
@@ -8484,7 +8529,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.008368897714554945,
-     "referencia": -0.008995502248875464
+     "referencia": -0.0020118050701740664
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8504,17 +8549,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.015627096171122762
+   "referencia": 0.017132257326343978
   },
   {
    "mes": "2026-10",
    "de": "2026-09-30",
    "ate": "2026-10-31",
    "parcial": false,
-   "carteira": -0.03935579343934238,
+   "carteira": -0.039754520044669735,
    "cobertura": 1.0000000000000002,
    "ibov_bova11": -0.10147761842677105,
-   "ifix_xfix11": -0.02571860816944027,
+   "ifix_xfix11": -0.028919743716746216,
    "cdi": 0.010719822473548524,
    "segmentos": {
     "acoes": {
@@ -8535,7 +8580,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": -0.06246725361019141,
-     "referencia": -0.02571860816944027
+     "referencia": -0.028919743716746216
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8555,17 +8600,17 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": -0.03204667051314189
+   "referencia": -0.03306686847278671
   },
   {
    "mes": "2026-11",
    "de": "2026-10-31",
    "ate": "2026-11-27",
    "parcial": true,
-   "carteira": 0.03276537265734242,
-   "cobertura": 0.8585657370517931,
+   "carteira": 0.03287610109944463,
+   "cobertura": 0.8614457831325303,
    "ibov_bova11": 0.05205562273276887,
-   "ifix_xfix11": 0.0023291925465838137,
+   "ifix_xfix11": 0.004782510927927808,
    "cdi": 0.009181412243290277,
    "segmentos": {
     "acoes": {
@@ -8586,7 +8631,7 @@
     "fiis": {
      "nome": "FIIs",
      "retorno": 0.029740194288250307,
-     "referencia": 0.0023291925465838137
+     "referencia": 0.004782510927927808
     },
     "fundos": {
      "nome": "Renda fixa (Tesouro e fundos)",
@@ -8606,24 +8651,24 @@
     "smll": 0,
     "reutilizado": true
    },
-   "referencia": 0.031933633771227016
+   "referencia": 0.03264777763115857
   }
  ],
  "metricas": {
   "meses": 179,
   "carteira": {
-   "acumulado": 4.482172615303971,
-   "anualizado": 0.1208273732078522,
-   "volatilidade": 0.08762830862463158,
-   "maior_queda": -0.15489713136064887,
-   "sharpe": 0.27527047228628476
+   "acumulado": 4.494110950516548,
+   "anualizado": 0.12099083536608624,
+   "volatilidade": 0.08844706413706574,
+   "maior_queda": -0.15587800069894886,
+   "sharpe": 0.27517230043895935
   },
   "referencia": {
-   "acumulado": 3.5597710731145806,
-   "anualizado": 0.10706966904781523,
-   "volatilidade": 0.08759467674796212,
-   "maior_queda": -0.1515482983836074,
-   "sharpe": 0.1338757661768733
+   "acumulado": 3.31020465158585,
+   "anualizado": 0.1029000882714095,
+   "volatilidade": 0.08745566359160166,
+   "maior_queda": -0.1610228972468516,
+   "sharpe": 0.09129890743178044
   },
   "ibov_bova11": {
    "acumulado": 2.108431582708114,
@@ -8633,11 +8678,11 @@
    "sharpe": 0.025010223421191573
   },
   "ifix_xfix11": {
-   "acumulado": 0.2706692913385831,
-   "anualizado": 0.04073163441982297,
-   "volatilidade": 0.09191209903424277,
-   "maior_queda": -0.1320388349514563,
-   "sharpe": -0.6978899503636055
+   "acumulado": 2.144872928271637,
+   "anualizado": 0.07983864832670284,
+   "volatilidade": 0.10550111768199459,
+   "maior_queda": -0.22000387793268672,
+   "sharpe": -0.10907253495276446
   },
   "cdi": {
    "acumulado": 3.0457859497197814,
@@ -8646,15 +8691,15 @@
    "maior_queda": 0,
    "sharpe": null
   },
-  "meses_acima_referencia": 97,
-  "meses_acima_ibov": 95,
+  "meses_acima_referencia": 99,
+  "meses_acima_ibov": 96,
   "meses_acima_cdi": 98
  },
  "notas": [
   "Simulação: regras atuais aplicadas ao passado, só com dados publicados até cada data (balanços pela data de entrega à CVM).",
   "Retorno total: ações com dividendos/JCP (data com no mês), FIIs com rendimento informado à CVM, fundos pela cota, ETFs pelo preço.",
   "Pesos iguais por segmento; sem custos de corretagem, emolumentos e impostos.",
-  "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.",
+  "Ibovespa medido pelo ETF BOVA11; IFIX pelo índice oficial da B3 (retorno total).",
   "Setores das ações e taxas/patrimônio dos ETFs usam a classificação atual (pequeno viés)."
  ],
  "segmentos_resumo": {
@@ -8677,7 +8722,7 @@
   "small": {
    "nome": "Small caps",
    "referencia": "SMAL11",
-   "selecao": 2.6281025967102214,
+   "selecao": 2.6281025967102223,
    "indice": 0.8618465716225385,
    "meses_acima": 95,
    "meses": 179
@@ -8693,18 +8738,18 @@
   "intl": {
    "nome": "Internacionais (ETFs)",
    "referencia": "IVVB11",
-   "selecao": 5.707109791524224,
-   "indice": 9.827659574468102,
-   "meses_acima": 34,
-   "meses": 151
+   "selecao": 5.7071097915242195,
+   "indice": 7.52891924279926,
+   "meses_acima": 35,
+   "meses": 145
   },
   "fiis": {
    "nome": "FIIs",
-   "referencia": "XFIX11",
-   "selecao": 0.5296863514835681,
-   "indice": 0.2706692913385831,
-   "meses_acima": 42,
-   "meses": 72
+   "referencia": "IFIX",
+   "selecao": 1.1807219219010152,
+   "indice": 0.8059698549924594,
+   "meses_acima": 66,
+   "meses": 117
   }
  }
 }

@@ -4,9 +4,12 @@
 // Premissas (estimativas, para comparação entre cenários; não são orientação tributária):
 //  - custos: emolumentos + liquidação B3 ~0,03% por operação + metade do spread estimado por classe; fundos sem custo de negociação
 //  - IR: ações/units 15% sobre ganho líquido do mês, ISENTO se as vendas de ações no mês somarem até R$ 20 mil;
-//    ETFs 15% (sem isenção); FIIs 20% sobre ganho na venda (rendimentos isentos); fundos 15% sobre ganho no resgate
-//    (alíquota de longo prazo; come-cotas não modelado); prejuízos compensados dentro da mesma categoria
-//  - proventos reinvestidos no próprio ativo; JCP tratado como dividendo (IR de 15% retido na fonte não descontado)
+//    ETFs 15% (sem isenção); FIIs 20% sobre ganho na venda (rendimentos isentos); prejuízos compensados dentro da mesma categoria
+//  - renda fixa (Tesouro e fundos): tabela regressiva no resgate pelo tempo médio de aplicação (22,5% até 6 meses, 20% até 1 ano,
+//    17,5% até 2 anos, 15% depois); fundos com come-cotas de 15% no fim de maio e de novembro (abatido no resgate);
+//    Tesouro já vem líquido da custódia da B3 (0,20% a.a., motor/tesouro.mjs)
+//  - proventos reinvestidos no próprio ativo; JCP com IR retido na fonte de 15% (17,5% desde 2026, LC 224/2025);
+//    dividendos isentos (a retenção de 10% acima de R$ 50 mil por mês por empresa, de 2026, não se aplica a estes valores)
 import fs from "node:fs";
 import { precoEm, retornoTotal } from "../motor/pit.mjs";
 import { metricas } from "../motor/metricas.mjs";
@@ -14,6 +17,13 @@ import { metricas } from "../motor/metricas.mjs";
 const CUSTO = { acoes: 0.0003 + 0.0005, bancos: 0.0003 + 0.0005, small: 0.0003 + 0.0015, fiis: 0.0003 + 0.0010, intl: 0.0003 + 0.0005, fundos: 0 };
 const CATEGORIA_IR = { acoes: "acoes", bancos: "acoes", small: "acoes", intl: "etf", fiis: "fii", fundos: "fundo" };
 const ALIQ = { acoes: 0.15, etf: 0.15, fii: 0.20, fundo: 0.15 };
+export const aliquotaJcp = (dataCom) => (dataCom >= "2026-01-01" ? 0.175 : 0.15);
+export const tabelaRegressiva = (meses) => (meses <= 6 ? 0.225 : meses <= 12 ? 0.20 : meses <= 24 ? 0.175 : 0.15);
+const diaAntes = (d) => { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() - 1); return x.toISOString().slice(0, 10); };
+// IR retido sobre o JCP com data com no período (mesma janela do retorno total), por R$ de preço inicial
+export const irJcp = (lista, D, F, p0) => (p0 > 0 ? (lista || []).reduce((s, [d, v, jcp]) => (jcp && d > diaAntes(D) && d <= diaAntes(F) ? s + v * aliquotaJcp(d) : s), 0) / p0 : 0);
+// IR de renda fixa no resgate de uma fração: alíquota regressiva sobre o ganho econômico, menos o come-cotas já pago
+const irRendaFixa = (p, frac, meses) => Math.max(0, tabelaRegressiva(meses) * frac * (p.valor + p.ccPago - p.base) - frac * p.ccPago);
 
 export function carregarCarteiras(dir = "historico/backtest", arq = "historico/backtest.json") {
   const bt = JSON.parse(fs.readFileSync(arq, "utf8"));
@@ -36,8 +46,11 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
   const prejuizo = { acoes: 0, etf: 0, fii: 0, fundo: 0 };
   const serie = []; let custoTot = 0, irTot = 0, giroTot = 0, aportado = capital, alvoPesos = null;
   const valorTotal = () => caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
+  let iAtual = 0;                    // mês corrente (para o tempo médio de aplicação da renda fixa)
   const comprar = (id, k, v) => { const c = custos ? v * CUSTO[k] : 0, liq = Math.min(v, caixa) - c; if (liq <= 0) return;
-    (pos[id] ||= { k, valor: 0, base: 0 }); pos[id].valor += liq; pos[id].base += liq + c; caixa -= liq + c; custoTot += c; giroTot += liq; };
+    const p = (pos[id] ||= { k, valor: 0, base: 0, t0: iAtual, ccPago: 0, ccTaxado: 0 });
+    p.t0 = (p.t0 * p.valor + iAtual * liq) / (p.valor + liq);
+    p.valor += liq; p.base += liq + c; caixa -= liq + c; custoTot += c; giroTot += liq; };
   // distribui o caixa pelos ativos que estão abaixo da meta (proporcional ao que falta); sobra vai pelos pesos-alvo
   const alocarPorDeficit = () => {
     if (!alvoPesos || caixa < 1) return;
@@ -47,7 +60,7 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     if (caixa > 1) { const resto = caixa; for (const [id, a] of Object.entries(alvoPesos)) comprar(id, a.k, resto * a.w); }
   };
   for (let i = 0; i < meses.length; i++) {
-    const m = meses[i];
+    const m = meses[i]; iAtual = i;
     if (i > 0 && aporte > 0) { caixa += aporte; aportado += aporte; }
     const vAntes = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0) || capital;   // valor antes de operar (custos e IR entram no mês)
     // 1) rebalanceia no início do período (D) se for mês de revisão
@@ -66,7 +79,10 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
       for (const [id, p] of Object.entries(pos)) {
         const v = venda(id, p); if (v <= 1e-9) continue;
         const frac = v / p.valor, baseVend = p.base * frac;
-        ganhoMes[CATEGORIA_IR[p.k]] += v - baseVend;
+        if (CATEGORIA_IR[p.k] === "fundo") {      // renda fixa: IR retido no resgate, sem compensação entre aplicações
+          if (ir) { const t = irRendaFixa(p, frac, i - p.t0); caixa -= t; irTot += t; }
+          p.ccPago *= 1 - frac; p.ccTaxado *= 1 - frac;
+        } else ganhoMes[CATEGORIA_IR[p.k]] += v - baseVend;
         const c = custos ? v * CUSTO[p.k] : 0;
         caixa += v - c; custoTot += c; giroTot += v;
         p.valor -= v; p.base -= baseVend;
@@ -86,7 +102,19 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
     // 2) rende até F
     const v0 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
     // ativo sem dado no período (ex.: cotas de fundos ainda não publicadas pela CVM): rende o CDI do mês
-    for (const [id, p] of Object.entries(pos)) { const r = ret(p.k, id, m.de, m.ate); p.valor *= 1 + (Number.isFinite(r) ? r : m.cdi || 0); }
+    for (const [id, p] of Object.entries(pos)) {
+      const r = ret(p.k, id, m.de, m.ate), v0p = p.valor;
+      p.valor *= 1 + (Number.isFinite(r) ? r : m.cdi || 0);
+      // JCP: o retorno total usa o valor bruto; o IR retido na fonte sai do valor reinvestido
+      if (ir && Number.isFinite(r) && CATEGORIA_IR[p.k] === "acoes") {
+        const t = v0p * irJcp(ctx.prov[id], m.de, m.ate, precoEm(ctx.painel[id], m.de)); p.valor -= t; irTot += t; }
+    }
+    // come-cotas (fundos, não Tesouro): 15% do ganho ainda não tributado, no fim de maio e de novembro
+    if (ir && /-(05|11)$/.test(m.mes)) for (const [id, p] of Object.entries(pos)) {
+      if (CATEGORIA_IR[p.k] !== "fundo" || id.startsWith("TD:")) continue;
+      const g = p.valor + p.ccPago - p.base - p.ccTaxado; if (g <= 0) continue;
+      const t = 0.15 * g; p.valor -= t; p.ccPago += t; p.ccTaxado += g; irTot += t;
+    }
     caixa *= 1 + (m.cdi || 0);                         // sobra de caixa rende CDI
     const v1 = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
     serie.push({ mes: m.mes, carteira: v1 / vAntes - 1, cdi: m.cdi, ibov_bova11: m.ibov_bova11, ifix_xfix11: m.ifix_xfix11, referencia: m.referencia });
@@ -94,7 +122,9 @@ export function simular(ctx, meses, { pesosSeg = null, freq = 1, custos = true, 
   const final = caixa + Object.values(pos).reduce((s, p) => s + p.valor, 0);
   // valor líquido se resgatasse tudo no fim (IR sobre ganhos não realizados, sem isenção)
   let irLatente = 0;
-  if (ir) for (const p of Object.values(pos)) { const g = p.valor - p.base; if (g > 0) irLatente += g * ALIQ[CATEGORIA_IR[p.k]]; }
+  if (ir) for (const p of Object.values(pos)) {
+    if (CATEGORIA_IR[p.k] === "fundo") { irLatente += irRendaFixa(p, 1, meses.length - p.t0); continue; }
+    const g = p.valor - p.base; if (g > 0) irLatente += g * ALIQ[CATEGORIA_IR[p.k]]; }
   return { serie, metricas: metricas(serie), final, final_liquido: final - irLatente, custos: custoTot, ir_pago: irTot, ir_latente: irLatente,
     aportado, giro_anual: giroTot / ((capital + aportado) / 2) / (meses.length / 12) };
 }

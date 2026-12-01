@@ -267,7 +267,7 @@ function viewGrafico() {
     <div class="card" style="padding:6px 12px"><table class="tab"><thead><tr><th></th><th>Total</th><th>Ao ano</th><th>Volat.</th><th>Queda</th></tr></thead><tbody>
       ${[["c", "Carteira"], ["r", "Referência"], ["i", "Ibovespa"], ["f", "IFIX"], ["d", "CDI"]].filter(([k]) => st[k]).map(([k, t]) => `<tr><td>${t}</td><td class="${cls(st[k].acum)}">${pct(st[k].acum, 0)}</td><td>${fmt(st[k].aa * 100)}%</td><td>${st[k].vol == null ? "–" : fmt(st[k].vol * 100) + "%"}</td><td>${fmt(st[k].dd * 100)}%</td></tr>`).join("")}
     </tbody></table></div>
-    <p class="muted">Até ${mesBR(A.fim_simulacao)}: simulação das regras atuais com os dados de cada época (retorno total, sem custos e IR). Depois: carteira real do sistema. Referência: os mesmos pesos aplicados aos índices de cada classe. Ibovespa e IFIX pelos ETFs BOVA11 e XFIX11.${M.some((m) => m.f == null) ? " O IFIX (XFIX11) só existe desde nov/2020." : ""}</p>`;
+    <p class="muted">Até ${mesBR(A.fim_simulacao)}: simulação das regras atuais com os dados de cada época (retorno total, sem custos e IR). Depois: carteira real do sistema. Referência: os mesmos pesos aplicados aos índices de cada classe. Ibovespa pelo ETF BOVA11; IFIX pelo índice oficial da B3 (retorno total).</p>`;
   // cursor
   const svg = $("#chart svg"), cur = $("#cur"), tip = $("#tip");
   const mover = (ev) => {

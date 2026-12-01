@@ -1,5 +1,5 @@
 {
- "data_ranking": "2026-12-01",
+ "data_ranking": "2026-11-30",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -18,18 +18,18 @@
    10
   ],
   "pesos_segmento": {
-   "acoes": 0.07852216707694783,
-   "bancos": 0.07852216707694783,
-   "small": 0.1291103872602338,
-   "fiis": 0.21461604106059706,
-   "intl": 0.21461604106059706,
-   "fundos": 0.2846131964646764
+   "acoes": 0.07945932099652167,
+   "bancos": 0.07945932099652167,
+   "small": 0.13032171044760596,
+   "fiis": 0.21693026433048695,
+   "intl": 0.21693026433048695,
+   "fundos": 0.2768991188983768
   }
  },
  "segmentos": {
   "acoes": {
    "nome": "Ações",
-   "peso": 13.8,
+   "peso": 14,
    "ativos": [
     {
      "id": "MPLU3",
@@ -90,7 +90,7 @@
   },
   "bancos": {
    "nome": "Bancos e seguros",
-   "peso": 13.8,
+   "peso": 14,
    "ativos": [
     {
      "id": "PSSA3",
@@ -151,7 +151,7 @@
   },
   "small": {
    "nome": "Small caps",
-   "peso": 22.6,
+   "peso": 23,
    "ativos": [
     {
      "id": "SEER3",
@@ -160,7 +160,7 @@
      "nota": 65.82,
      "posicao": 9,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 20.67
     },
@@ -171,7 +171,7 @@
      "nota": 78.8,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 22.13
     },
@@ -182,7 +182,7 @@
      "nota": 59.8,
      "posicao": 12,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 19.36
     },
@@ -193,7 +193,7 @@
      "nota": 67.91,
      "posicao": 8,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 12.36
     },
@@ -204,7 +204,7 @@
      "nota": 59.97,
      "posicao": 11,
      "situacao": "mantido",
-     "peso": 4.5,
+     "peso": 4.6,
      "alertas": [],
      "preco": 3.655
     }
@@ -217,7 +217,7 @@
   },
   "fundos": {
    "nome": "Renda fixa (Tesouro e fundos)",
-   "peso": 49.9,
+   "peso": 48.9,
    "ativos": [
     {
      "id": "TD:Tesouro Selic 2021",
@@ -226,7 +226,7 @@
      "nota": 100,
      "posicao": 1,
      "situacao": "mantido",
-     "peso": 49.9,
+     "peso": 48.9,
      "alertas": [],
      "preco": null
     }

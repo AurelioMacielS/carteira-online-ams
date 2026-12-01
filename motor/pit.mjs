@@ -21,7 +21,19 @@ export const ok = Number.isFinite;
 // Painel: ticker -> [{d:"YYYYMMDD", f:fechamento, v:volume R$, q:quantidade}] em ordem de data.
 // Guardado em cache/precos.json para não reler ~1 GB de texto a cada execução.
 const CODBDI = new Set(["02", "12", "14"]);          // lote-padrão, FII, ETF/certificados
-export async function painelPrecos({ refazer = false } = {}) {
+// Painel de preços: COTAHIST ajustado + índice IFIX oficial da B3 (dados/ifix.csv, coleta/indices.mjs) como a série "IFIX"
+export async function painelPrecos(op = {}) {
+  const painel = await painelCotahist(op);
+  const ifix = lerIfix();
+  if (ifix.length) painel.IFIX = ifix;
+  return painel;
+}
+export function lerIfix(arq = "dados/ifix.csv") {
+  if (!fs.existsSync(arq)) return [];
+  return fs.readFileSync(arq, "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(";")).filter(([, v]) => +v > 0)
+    .map(([d, v]) => [d.replace(/-/g, ""), Number(v), 0, 0]).sort((x, y) => (x[0] < y[0] ? -1 : 1));
+}
+async function painelCotahist({ refazer = false } = {}) {
   // a assinatura inclui o Formulário de Referência (eventos societários oficiais): FRE novo refaz o ajuste dos preços
   const pastas = fs.existsSync(CACHE) ? fs.readdirSync(CACHE).filter((f) => /^(cotahist_(m)?\d{4,6}|fre_\d{4})$/.test(f)).map((f) => path.join(CACHE, f)) : [];
   const assinatura = "ajuste-v2|" + pastas.map((p) => p + ":" + (fs.existsSync(path.join(p, ".ok")) ? fs.statSync(path.join(p, ".ok")).mtimeMs : 0)).sort().join("|");
@@ -301,7 +313,8 @@ export function fundamentosAnuais(u, p, qtd, qtdAnt) {
 export function lerProventos(arq = "dados/proventos.csv") {
   const p = {};
   if (!fs.existsSync(arq)) return p;
-  for (const l of fs.readFileSync(arq, "utf8").trim().split(/\r?\n/).slice(1)) { const [t, d, v] = l.split(";"); (p[t] ||= []).push([d, Number(v)]); }
+  // 3º campo: true se for JCP (a B3 informa o valor bruto; o simulador desconta o IR retido na fonte)
+  for (const l of fs.readFileSync(arq, "utf8").trim().split(/\r?\n/).slice(1)) { const [t, d, v, tipo] = l.split(";"); (p[t] ||= []).push([d, Number(v), /JRS CAP PROPRIO|JUROS/i.test(tipo || "")]); }
   return p;
 }
 // soma dos proventos com data com em (ini, fim]

@@ -30,6 +30,8 @@ jobs:
         run: node backtest/baixar.mjs "${{ inputs.inicio }}"
       - name: Proventos (B3)
         run: node --max-old-space-size=8192 coleta/proventos.mjs
+      - name: Índice IFIX oficial (B3)
+        run: node coleta/indices.mjs
       - name: Perfis de referência (paridade de risco, dados desde 2019)
         run: node --max-old-space-size=8192 backtest/perfis.mjs
       - name: Simulação mês a mês
@@ -52,6 +54,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add historico docs dados/proventos.csv config
+          git add historico docs dados/proventos.csv dados/ifix.csv config
           git commit -m "Backtest desde ${{ inputs.inicio }}" || echo "Nada mudou"
           git push

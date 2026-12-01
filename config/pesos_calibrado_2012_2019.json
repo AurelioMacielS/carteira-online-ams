@@ -1,0 +1,54 @@
+{
+  "_nota": "Calibrado com o IC de 2012-01 a 2020-01 (exclusive): peso da Fase 1 × (1 + IC/0,05), limitado a 0,5–2x; critério com peso 0 entra com 0,05 se IC > 0,02. Universos com menos de 24 meses de IC mantêm os pesos atuais.",
+  "acoes": {
+    "valuation": 0.235,
+    "rentabilidade": 0.288,
+    "qualidade": 0.113,
+    "dividendos": 0.086,
+    "saude": 0.198,
+    "crescimento": 0.124,
+    "momento": 0.05,
+    "baixa_vol": 0.05,
+    "consistencia": 0
+  },
+  "small": {
+    "valuation": 0.218,
+    "rentabilidade": 0.352,
+    "qualidade": 0.139,
+    "dividendos": 0.136,
+    "saude": 0.217,
+    "crescimento": 0.048,
+    "liquidez": 0.126,
+    "momento": 0.05,
+    "baixa_vol": 0.05,
+    "consistencia": 0
+  },
+  "financeiras": {
+    "valuation": 0.396,
+    "rentabilidade": 0.15,
+    "dividendos": 0.1,
+    "momento": 0.05,
+    "baixa_vol": 0.05,
+    "consistencia": 0
+  },
+  "fii_papel": {
+    "dy": 0.5,
+    "pvp": 0.4,
+    "liq": 0.261,
+    "taxa": 0.094,
+    "vol": 0.297,
+    "pl": 0.2,
+    "momento": 0
+  },
+  "fii_tijolo": {
+    "dy": 0.1,
+    "pvp": 0.3,
+    "vac": 0.197,
+    "inad": 0.05,
+    "conc": 0.05,
+    "liq": 0.075,
+    "taxa": 0.2,
+    "pl": 0.025,
+    "momento": 0
+  }
+}

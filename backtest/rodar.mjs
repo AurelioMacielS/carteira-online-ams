@@ -69,7 +69,7 @@ for (let i = 0; i < datas.length; i++) {
   }
   const bench = (t) => { const p0 = precoEm(ctx.painel[t], D), p1 = precoEm(ctx.painel[t], F); return p0 > 0 && p1 > 0 ? p1 / p0 - 1 : null; };
   const mes = { mes: mesCart, de: D, ate: F, parcial: F === ultPregao && !/-(2[89]|3[01])$/.test(F), carteira: soma / peso, cobertura: peso / pesoTot,
-    ibov_bova11: bench("BOVA11"), ifix_xfix11: bench("XFIX11"), cdi: cdiPeriodo(ctx.cdi, D, F), segmentos: segs,
+    ibov_bova11: bench("BOVA11"), ifix_xfix11: bench("IFIX"), cdi: cdiPeriodo(ctx.cdi, D, F), segmentos: segs,
     trocas: C.mudancas.length, universo: info };
   meses.push(mes);
   const p = (x) => (x == null ? "  –  " : ((x >= 0 ? "+" : "") + (x * 100).toFixed(2) + "%").padStart(7));
@@ -79,7 +79,7 @@ const out = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "Ame
   metricas: metricas(meses),
   notas: ["Simulação: regras atuais aplicadas ao passado, só com dados publicados até cada data (balanços pela data de entrega à CVM).",
     "Retorno total: ações com dividendos/JCP (data com no mês), FIIs com rendimento informado à CVM, fundos pela cota, ETFs pelo preço.",
-    "Pesos iguais por segmento; sem custos de corretagem, emolumentos e impostos.", "Ibovespa e IFIX medidos pelos ETFs BOVA11 e XFIX11.",
+    "Pesos iguais por segmento; sem custos de corretagem, emolumentos e impostos.", "Ibovespa medido pelo ETF BOVA11; IFIX pelo índice oficial da B3 (retorno total).",
     "Setores das ações e taxas/patrimônio dos ETFs usam a classificação atual (pequeno viés)."] };
 fs.writeFileSync(JSON_OUT, JSON.stringify(out, null, 1));
 const { enriquecer } = await import("./enriquecer.mjs");

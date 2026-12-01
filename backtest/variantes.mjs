@@ -1,5 +1,5 @@
 // Testa regras inspiradas em critérios públicos de educadores e casas de análise, com o mesmo backtest e a mesma
-// disciplina (2025 x 2026). uso: node --max-old-space-size=12288 backtest/variantes.mjs  -> historico/variantes.json
+// disciplina (calibração x validação). uso: node --max-old-space-size=12288 backtest/variantes.mjs  -> historico/variantes.json
 // Pressupõe os dados mensais já montados em saida/backtest/<data>/ (rodar.mjs ou fatores.mjs) e o backtest oficial pronto.
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -11,6 +11,7 @@ const SELECAO = [
   ["sardinha", "Estilo Sardinha: sem estatais, lucro nos 5 anos, Dív.líq/EBITDA < 3", { FILTRO_SARDINHA: "1" }],
   ["bazin", "Estilo Bazin: ações e bancos com dividendo ≥ 6%", { FILTRO_BAZIN: "1" }],
   ["tres", "Menos ativos: 3 por segmento", { MAX_SEG: "3" }],
+  ["pesos1219", "Pesos recalibrados só com 2012–2019 (regra da Fase 2)", { PESOS: "config/pesos_calibrado_2012_2019.json" }],
 ];
 // mesmo início do backtest oficial; períodos: até o corte (calibração) e depois dele (validação)
 const INICIO = JSON.parse(fs.readFileSync("historico/backtest.json", "utf8")).inicio || "2025-01";

@@ -3,7 +3,7 @@
 //
 // Método (transparente e reprodutível):
 //  1. Retornos mensais de 2019 até hoje das classes, por ETFs da B3 (COTAHIST, ajustados por desdobramentos):
-//     ações = BOVA11, small caps = SMAL11, FIIs = XFIX11, exterior = IVVB11; renda fixa = CDI (Banco Central, série 4391).
+//     ações = BOVA11, small caps = SMAL11, FIIs = índice IFIX (B3), exterior = IVVB11; renda fixa = CDI (Banco Central, série 4391).
 //  2. Paridade de risco entre as classes de risco: cada uma contribui com a mesma parcela da volatilidade da parte de risco.
 //  3. Cada perfil mistura essa parte de risco com renda fixa até a volatilidade-alvo: conservador 4%, moderado 8%, arrojado 13% a.a.
 //  4. Os pesos vão para os segmentos da carteira (ações divididas entre "Ações" e "Bancos e seguros"; renda fixa = "Fundos").
@@ -14,8 +14,8 @@ import { execFileSync } from "node:child_process";
 import { CACHE, painelPrecos, ajustarEventos } from "../motor/pit.mjs";
 import { metricas } from "../motor/metricas.mjs";
 
-const TICKERS = { acoes: "BOVA11", small: "SMAL11", fiis: "XFIX11", intl: "IVVB11" };
-// antes do XFIX11 (nov/2020): cesta igualitária de FIIs grandes da época + 0,6% ao mês de rendimento típico (aproximação do IFIX)
+const TICKERS = { acoes: "BOVA11", small: "SMAL11", fiis: "IFIX", intl: "IVVB11" };   // IFIX: índice oficial da B3 (dados/ifix.csv)
+// sem o índice IFIX (dados/ifix.csv ausente): cesta igualitária de FIIs grandes da época + 0,6% ao mês de rendimento típico (aproximação do IFIX)
 const CESTA_FII = ["HGLG11", "KNRI11", "XPML11", "VISC11", "HGRE11", "MXRF11", "KNCR11", "BCFF11", "HGBS11", "HGCR11", "BRCR11", "JSRE11"];
 const RENDIMENTO_FII_MES = 0.006;
 const ALVOS = { conservador: 0.04, moderado: 0.08, arrojado: 0.13 };
@@ -54,7 +54,7 @@ if (process.argv[1]?.endsWith("perfis.mjs")) {
     ? Object.fromEntries([...Object.values(TICKERS), ...CESTA_FII].map((t) => [t, []])) : await historicoAntigo();
   const series = {};
   for (const [k, t] of Object.entries(TICKERS)) {
-    const s = [...antigo[t], ...(painel[t] || []).filter((x) => x[0] > (antigo[t].at(-1)?.[0] || ""))].sort((a, b) => (a[0] < b[0] ? -1 : 1));
+    const s = [...(antigo[t] || []), ...(painel[t] || []).filter((x) => x[0] > (antigo[t]?.at(-1)?.[0] || ""))].sort((a, b) => (a[0] < b[0] ? -1 : 1));
     series[k] = s;
   }
   ajustarEventos({ ...Object.fromEntries(Object.entries(series).map(([k, s]) => [TICKERS[k], s])) });   // desdobramentos de ETFs (ex.: SPXI11)
@@ -69,7 +69,7 @@ if (process.argv[1]?.endsWith("perfis.mjs")) {
   for (let i = 1; i < meses.length; i++) {
     const a = meses[i - 1], b = meses[i], r = { mes: b.slice(0, 4) + "-" + b.slice(4) };
     for (const k of Object.keys(TICKERS)) r[k] = fm[k][a] > 0 && fm[k][b] > 0 ? fm[k][b] / fm[k][a] - 1 : NaN;
-    if (!Number.isFinite(r.fiis)) {     // proxy de FIIs antes do XFIX11
+    if (!Number.isFinite(r.fiis)) {     // proxy de FIIs se faltar o IFIX
       const v = fmCesta.map((m) => (m[a] > 0 && m[b] > 0 && Math.abs(m[b] / m[a] - 1) < 0.5 ? m[b] / m[a] - 1 : NaN)).filter(Number.isFinite);
       if (v.length >= 5) { r.fiis = v.reduce((x, y) => x + y, 0) / v.length + RENDIMENTO_FII_MES; r.fiis_proxy = true; }
     }
@@ -125,7 +125,7 @@ if (process.argv[1]?.endsWith("perfis.mjs")) {
     p.pesos_segmento = { acoes: c.acoes / 2, bancos: c.acoes / 2, small: c.small, fiis: c.fiis, intl: c.intl, fundos: c.rf };
   }
   const out = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), periodo: [R[0].mes, R.at(-1).mes], metodo: "paridade de risco entre classes + renda fixa até a volatilidade-alvo",
-    proxies: { ...TICKERS, fiis: "XFIX11 (antes de nov/2020: cesta de 12 FIIs grandes + 0,6% a.m.)", rf: "CDI (BCB 4391)" }, volatilidade_classes: Object.fromEntries(classes.map((k) => [k, Math.sqrt(cov[k + k])])),
+    proxies: { ...TICKERS, fiis: "IFIX (índice oficial da B3, retorno total)", rf: "CDI (BCB 4391)" }, volatilidade_classes: Object.fromEntries(classes.map((k) => [k, Math.sqrt(cov[k + k])])),
     correlacoes: Object.fromEntries(classes.map((a) => [a, Object.fromEntries(classes.map((b) => [b, cov[a + b] / Math.sqrt(cov[a + a] * cov[b + b])]))])),
     paridade_risco: w, perfis, padrao: "moderado",
     // retorno de cada classe em cada crise (para simular a carteira atual nesses cenários)

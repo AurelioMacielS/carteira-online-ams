@@ -1,12 +1,12 @@
 // Acrescenta ao backtest a "referência equivalente": os mesmos pesos da carteira aplicados aos índices de cada segmento
-// (ações e bancos -> BOVA11, small caps -> SMAL11, FIIs -> XFIX11, fundos -> CDI, internacionais -> IVVB11).
+// (ações e bancos -> BOVA11, small caps -> SMAL11, FIIs -> índice IFIX da B3, fundos -> CDI, internacionais -> IVVB11).
 // É a comparação justa: mostra se a SELEÇÃO de ativos agregou, separando o efeito da divisão entre classes.
 // uso: node backtest/enriquecer.mjs   (lê e regrava historico/backtest.json)
 import fs from "node:fs";
 import { painelPrecos, precoEm } from "../motor/pit.mjs";
 import { metricas, acumulado } from "../motor/metricas.mjs";
 
-export const REF_SEGMENTO = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "XFIX11", fundos: "CDI", intl: "IVVB11" };
+export const REF_SEGMENTO = { acoes: "BOVA11", bancos: "BOVA11", small: "SMAL11", fiis: "IFIX", fundos: "CDI", intl: "IVVB11" };
 export async function enriquecer(arq = "historico/backtest.json", painel, dir = "historico/backtest") {
   painel ||= await painelPrecos();
   const bt = JSON.parse(fs.readFileSync(arq, "utf8"));
@@ -20,6 +20,7 @@ export async function enriquecer(arq = "historico/backtest.json", painel, dir = 
       if (!Number.isFinite(r)) continue;
       if (m.segmentos[k]) m.segmentos[k].referencia = r;
       soma += s.peso * r; peso += s.peso;
+      if (!m.segmentos[k]) continue;        // segmento sem ativos no mês (ex.: FIIs antes de 2017): fora da comparação
       const a = (resumo[k] ||= { nome: s.nome, referencia: t, sel: [], ref: [] });
       a.sel.push(m.segmentos[k]?.retorno ?? NaN); a.ref.push(r);
     }
