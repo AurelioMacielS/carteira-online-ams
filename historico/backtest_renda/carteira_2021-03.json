@@ -1,0 +1,270 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 57.74,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 30.55
+    },
+    {
+     "id": "VIVT3",
+     "nome": "VIVT3",
+     "grupo": "Telecomunicações",
+     "nota": 69.56,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 22
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 71.88,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 31.146934
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 66.55,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 22.14876
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 67.63,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 86.91
+    },
+    {
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 72.86,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 115.13
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 65.36,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 110.95
+    },
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 50.6,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 10.8
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 57.04,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 115.22
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 12.5,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "29.813.596/0001-20",
+     "nome": "XP CRÉDITO ESTRUTURADO 15 FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO -",
+     "grupo": "RF crédito privado",
+     "nota": 88.1,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 12.5,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 87.5,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 83.26
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 58.51,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 54.92
+    },
+    {
+     "id": "N1EM34",
+     "nome": "N1EM34",
+     "grupo": "Mineração",
+     "nota": 50,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 305.5
+    },
+    {
+     "id": "BKNG34",
+     "nome": "BKNG34",
+     "grupo": "Transporte",
+     "nota": 16.23,
+     "posicao": 31,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 2.998
+    },
+    {
+     "id": "COCA34",
+     "nome": "COCA34",
+     "grupo": "Bebidas",
+     "nota": 47.18,
+     "posicao": 19,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 45.98
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "ITSA4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "ITUB4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BBAS3",
+   "motivo": "saiu do ranking"
+  }
+ ]
+}

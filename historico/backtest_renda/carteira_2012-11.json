@@ -1,0 +1,156 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 0,
+   "ativos": []
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 52.86,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": 10.752459
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 82.14,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": 16.05
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 96.43,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": 10.835
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 12.5,
+   "ativos": [
+    {
+     "id": "ETER3",
+     "nome": "ETER3",
+     "grupo": "Construção e Engenharia",
+     "nota": 76.42,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 6.3,
+     "alertas": [],
+     "preco": 4.2
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 63.97,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 6.3,
+     "alertas": [],
+     "preco": 15.35
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 62.5,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2015",
+     "nome": "Tesouro Selic 2015",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 31.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "10.646.888/0001-98",
+     "nome": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+     "grupo": "RF crédito privado",
+     "nota": 71.9,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 31.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "TRPL4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "VLID3",
+   "motivo": "saiu do ranking"
+  }
+ ]
+}

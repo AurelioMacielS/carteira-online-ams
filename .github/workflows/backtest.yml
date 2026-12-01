@@ -40,6 +40,8 @@ jobs:
         run: node --max-old-space-size=8192 backtest/perfis.mjs
       - name: Simulação mês a mês
         run: node --max-old-space-size=12288 backtest/rodar.mjs "${{ inputs.inicio }}"
+      - name: Simulação da carteira de renda mensal
+        run: FILTRO_RENDA=1 CARTEIRA=renda REUSAR=1 BT_DIR=historico/backtest_renda BT_JSON=historico/backtest_renda.json node --max-old-space-size=12288 backtest/rodar.mjs "${{ inputs.inicio }}"
       - name: "Evidência de cada critério (IC, calibração x validação)"
         run: node --max-old-space-size=12288 backtest/fatores.mjs "${{ inputs.inicio }}"
       - name: Custos, IR e frequência de troca
@@ -54,6 +56,12 @@ jobs:
           node motor/etf_v2.mjs dados/etfs.csv saida/etf.json
           node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "$ULT"
           node motor/app.mjs saida/resultado.json saida/etf.json "$ULT"
+          ULTR=$(ls historico/renda/carteira_*.json 2>/dev/null | sort | tail -1 || true)
+          if [ -n "$ULTR" ]; then
+            FILTRO_RENDA=1 node motor/ranking_v2.mjs dados saida/resultado_renda.json dados/smll.txt
+            CARTEIRA=renda node motor/montar_pagina.mjs saida/resultado_renda.json saida/etf.json "$ULTR"
+            CARTEIRA=renda node motor/app.mjs saida/resultado_renda.json saida/etf.json "$ULTR"
+          fi
       - name: Salvar
         run: |
           git config user.name "github-actions[bot]"

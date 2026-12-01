@@ -1,0 +1,246 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": true,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.26,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 31.97
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 48.33,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 36.67
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 68.2,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 14.05
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 55.1,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 8.925542
+    },
+    {
+     "id": "ABEV3",
+     "nome": "ABEV3",
+     "grupo": "Bebidas",
+     "nota": 56.87,
+     "posicao": 3,
+     "situacao": "destaque",
+     "peso": 4,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 19.42
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 45,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 5.11583
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 85,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 7.6
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 56,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 5.58
+    },
+    {
+     "id": "BVMF3",
+     "nome": "BVMF3",
+     "grupo": "Serviços Financeiros",
+     "nota": 21.67,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 11.08
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 37.31,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 2.92
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 50.84,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 1.6
+    },
+    {
+     "id": "GUAR3",
+     "nome": "GUAR3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 43.2,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 6.125
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2017",
+     "nome": "Tesouro Selic 2017",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.322.725/0001-07",
+     "nome": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+     "grupo": "RF crédito privado",
+     "nota": 83.8,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "GGBR4",
+   "motivo": "substituído por ABEV3 (nota 56.87 vs 44.25)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ABEV3",
+   "motivo": "destaque: nota 10+ pontos acima"
+  }
+ ]
+}

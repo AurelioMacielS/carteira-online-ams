@@ -59,7 +59,9 @@ const pesoClasse = {}; for (const [k, s] of Object.entries(contrib)) pesoClasse[
 const crises = perfis ? Object.fromEntries(Object.entries(perfis.crises_classes).map(([nome, c]) => [nome, Object.entries(pesoClasse).reduce((s, [k, w]) => s + w * (c[k] ?? 0), 0)])) : {};
 const out = { data_base: fim.replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3"), janela: "12 meses de retornos diários", volatilidade_anual: volAnual, perda_mes_ruim_95: var95,
   maior_queda_12m: dd, contribuicao: contrib, correlacoes, concentracao: grupos, maior_posicao: Math.max(...ativos.map((a) => a.w)), crises, peso_classe: pesoClasse };
-fs.writeFileSync("historico/risco.json", JSON.stringify(out, null, 1));
+const RDIR = process.env.CARTEIRA === "renda" ? "historico/renda" : "historico";       // CARTEIRA=renda: carteira de renda
+fs.mkdirSync(RDIR, { recursive: true });
+fs.writeFileSync(path.join(RDIR, "risco.json"), JSON.stringify(out, null, 1));
 const p = (x) => ((x * 100).toFixed(1) + "%").padStart(7);
 console.log(`risco: vol ${p(volAnual)} | mês ruim (5%) ${p(var95)} | maior queda 12m ${p(dd)}`);
 console.log("contribuição ao risco:", Object.values(contrib).map((c) => `${c.nome} peso ${p(c.peso)} risco ${p(c.risco)}`).join(" · "));

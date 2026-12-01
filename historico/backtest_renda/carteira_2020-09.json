@@ -1,0 +1,238 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 58.05,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 5.6,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 28.21
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 66.94,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5.6,
+     "alertas": [],
+     "preco": 47.84
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 32.5,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.7,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 8.175511
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 16.67,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 3.7,
+     "alertas": [],
+     "preco": 23.55
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 72.5,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 3.7,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 16.325
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5.6,
+   "ativos": [
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 66.78,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5.6,
+     "alertas": [],
+     "preco": 8.536009
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 44.4,
+   "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 60.08,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 89.27
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 66.78,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 87.08
+    },
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 52.1,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 111.5
+    },
+    {
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 71.53,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 115.35
+    },
+    {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 52.55,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 113.2
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 27.8,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "29.813.596/0001-20",
+     "nome": "XP CRÉDITO ESTRUTURADO 15 FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO -",
+     "grupo": "RF crédito privado",
+     "nota": 86.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "HGTX3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BRSR6",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BBAS3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

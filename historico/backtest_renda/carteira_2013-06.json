@@ -1,0 +1,157 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 60.73,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 20,
+     "alertas": [],
+     "preco": 38.49
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 96.43,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 12.7
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 79.29,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 16.81
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 72.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 19.6
+    },
+    {
+     "id": "ETER3",
+     "nome": "ETER3",
+     "grupo": "Construção e Engenharia",
+     "nota": 80.13,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 5,
+     "alertas": [],
+     "preco": 4.95
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2015",
+     "nome": "Tesouro Selic 2015",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "02.887.434/0001-80",
+     "nome": "ITAÚ HIGH YIELD RENDA FIXA CRÉD PRIV LONGO PRAZO FIF CIC RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 79.3,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BVMF3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "ETER3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

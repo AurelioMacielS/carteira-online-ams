@@ -1,0 +1,415 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 69.42,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 11.63
+    },
+    {
+     "id": "CSMG3",
+     "nome": "CSMG3",
+     "grupo": "Água e Saneamento",
+     "nota": 65.52,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 23.72
+    },
+    {
+     "id": "KEPL3",
+     "nome": "KEPL3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 74.91,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.17
+    },
+    {
+     "id": "VBBR3",
+     "nome": "VBBR3",
+     "grupo": "Petróleo e Gás",
+     "nota": 69.38,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 25.72
+    },
+    {
+     "id": "ARML3",
+     "nome": "ARML3",
+     "grupo": "Diversos",
+     "nota": 74.16,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 8.65
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 71.43,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 12.56
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 96.43,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 28.12
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 71.67,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 34.06
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 55,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 10.96
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "LAVV3",
+     "nome": "LAVV3",
+     "grupo": "Construção Civil",
+     "nota": 74.07,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 8.3
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 75.69,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 35.45
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 61.06,
+     "posicao": 15,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 7.99
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 68.55,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 22.75
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 67.59,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 1,
+     "alertas": [],
+     "preco": 7.35
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 62.32,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 105.36
+    },
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 57.52,
+     "posicao": 16,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 115.11
+    },
+    {
+     "id": "RVBI11",
+     "nome": "RVBI11",
+     "grupo": "Fundo de fundos",
+     "nota": 62.57,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 74.2
+    },
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 62.66,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 10.14
+    },
+    {
+     "id": "HGRE11",
+     "nome": "HGRE11",
+     "grupo": "Lajes corporativas",
+     "nota": 68.81,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 8,
+     "alertas": [],
+     "preco": 113.79
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2027",
+     "nome": "Tesouro Selic 2027",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "01.615.744/0001-83",
+     "nome": "SANTANDER EQUILIBRIO ADVANCED RENDA FIXA REFERENCIADO DI CRÉDITO PRIVA",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 85.9,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "36.318.479/0001-56",
+     "nome": "COMPASS YIELD 30 FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+     "grupo": "RF crédito privado",
+     "nota": 92,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 54.08,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 104.67
+    },
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 61.25,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 126
+    },
+    {
+     "id": "AMZO34",
+     "nome": "AMZO34",
+     "grupo": "Comércio (varejo)",
+     "nota": 53.45,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 50.27
+    },
+    {
+     "id": "MELI34",
+     "nome": "MELI34",
+     "grupo": "Serviços Diversos",
+     "nota": 52.65,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 97.35
+    },
+    {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 59.01,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 14.03
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "MULT3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ARML3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "CIEL3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "LREN3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "POMO4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "GTWR11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "HGRE11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

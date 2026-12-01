@@ -1,0 +1,198 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": true,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 57.97,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 35.454545
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 66.38,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 8.645158
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 65.93,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 36.1
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 96.43,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 10,
+     "alertas": [],
+     "preco": 13.725
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 73.57,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 10,
+     "alertas": [],
+     "preco": 17.52
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 68.27,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 21.49
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2015",
+     "nome": "Tesouro Selic 2015",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "02.887.434/0001-80",
+     "nome": "ITAÚ HIGH YIELD RENDA FIXA CRÉD PRIV LONGO PRAZO FIF CIC RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 78,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ODPV3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "HGTX3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "ITSA4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BBAS3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BRSR6",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "ITAÚ HIGH YIELD RENDA FIXA CRÉD PRIV LONGO PRAZO FIF CIC RESP LIMITADA",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

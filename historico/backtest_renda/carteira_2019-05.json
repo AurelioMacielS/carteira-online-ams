@@ -1,0 +1,319 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 80.3,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 46.57
+    },
+    {
+     "id": "TUPY3",
+     "nome": "TUPY3",
+     "grupo": "Material de Transporte",
+     "nota": 76.84,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 17.5
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 53.56,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 6.8
+    },
+    {
+     "id": "ARZZ3",
+     "nome": "ARZZ3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 50.71,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 51
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 71.36,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 26.25
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 10.325593
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 95,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 7.68
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 46.67,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 33.83
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 67.5,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 27.06
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 41.67,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 24.42
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5.6,
+   "ativos": [
+    {
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 74.93,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 49
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 53.98,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 7.34
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 44.4,
+   "ativos": [
+    {
+     "id": "KNRI11",
+     "nome": "KNRI11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 44.83,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 152.18
+    },
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.1,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 104.7
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 87.48,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 92.8
+    },
+    {
+     "id": "JSRE11",
+     "nome": "JSRE11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 50.17,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 111.5
+    },
+    {
+     "id": "HGBS11",
+     "nome": "HGBS11",
+     "grupo": "Shoppings",
+     "nota": 59.88,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 255.7
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 27.8,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2021",
+     "nome": "Tesouro Selic 2021",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 9.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "26.759.909/0001-11",
+     "nome": "SPARTA DEB INC FIC DE FUNDOS INCENTIVADOS DE INVEST FINANCEIRO EM INFR",
+     "grupo": "RF crédito privado",
+     "nota": 73.3,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 9.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "21.185.984/0001-00",
+     "nome": "BNP PARIBAS RUBI CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 84.8,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 9.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "EGIE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "TAEE11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "GRND3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "BNP PARIBAS RUBI CIC DE CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIV",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 58.99,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 28.15
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 72.4,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 42.54
+    },
+    {
+     "id": "HYPE3",
+     "nome": "HYPE3",
+     "grupo": "Comércio e Distribuição",
+     "nota": 52.35,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 3.3,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 27.9
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 51.25,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 7.880742
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 30.63,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [],
+     "preco": 23.48
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 75.63,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.3,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 14.9
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 68.44,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 10.140496
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 69.22,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 86.5
+    },
+    {
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 80.38,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 113.72
+    },
+    {
+     "id": "HFOF11",
+     "nome": "HFOF11",
+     "grupo": "Fundo de fundos",
+     "nota": 59,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 102.78
+    },
+    {
+     "id": "MALL11",
+     "nome": "MALL11",
+     "grupo": "Shoppings",
+     "nota": 71.6,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [
+      "inadimplência > 5%"
+     ],
+     "preco": 88.74
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 54.89,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 120.65
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 12.5,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "29.813.596/0001-20",
+     "nome": "XP CRÉDITO ESTRUTURADO 15 FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO -",
+     "grupo": "RF crédito privado",
+     "nota": 94.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 12.5,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 75,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 55.71
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 73.68,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 48.2
+    },
+    {
+     "id": "DISB34",
+     "nome": "DISB34",
+     "grupo": "Viagens e Lazer",
+     "nota": 60.23,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 46.346667
+    },
+    {
+     "id": "AAPL34",
+     "nome": "AAPL34",
+     "grupo": "Tecnologia",
+     "nota": 52.72,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 62.31
+    },
+    {
+     "id": "N1EM34",
+     "nome": "N1EM34",
+     "grupo": "Mineração",
+     "nota": 50,
+     "posicao": 6,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 359.5
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "HYPE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "JPMC34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "MSFT34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "DISB34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "AAPL34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "N1EM34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

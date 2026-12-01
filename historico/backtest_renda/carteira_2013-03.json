@@ -1,0 +1,147 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 72.86,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 20,
+     "alertas": [],
+     "preco": 37.909091
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 73.75,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 20,
+     "alertas": [],
+     "preco": 5.571603
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 76.92,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 18.34
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2015",
+     "nome": "Tesouro Selic 2015",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "10.646.888/0001-98",
+     "nome": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+     "grupo": "RF crédito privado",
+     "nota": 71.8,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BRSR6",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BBAS3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ITSA4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

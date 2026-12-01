@@ -1,0 +1,311 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 53.54,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 5.15
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 51.19,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "Dív.líq/EBITDA > 3,5"
+     ],
+     "preco": 27.5
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 55.42,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 14.96
+    },
+    {
+     "id": "KLBN11",
+     "nome": "KLBN11",
+     "grupo": "Madeira e Papel",
+     "nota": 45.2,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 2.8,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 17.81
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 63.57,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 7.802715
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 43.57,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 22.77
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 82.86,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 12.54
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 69,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 4.06
+    },
+    {
+     "id": "B3SA3",
+     "nome": "B3SA3",
+     "grupo": "Serviços Financeiros",
+     "nota": 4,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 12.806667
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5.6,
+   "ativos": [
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 52.45,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 4.2125
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 43.2,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 2.86
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 44.4,
+   "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.3,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 95.55
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 59.26,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "DY 12m > 15%: checar recorrência"
+     ],
+     "preco": 92.36
+    },
+    {
+     "id": "JSRE11",
+     "nome": "JSRE11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 58.05,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 101.38
+    },
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 54.94,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 109.13
+    },
+    {
+     "id": "XPLG11",
+     "nome": "XPLG11",
+     "grupo": "Logística",
+     "nota": 56.22,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 112.48
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 27.8,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "29.813.596/0001-20",
+     "nome": "XP CRÉDITO ESTRUTURADO 15 FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO -",
+     "grupo": "RF crédito privado",
+     "nota": 86.8,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "VIVT4",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "MOVI3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "KLBN11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "GUAR3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "CARD3",
+   "motivo": "saiu do ranking"
+  }
+ ]
+}

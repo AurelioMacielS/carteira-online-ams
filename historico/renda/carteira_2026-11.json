@@ -1,0 +1,379 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": true,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "ISAE4",
+     "nome": "ISAE4",
+     "grupo": "Energia Elétrica",
+     "nota": 76.17,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 26.77
+    },
+    {
+     "id": "BMOB3",
+     "nome": "BMOB3",
+     "grupo": "Tecnologia",
+     "nota": 67.79,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 27.77
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 66.18,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11
+    },
+    {
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 65.16,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 10.4
+    },
+    {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 64.86,
+     "posicao": 6,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 42.14
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "PINE4",
+     "nome": "PINE4",
+     "grupo": "Bancos",
+     "nota": 78.33,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.76
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 76.11,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 13.66
+    },
+    {
+     "id": "BMGB4",
+     "nome": "BMGB4",
+     "grupo": "Bancos",
+     "nota": 71.11,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 5.22
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 51.25,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 43.65
+    },
+    {
+     "id": "CXSE3",
+     "nome": "CXSE3",
+     "grupo": "Previdência e Seguros",
+     "nota": 47.5,
+     "posicao": 7,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 20.52
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "CURY3",
+     "nome": "CURY3",
+     "grupo": "Construção Civil",
+     "nota": 61.95,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 1,
+     "alertas": [],
+     "preco": 29.54
+    },
+    {
+     "id": "ALOS3",
+     "nome": "ALOS3",
+     "grupo": "Exploração de Imóveis",
+     "nota": 59.62,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 1,
+     "alertas": [],
+     "preco": 28.84
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 59.14,
+     "posicao": 6,
+     "situacao": "inicial",
+     "peso": 1,
+     "alertas": [],
+     "preco": 8.18
+    },
+    {
+     "id": "MDIA3",
+     "nome": "MDIA3",
+     "grupo": "Alimentos Processados",
+     "nota": 57.25,
+     "posicao": 7,
+     "situacao": "inicial",
+     "peso": 1,
+     "alertas": [],
+     "preco": 16.11
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 55.33,
+     "posicao": 8,
+     "situacao": "inicial",
+     "peso": 1,
+     "alertas": [],
+     "preco": 16.1
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "GGRC11",
+     "nome": "GGRC11",
+     "grupo": "Logística",
+     "nota": 84.26,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 8,
+     "alertas": [],
+     "preco": 8.58
+    },
+    {
+     "id": "HGBS11",
+     "nome": "HGBS11",
+     "grupo": "Shoppings",
+     "nota": 72.52,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 8,
+     "alertas": [],
+     "preco": 17.81
+    },
+    {
+     "id": "XPML11",
+     "nome": "XPML11",
+     "grupo": "Shoppings",
+     "nota": 72.42,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 8,
+     "alertas": [],
+     "preco": 90.25
+    },
+    {
+     "id": "GTWR11",
+     "nome": "GTWR11",
+     "grupo": "Lajes corporativas",
+     "nota": 72.42,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 8,
+     "alertas": [],
+     "preco": 77.28
+    },
+    {
+     "id": "HSLG11",
+     "nome": "HSLG11",
+     "grupo": "Logística",
+     "nota": 70.97,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 8,
+     "alertas": [],
+     "preco": 78.26
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2029",
+     "nome": "Tesouro Selic 2029",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "51.253.495/0001-00",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 90.4,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "32.387.924/0001-89",
+     "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 94.6,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 83.33,
+     "posicao": 1,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 68.08
+    },
+    {
+     "id": "MUTC34",
+     "nome": "MUTC34",
+     "grupo": "Tecnologia",
+     "nota": 77.78,
+     "posicao": 2,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 590
+    },
+    {
+     "id": "FCXO34",
+     "nome": "FCXO34",
+     "grupo": "Mineração",
+     "nota": 74.79,
+     "posicao": 3,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 94.07
+    },
+    {
+     "id": "GSGI34",
+     "nome": "GSGI34",
+     "grupo": "Serviços Financeiros",
+     "nota": 66.67,
+     "posicao": 4,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 150.51
+    },
+    {
+     "id": "ORCL34",
+     "nome": "ORCL34",
+     "grupo": "Tecnologia",
+     "nota": 65.37,
+     "posicao": 5,
+     "situacao": "inicial",
+     "peso": 2,
+     "alertas": [],
+     "preco": 97.62
+    }
+   ]
+  }
+ },
+ "mudancas": []
+}

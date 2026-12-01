@@ -1,0 +1,202 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.72,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 32.64
+    },
+    {
+     "id": "RENT3",
+     "nome": "RENT3",
+     "grupo": "Diversos",
+     "nota": 50.81,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 10.733182
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 51.57,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 44.75
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 77.34,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 8.878811
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 70.46,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 4,
+     "alertas": [],
+     "preco": 21.75
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 68.75,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 5.562667
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 75.63,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 10.62
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "FLRY3",
+     "nome": "FLRY3",
+     "grupo": "Saúde",
+     "nota": 36.7,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 8.56
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 62.93,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 5,
+     "alertas": [],
+     "preco": 16.31
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2017",
+     "nome": "Tesouro Selic 2017",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 50,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ECOR3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "HGTX3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "GRND3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "entra",
+   "ativo": "GOAU4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

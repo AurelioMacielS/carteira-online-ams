@@ -1,0 +1,389 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 71.41,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.97
+    },
+    {
+     "id": "GGBR4",
+     "nome": "GGBR4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 53.21,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 21.5
+    },
+    {
+     "id": "LREN3",
+     "nome": "LREN3",
+     "grupo": "Comércio (varejo)",
+     "nota": 61.13,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 15.8
+    },
+    {
+     "id": "STBP3",
+     "nome": "STBP3",
+     "grupo": "Transporte",
+     "nota": 60.29,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 10.55
+    },
+    {
+     "id": "TIMS3",
+     "nome": "TIMS3",
+     "grupo": "Telecomunicações",
+     "nota": 72.84,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 18.17
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 68.33,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 10.3
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 78.33,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 15.43
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 60,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 5.35
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 92.5,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 28.93
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 49.79,
+     "posicao": 11,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 10.11
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.39,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 18.55
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 53.72,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 8.78
+    },
+    {
+     "id": "LAVV3",
+     "nome": "LAVV3",
+     "grupo": "Construção Civil",
+     "nota": 70.07,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 7.95
+    },
+    {
+     "id": "CSUD3",
+     "nome": "CSUD3",
+     "grupo": "Serviços Diversos",
+     "nota": 58.82,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 19.53
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "MALL11",
+     "nome": "MALL11",
+     "grupo": "Shoppings",
+     "nota": 44.98,
+     "posicao": 26,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 119.11
+    },
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 63.7,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 104.2
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 59.86,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 113.2
+    },
+    {
+     "id": "HGBS11",
+     "nome": "HGBS11",
+     "grupo": "Shoppings",
+     "nota": 52.36,
+     "posicao": 17,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 229.6
+    },
+    {
+     "id": "VGHF11",
+     "nome": "VGHF11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 63.97,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 9.36
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2026",
+     "nome": "Tesouro Selic 2026",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "32.387.924/0001-89",
+     "nome": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA",
+     "grupo": "RF crédito privado",
+     "nota": 80.2,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "24.325.096/0001-26",
+     "nome": "SUL AMÉRICA PREMIUM FIF RENDA FIXA REFERENCIADO DI CRÉD PRIV DE RESP L",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 84.3,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 58.35,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 85.3
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 53.91,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 86.99
+    },
+    {
+     "id": "DISB34",
+     "nome": "DISB34",
+     "grupo": "Viagens e Lazer",
+     "nota": 29.71,
+     "posicao": 14,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 36.77
+    },
+    {
+     "id": "TSLA34",
+     "nome": "TSLA34",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 48.44,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 31.16
+    },
+    {
+     "id": "M2ST34",
+     "nome": "M2ST34",
+     "grupo": "Bancos",
+     "nota": 85,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 72.99
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "COCA34",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "M2ST34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

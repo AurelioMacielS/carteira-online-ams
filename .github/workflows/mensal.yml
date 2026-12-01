@@ -83,6 +83,15 @@ jobs:
           node --max-old-space-size=8192 motor/fichas.mjs saida/resultado.json "historico/carteira_${MES}.json"
           node motor/montar_pagina.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
           node motor/app.mjs saida/resultado.json saida/etf.json "historico/carteira_${MES}.json"
+          # carteira "Renda mensal" (mesmas regras de troca; seleção com FILTRO_RENDA e divisão de config/carteira_renda.json)
+          mkdir -p historico/renda
+          ANTR=$(ls historico/renda/carteira_*.json 2>/dev/null | grep -v "carteira_${MES}.json" | sort | tail -1 || true)
+          FILTRO_RENDA=1 node motor/ranking_v2.mjs dados saida/resultado_renda.json dados/smll.txt
+          CARTEIRA=renda node motor/carteira.mjs saida/resultado_renda.json saida/etf.json "historico/renda/carteira_${MES}.json" $ANTR
+          CARTEIRA=renda node --max-old-space-size=8192 motor/risco.mjs "historico/renda/carteira_${MES}.json"
+          CARTEIRA=renda node motor/desempenho.mjs
+          CARTEIRA=renda node motor/montar_pagina.mjs saida/resultado_renda.json saida/etf.json "historico/renda/carteira_${MES}.json"
+          CARTEIRA=renda node motor/app.mjs saida/resultado_renda.json saida/etf.json "historico/renda/carteira_${MES}.json"
           node motor/resumo_issue.mjs "historico/carteira_${MES}.json" "$PAINEL"
 
       - name: Salvar no repositório (publica no GitHub Pages)

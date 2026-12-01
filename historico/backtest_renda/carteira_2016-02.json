@@ -1,0 +1,198 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 48.33,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 6.7,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 34.76
+    },
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.61,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 12.94
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 58.28,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 9.439578
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 54.29,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 4.929539
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 80.71,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [
+      "P/L < 3: lucro possivelmente não recorrente"
+     ],
+     "preco": 6.925
+    },
+    {
+     "id": "BVMF3",
+     "nome": "BVMF3",
+     "grupo": "Serviços Financeiros",
+     "nota": 33.57,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 10.26
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 52.14,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 5,
+     "alertas": [],
+     "preco": 15.121212
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "ALPA4",
+     "nome": "ALPA4",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 37.03,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 5.832
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2017",
+     "nome": "Tesouro Selic 2017",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.615.411/0001-33",
+     "nome": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+     "grupo": "RF crédito privado",
+     "nota": 82.9,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BRSR6",
+   "motivo": "alertas: P/L < 3: lucro possivelmente não recorrente; DY > 15%: provável dividendo extraordinário"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ITUB4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

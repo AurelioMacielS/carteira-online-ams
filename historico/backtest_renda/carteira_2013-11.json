@@ -1,0 +1,196 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 57.6,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 27.75
+    },
+    {
+     "id": "RENT3",
+     "nome": "RENT3",
+     "grupo": "Diversos",
+     "nota": 58.23,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 11.035525
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 50.95,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 31.418182
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 96.43,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 14.875
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 79.29,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 16.15
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 52.86,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 5.714257
+    },
+    {
+     "id": "BVMF3",
+     "nome": "BVMF3",
+     "grupo": "Serviços Financeiros",
+     "nota": 14.29,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 12.63
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 77.56,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 20.3
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2017",
+     "nome": "Tesouro Selic 2017",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.615.411/0001-33",
+     "nome": "CAPITÂNIA TOP CRÉDITO PRIVADO FIC DE FI FINANCEIRO RENDA FIXA - RESPON",
+     "grupo": "RF crédito privado",
+     "nota": 74.7,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 25,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "HGTX3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "RENT3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "VLID3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

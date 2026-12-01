@@ -1,0 +1,419 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 64.26,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 14.18
+    },
+    {
+     "id": "TIMS3",
+     "nome": "TIMS3",
+     "grupo": "Telecomunicações",
+     "nota": 70.86,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 11.79
+    },
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 58.48,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 17.472727
+    },
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 52.37,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.46
+    },
+    {
+     "id": "EZTC3",
+     "nome": "EZTC3",
+     "grupo": "Construção Civil",
+     "nota": 41.88,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 14.65
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 76.25,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 8.53
+    },
+    {
+     "id": "SANB11",
+     "nome": "SANB11",
+     "grupo": "Bancos",
+     "nota": 47.5,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 28.95
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 69.38,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 10.02
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 52,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2.5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 5.01
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "UNIP6",
+     "nome": "UNIP6",
+     "grupo": "Químicos",
+     "nota": 71.14,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 85.34
+    },
+    {
+     "id": "RANI3",
+     "nome": "RANI3",
+     "grupo": "Madeira e Papel",
+     "nota": 52.78,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 7.94
+    },
+    {
+     "id": "MTRE3",
+     "nome": "MTRE3",
+     "grupo": "Construção Civil",
+     "nota": 33.52,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 4.89
+    },
+    {
+     "id": "STBP3",
+     "nome": "STBP3",
+     "grupo": "Transporte",
+     "nota": 53.01,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 8.81
+    },
+    {
+     "id": "SHUL4",
+     "nome": "SHUL4",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 42.6,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 4.87
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 63.06,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 90.43
+    },
+    {
+     "id": "BRCO11",
+     "nome": "BRCO11",
+     "grupo": "Logística",
+     "nota": 77.51,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 96.2
+    },
+    {
+     "id": "RECR11",
+     "nome": "RECR11",
+     "grupo": "Papel (CRI)",
+     "nota": 69.44,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 86.75
+    },
+    {
+     "id": "VILG11",
+     "nome": "VILG11",
+     "grupo": "Logística",
+     "nota": 58.28,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 93.55
+    },
+    {
+     "id": "MALL11",
+     "nome": "MALL11",
+     "grupo": "Shoppings",
+     "nota": 68.66,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 8,
+     "alertas": [],
+     "preco": 103.02
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2025",
+     "nome": "Tesouro Selic 2025",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.254.044/0001-40",
+     "nome": "SAFRA CAPITAL MARKET PREMIUM FIF CIC RENDA FIXA REFERENCIADA DI CRÉDIT",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 89.3,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.823.084/0001-05",
+     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "grupo": "RF crédito privado",
+     "nota": 91.8,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 50,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 70.5
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 60.56,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 52.2
+    },
+    {
+     "id": "NFLX34",
+     "nome": "NFLX34",
+     "grupo": "Serviços Diversos",
+     "nota": 53.92,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 3.603
+    },
+    {
+     "id": "COCA34",
+     "nome": "COCA34",
+     "grupo": "Bebidas",
+     "nota": 45,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 51.7
+    },
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 61.67,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 27.1
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "CIEL3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "HSML11",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "MALL11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "ARX VINSON ADVISORY FIC DE FI FINANCEIRO RENDA FIXA CRÉDITO PRIVADO - ",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "SPX SEAHAWK FIF CIC RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO RESP LIMITA",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SAFRA CAPITAL MARKET PREMIUM FIF CIC RENDA FIXA REFERENCIADA DI CRÉDIT",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

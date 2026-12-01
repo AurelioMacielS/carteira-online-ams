@@ -1,0 +1,244 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 66.8,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 59.39
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 49.85,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 9.53
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 65.37,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 30.96
+    },
+    {
+     "id": "KLBN11",
+     "nome": "KLBN11",
+     "grupo": "Madeira e Papel",
+     "nota": 42.4,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 20.75
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 72.86,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 3.7,
+     "alertas": [],
+     "preco": 11.149213
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 82.86,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 3.7,
+     "alertas": [],
+     "preco": 20.09
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 70.71,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 3.7,
+     "alertas": [],
+     "preco": 24.27
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5.6,
+   "ativos": [
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 71.4,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5.6,
+     "alertas": [],
+     "preco": 4.875
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 44.4,
+   "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.99,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 104.63
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 65.67,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 114.96
+    },
+    {
+     "id": "JSRE11",
+     "nome": "JSRE11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 66.24,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 117.5
+    },
+    {
+     "id": "KNIP11",
+     "nome": "KNIP11",
+     "grupo": "Papel (CRI)",
+     "nota": 63.9,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 116.98
+    },
+    {
+     "id": "BCFF11",
+     "nome": "BCFF11",
+     "grupo": "Fundo de fundos",
+     "nota": 60.16,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 100.65
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 27.8,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "19.657.463/0001-59",
+     "nome": "XP DEB INCENT IMAB CRÉD PRIV FUNDO INCENTIVADO DE INV FINANCEIRO EM IN",
+     "grupo": "RF crédito privado",
+     "nota": 77.2,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "CIEL3",
+   "motivo": "saiu do ranking"
+  }
+ ]
+}

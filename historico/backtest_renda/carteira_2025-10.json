@@ -1,0 +1,445 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": true,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "CMIG4",
+     "nome": "CMIG4",
+     "grupo": "Energia Elétrica",
+     "nota": 65.63,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 11.15
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 66.33,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 9.52
+    },
+    {
+     "id": "JHSF3",
+     "nome": "JHSF3",
+     "grupo": "Construção Civil",
+     "nota": 64.49,
+     "posicao": 10,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 6.47
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 75.41,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 5.21
+    },
+    {
+     "id": "ABEV3",
+     "nome": "ABEV3",
+     "grupo": "Bebidas",
+     "nota": 66.85,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 12.09
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 62.86,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 22.09
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 53.33,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 49.86
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 35,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 39.07
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 63.57,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 11.47
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "LAVV3",
+     "nome": "LAVV3",
+     "grupo": "Construção Civil",
+     "nota": 72.14,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 14.92
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 70.65,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 8.91
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 78.8,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 36.66
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 70.05,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 13.24
+    },
+    {
+     "id": "VULC3",
+     "nome": "VULC3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 71.86,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 1,
+     "alertas": [],
+     "preco": 19.68
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 59.41,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 9.77
+    },
+    {
+     "id": "GGRC11",
+     "nome": "GGRC11",
+     "grupo": "Logística",
+     "nota": 74.59,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 10.03
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.76,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 7.64
+    },
+    {
+     "id": "RCRB11",
+     "nome": "RCRB11",
+     "grupo": "Lajes corporativas",
+     "nota": 67.42,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 8,
+     "alertas": [
+      "desconto > 30%: investigar motivo"
+     ],
+     "preco": 127.5
+    },
+    {
+     "id": "VGHF11",
+     "nome": "VGHF11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 61.28,
+     "posicao": 8,
+     "situacao": "vaga",
+     "peso": 8,
+     "alertas": [],
+     "preco": 7.8
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2028",
+     "nome": "Tesouro Selic 2028",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "51.253.495/0001-00",
+     "nome": "MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 89.7,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "13.823.084/0001-05",
+     "nome": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+     "grupo": "RF crédito privado",
+     "nota": 84.8,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "M1TA34",
+     "nome": "M1TA34",
+     "grupo": "Tecnologia",
+     "nota": 59.39,
+     "posicao": 6,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 139.6
+    },
+    {
+     "id": "NVDC34",
+     "nome": "NVDC34",
+     "grupo": "Tecnologia",
+     "nota": 56.74,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 20.75
+    },
+    {
+     "id": "BOAC34",
+     "nome": "BOAC34",
+     "grupo": "Bancos",
+     "nota": 75,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 68.42
+    },
+    {
+     "id": "AIRB34",
+     "nome": "AIRB34",
+     "grupo": "Serviços Diversos",
+     "nota": 70.12,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 32.6
+    },
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 66.67,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 167.76
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "ALOS3",
+   "motivo": "caiu para #13 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ABEV3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "HSML11",
+   "motivo": "caiu para #25 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "PVBI11",
+   "motivo": "caiu para #36 (fora do top 10)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "RCRB11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "VGHF11",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA",
+   "motivo": "rendeu menos que o Tesouro equivalente + margem"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SUL AMÉRICA CRÉDITO ATIVO FIF RENDA FIXA CRÉD PRIV LONGO PRAZO DE RESP",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "MELI34",
+   "motivo": "caiu para #15 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "UNHH34",
+   "motivo": "caiu para #21 (fora do top 10)"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "AIRB34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "JPMC34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 78.41,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 41.8
+    },
+    {
+     "id": "VIVT3",
+     "nome": "VIVT3",
+     "grupo": "Telecomunicações",
+     "nota": 52.87,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 21.6
+    },
+    {
+     "id": "ODPV3",
+     "nome": "ODPV3",
+     "grupo": "Saúde",
+     "nota": 79.69,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 11.934991
+    },
+    {
+     "id": "SLCE3",
+     "nome": "SLCE3",
+     "grupo": "Agropecuária",
+     "nota": 73.3,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 40.325766
+    },
+    {
+     "id": "CSMG3",
+     "nome": "CSMG3",
+     "grupo": "Água e Saneamento",
+     "nota": 58.49,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 16.81
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 67.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 32.71
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 69.38,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 14.82
+    },
+    {
+     "id": "B3SA3",
+     "nome": "B3SA3",
+     "grupo": "Serviços Financeiros",
+     "nota": 5,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.5,
+     "alertas": [],
+     "preco": 17.166667
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 63.75,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 2.5,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 12.25
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5,
+   "ativos": [
+    {
+     "id": "ROMI3",
+     "nome": "ROMI3",
+     "grupo": "Máquinas e Equipamentos",
+     "nota": 57.04,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 26.991736
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 40,
+   "ativos": [
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 61.43,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 85.46
+    },
+    {
+     "id": "XPIN11",
+     "nome": "XPIN11",
+     "grupo": "Logística",
+     "nota": 67.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 110.02
+    },
+    {
+     "id": "RBVA11",
+     "nome": "RBVA11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 65.36,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 109.05
+    },
+    {
+     "id": "MXRF11",
+     "nome": "MXRF11",
+     "grupo": "Papel (CRI)",
+     "nota": 60.76,
+     "posicao": 9,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 10.66
+    },
+    {
+     "id": "CPTS11",
+     "nome": "CPTS11",
+     "grupo": "Papel (CRI)",
+     "nota": 65.55,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8,
+     "alertas": [],
+     "preco": 102
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 25,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.254.044/0001-40",
+     "nome": "SAFRA CAPITAL MARKET PREMIUM FIF CIC RENDA FIXA REFERENCIADA DI CRÉDIT",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 92,
+     "posicao": 2,
+     "situacao": "vaga",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "24.572.219/0001-23",
+     "nome": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+     "grupo": "RF crédito privado",
+     "nota": 76.2,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 8.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "JPMC34",
+     "nome": "JPMC34",
+     "grupo": "Bancos",
+     "nota": 61.25,
+     "posicao": 7,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 83.7
+    },
+    {
+     "id": "MSFT34",
+     "nome": "MSFT34",
+     "grupo": "Tecnologia",
+     "nota": 55.24,
+     "posicao": 12,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 57.15
+    },
+    {
+     "id": "ITLC34",
+     "nome": "ITLC34",
+     "grupo": "Tecnologia",
+     "nota": 60.51,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [],
+     "preco": 51.96
+    },
+    {
+     "id": "GMCO34",
+     "nome": "GMCO34",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 65.83,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 77.65
+    },
+    {
+     "id": "GSGI34",
+     "nome": "GSGI34",
+     "grupo": "Serviços Financeiros",
+     "nota": 72.5,
+     "posicao": 1,
+     "situacao": "vaga",
+     "peso": 2,
+     "alertas": [],
+     "preco": 63.3
+    }
+   ]
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "ODPV3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "SLCE3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "CSMG3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "BRSR6",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "SANTANDER RENDA FIXA REFERENCIADO DI - CIC FIF RESP LIMITADA",
+   "motivo": "alertas: poucos cotistas"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "sai",
+   "ativo": "BRADESCO DEBÊNTURES INCENTIVADAS CDI INFRA FIF - CIC INCENTIVADA DE IN",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SAFRA CAPITAL MARKET PREMIUM FIF CIC RENDA FIXA REFERENCIADA DI CRÉDIT",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Renda fixa (Tesouro e fundos)",
+   "tipo": "entra",
+   "ativo": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "sai",
+   "ativo": "VERZ34",
+   "motivo": "alertas: Dív.líq/PL > 2; receita caiu em 5 anos"
+  },
+  {
+   "segmento": "Ações internacionais (BDRs)",
+   "tipo": "entra",
+   "ativo": "GSGI34",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

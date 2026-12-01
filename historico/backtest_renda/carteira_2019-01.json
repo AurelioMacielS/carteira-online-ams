@@ -1,0 +1,335 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": true,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 76.87,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 46.23
+    },
+    {
+     "id": "MPLU3",
+     "nome": "MPLU3",
+     "grupo": "Comércio (varejo)",
+     "nota": 75.37,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 25.15
+    },
+    {
+     "id": "TUPY3",
+     "nome": "TUPY3",
+     "grupo": "Material de Transporte",
+     "nota": 70.79,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 20.15
+    },
+    {
+     "id": "TIET11",
+     "nome": "TIET11",
+     "grupo": "Energia Elétrica",
+     "nota": 28.94,
+     "posicao": 8,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 10.02
+    },
+    {
+     "id": "MYPK3",
+     "nome": "MYPK3",
+     "grupo": "Automóveis e Motocicletas",
+     "nota": 43.61,
+     "posicao": 7,
+     "situacao": "vaga",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 23.81
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 76.67,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 10.472977
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 75.83,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 22.18
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 82,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "DY > 15%: provável dividendo extraordinário"
+     ],
+     "preco": 8.89
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 40,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 35.5
+    },
+    {
+     "id": "PSSA3",
+     "nome": "PSSA3",
+     "grupo": "Previdência e Seguros",
+     "nota": 59,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 26.075
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5.6,
+   "ativos": [
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 66.88,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 23.6
+    },
+    {
+     "id": "SMLS3",
+     "nome": "SMLS3",
+     "grupo": "Comércio (varejo)",
+     "nota": 69.92,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 43.77
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 44.4,
+   "ativos": [
+    {
+     "id": "KNRI11",
+     "nome": "KNRI11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 44.83,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 146.22
+    },
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 66.1,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 105.98
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 45,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 103.41
+    },
+    {
+     "id": "VISC11",
+     "nome": "VISC11",
+     "grupo": "Shoppings",
+     "nota": 45,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "inadimplência > 5%"
+     ],
+     "preco": 108
+    },
+    {
+     "id": "JSRE11",
+     "nome": "JSRE11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 50.17,
+     "posicao": 2,
+     "situacao": "destaque",
+     "peso": 8.9,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 101
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 27.8,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2021",
+     "nome": "Tesouro Selic 2021",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 9.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "11.447.124/0001-36",
+     "nome": "SAFRA VITESSE FIF CLASSE DE INVESTIMENTO RENDA FIXA CRÉDITO PRIVADO RE",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 86.5,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 9.3,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "26.759.909/0001-11",
+     "nome": "SPARTA DEB INC FIC DE FUNDOS INCENTIVADOS DE INVEST FINANCEIRO EM INFR",
+     "grupo": "RF crédito privado",
+     "nota": 77.1,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 9.3,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "HYPE3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "MYPK3",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Small caps",
+   "tipo": "sai",
+   "ativo": "ROMI3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "sai",
+   "ativo": "KNIP11",
+   "motivo": "substituído por JSRE11 (nota 50.17 vs 33.9)"
+  },
+  {
+   "segmento": "FIIs",
+   "tipo": "entra",
+   "ativo": "JSRE11",
+   "motivo": "destaque: nota 10+ pontos acima"
+  }
+ ]
+}

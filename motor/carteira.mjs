@@ -30,7 +30,9 @@ export const REGRAS = {
   meses_revisao: [1, 4, 7, 10],
   // divisão entre segmentos: perfil padrão de config/perfis.json (paridade de risco + volatilidade-alvo); sem o arquivo, pesos iguais.
   // PERFIL=conservador|moderado|arrojado|iguais escolhe outro perfil; PERFIL=nenhum força pesos iguais (usado nos testes)
-  pesos_segmento: (() => { try { if (process.env.PERFIL === "nenhum") throw 0;
+  // CARTEIRA=renda: carteira modelo "Renda mensal" (divisão própria em config/carteira_renda.json; ranking com FILTRO_RENDA=1)
+  pesos_segmento: (() => { try { if (process.env.CARTEIRA === "renda") return JSON.parse(fs.readFileSync(new URL("../config/carteira_renda.json", import.meta.url), "utf8")).pesos_segmento;
+    if (process.env.PERFIL === "nenhum") throw 0;
     const p = JSON.parse(fs.readFileSync(new URL("../config/perfis.json", import.meta.url), "utf8"));
     return comBdrs(p.perfis[process.env.PERFIL || p.padrao].pesos_segmento); } catch { return comBdrs({ acoes: 1, bancos: 1, small: 1, fiis: 1, fundos: 1, intl: 1 }); } })(),
 };
@@ -50,8 +52,11 @@ const SEG = {
   // lista preenchida abaixo (depende de elegivel)
   fundos: { nome: "Renda fixa (Tesouro e fundos)", lista: [], id: (r) => r.cnpj, grupo: (r) => r.categoria, maxGrupo: 1, ordenar: false },
   intl:   { nome: "Internacionais (ETFs)", lista: E["ações exterior"].top, id: (r) => r.ticker, grupo: (r) => familiaEtf(r.indice), maxGrupo: 1 },
-  ...(REGRAS.pesos_segmento.bdrs ? { bdrs: { nome: "Ações internacionais (BDRs)", lista: R.bdrs.lista, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 2 } } : {}),
+  ...(REGRAS.pesos_segmento.bdrs && R.bdrs?.lista ? { bdrs: { nome: "Ações internacionais (BDRs)", lista: R.bdrs.lista, id: (r) => r.papel, grupo: (r) => r.setor, maxGrupo: 2 } } : {}),
 };
+
+// segmento sem peso na divisão (ex.: ETFs na carteira de renda) não entra
+for (const k of Object.keys(SEG)) if (!REGRAS.pesos_segmento[k]) delete SEG[k];
 
 // Renda fixa (Fase 3): Tesouro Selic sempre (âncora); em cada categoria, o melhor fundo só entra se rendeu em 12 meses
 // pelo menos MARGEM_TD acima do título equivalente do Tesouro (já líquido de custódia); senão, entra o próprio título.

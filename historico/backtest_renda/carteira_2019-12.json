@@ -1,0 +1,268 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 66.8,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 56.25
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 61.09,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 7.8
+    },
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 63.26,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [],
+     "preco": 28.3
+    },
+    {
+     "id": "BRML3",
+     "nome": "BRML3",
+     "grupo": "Comércio (varejo)",
+     "nota": 50.35,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 15.57
+    },
+    {
+     "id": "KLBN11",
+     "nome": "KLBN11",
+     "grupo": "Madeira e Papel",
+     "nota": 50.42,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.2,
+     "alertas": [
+      "Dív.líq/PL > 2"
+     ],
+     "preco": 17.72
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 11.1,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 69.38,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 11.50467
+    },
+    {
+     "id": "CIEL3",
+     "nome": "CIEL3",
+     "grupo": "Serviços Financeiros",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 7.8
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 81.88,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 20.13
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 74.38,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 2.8,
+     "alertas": [],
+     "preco": 23.905
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 5.6,
+   "ativos": [
+    {
+     "id": "FESA4",
+     "nome": "FESA4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 68.92,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5.6,
+     "alertas": [],
+     "preco": 4.885
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 44.4,
+   "ativos": [
+    {
+     "id": "KNCR11",
+     "nome": "KNCR11",
+     "grupo": "Papel (CRI)",
+     "nota": 67.44,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 104.09
+    },
+    {
+     "id": "BRCR11",
+     "nome": "BRCR11",
+     "grupo": "Lajes corporativas",
+     "nota": 73.35,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 99.49
+    },
+    {
+     "id": "JSRE11",
+     "nome": "JSRE11",
+     "grupo": "Híbrido/renda urbana",
+     "nota": 79.95,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [
+      "um imóvel responde por mais da metade da receita"
+     ],
+     "preco": 113.8
+    },
+    {
+     "id": "XPLG11",
+     "nome": "XPLG11",
+     "grupo": "Logística",
+     "nota": 44.98,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 125.6
+    },
+    {
+     "id": "HGBS11",
+     "nome": "HGBS11",
+     "grupo": "Shoppings",
+     "nota": 25.08,
+     "posicao": 18,
+     "situacao": "mantido",
+     "peso": 8.9,
+     "alertas": [],
+     "preco": 286.99
+    }
+   ]
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 27.8,
+   "ativos": [
+    {
+     "id": "24.572.219/0001-23",
+     "nome": "SELECTION RF LIGHT FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA CRÉDITO P",
+     "grupo": "RF crédito privado",
+     "nota": 78.3,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "TD:Tesouro Selic 2023",
+     "nome": "Tesouro Selic 2023",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 13.9,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "PSSA3",
+   "motivo": "saiu do ranking"
+  }
+ ]
+}

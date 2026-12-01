@@ -33,8 +33,10 @@ const provMes = (t, mes) => { const ev = (EVENTOS[t] || []).filter(([d]) => d.sl
 // desdobramento/grupamento dentro do mês: converte o preço inicial para a base nova
 const fatorEventos = (t, mes) => (EVENTOS[t] || []).reduce((f, [d, x]) => (d.slice(0, 6) === mes.replace("-", "") ? f * x : f), 1);
 const mesAnterior = (m) => { const [a, b] = m.split("-").map(Number); const d = new Date(Date.UTC(a, b - 2, 1)); return d.toISOString().slice(0, 7); };
-const carteiras = Object.fromEntries(fs.readdirSync("historico").filter((f) => /^carteira_\d{4}-\d{2}\.json$/.test(f))
-  .map((f) => [f.slice(9, 16), JSON.parse(fs.readFileSync(path.join("historico", f), "utf8"))]));
+// CARTEIRA=renda: carteiras e resultado em historico/renda/ (os preços de fechamento são os mesmos)
+const HDIR = process.env.CARTEIRA === "renda" ? "historico/renda" : "historico";
+const carteiras = Object.fromEntries((fs.existsSync(HDIR) ? fs.readdirSync(HDIR) : []).filter((f) => /^carteira_\d{4}-\d{2}\.json$/.test(f))
+  .map((f) => [f.slice(9, 16), JSON.parse(fs.readFileSync(path.join(HDIR, f), "utf8"))]));
 
 // 1) cotas de fundos no fechamento de mesUlt (CVM, informe diário) para todos os fundos que já estiveram na carteira
 if (mesUlt) {
@@ -80,7 +82,7 @@ if (fs.existsSync("dados/fii_cvm.csv"))
   for (const l of fs.readFileSync("dados/fii_cvm.csv", "utf8").trim().split(/\r?\n/).slice(1)) { const v = l.split(";"); if (v[7] !== "") dyFii[v[0]] = Number(v[7]); }
 
 // 4) retorno de cada mês que tem carteira, preços do mês e do mês anterior
-const arq = "historico/desempenho.json";
+const arq = path.join(HDIR, "desempenho.json");
 const hist = fs.existsSync(arq) ? JSON.parse(fs.readFileSync(arq, "utf8")) : { meses: [] };
 const feitos = new Map(hist.meses.map((m) => [m.mes, m]));
 for (const [mes, cart] of Object.entries(carteiras).sort()) {

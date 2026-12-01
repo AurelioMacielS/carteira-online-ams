@@ -1,0 +1,5 @@
+{
+  "_nota": "Carteira modelo 'Renda mensal' (estudo). Regras fixadas no estudo de renda de 01/12/2026, antes de ver o resultado: seleção com FILTRO_RENDA=1 (ações, bancos e small caps que pagaram proventos em 4+ dos últimos 12 meses e DY 12m >= 4%) e esta divisão (FIIs pagam todo mês, BDRs a cada trimestre, ETFs não distribuem). Demais regras iguais às da carteira principal.",
+  "nome": "Renda mensal",
+  "pesos_segmento": { "fiis": 0.40, "fundos": 0.25, "acoes": 0.10, "bancos": 0.10, "small": 0.05, "bdrs": 0.10, "intl": 0 }
+}

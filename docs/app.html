@@ -160,6 +160,7 @@ const mesBR = (m) => { const n = ["jan","fev","mar","abr","mai","jun","jul","ago
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 const lido = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+let qual = lido("carteira") === "renda" ? "renda" : "principal";      // carteira modelo mostrada: principal (crescimento) ou renda mensal
 const CORES = { acoes: "#0f6b4f", bancos: "#2f9e7a", small: "#7cc4a2", fiis: "#d39b34", intl: "#4f7cc2", bdrs: "#8a6fd1", fundos: "#8b9a91" };
 const SIGLA = { acoes: "AÇ", bancos: "BC", small: "SC", fiis: "FII", intl: "EXT", fundos: "RF" };
 let A = null, perfil = lido("perfil"), classe = lido("classe") || "acoes", periodo = lido("periodo") || "tudo";
@@ -182,7 +183,7 @@ function viewHero() {
   let v = 100; const pts = [100, ...M.map((m) => (v *= 1 + (m.c ?? 0)))];
   const lo = Math.min(...pts), hi = Math.max(...pts), W = 320, H = 56;
   const xy = pts.map((p, k) => `${(k / (pts.length - 1) * W).toFixed(1)},${(H - 3 - (p - lo) / (hi - lo || 1) * (H - 6)).toFixed(1)}`).join(" ");
-  $("#hero").innerHTML = `<div class="lbl">Carteira desde ${mesBR(M[0]?.m)} · retorno total, antes de custos e IR</div>
+  $("#hero").innerHTML = `<div class="lbl">Carteira ${A.renda ? "renda mensal" : "de crescimento"} desde ${mesBR(M[0]?.m)} · retorno total, antes de custos e IR</div>
     <div class="big">${pct(c?.acum, 0)}</div>
     <div class="cmp"><span>Ibovespa <b>${pct(i?.acum, 0)}</b></span><span>CDI <b>${pct(d?.acum, 0)}</b></span><span>ao ano <b>${fmt(c?.aa * 100)}%</b></span></div>
     <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
@@ -201,7 +202,10 @@ function viewCarteira() {
   const pf = A.perfis ? `<div class="seg" role="group" aria-label="Perfil">${Object.entries(A.perfis).map(([k, x]) =>
     `<button type="button" data-p="${k}" aria-pressed="${k === perfil}">${esc(x.nome)}</button>`).join("")}</div>` : "";
   const pi = A.perfis?.[perfil];
-  $("#v-carteira").innerHTML = `<h2>Carteira de hoje</h2>${pf}
+  const sw = `<div class="seg" role="group" aria-label="Carteira modelo"><button type="button" data-c="principal" aria-pressed="${qual === "principal"}">Crescimento</button><button type="button" data-c="renda" aria-pressed="${qual === "renda"}">Renda mensal</button></div>`;
+  const rd = A.renda ? `<div class="card"><div class="perfil-info"><div><span>Renda média por mês no backtest</span><b>${fmt(A.renda.renda_media_mes * 100)}%</b></div><div><span>Últimos 12 meses por R$ 100 mil</span><b>R$ ${fmt(A.renda.renda_12m_rs_por_100k, 0)}</b></div></div>
+      <p class="muted" style="margin:8px 2px 0">Mais FIIs, ações que pagam com frequência e BDRs; sem ETFs. Desde abr/2017 no backtest: renda bem mais regular, mas patrimônio ${pct(A.renda.acumulado_desde, 0)} contra ${pct(A.renda.principal_desde, 0)} da carteira de crescimento. Simulação com custos e IR; não garante renda futura.</p></div>` : "";
+  $("#v-carteira").innerHTML = `<h2>Carteira de hoje</h2>${sw}${pf}${rd}
     <div class="card"><div class="aloc">
       <div class="donut"><svg viewBox="0 0 132 132">${arcos}</svg><div><b>${nAtivos}</b><span>ativos</span></div></div>
       <div class="legenda">${segs.map((g) => `<div><i style="background:${CORES[g.k] || "#888"}"></i>${esc(g.nome.replace(" (Tesouro e fundos)", "").replace(" (ETFs)", ""))}<b>${fmt(g.w * 100, 0)}%</b></div>`).join("")}</div>
@@ -222,6 +226,7 @@ function viewCarteira() {
       : `<div class="card muted">Nenhuma troca nesta revisão.</div>`}
     <p class="muted">${A.revisao_completa ? "Revisão completa (trimestral)." : "Mês de acompanhamento: a revisão completa é trimestral (jan, abr, jul, out)."} Pesos iguais dentro de cada segmento.</p>`;
   document.querySelectorAll("#v-carteira [data-p]").forEach((b) => b.onclick = () => { perfil = b.dataset.p; guardar("perfil", perfil); viewCarteira(); });
+  document.querySelectorAll("#v-carteira [data-c]").forEach((b) => b.onclick = () => { if (qual === b.dataset.c) return; qual = b.dataset.c; guardar("carteira", qual); carregar(); });
 }
 // ---------------- respostas da pesquisa
 function anel(n) { const R = 20, C = 2 * Math.PI * R, l = Math.max(0, Math.min(100, n)) / 100 * C;
@@ -288,12 +293,15 @@ function ir(v) {
   guardar("aba", v); window.scrollTo(0, 0);
 }
 document.querySelectorAll("nav [data-v]").forEach((b) => b.onclick = () => ir(b.dataset.v));
-fetch("app.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {
-  A = j; if (!A.perfis?.[perfil]) perfil = A.padrao;
-  viewHero(); viewCarteira(); viewPesquisa(); viewGrafico(); ir(lido("aba") || "carteira");
-}).catch(() => { $("#hero").innerHTML = '<div class="lbl">Sem conexão e sem dados guardados ainda.</div>'; });
+function carregar() {
+  fetch(qual === "renda" ? "app_renda.json" : "app.json", { cache: "no-cache" }).then((r) => r.json()).then((j) => {
+    A = j; if (A.perfis && !A.perfis[perfil]) perfil = A.padrao;
+    viewHero(); viewCarteira(); viewPesquisa(); viewGrafico(); ir(lido("aba") || "carteira");
+  }).catch(() => { $("#hero").innerHTML = '<div class="lbl">Sem conexão e sem dados guardados ainda.</div>'; });
+}
+carregar();
 // ---------------- instalação (PWA)
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612011923").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612011934").catch(() => {});
 let pedido = null;
 window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); pedido = e; $("#instalar").style.display = "block"; });
 $("#instalar").onclick = async () => { if (!pedido) return; pedido.prompt(); await pedido.userChoice; pedido = null; $("#instalar").style.display = "none"; };

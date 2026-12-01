@@ -1,0 +1,189 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "TAEE11",
+     "nome": "TAEE11",
+     "grupo": "Energia Elétrica",
+     "nota": 71.25,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 21.46
+    },
+    {
+     "id": "VIVT4",
+     "nome": "VIVT4",
+     "grupo": "Telecomunicações",
+     "nota": 67.27,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 46.67
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 40,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 6.7,
+     "alertas": [
+      "receita caiu em 5 anos"
+     ],
+     "preco": 7.31406
+    },
+    {
+     "id": "BBDC4",
+     "nome": "BBDC4",
+     "grupo": "Bancos",
+     "nota": 31,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 17.038324
+    },
+    {
+     "id": "ITUB4",
+     "nome": "ITUB4",
+     "grupo": "Bancos",
+     "nota": 14,
+     "posicao": 3,
+     "situacao": "vaga",
+     "peso": 6.7,
+     "alertas": [],
+     "preco": 24.826667
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "HGTX3",
+     "nome": "HGTX3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 56.91,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 10,
+     "alertas": [],
+     "preco": 15.5
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "TD:Tesouro Selic 2021",
+     "nome": "Tesouro Selic 2021",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 16.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "17.322.725/0001-07",
+     "nome": "CAIXA MAXI FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO PRAZO",
+     "grupo": "RF crédito privado",
+     "nota": 82.7,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 16.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "03.399.411/0001-90",
+     "nome": "BRADESCO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA REFERENCIADA DI P",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 86.4,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 16.7,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "sai",
+   "ativo": "GRND3",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "sai",
+   "ativo": "BRSR6",
+   "motivo": "saiu do ranking"
+  },
+  {
+   "segmento": "Bancos e seguros",
+   "tipo": "entra",
+   "ativo": "ITUB4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "data_ranking": "2026-12-01",
+ "revisao_completa": false,
+ "regras": {
+  "max_por_segmento": 5,
+  "zona_permanencia": 10,
+  "margem_troca": 10,
+  "margem_tesouro": 0.5,
+  "rf_categorias": [
+   "RF baixa duração (pós/DI)",
+   "RF crédito privado"
+  ],
+  "max_alertas": 1,
+  "meses_revisao": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "pesos_segmento": {
+   "fiis": 0.4,
+   "fundos": 0.25,
+   "acoes": 0.1,
+   "bancos": 0.1,
+   "small": 0.05,
+   "bdrs": 0.1,
+   "intl": 0
+  }
+ },
+ "segmentos": {
+  "acoes": {
+   "nome": "Ações",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "PETR4",
+     "nome": "PETR4",
+     "grupo": "Petróleo e Gás",
+     "nota": 62.73,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 19.13
+    },
+    {
+     "id": "TRPL4",
+     "nome": "TRPL4",
+     "grupo": "Energia Elétrica",
+     "nota": 60.57,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [
+      "liquidez corrente < 1"
+     ],
+     "preco": 14.9
+    },
+    {
+     "id": "VLID3",
+     "nome": "VLID3",
+     "grupo": "Serviços Diversos",
+     "nota": 74.33,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 25.136364
+    },
+    {
+     "id": "POMO4",
+     "nome": "POMO4",
+     "grupo": "Material de Transporte",
+     "nota": 60.38,
+     "posicao": 4,
+     "situacao": "vaga",
+     "peso": 4,
+     "alertas": [],
+     "preco": 4.7
+    },
+    {
+     "id": "GOAU4",
+     "nome": "GOAU4",
+     "grupo": "Siderurgia e Metalurgia",
+     "nota": 53.5,
+     "posicao": 5,
+     "situacao": "vaga",
+     "peso": 4,
+     "alertas": [],
+     "preco": 19.95
+    }
+   ]
+  },
+  "bancos": {
+   "nome": "Bancos e seguros",
+   "peso": 20,
+   "ativos": [
+    {
+     "id": "SULA11",
+     "nome": "SULA11",
+     "grupo": "Previdência e Seguros",
+     "nota": 52.86,
+     "posicao": 4,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 9.428563
+    },
+    {
+     "id": "BVMF3",
+     "nome": "BVMF3",
+     "grupo": "Serviços Financeiros",
+     "nota": 22.86,
+     "posicao": 5,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 9.55
+    },
+    {
+     "id": "BRSR6",
+     "nome": "BRSR6",
+     "grupo": "Bancos",
+     "nota": 73.57,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 16
+    },
+    {
+     "id": "BBAS3",
+     "nome": "BBAS3",
+     "grupo": "Bancos",
+     "nota": 96.43,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 10
+    },
+    {
+     "id": "ITSA4",
+     "nome": "ITSA4",
+     "grupo": "Bancos",
+     "nota": 55.71,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 4,
+     "alertas": [],
+     "preco": 4.742591
+    }
+   ]
+  },
+  "small": {
+   "nome": "Small caps",
+   "peso": 10,
+   "ativos": [
+    {
+     "id": "ETER3",
+     "nome": "ETER3",
+     "grupo": "Construção e Engenharia",
+     "nota": 74.71,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 4.975
+    },
+    {
+     "id": "GRND3",
+     "nome": "GRND3",
+     "grupo": "Tecidos e Vestuário",
+     "nota": 70.4,
+     "posicao": 2,
+     "situacao": "mantido",
+     "peso": 5,
+     "alertas": [],
+     "preco": 10.29
+    }
+   ]
+  },
+  "fiis": {
+   "nome": "FIIs",
+   "peso": 0,
+   "ativos": []
+  },
+  "fundos": {
+   "nome": "Renda fixa (Tesouro e fundos)",
+   "peso": 50,
+   "ativos": [
+    {
+     "id": "06.077.638/0001-07",
+     "nome": "BRADESCO FIF - CLASSE DE INVESTIMENTO RF CRÉDITO PRIVADO LP PERFORMANC",
+     "grupo": "RF baixa duração (pós/DI)",
+     "nota": 87.6,
+     "posicao": 3,
+     "situacao": "mantido",
+     "peso": 16.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "TD:Tesouro Selic 2015",
+     "nome": "Tesouro Selic 2015",
+     "grupo": "Tesouro Selic",
+     "nota": 100,
+     "posicao": 1,
+     "situacao": "mantido",
+     "peso": 16.7,
+     "alertas": [],
+     "preco": null
+    },
+    {
+     "id": "10.646.888/0001-98",
+     "nome": "CAIXA EXPERTISE FIC DE CLASSE DE FIF RENDA FIXA CRÉDITO PRIVADO LONGO ",
+     "grupo": "RF crédito privado",
+     "nota": 72.7,
+     "posicao": 13,
+     "situacao": "mantido",
+     "peso": 16.7,
+     "alertas": [],
+     "preco": null
+    }
+   ]
+  },
+  "bdrs": {
+   "nome": "Ações internacionais (BDRs)",
+   "peso": 0,
+   "ativos": []
+  }
+ },
+ "mudancas": [
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "POMO4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  },
+  {
+   "segmento": "Ações",
+   "tipo": "entra",
+   "ativo": "GOAU4",
+   "motivo": "vaga aberta: melhor elegível do ranking"
+  }
+ ]
+}

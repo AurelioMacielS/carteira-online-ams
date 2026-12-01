@@ -9,7 +9,9 @@ const [resF, etfF, cartF] = process.argv.slice(2);
 const ler = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const opc = (f) => (fs.existsSync(f) ? ler(f) : null);
 const R = ler(resF), E = ler(etfF), C = ler(cartF);
-const PF = opc("config/perfis.json"), BT = opc("historico/backtest.json"), REAL = opc("historico/desempenho.json") || { meses: [] };
+// CARTEIRA=renda: dados da carteira "Renda mensal" (docs/app_renda.json); o app alterna entre as duas
+const REN = process.env.CARTEIRA === "renda", HDIR = REN ? "historico/renda" : "historico";
+const PF = REN ? null : opc("config/perfis.json"), BT = opc(REN ? "historico/backtest_renda.json" : "historico/backtest.json"), REAL = opc(HDIR + "/desempenho.json") || { meses: [] };
 const r1 = (x) => (x == null || !Number.isFinite(x) ? null : Math.round(x * 10) / 10);
 const r4 = (x) => (x == null || !Number.isFinite(x) ? null : Math.round(x * 1e4) / 1e4);
 
@@ -41,6 +43,13 @@ const app = { gerado_em: new Date().toLocaleDateString("en-CA", { timeZone: "Ame
   mudancas: (C.mudancas || []).map((x) => ({ seg: x.segmento, tipo: x.tipo, ativo: x.ativo, motivo: x.motivo })),
   carteira, perfis, perfis_periodo: PF?.periodo, padrao: PF?.padrao || "moderado", pesquisa, meses, inicio_simulacao: BT?.inicio, fim_simulacao: BT?.fim };
 fs.mkdirSync("docs", { recursive: true });
+if (REN) {
+  const cen = (id) => opc("historico/variantes.json")?.renda?.cenarios?.find((c) => c.id === id);
+  const r = cen("renda"); app.renda = r ? { renda_media_mes: r.renda_media_mes, renda_12m_rs_por_100k: r.renda_12m_rs_por_100k, acumulado_desde: r.acumulado_desde, principal_desde: cen("atual")?.acumulado_desde ?? null } : {};
+  fs.writeFileSync("docs/app_renda.json", JSON.stringify(app));
+  console.log("app (renda):", Math.round(JSON.stringify(app).length / 1024), "KB de dados");
+  process.exit(0);
+}
 fs.writeFileSync("docs/app.json", JSON.stringify(app));
 
 // páginas e PWA
@@ -53,12 +62,12 @@ fs.writeFileSync("docs/manifest.webmanifest", JSON.stringify({
     { src: "icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" }] }, null, 1));
 fs.writeFileSync("docs/sw.js", `// offline: guarda o app; os dados (app.json) vêm da rede quando há conexão e do cache quando não há
 const CACHE = "carteira-${versao}";
-const BASE = ["./app.html", "./app.json", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
+const BASE = ["./app.html", "./app.json", "./app_renda.json", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url); if (e.request.method !== "GET" || u.origin !== location.origin) return;
-  if (u.pathname.endsWith("app.json") || u.pathname.endsWith("app.html")) {
+  if (u.pathname.endsWith(".json") || u.pathname.endsWith("app.html")) {
     e.respondWith(fetch(e.request).then((r) => { const c = r.clone(); caches.open(CACHE).then((x) => x.put(e.request, c)); return r; }).catch(() => caches.match(e.request)));
   } else e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request)));
 });

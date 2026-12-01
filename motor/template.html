@@ -86,6 +86,7 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
   <header style="display:grid;gap:8px">
     <span class="meta">B3 · CVM · ANBIMA · BANCO CENTRAL · DADOS DE {{DATA}}</span>
     <h1>Ranking e carteira modelo</h1>
+    <nav class="tabs" aria-label="Carteira modelo">{{TROCA_CARTEIRA}}</nav>
     <p class="meta"><a href="app.html">Abrir a versão app (celular): carteira, pesquisa e gráfico, instalável na tela inicial</a></p>
     <p class="meta">Atualização automática mensal · {{STATUS}}</p>
     <p class="meta" id="macro"></p>
@@ -103,7 +104,8 @@ dialog#ficha::backdrop{background:rgba(0,0,0,.45)}
   </section>
 
   <section id="carteira">
-    <h2>Carteira modelo</h2>
+    <h2>Carteira modelo · {{CARTEIRA_NOME}}</h2>
+    <div id="rendabox"></div>
     <p class="lead">Resultado mecânico do ranking: até 5 ativos por segmento, escolhidos pela ordem da nota e por regras fixas de diversificação. Não leva em conta objetivo, prazo, perfil de risco nem situação fiscal de ninguém.</p>
     <p class="note">A divisão entre segmentos começa pelo perfil Moderado, calculado com dados de 2011 a 2026 (paridade de risco com volatilidade-alvo de 8% a.a.). Os perfis são referências por nível de risco: quanto colocar em cada classe depende do objetivo, do prazo e da tolerância a perdas de cada investidor (análise de suitability, Resolução CVM 30), e isso esta página não faz.</p>
     <div class="tabs" id="perfbtn" role="group" aria-label="Perfil de referência"></div>
@@ -555,6 +557,26 @@ if (VR) {
     document.getElementById("vrendag").innerHTML = `<div class="tbl"><table><tr><th class="l">Mês</th><th class="l">Sistema atual</th><th class="l">Renda mensal</th></tr>` +
       r.map((x, i) => `<tr><td class="l">${esc(x.mes)}</td><td class="l"><span class="bar" style="width:${Math.max(2, (a[i]?.renda_pct || 0) / mx * 120)}px"></span>${pct2(a[i]?.renda_pct || 0)}</td><td class="l"><span class="bar" style="width:${Math.max(2, x.renda_pct / mx * 120)}px"></span>${pct2(x.renda_pct)}</td></tr>`).join("") + "</table></div>";
   }
+}
+
+// ---------------- carteira de renda mensal: renda estimada e calendário de pagamentos
+const RD = __RENDA__;
+if (RD) {
+  const brl0 = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
+  const p2 = (x) => (x * 100).toFixed(2).replace(".", ",") + "%";
+  const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  const e = RD.estimativa;
+  document.getElementById("rendabox").innerHTML = (e ? `<div class="tiles">
+      <div class="tile"><span>Renda média por mês no backtest*</span><b>${p2(e.renda_media_mes)}</b><span>do patrimônio</span></div>
+      <div class="tile"><span>Renda dos últimos 12 meses</span><b>${brl0(e.renda_12m_rs_por_100k)}</b><span>a cada R$ 100 mil</span></div>
+      <div class="tile"><span>Menor mês*</span><b>${p2(e.renda_menor_mes)}</b><span>${e.meses_fracos} de ${e.meses} meses abaixo da metade da média</span></div>
+      <div class="tile"><span>Patrimônio desde abr/2017*</span><b>${pctf(e.acumulado_desde, 0)}</b><span>carteira principal: ${pctf(RD.principal_desde, 0)} · CDI: ${pctf(RD.cdi_desde, 0)} antes do IR</span></div>
+    </div>
+    <p class="note">Foco em renda: mais FIIs (pagam todo mês), ações que pagam com frequência e BDRs (pagam a cada trimestre); sem ETFs, que não distribuem. No backtest a renda foi maior e bem mais regular que a da carteira principal, mas o patrimônio cresceu menos. * Simulação com R$ 100 mil, sem aportes, revisão trimestral, custos e IR, desde abr/2017 (quando os FIIs passam a existir no backtest). Renda passada não garante renda futura.</p>` : "") +
+    `<h3>Calendário de pagamentos (últimos 24 meses)</h3><p class="crit">Meses em que cada ativo da carteira teve provento com data com. Tesouro e fundos não distribuem: o rendimento fica no título ou na cota.</p>
+    <div class="tbl"><table><tr><th class="l">Ativo</th><th class="l">Segmento</th>${MESES.map((m) => `<th>${m}</th>`).join("")}</tr>` +
+    RD.calendario.map((a) => `<tr><td class="tk l">${esc(a.id)}</td><td class="l">${esc(a.segmento)}</td>${MESES.map((m, i) => `<td>${a.meses.includes(i + 1) ? "●" : ""}</td>`).join("")}</tr>`).join("") +
+    `<tr><td class="l"><b>Ativos pagando no mês</b></td><td></td>${MESES.map((m, i) => `<td><b>${RD.calendario.filter((a) => a.meses.includes(i + 1)).length}</b></td>`).join("")}</tr></table></div>`;
 }
 
 // ---------------- histórico de revisões

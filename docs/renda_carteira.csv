@@ -1,0 +1,29 @@
+﻿segmento;ativo;id;grupo;nota;posicao_ranking;peso_pct;preco;situacao;alertas
+Ações;ISAE4;ISAE4;Energia Elétrica;76,17;1;2;26,77;inicial;
+Ações;BMOB3;BMOB3;Tecnologia;67,79;3;2;27,77;inicial;
+Ações;JHSF3;JHSF3;Construção Civil;66,18;4;2;11;inicial;
+Ações;LREN3;LREN3;Comércio (varejo);65,16;5;2;10,4;inicial;
+Ações;PETR4;PETR4;Petróleo e Gás;64,86;6;2;42,14;inicial;liquidez corrente < 1
+Bancos e seguros;PINE4;PINE4;Bancos;78,33;1;2;11,76;inicial;
+Bancos e seguros;BRSR6;BRSR6;Bancos;76,11;2;2;13,66;inicial;
+Bancos e seguros;BMGB4;BMGB4;Bancos;71,11;3;2;5,22;inicial;
+Bancos e seguros;PSSA3;PSSA3;Previdência e Seguros;51,25;5;2;43,65;inicial;
+Bancos e seguros;CXSE3;CXSE3;Previdência e Seguros;47,5;7;2;20,52;inicial;
+Small caps;CURY3;CURY3;Construção Civil;61,95;4;1;29,54;inicial;
+Small caps;ALOS3;ALOS3;Exploração de Imóveis;59,62;5;1;28,84;inicial;
+Small caps;RANI3;RANI3;Madeira e Papel;59,14;6;1;8,18;inicial;
+Small caps;MDIA3;MDIA3;Alimentos Processados;57,25;7;1;16,11;inicial;
+Small caps;VLID3;VLID3;Serviços Diversos;55,33;8;1;16,1;inicial;
+FIIs;GGRC11;GGRC11;Logística;84,26;1;8;8,58;inicial;
+FIIs;HGBS11;HGBS11;Shoppings;72,52;2;8;17,81;inicial;
+FIIs;XPML11;XPML11;Shoppings;72,42;3;8;90,25;inicial;
+FIIs;GTWR11;GTWR11;Lajes corporativas;72,42;4;8;77,28;inicial;
+FIIs;HSLG11;HSLG11;Logística;70,97;5;8;78,26;inicial;
+Renda fixa (Tesouro e fundos);Tesouro Selic 2029;TD:Tesouro Selic 2029;Tesouro Selic;100;1;8,3;;inicial;
+Renda fixa (Tesouro e fundos);MAPFRE CONFIANZA FIF RENDA FIXA REFERENCIADO DI CRÉDITO PRIVADO - RESP;51.253.495/0001-00;RF baixa duração (pós/DI);90,4;2;8,3;;inicial;
+Renda fixa (Tesouro e fundos);BRADESCO FIF - CIC RENDA FIXA CRÉDITO PRIVADO PLUS - RESP LIMITADA;32.387.924/0001-89;RF crédito privado;94,6;3;8,3;;inicial;
+Ações internacionais (BDRs);BOAC34;BOAC34;Bancos;83,33;1;2;68,08;inicial;
+Ações internacionais (BDRs);MUTC34;MUTC34;Tecnologia;77,78;2;2;590;inicial;
+Ações internacionais (BDRs);FCXO34;FCXO34;Mineração;74,79;3;2;94,07;inicial;
+Ações internacionais (BDRs);GSGI34;GSGI34;Serviços Financeiros;66,67;4;2;150,51;inicial;
+Ações internacionais (BDRs);ORCL34;ORCL34;Tecnologia;65,37;5;2;97,62;inicial;

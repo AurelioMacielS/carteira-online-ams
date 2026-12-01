@@ -30,6 +30,15 @@ Se uma fonte falhar, o dado do mês anterior é mantido e a página avisa no top
 - **Testes** (`testes/`, `node --test "testes/*.test.mjs"`) e **verificação de dados** (`motor/validar.mjs`): rodam em toda
   atualização; erro crítico impede a publicação e abre uma issue.
 
+## Duas carteiras modelo
+
+- **Principal (crescimento)**: `historico/carteira_AAAA-MM.json`, página `docs/index.html`, app `docs/app.json`.
+- **Renda mensal**: `historico/renda/carteira_AAAA-MM.json`, página `docs/renda.html`, app `docs/app_renda.json` (o app alterna entre as duas).
+  Seleção com `FILTRO_RENDA=1` (ações, bancos e small caps que pagaram proventos em 4+ dos últimos 12 meses e DY >= 4%) e divisão de
+  `config/carteira_renda.json` (40% FIIs, 25% renda fixa, 10% ações, 10% bancos, 5% small caps, 10% BDRs, sem ETFs). Scripts com
+  `CARTEIRA=renda` gravam em `historico/renda/`; backtest próprio em `historico/backtest_renda.json`. Regras fixadas pelo estudo de renda
+  (`backtest/variantes.mjs`), antes de ver o resultado.
+
 ## BDRs (ações estrangeiras na B3)
 
 - `coleta/bdr.mjs`: liga cada BDR da B3 à empresa na SEC (EUA) pelo nome (`config/bdr_manual.json` para nomes que mudaram) e baixa
