@@ -307,15 +307,17 @@ const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","seg
 const colsFundo = [["Fundo","nome","l"],["Nota","nota","nota"],["Gestor","gestor","l"],["CNPJ","cnpj","l"],["Ret. 12m %","ret12"],["% CDI","pct_cdi"],["Vol. %","vol"],["Queda máx. %","mdd"],["Sharpe","sharpe"],["PL R$ mi","pl_mi"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
 const colsBdr = [["Ticker","papel","tk"],["Nota","nota","nota"],["Empresa","nome","l"],["Ticker EUA","ticker_us","l"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["Margem líq. %","mliq"],["Cresc. receita % a.a.","cresc5a"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
 const colsEtf = [["Ticker","ticker","tk"],["Nota","nota","nota"],["Índice","indice","l"],["Gestora","gestora","l"],["Taxa % a.a.","taxa"],["PL R$ mi","pl"],["Neg. R$ mi/dia","liq"],["Ret. 12m %","ret12"]];
+// textos vindos de fontes externas (nomes de empresas, fundos, motivos) entram no HTML sempre escapados
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 function table(cols, rows) {
   const h = `<tr><th>#</th>${cols.map(([t,,c]) => `<th class="${c === "l" || c === "al" ? "l" : ""}">${t}</th>`).join("")}</tr>`;
   const b = rows.map((r, i) => `<tr><td>${i + 1}</td>${cols.map(([, k, c]) => {
     const v = r[k];
     if (c === "nota") return notaCell(v);
-    if (c === "al") return `<td class="al">${(v || []).join("; ")}</td>`;
+    if (c === "al") return `<td class="al">${esc((v || []).join("; "))}</td>`;
     if (c === "selos") return `<td class="l">${selosHtml(v)}</td>`;
-    if (c === "tk") return `<td class="tk l"><button type="button" class="tkb" data-id="${v}">${v}</button></td>`;
-    if (c === "l") return `<td class="l">${v ?? "–"}</td>`;
+    if (c === "tk") return `<td class="tk l"><button type="button" class="tkb" data-id="${esc(v)}">${esc(v)}</button></td>`;
+    if (c === "l") return `<td class="l">${v == null ? "–" : esc(v)}</td>`;
     return `<td>${fmt(v)}</td>`;
   }).join("")}</tr>`).join("");
   return h + b;
@@ -332,7 +334,7 @@ const TABS = [
   { id: "fiis", label: "FIIs", crit: "DY 12m 25% (teto 14%) · P/VP 20% · liquidez 15% · volatilidade 15% · patrimônio 10% · nº de imóveis 10% (tijolo) ou nº de cotistas 10% (papel e FoF) · taxa 5%. Percentis dentro do segmento.",
     rows: () => D.fiis.top, cols: colsFii, univ: () => `Universo: ${D.fiis.universo} FIIs que passaram nos filtros.` },
   { id: "fundos", label: "Fundos", crit: "Fundos abertos da CVM para o público geral, com PL ≥ R$ 100 mi, ≥ 100 cotistas e 12 meses de cotas. Sharpe sobre o CDI 35% · retorno 12m 30% · queda máxima 20% · patrimônio 15%, dentro de cada categoria.",
-    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até {{COTAS}}.` + (D.tesouro ? ` Tesouro Direto (12 meses, já descontada a custódia de 0,20% a.a.): ` + Object.values(D.tesouro).map((x) => `${x.nome} ${x.ret12 == null ? "–" : fmt(x.ret12 * 100, 1) + "%"} (taxa hoje ${fmt(x.taxa_aa, 2)}%${/Selic/.test(x.nome) ? " + Selic" : /IPCA/.test(x.nome) ? " + IPCA" : " a.a."})`).join(" · ") + ". Na carteira, fundo só entra no lugar do Tesouro Selic se rendeu 0,5 ponto a mais em 12 meses." : "") },
+    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até {{COTAS}}.` + (D.tesouro ? ` Tesouro Direto (12 meses, já descontada a custódia de 0,20% a.a.): ` + Object.values(D.tesouro).map((x) => `${esc(x.nome)} ${x.ret12 == null ? "–" : fmt(x.ret12 * 100, 1) + "%"} (taxa hoje ${fmt(x.taxa_aa, 2)}%${/Selic/.test(x.nome) ? " + Selic" : /IPCA/.test(x.nome) ? " + IPCA" : " a.a."})`).join(" · ") + ". Na carteira, fundo só entra no lugar do Tesouro Selic se rendeu 0,5 ponto a mais em 12 meses." : "") },
   { id: "intl", label: "Internacionais", crit: "ETFs listados na B3 que seguem índices estrangeiros, com negociação ≥ R$ 1 mi/dia e PL ≥ R$ 50 mi. Custo 40% · liquidez 33% · patrimônio 27%. O retorno passado é exibido, mas não entra na nota: em ETF de índice, o que se compara é a qualidade do veículo.",
     select: [...etfTipos.map((t) => "ETF: " + t), "Fundos CVM: investimento no exterior"],
     rows: (k) => k.startsWith("ETF: ") ? E[k.slice(5)].top.slice(0, 10) : D.fundos["Investimento no exterior"].top,
@@ -385,9 +387,9 @@ function renderC() {
     const s = C.segmentos[k], ws = pesos[k] / tot * 100;
     document.getElementById("wv-" + k).textContent = fmt(ws, 1) + "%";
     if (!ws) continue;
-    h += `<tr><td class="seg" colspan="7">${s.nome} · ${fmt(ws, 1)}%</td></tr>`;
+    h += `<tr><td class="seg" colspan="7">${esc(s.nome)} · ${fmt(ws, 1)}%</td></tr>`;
     for (const a of s.ativos) { n++;
-      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome.length < 8 ? `<button type="button" class="tkb" data-id="${a.id}">${a.nome}</button>` : a.nome}</td><td class="l">${a.grupo}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${a.alertas.join("; ")}</td></tr>`; }
+      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome.length < 8 ? `<button type="button" class="tkb" data-id="${esc(a.id)}">${esc(a.nome)}</button>` : a.nome}</td><td class="l">${esc(a.grupo)}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${esc(a.alertas.join("; "))}</td></tr>`; }
   }
   document.getElementById("ctb").innerHTML = h;
   document.getElementById("csum").textContent = `${n} ativos · ranking de ${C.data_ranking.split("-").reverse().join("/")} · pesos iguais dentro de cada segmento`;
@@ -395,7 +397,7 @@ function renderC() {
 }
 renderC();
 document.getElementById("cmud").innerHTML = C.mudancas.length
-  ? `<div class="tbl"><table><tr><th class="l">Segmento</th><th class="l">Movimento</th><th class="l">Ativo</th><th class="l">Motivo</th></tr>${C.mudancas.map((m) => `<tr><td class="l">${m.segmento}</td><td class="l">${m.tipo}</td><td class="l">${m.ativo}</td><td class="l">${m.motivo}</td></tr>`).join("")}</table></div>`
+  ? `<div class="tbl"><table><tr><th class="l">Segmento</th><th class="l">Movimento</th><th class="l">Ativo</th><th class="l">Motivo</th></tr>${C.mudancas.map((m) => `<tr><td class="l">${esc(m.segmento)}</td><td class="l">${m.tipo}</td><td class="l">${esc(m.ativo)}</td><td class="l">${esc(m.motivo)}</td></tr>`).join("")}</table></div>`
   : `<p class="crit">Nenhuma troca nesta revisão: todos os ativos continuam dentro das regras.</p>`;
 
 // ---------------- rentabilidade
@@ -432,7 +434,7 @@ const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["referenc
     SERIES.map(([k, nome]) => linha(k, nome)).join("") +
     `<tr><td class="l" colspan="6">Carteira acima da referência equivalente em ${MT.meses_acima_referencia ?? "–"} de ${MT.meses ?? "–"} meses · acima do Ibovespa em ${MT.meses_acima_ibov ?? "–"} · acima do CDI em ${MT.meses_acima_cdi ?? "–"} meses · * mês parcial${DS.simulacao ? ` (até ${DS.simulacao.ultimo_pregao.split("-").reverse().join("/")})` : ""}</td></tr>`;
   if (DS.segmentos) document.getElementById("dseg").innerHTML = `<tr><th class="l">Segmento</th><th>Seleção</th><th class="l">Índice</th><th>Índice</th><th>Diferença</th><th>Meses acima</th></tr>` +
-    Object.values(DS.segmentos).map((s) => `<tr><td class="l">${s.nome}</td><td class="${cls(s.selecao)}">${pctf(s.selecao)}</td><td class="l">${s.referencia}</td><td class="${cls(s.indice)}">${pctf(s.indice)}</td><td class="${cls(s.selecao - s.indice)}">${pctf(s.selecao - s.indice)}</td><td>${s.meses_acima}/${s.meses}</td></tr>`).join("");
+    Object.values(DS.segmentos).map((s) => `<tr><td class="l">${esc(s.nome)}</td><td class="${cls(s.selecao)}">${pctf(s.selecao)}</td><td class="l">${s.referencia}</td><td class="${cls(s.indice)}">${pctf(s.indice)}</td><td class="${cls(s.selecao - s.indice)}">${pctf(s.selecao - s.indice)}</td><td>${s.meses_acima}/${s.meses}</td></tr>`).join("");
   if (DS.simulacao) document.getElementById("dsim").textContent = `De ${DS.simulacao.inicio.slice(5)}/${DS.simulacao.inicio.slice(0, 4)} a ${DS.simulacao.fim.slice(5)}/${DS.simulacao.fim.slice(0, 4)}: simulação com as regras atuais e só os dados publicados em cada data; depois disso, a carteira real do sistema.`;
 })();
 
@@ -452,16 +454,16 @@ if (RK) {
     ["Maior queda em 12 meses", RK.maior_queda_12m, "neg"], ["Maior posição", RK.maior_posicao, ""]]
     .map(([n, v, c]) => `<div class="tile"><span>${n}</span><b class="${c}">${pctf(v, 1).replace(c ? "" : "+", "")}</b></div>`).join("");
   document.getElementById("rcontrib").innerHTML = `<tr><th class="l">Segmento</th><th>Peso</th><th>Parcela do risco</th></tr>` +
-    Object.values(RK.contribuicao).sort((a, b) => b.risco - a.risco).map((c) => `<tr><td class="l">${c.nome}</td><td>${fmt(c.peso * 100, 1)}%</td><td><span class="bar" style="width:${Math.max(2, c.risco * 120)}px"></span>${fmt(c.risco * 100, 1)}%</td></tr>`).join("");
+    Object.values(RK.contribuicao).sort((a, b) => b.risco - a.risco).map((c) => `<tr><td class="l">${esc(c.nome)}</td><td>${fmt(c.peso * 100, 1)}%</td><td><span class="bar" style="width:${Math.max(2, c.risco * 120)}px"></span>${fmt(c.risco * 100, 1)}%</td></tr>`).join("");
   document.getElementById("rcrises").innerHTML = `<tr><th class="l">Episódio</th><th>Carteira atual</th></tr>` +
     Object.entries(RK.crises).map(([n, v]) => `<tr><td class="l">${n}</td><td class="${cls(v)}">${pctf(v, 1)}</td></tr>`).join("");
   document.getElementById("rconc").innerHTML = `<tr><th class="l">Setor / segmento</th><th>Peso na carteira</th></tr>` +
-    RK.concentracao.map((g) => `<tr><td class="l">${g.grupo}</td><td>${fmt(g.peso * 100, 1)}%</td></tr>`).join("");
+    RK.concentracao.map((g) => `<tr><td class="l">${esc(g.grupo)}</td><td>${fmt(g.peso * 100, 1)}%</td></tr>`).join("");
 }
 // ---------------- custos, impostos e frequência
 const SM = __SIMS__;
 if (SM) document.getElementById("stab2").innerHTML = `<tr><th class="l">Cenário</th><th>Acumulado</th><th>Após IR do que ainda não foi vendido</th><th>Volatilidade</th><th>Maior queda</th><th>Custos (R$)</th><th>IR pago (R$)</th><th>Giro ao ano</th></tr>` +
-  SM.cenarios.map((c) => `<tr><td class="l">${c.nome}</td><td class="${cls(c.acumulado)}">${pctf(c.acumulado, 1)}</td><td class="${cls(c.final_liquido / SM.capital - 1)}">${pctf(c.final_liquido / SM.capital - 1, 1)}</td>
+  SM.cenarios.map((c) => `<tr><td class="l">${esc(c.nome)}</td><td class="${cls(c.acumulado)}">${pctf(c.acumulado, 1)}</td><td class="${cls(c.final_liquido / SM.capital - 1)}">${pctf(c.final_liquido / SM.capital - 1, 1)}</td>
     <td>${pctf(c.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(c.maior_queda, 1)}</td><td>${fmt(c.custos, 0)}</td><td>${fmt(c.ir_pago, 0)}</td><td>${fmt(c.giro_anual * 100, 0)}%</td></tr>`).join("");
 // ---------------- evidência dos critérios
 const FT = __FATORES__, PS = __PESOS__;
@@ -507,8 +509,8 @@ async function abrirFicha(id) {
   if (!f) { corpo.innerHTML = `<h2 id="fichaTit">${id}</h2><p class="crit">Sem ficha para este ativo (as fichas cobrem a carteira e os 10 primeiros de cada ranking).</p>`; return; }
   const sub = f.atual?.sub ? Object.entries(f.atual.sub).filter(([, v]) => typeof v === "number") : [];
   corpo.innerHTML = `<h2 id="fichaTit">${f.id} ${f.na_carteira ? '<span class="chip">na carteira</span>' : ""}</h2>
-    <p class="crit">${f.nome || ""}${f.atual?.setor ? " · " + f.atual.setor : ""}${f.atual ? ` · nota atual <b>${fmt(f.atual.nota, 1)}</b>` : ""}</p>
-    ${f.atual?.alertas?.length ? `<p class="note">${f.atual.alertas.join(" · ")}</p>` : ""}
+    <p class="crit">${esc(f.nome || "")}${f.atual?.setor ? " · " + f.atual.setor : ""}${f.atual ? ` · nota atual <b>${fmt(f.atual.nota, 1)}</b>` : ""}</p>
+    ${f.atual?.alertas?.length ? `<p class="note">${esc(f.atual.alertas.join(" · "))}</p>` : ""}
     ${f.atual?.selos ? `<p class="crit">Critérios públicos (só informação): ${selosHtml(f.atual.selos)}${f.atual.teto_bazin ? ` · preço-teto Bazin R$ ${fmt(f.atual.teto_bazin, 2)} (preço atual ${f.atual.margem_bazin >= 0 ? "abaixo" : "acima"} do teto: margem ${fmt(f.atual.margem_bazin, 1)}%)` : " · sem proventos em 3 anos para o preço-teto Bazin"}</p>` : ""}
     <div class="fgrid">
       <div><h3>Preço (fim de cada mês, ajustado)</h3><div class="spark">${linhaSvg(f.precos)}</div></div>
@@ -517,7 +519,7 @@ async function abrirFicha(id) {
     ${sub.length ? `<h3>Subnotas atuais (0–100, comparando com os pares)</h3><div class="tbl"><table>${sub.map(([k, v]) => `<tr><td class="l">${k}</td><td class="n"><span class="bar" style="width:${Math.max(2, v)}px"></span>${fmt(v, 0)}</td></tr>`).join("")}</table></div>` : ""}
     ${f.anual?.length ? `<h3>Últimos exercícios (CVM, R$ milhões)</h3><div class="tbl"><table><tr><th class="l">Ano</th><th>Receita</th><th>Lucro</th><th>ROE</th><th>Margem líquida</th></tr>${f.anual.map((a) => `<tr><td class="l">${a.ano}</td><td>${mi(a.receita)}</td><td class="${cls(a.lucro)}">${mi(a.lucro)}</td><td>${a.roe == null ? "–" : fmt(a.roe, 1) + "%"}</td><td>${a.margem == null ? "–" : fmt(a.margem, 1) + "%"}</td></tr>`).join("")}</table></div>` : ""}
     ${f.fii ? `<h3>Informes da CVM</h3><p class="crit">Cotistas ${fmt(f.fii.cotistas, 0)} · taxa de adm. ${fmt(f.fii.tx_adm_12m, 2)}% a.a. · rendimento do último mês ${f.fii.dy_mes == null ? "–" : fmt(f.fii.dy_mes * 100, 2) + "%"}${f.fii.vacancia != null ? ` · vacância ${fmt(f.fii.vacancia * 100, 1)}% · inadimplência ${fmt(f.fii.inadimplencia * 100, 1)}%` : ""}</p>` : ""}
-    <h3>Na carteira modelo</h3>${f.eventos.length ? `<div class="tbl"><table><tr><th class="l">Mês</th><th class="l">Movimento</th><th class="l">Motivo</th><th class="l">Tipo</th></tr>${f.eventos.map((e) => `<tr><td class="l">${e.mes}</td><td class="l">${e.movimento}</td><td class="l">${e.motivo}</td><td class="l"><span class="chip">${e.tipo}</span></td></tr>`).join("")}</table></div>` : "<p class='crit'>Nunca entrou na carteira.</p>"}
+    <h3>Na carteira modelo</h3>${f.eventos.length ? `<div class="tbl"><table><tr><th class="l">Mês</th><th class="l">Movimento</th><th class="l">Motivo</th><th class="l">Tipo</th></tr>${f.eventos.map((e) => `<tr><td class="l">${e.mes}</td><td class="l">${e.movimento}</td><td class="l">${esc(e.motivo)}</td><td class="l"><span class="chip">${e.tipo}</span></td></tr>`).join("")}</table></div>` : "<p class='crit'>Nunca entrou na carteira.</p>"}
     ${f.documentos?.length ? `<h3>Documentos recentes na CVM</h3><ul>${f.documentos.map((d) => `<li>${d.data.split("-").reverse().join("/")} · ${d.tipo}: <a href="${d.link}" target="_blank" rel="noopener">${d.assunto || "abrir"}</a></li>`).join("")}</ul>` : ""}
     <p class="meta">Informação para estudo; não é recomendação. Notas anteriores a ${new Date().getFullYear()} vêm da simulação com dados da época.</p>`;
 }
@@ -530,17 +532,17 @@ const VR = __VARIANTES__;
 if (VR) {
   const brl0 = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
   document.getElementById("vsel").innerHTML = `<tr><th class="l">Seleção de ativos</th><th>${(VR.periodos || ["2025", "2026"])[0]}</th><th>${(VR.periodos || ["2025", "2026"])[1]}</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>Com custos, IR e aportes</th><th>Ativos</th></tr>` +
-    VR.selecao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.total.acumulado)}">${pctf(v.total.acumulado, 1)}</td>
+    VR.selecao.map((v) => `<tr><td class="l">${esc(v.nome)}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.total.acumulado)}">${pctf(v.total.acumulado, 1)}</td>
       <td>${pctf(v.total.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.total.maior_queda, 1)}</td><td class="${cls(v.com_custos_ir.acumulado)}">${pctf(v.com_custos_ir.acumulado, 1)}</td><td>${v.n_ativos}</td></tr>`).join("");
   document.getElementById("valoc").innerHTML = `<tr><th class="l">Divisão e rebalanceamento (com custos, IR e aportes de ${brl0(VR.aporte)}/mês)</th><th>${(VR.periodos || ["2025", "2026"])[0]}</th><th>${(VR.periodos || ["2025", "2026"])[1]}</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>IR pago</th></tr>` +
-    VR.alocacao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.acumulado)}">${pctf(v.acumulado, 1)}</td>
+    VR.alocacao.map((v) => `<tr><td class="l">${esc(v.nome)}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.acumulado)}">${pctf(v.acumulado, 1)}</td>
       <td>${pctf(v.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.maior_queda, 1)}</td><td>${brl0(v.ir_pago)}</td></tr>`).join("");
 }
 
 // ---------------- histórico de revisões
 const HIST = __HIST__;
 document.getElementById("htab").innerHTML = `<tr><th class="l">Revisão</th><th>Ativos</th><th class="l">Entraram</th><th class="l">Saíram</th></tr>` +
-  [...HIST].reverse().map((h) => `<tr><td class="l">${h.mes.slice(5)}/${h.mes.slice(0, 4)}</td><td>${h.ativos}</td><td class="l al" style="color:var(--accent)">${h.entraram.join(", ") || "–"}</td><td class="al">${h.sairam.map((s) => `${s.ativo} <span class="meta">(${s.motivo})</span>`).join("; ") || "–"}</td></tr>`).join("");
+  [...HIST].reverse().map((h) => `<tr><td class="l">${h.mes.slice(5)}/${h.mes.slice(0, 4)}</td><td>${h.ativos}</td><td class="l al" style="color:var(--accent)">${h.entraram.join(", ") || "–"}</td><td class="al">${h.sairam.map((s) => `${esc(s.ativo)} <span class="meta">(${esc(s.motivo)})</span>`).join("; ") || "–"}</td></tr>`).join("");
 
 // ---------------- simulador de aporte e rebalanceamento
 var simPronto = false;
@@ -569,8 +571,8 @@ function renderSim() {
     else if (!l.a.preco) mov = "sem preço";
     else { const n = dif >= 0 ? Math.floor(dif / l.a.preco) : -Math.ceil(-dif / l.a.preco); sobra -= n * l.a.preco;
       mov = n > 0 ? `comprar ${n} cota${n > 1 ? "s" : ""}` : n < 0 ? `vender ${-n} cota${n < -1 ? "s" : ""}` : "manter"; }
-    h += `<tr><td class="l tk">${l.a.nome.length > 24 ? l.a.nome.slice(0, 24) + "…" : l.a.nome}</td><td>${fmt(l.w * 100, 1)}</td><td>${l.fundo ? "–" : fmt(l.a.preco)}</td>
-      <td><input type="number" min="0" step="${l.fundo ? 100 : 1}" id="pos-${l.a.id.replace(/\W/g, "")}" data-id="${l.a.id}" value="${l.q || ""}" placeholder="${l.fundo ? "R$" : "cotas"}" aria-label="Quanto tenho de ${l.a.nome}"></td>
+    h += `<tr><td class="l tk">${esc(l.a.nome.length > 24 ? l.a.nome.slice(0, 24) + "…" : l.a.nome)}</td><td>${fmt(l.w * 100, 1)}</td><td>${l.fundo ? "–" : fmt(l.a.preco)}</td>
+      <td><input type="number" min="0" step="${l.fundo ? 100 : 1}" id="pos-${l.a.id.replace(/\W/g, "")}" data-id="${l.a.id}" value="${l.q || ""}" placeholder="${l.fundo ? "R$" : "cotas"}" aria-label="Quanto tenho de ${esc(l.a.nome)}"></td>
       <td>${brl(l.atual)}</td><td>${brl(alvo)}</td><td class="l">${mov}</td></tr>`;
   }
   document.getElementById("stab").innerHTML = h;

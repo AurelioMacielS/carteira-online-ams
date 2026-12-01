@@ -335,7 +335,7 @@ const D = {
   "excluidas": {
    "lucro negativo/P/L inválido": 29,
    "patrimônio negativo": 2,
-   "presença < 95% ou penny stock (critério B3)": 1
+   "presença \u003c 95% ou penny stock (critério B3)": 1
   },
   "top": [
    {
@@ -624,7 +624,7 @@ const D = {
      "consistencia": 87
     },
     "alertas": [
-     "P/L < 3: lucro possivelmente não recorrente"
+     "P/L \u003c 3: lucro possivelmente não recorrente"
     ]
    },
    {
@@ -1452,7 +1452,7 @@ const D = {
      "consistencia": 87
     },
     "alertas": [
-     "P/L < 3: lucro possivelmente não recorrente"
+     "P/L \u003c 3: lucro possivelmente não recorrente"
     ]
    },
    {
@@ -1825,7 +1825,7 @@ const D = {
      "consistencia": 30
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ]
    },
    {
@@ -3971,7 +3971,7 @@ const D = {
      "consistencia": 28
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ]
    },
    {
@@ -5011,7 +5011,7 @@ const D = {
     },
     "alertas": [
      "Dív.líq/PL > 2",
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ]
    },
    {
@@ -5179,7 +5179,7 @@ const D = {
      "consistencia": 75
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ]
    },
    {
@@ -7043,7 +7043,7 @@ const D = {
      "consistencia": 88
     },
     "alertas": [
-     "P/L < 3: lucro possivelmente não recorrente"
+     "P/L \u003c 3: lucro possivelmente não recorrente"
     ]
    },
    {
@@ -8901,7 +8901,7 @@ const D = {
     },
     "alertas": [
      "Dív.líq/PL > 2",
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ]
    },
    {
@@ -9701,7 +9701,7 @@ const D = {
   "universo": 44,
   "excluidos": {
    "segmento não classificado/desenvolvimento": 89,
-   "presença < 95% ou penny (critério B3/IFIX)": 77
+   "presença \u003c 95% ou penny (critério B3/IFIX)": 77
   },
   "top": [
    {
@@ -12621,7 +12621,7 @@ const D = {
   "excluidas": {
    "lucro negativo/P/L inválido": 7,
    "patrimônio negativo": 3,
-   "presença < 95% ou penny stock (critério B3)": 2
+   "presença \u003c 95% ou penny stock (critério B3)": 2
   },
   "top": [
    {
@@ -13829,7 +13829,7 @@ const D = {
      "consistencia": 17
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ],
     "ticker_us": "DIS",
     "nome": "Walt Disney Co"
@@ -13960,7 +13960,7 @@ const D = {
      "consistencia": 75
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ],
     "ticker_us": "AMZN",
     "nome": "AMAZON COM INC"
@@ -14005,7 +14005,7 @@ const D = {
      "consistencia": 46
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ],
     "ticker_us": "SPGI",
     "nome": "S&P Global Inc."
@@ -14523,7 +14523,7 @@ const D = {
      "consistencia": 50
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ],
     "ticker_us": "VZ",
     "nome": "VERIZON COMMUNICATIONS INC"
@@ -14869,7 +14869,7 @@ const D = {
      "consistencia": 58
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ],
     "ticker_us": "WMT",
     "nome": "Walmart Inc."
@@ -15000,7 +15000,7 @@ const D = {
      "consistencia": 14
     },
     "alertas": [
-     "liquidez corrente < 1"
+     "liquidez corrente \u003c 1"
     ],
     "ticker_us": "PANW",
     "nome": "Palo Alto Networks Inc"
@@ -15405,15 +15405,17 @@ const colsFii = [["Ticker","papel","tk"],["Nota","nota","nota"],["Segmento","seg
 const colsFundo = [["Fundo","nome","l"],["Nota","nota","nota"],["Gestor","gestor","l"],["CNPJ","cnpj","l"],["Ret. 12m %","ret12"],["% CDI","pct_cdi"],["Vol. %","vol"],["Queda máx. %","mdd"],["Sharpe","sharpe"],["PL R$ mi","pl_mi"],["Cotistas","cotistas"],["Alertas","alertas","al"]];
 const colsBdr = [["Ticker","papel","tk"],["Nota","nota","nota"],["Empresa","nome","l"],["Ticker EUA","ticker_us","l"],["Setor","setor","l"],["P/L","pl"],["P/VP","pvp"],["DY %","dy"],["ROE %","roe"],["ROIC %","roic"],["Margem líq. %","mliq"],["Cresc. receita % a.a.","cresc5a"],["Valor merc. R$ bi","mcap_bi"],["Liq. R$ mi/dia","liq_mi"],["Alertas","alertas","al"]];
 const colsEtf = [["Ticker","ticker","tk"],["Nota","nota","nota"],["Índice","indice","l"],["Gestora","gestora","l"],["Taxa % a.a.","taxa"],["PL R$ mi","pl"],["Neg. R$ mi/dia","liq"],["Ret. 12m %","ret12"]];
+// textos vindos de fontes externas (nomes de empresas, fundos, motivos) entram no HTML sempre escapados
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 function table(cols, rows) {
   const h = `<tr><th>#</th>${cols.map(([t,,c]) => `<th class="${c === "l" || c === "al" ? "l" : ""}">${t}</th>`).join("")}</tr>`;
   const b = rows.map((r, i) => `<tr><td>${i + 1}</td>${cols.map(([, k, c]) => {
     const v = r[k];
     if (c === "nota") return notaCell(v);
-    if (c === "al") return `<td class="al">${(v || []).join("; ")}</td>`;
+    if (c === "al") return `<td class="al">${esc((v || []).join("; "))}</td>`;
     if (c === "selos") return `<td class="l">${selosHtml(v)}</td>`;
-    if (c === "tk") return `<td class="tk l"><button type="button" class="tkb" data-id="${v}">${v}</button></td>`;
-    if (c === "l") return `<td class="l">${v ?? "–"}</td>`;
+    if (c === "tk") return `<td class="tk l"><button type="button" class="tkb" data-id="${esc(v)}">${esc(v)}</button></td>`;
+    if (c === "l") return `<td class="l">${v == null ? "–" : esc(v)}</td>`;
     return `<td>${fmt(v)}</td>`;
   }).join("")}</tr>`).join("");
   return h + b;
@@ -15430,7 +15432,7 @@ const TABS = [
   { id: "fiis", label: "FIIs", crit: "DY 12m 25% (teto 14%) · P/VP 20% · liquidez 15% · volatilidade 15% · patrimônio 10% · nº de imóveis 10% (tijolo) ou nº de cotistas 10% (papel e FoF) · taxa 5%. Percentis dentro do segmento.",
     rows: () => D.fiis.top, cols: colsFii, univ: () => `Universo: ${D.fiis.universo} FIIs que passaram nos filtros.` },
   { id: "fundos", label: "Fundos", crit: "Fundos abertos da CVM para o público geral, com PL ≥ R$ 100 mi, ≥ 100 cotistas e 12 meses de cotas. Sharpe sobre o CDI 35% · retorno 12m 30% · queda máxima 20% · patrimônio 15%, dentro de cada categoria.",
-    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até 30/10/2026.` + (D.tesouro ? ` Tesouro Direto (12 meses, já descontada a custódia de 0,20% a.a.): ` + Object.values(D.tesouro).map((x) => `${x.nome} ${x.ret12 == null ? "–" : fmt(x.ret12 * 100, 1) + "%"} (taxa hoje ${fmt(x.taxa_aa, 2)}%${/Selic/.test(x.nome) ? " + Selic" : /IPCA/.test(x.nome) ? " + IPCA" : " a.a."})`).join(" · ") + ". Na carteira, fundo só entra no lugar do Tesouro Selic se rendeu 0,5 ponto a mais em 12 meses." : "") },
+    select: fundCats, rows: (k) => D.fundos[k].top, cols: colsFundo, univ: (k) => `${D.fundos[k].n} fundos na categoria. CDI 12m: ${fmt(D.cdi12)}%. Cotas até 30/10/2026.` + (D.tesouro ? ` Tesouro Direto (12 meses, já descontada a custódia de 0,20% a.a.): ` + Object.values(D.tesouro).map((x) => `${esc(x.nome)} ${x.ret12 == null ? "–" : fmt(x.ret12 * 100, 1) + "%"} (taxa hoje ${fmt(x.taxa_aa, 2)}%${/Selic/.test(x.nome) ? " + Selic" : /IPCA/.test(x.nome) ? " + IPCA" : " a.a."})`).join(" · ") + ". Na carteira, fundo só entra no lugar do Tesouro Selic se rendeu 0,5 ponto a mais em 12 meses." : "") },
   { id: "intl", label: "Internacionais", crit: "ETFs listados na B3 que seguem índices estrangeiros, com negociação ≥ R$ 1 mi/dia e PL ≥ R$ 50 mi. Custo 40% · liquidez 33% · patrimônio 27%. O retorno passado é exibido, mas não entra na nota: em ETF de índice, o que se compara é a qualidade do veículo.",
     select: [...etfTipos.map((t) => "ETF: " + t), "Fundos CVM: investimento no exterior"],
     rows: (k) => k.startsWith("ETF: ") ? E[k.slice(5)].top.slice(0, 10) : D.fundos["Investimento no exterior"].top,
@@ -15920,9 +15922,9 @@ function renderC() {
     const s = C.segmentos[k], ws = pesos[k] / tot * 100;
     document.getElementById("wv-" + k).textContent = fmt(ws, 1) + "%";
     if (!ws) continue;
-    h += `<tr><td class="seg" colspan="7">${s.nome} · ${fmt(ws, 1)}%</td></tr>`;
+    h += `<tr><td class="seg" colspan="7">${esc(s.nome)} · ${fmt(ws, 1)}%</td></tr>`;
     for (const a of s.ativos) { n++;
-      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome.length < 8 ? `<button type="button" class="tkb" data-id="${a.id}">${a.nome}</button>` : a.nome}</td><td class="l">${a.grupo}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${a.alertas.join("; ")}</td></tr>`; }
+      h += `<tr><td class="l ${a.nome.length < 8 ? "tk" : ""}">${a.nome.length < 8 ? `<button type="button" class="tkb" data-id="${esc(a.id)}">${esc(a.nome)}</button>` : a.nome}</td><td class="l">${esc(a.grupo)}</td>${notaCell(a.nota)}<td>#${a.posicao}</td><td>${fmt(ws / s.ativos.length, 1)}</td><td class="l"><span class="chip">${a.situacao}</span></td><td class="al">${esc(a.alertas.join("; "))}</td></tr>`; }
   }
   document.getElementById("ctb").innerHTML = h;
   document.getElementById("csum").textContent = `${n} ativos · ranking de ${C.data_ranking.split("-").reverse().join("/")} · pesos iguais dentro de cada segmento`;
@@ -15930,7 +15932,7 @@ function renderC() {
 }
 renderC();
 document.getElementById("cmud").innerHTML = C.mudancas.length
-  ? `<div class="tbl"><table><tr><th class="l">Segmento</th><th class="l">Movimento</th><th class="l">Ativo</th><th class="l">Motivo</th></tr>${C.mudancas.map((m) => `<tr><td class="l">${m.segmento}</td><td class="l">${m.tipo}</td><td class="l">${m.ativo}</td><td class="l">${m.motivo}</td></tr>`).join("")}</table></div>`
+  ? `<div class="tbl"><table><tr><th class="l">Segmento</th><th class="l">Movimento</th><th class="l">Ativo</th><th class="l">Motivo</th></tr>${C.mudancas.map((m) => `<tr><td class="l">${esc(m.segmento)}</td><td class="l">${m.tipo}</td><td class="l">${esc(m.ativo)}</td><td class="l">${esc(m.motivo)}</td></tr>`).join("")}</table></div>`
   : `<p class="crit">Nenhuma troca nesta revisão: todos os ativos continuam dentro das regras.</p>`;
 
 // ---------------- rentabilidade
@@ -15967,7 +15969,7 @@ const SERIES = [["carteira", "Carteira modelo", "var(--accent)", ""], ["referenc
     SERIES.map(([k, nome]) => linha(k, nome)).join("") +
     `<tr><td class="l" colspan="6">Carteira acima da referência equivalente em ${MT.meses_acima_referencia ?? "–"} de ${MT.meses ?? "–"} meses · acima do Ibovespa em ${MT.meses_acima_ibov ?? "–"} · acima do CDI em ${MT.meses_acima_cdi ?? "–"} meses · * mês parcial${DS.simulacao ? ` (até ${DS.simulacao.ultimo_pregao.split("-").reverse().join("/")})` : ""}</td></tr>`;
   if (DS.segmentos) document.getElementById("dseg").innerHTML = `<tr><th class="l">Segmento</th><th>Seleção</th><th class="l">Índice</th><th>Índice</th><th>Diferença</th><th>Meses acima</th></tr>` +
-    Object.values(DS.segmentos).map((s) => `<tr><td class="l">${s.nome}</td><td class="${cls(s.selecao)}">${pctf(s.selecao)}</td><td class="l">${s.referencia}</td><td class="${cls(s.indice)}">${pctf(s.indice)}</td><td class="${cls(s.selecao - s.indice)}">${pctf(s.selecao - s.indice)}</td><td>${s.meses_acima}/${s.meses}</td></tr>`).join("");
+    Object.values(DS.segmentos).map((s) => `<tr><td class="l">${esc(s.nome)}</td><td class="${cls(s.selecao)}">${pctf(s.selecao)}</td><td class="l">${s.referencia}</td><td class="${cls(s.indice)}">${pctf(s.indice)}</td><td class="${cls(s.selecao - s.indice)}">${pctf(s.selecao - s.indice)}</td><td>${s.meses_acima}/${s.meses}</td></tr>`).join("");
   if (DS.simulacao) document.getElementById("dsim").textContent = `De ${DS.simulacao.inicio.slice(5)}/${DS.simulacao.inicio.slice(0, 4)} a ${DS.simulacao.fim.slice(5)}/${DS.simulacao.fim.slice(0, 4)}: simulação com as regras atuais e só os dados publicados em cada data; depois disso, a carteira real do sistema.`;
 })();
 
@@ -15987,16 +15989,16 @@ if (RK) {
     ["Maior queda em 12 meses", RK.maior_queda_12m, "neg"], ["Maior posição", RK.maior_posicao, ""]]
     .map(([n, v, c]) => `<div class="tile"><span>${n}</span><b class="${c}">${pctf(v, 1).replace(c ? "" : "+", "")}</b></div>`).join("");
   document.getElementById("rcontrib").innerHTML = `<tr><th class="l">Segmento</th><th>Peso</th><th>Parcela do risco</th></tr>` +
-    Object.values(RK.contribuicao).sort((a, b) => b.risco - a.risco).map((c) => `<tr><td class="l">${c.nome}</td><td>${fmt(c.peso * 100, 1)}%</td><td><span class="bar" style="width:${Math.max(2, c.risco * 120)}px"></span>${fmt(c.risco * 100, 1)}%</td></tr>`).join("");
+    Object.values(RK.contribuicao).sort((a, b) => b.risco - a.risco).map((c) => `<tr><td class="l">${esc(c.nome)}</td><td>${fmt(c.peso * 100, 1)}%</td><td><span class="bar" style="width:${Math.max(2, c.risco * 120)}px"></span>${fmt(c.risco * 100, 1)}%</td></tr>`).join("");
   document.getElementById("rcrises").innerHTML = `<tr><th class="l">Episódio</th><th>Carteira atual</th></tr>` +
     Object.entries(RK.crises).map(([n, v]) => `<tr><td class="l">${n}</td><td class="${cls(v)}">${pctf(v, 1)}</td></tr>`).join("");
   document.getElementById("rconc").innerHTML = `<tr><th class="l">Setor / segmento</th><th>Peso na carteira</th></tr>` +
-    RK.concentracao.map((g) => `<tr><td class="l">${g.grupo}</td><td>${fmt(g.peso * 100, 1)}%</td></tr>`).join("");
+    RK.concentracao.map((g) => `<tr><td class="l">${esc(g.grupo)}</td><td>${fmt(g.peso * 100, 1)}%</td></tr>`).join("");
 }
 // ---------------- custos, impostos e frequência
 const SM = {"capital":100000,"cenarios":[{"nome":"Sem custos e sem IR · mensal (como o backtest)","custos":0,"ir":false,"freq":1,"acumulado":4.925526273421238,"volatilidade":0.09062643591281243,"maior_queda":-0.16177355109689717,"sharpe":0.32679563966264263,"ir_pago":0,"ir_latente":0,"giro_anual":9.794727035314727,"final":592552.6273421235,"final_liquido":592552.6273421235},{"nome":"Com custos e IR · rebalanceamento mensal","freq":1,"acumulado":3.5185091698618427,"volatilidade":0.0908818230788929,"maior_queda":-0.16239168379325586,"sharpe":0.12594132814007833,"custos":10380.092020574071,"ir_pago":57481.06752679515,"ir_latente":6179.832411190668,"giro_anual":8.325604099383757,"final":451850.9169861842,"final_liquido":445671.0845749935},{"nome":"Com custos e IR · trimestral","freq":3,"acumulado":3.7747183857367217,"volatilidade":0.08991933473365753,"maior_queda":-0.15828960156605476,"sharpe":0.1677476230807922,"custos":8817.97863873659,"ir_pago":73242.38231273514,"ir_latente":7983.400967022585,"giro_anual":7.124922377485342,"final":477471.83857367246,"final_liquido":469488.4376066499},{"nome":"Com custos e IR · semestral","freq":6,"acumulado":3.4674664317553248,"volatilidade":0.08860323441404236,"maior_queda":-0.16113104083815533,"sharpe":0.11886238634078357,"custos":5519.97926327105,"ir_pago":67860.2988925804,"ir_latente":9601.818681801306,"giro_anual":4.621308273414314,"final":446746.64317553304,"final_liquido":437144.8244937317},{"nome":"Perfil Conservador · trimestral, com custos e IR","freq":3,"pesosSeg":{"acoes":0.039729660498260835,"bancos":0.039729660498260835,"small":0.06516085522380298,"fiis":0.10846513216524348,"intl":0.05423256608262174,"fundos":0.6384495594491884,"bdrs":0.05423256608262174},"acumulado":3.024337826730763,"volatilidade":0.043856567751919644,"maior_queda":-0.08768863475254884,"sharpe":0.012427780127375113,"custos":3671.7383351975573,"ir_pago":53553.695226511205,"ir_latente":5811.4310783874125,"giro_anual":6.777634548279457,"final":402433.78267307533,"final_liquido":396622.3515946879},{"nome":"Perfil Moderado · trimestral, com custos e IR","freq":3,"pesosSeg":{"acoes":0.07945932099652167,"bancos":0.07945932099652167,"small":0.13032171044760596,"fiis":0.21693026433048695,"intl":0.10846513216524348,"fundos":0.2768991188983768,"bdrs":0.10846513216524348},"acumulado":3.7763109032460225,"volatilidade":0.09003829016458297,"maior_queda":-0.15855840810923494,"sharpe":0.16789671635674774,"custos":8822.609649384454,"ir_pago":73262.81447380561,"ir_latente":7994.889250578658,"giro_anual":7.12371989885986,"final":477631.0903246028,"final_liquido":469636.20107402414},{"nome":"Perfil Arrojado · trimestral, com custos e IR","freq":3,"pesosSeg":{"acoes":0.09340387297571474,"bancos":0.09340387297571474,"small":0.15319225404857054,"fiis":0.255,"intl":0.1275,"fundos":0.15000000000000002,"bdrs":0.1275},"acumulado":4.084778691063277,"volatilidade":0.1097220038454965,"maior_queda":-0.18337997262344152,"sharpe":0.19397964780795568,"custos":11136.398189645723,"ir_pago":79618.34851486447,"ir_latente":8926.668885725549,"giro_anual":7.2337521521665895,"final":508477.8691063282,"final_liquido":499551.2002206026},{"nome":"Perfil Pesos iguais (padrão anterior) · trimestral, com custos e IR","freq":3,"pesosSeg":{"acoes":0.16666666666666666,"bancos":0.16666666666666666,"small":0.16666666666666666,"fiis":0.16666666666666666,"intl":0.08333333333333333,"fundos":0.16666666666666666,"bdrs":0.08333333333333333},"acumulado":3.777273270439186,"volatilidade":0.12775296226805968,"maior_queda":-0.22072818968609564,"sharpe":0.15105456240076737,"custos":10073.25749403196,"ir_pago":77156.4971197753,"ir_latente":7645.055319790644,"giro_anual":6.963756815971398,"final":477727.32704391825,"final_liquido":470082.2717241276}]};
 if (SM) document.getElementById("stab2").innerHTML = `<tr><th class="l">Cenário</th><th>Acumulado</th><th>Após IR do que ainda não foi vendido</th><th>Volatilidade</th><th>Maior queda</th><th>Custos (R$)</th><th>IR pago (R$)</th><th>Giro ao ano</th></tr>` +
-  SM.cenarios.map((c) => `<tr><td class="l">${c.nome}</td><td class="${cls(c.acumulado)}">${pctf(c.acumulado, 1)}</td><td class="${cls(c.final_liquido / SM.capital - 1)}">${pctf(c.final_liquido / SM.capital - 1, 1)}</td>
+  SM.cenarios.map((c) => `<tr><td class="l">${esc(c.nome)}</td><td class="${cls(c.acumulado)}">${pctf(c.acumulado, 1)}</td><td class="${cls(c.final_liquido / SM.capital - 1)}">${pctf(c.final_liquido / SM.capital - 1, 1)}</td>
     <td>${pctf(c.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(c.maior_queda, 1)}</td><td>${fmt(c.custos, 0)}</td><td>${fmt(c.ir_pago, 0)}</td><td>${fmt(c.giro_anual * 100, 0)}%</td></tr>`).join("");
 // ---------------- evidência dos critérios
 const FT = {"datas":["2011-12-31","2026-10-31"],"corte":"2020","universos":{"acoes":{"nota":{"total":{"media":0.014918862700292527,"t":1.7568213585863452,"positivos":98,"meses":179},"c25":0.0028654289287548818,"v26":0.02886018368905896},"alertas(−)":{"total":{"media":0.0079886518110489,"t":0.8347786363617921,"positivos":95,"meses":179},"c25":0.011297060412534782,"v26":0.004162058729812216},"valuation":{"total":{"media":0.007012716083664472,"t":0.6429655937619462,"positivos":96,"meses":179},"c25":-0.002955229555310711,"v26":0.018541906220310465},"rentabilidade":{"total":{"media":0.01853838955783144,"t":1.8616520513370494,"positivos":103,"meses":179},"c25":0.007587462056459118,"v26":0.031204522571466893},"dividendos":{"total":{"media":-0.00691485933413423,"t":-0.7413302099707223,"positivos":88,"meses":179},"c25":-0.021315392402416807,"v26":0.009741178913517922},"saude":{"total":{"media":0.016271269484762735,"t":1.8082873973896072,"positivos":104,"meses":179},"c25":0.01595544678539562,"v26":0.016636558390054818},"crescimento":{"total":{"media":0.002177305083579707,"t":0.23694567317242202,"positivos":70,"meses":153},"c25":0.012014538210636734,"v26":-0.006119156589841878},"qualidade":{"total":{"media":0.010440041846011508,"t":1.0390644255461692,"positivos":93,"meses":179},"c25":0.00658093663543636,"v26":0.014903585222098429},"liquidez":{"total":{"media":0.0015297951018788285,"t":0.20083860553606697,"positivos":93,"meses":179},"c25":-0.020540741126117725,"v26":0.027057162305344738},"momento":{"total":{"media":0.01925745858311981,"t":1.7918292978038477,"positivos":97,"meses":178},"c25":0.025103006427681807,"v26":0.01256677129115125},"baixa_vol":{"total":{"media":0.0315301992985499,"t":2.6488861502248673,"positivos":100,"meses":179},"c25":0.028133216143565398,"v26":0.03545924005612231},"consistencia":{"total":{"media":0.005240323662189783,"t":0.5944019587769561,"positivos":90,"meses":165},"c25":-0.007669391780028551,"v26":0.017994500364140426}},"fin":{"nota":{"total":{"media":0.012015093873617714,"t":0.4509935988980518,"positivos":90,"meses":172},"c25":-0.030292299530159526,"v26":0.0573808530656198},"alertas(−)":{"total":{"media":-0.02312357514366476,"t":-0.8970573853440228,"positivos":53,"meses":128},"c25":-0.03941842920362667,"v26":-0.011608544941291668},"valuation":{"total":{"media":0.017890899998829115,"t":0.6740265761608665,"positivos":100,"meses":172},"c25":-0.013980629522475516,"v26":0.05206639550962566},"rentabilidade":{"total":{"media":0.0037529652332799813,"t":0.14792444283276904,"positivos":83,"meses":172},"c25":-0.020045340680592143,"v26":0.02927163061080552},"dividendos":{"total":{"media":0.007713117714894817,"t":0.28566881111650755,"positivos":87,"meses":172},"c25":-0.044149571391186866,"v26":0.06332491687683785},"saude":{"total":{"media":null,"t":null,"positivos":0,"meses":0},"c25":null,"v26":null},"crescimento":{"total":{"media":-0.037038741177887934,"t":-1.5876747287938697,"positivos":71,"meses":151},"c25":-0.045574768800488524,"v26":-0.03004536914973326},"qualidade":{"total":{"media":null,"t":null,"positivos":0,"meses":0},"c25":null,"v26":null},"liquidez":{"total":{"media":-0.0021880779540942212,"t":-0.08573523989916282,"positivos":81,"meses":172},"c25":-0.017069951466431296,"v26":0.013769593643472038},"momento":{"total":{"media":0.01810344442338168,"t":0.6754846947917137,"positivos":84,"meses":171},"c25":0.05526755829953271,"v26":-0.021299471493501372},"baixa_vol":{"total":{"media":0.07254044364630845,"t":2.8281500551228955,"positivos":96,"meses":172},"c25":0.09486271602444757,"v26":0.048604513023966546},"consistencia":{"total":{"media":-0.010905015129942217,"t":-0.5033390104934199,"positivos":74,"meses":161},"c25":-0.028648832358068373,"v26":0.005769897445887189}},"small":{"nota":{"total":{"media":0.032785146854011245,"t":3.3031033906785696,"positivos":110,"meses":179},"c25":0.023642181863954115,"v26":0.04336014250516165},"alertas(−)":{"total":{"media":0.008487744584440958,"t":0.7858349196410238,"positivos":89,"meses":179},"c25":0.013432935621825464,"v26":0.0027680055532492394},"valuation":{"total":{"media":0.018394208282108304,"t":1.8988833883091472,"positivos":104,"meses":179},"c25":0.00441360564196105,"v26":0.034564543865893096},"rentabilidade":{"total":{"media":0.029261102233417834,"t":2.9001954967111296,"positivos":110,"meses":179},"c25":0.02042052465288659,"v26":0.03948634859162263},"dividendos":{"total":{"media":0.004902535007166191,"t":0.5077225989686722,"positivos":93,"meses":179},"c25":-0.004546052801146071,"v26":0.015831022110756272},"saude":{"total":{"media":0.021419465683638783,"t":2.084269100549648,"positivos":106,"meses":179},"c25":0.022307071485850778,"v26":0.02039283728589961},"crescimento":{"total":{"media":-0.0062349911741168005,"t":-0.6476973271898152,"positivos":77,"meses":153},"c25":-0.0022033913535472642,"v26":-0.009635135601103155},"qualidade":{"total":{"media":0.019081311165783783,"t":1.7808926101771576,"positivos":99,"meses":179},"c25":0.019266833131536248,"v26":0.018866731542744777},"liquidez":{"total":{"media":0.004255992714807371,"t":0.41147646099393925,"positivos":94,"meses":179},"c25":0.012947541619078962,"v26":-0.005796883126277836},"momento":{"total":{"media":0.02308197658968236,"t":2.31860475785077,"positivos":95,"meses":178},"c25":0.026267311496869398,"v26":0.019436111334468268},"baixa_vol":{"total":{"media":0.038647095438634343,"t":3.4689512795614896,"positivos":113,"meses":179},"c25":0.03890873672618548,"v26":0.038344474190382435},"consistencia":{"total":{"media":0.007409850268287744,"t":0.7316609252729452,"positivos":86,"meses":165},"c25":0.0037617869194571094,"v26":0.011013961046650537}},"fii_papel":{"nota":{"total":{"media":0.11957169312427372,"t":4.884998348359278,"positivos":60,"meses":83},"c25":0,"v26":0.12102988450383803},"alertas(−)":{"total":{"media":-0.009769901506834126,"t":-0.3394923828309736,"positivos":29,"meses":71},"c25":null,"v26":-0.009769901506834126},"dy":{"total":{"media":0.07053473973201198,"t":2.6495631546651666,"positivos":57,"meses":83},"c25":0.7637626158259733,"v26":0.0620807412430612},"pvp":{"total":{"media":0.07774703590754001,"t":2.151249374437635,"positivos":48,"meses":83},"c25":-0.07273929674533079,"v26":0.07958223508623355},"liq":{"total":{"media":0.02636564700723601,"t":1.049569223628228,"positivos":49,"meses":83},"c25":-0.6182840223353118,"v26":0.03422722834068172},"vol":{"total":{"media":0.060337454441461776,"t":1.9864709928185398,"positivos":52,"meses":83},"c25":-0.14547859349066158,"v26":0.06284740624551206},"pl":{"total":{"media":0.01810630277015313,"t":0.5998664419220144,"positivos":44,"meses":83},"c25":-0.7637626158259733,"v26":0.027641289582301026},"ativos":{"total":{"media":0.02920491132348662,"t":0.8355661192351638,"positivos":23,"meses":39},"c25":null,"v26":0.02920491132348662},"taxa":{"total":{"media":-0.022796790978533862,"t":-0.9395571169525296,"positivos":38,"meses":83},"c25":-0.40006613209931935,"v26":-0.018195945355109655},"cot":{"total":{"media":-0.010345463489709302,"t":-0.4672100068806335,"positivos":45,"meses":83},"c25":-0.29095718698132317,"v26":-0.006923369300787172},"vac":{"total":{"media":-0.0011986072620086172,"t":-0.03610345273769395,"positivos":28,"meses":54},"c25":null,"v26":-0.0011986072620086172},"inad":{"total":{"media":null,"t":null,"positivos":0,"meses":0},"c25":null,"v26":null},"conc":{"total":{"media":0.02920491132348662,"t":0.8355661192351638,"positivos":23,"meses":39},"c25":null,"v26":0.02920491132348662},"momento":{"total":{"media":0.004888159582194457,"t":0.16420262239033304,"positivos":40,"meses":83},"c25":-0.07273929674533079,"v26":0.005834835878871588}},"fii_tijolo":{"nota":{"total":{"media":0.0814001964978347,"t":3.179242970118832,"positivos":59,"meses":89},"c25":0.11797726083440371,"v26":0.07827776417642024},"alertas(−)":{"total":{"media":-0.013585070770486124,"t":-0.47185498396370873,"positivos":49,"meses":89},"c25":0.03511118934729113,"v26":-0.017742068585418342},"dy":{"total":{"media":0.019940915262645686,"t":0.8533469754781532,"positivos":48,"meses":89},"c25":-0.05149745068613697,"v26":0.026039312355834444},"pvp":{"total":{"media":0.05796947245426114,"t":1.968365782861751,"positivos":49,"meses":89},"c25":0.14420445941840293,"v26":0.050607949176834394},"liq":{"total":{"media":0.027546611292020403,"t":0.9888933649996843,"positivos":50,"meses":89},"c25":0.052986240934349296,"v26":0.025374935590845984},"vol":{"total":{"media":0.04723283296097142,"t":1.6472328780855863,"positivos":51,"meses":89},"c25":0.24928261675316435,"v26":0.029984680686028116},"pl":{"total":{"media":-0.04230503837399064,"t":-1.5783787490667467,"positivos":35,"meses":89},"c25":-0.04516936531513633,"v26":-0.04206052265950261},"ativos":{"total":{"media":0.016456110704980396,"t":0.6211305128909519,"positivos":47,"meses":89},"c25":0.14335887566171307,"v26":0.005622947842820285},"taxa":{"total":{"media":-0.005454884885104229,"t":-0.25605818634650973,"positivos":46,"meses":89},"c25":-0.11739546515134099,"v26":0.0041010183083550035},"cot":{"total":{"media":-0.0157309064582147,"t":-0.6182742037304536,"positivos":42,"meses":89},"c25":0.16999666029539282,"v26":-0.03158569874205922},"vac":{"total":{"media":0.04986218382469375,"t":2.0139099198649575,"positivos":54,"meses":89},"c25":0.07076429747855428,"v26":0.04807785704936417},"inad":{"total":{"media":-0.005876353138780511,"t":-0.2494822315850621,"positivos":46,"meses":89},"c25":-0.20526654455223245,"v26":0.011144760762367836},"conc":{"total":{"media":-0.014465491900626109,"t":-0.5816269884733178,"positivos":40,"meses":89},"c25":0.0206676045523303,"v26":-0.017464658671000437},"momento":{"total":{"media":-0.008180916116968225,"t":-0.2761656025829562,"positivos":46,"meses":89},"c25":-0.11376447488467055,"v26":0.0008323145095429498}}}}, PS = {"atual":{"_nota":"Fase 2 (29/11/2026): calibrado com o IC de cada critério em 2025 (peso × (1 + IC/0,05), limitado a 0,5–2x) e validado em 2026 (+5,1% contra +1,4% dos pesos da Fase 1, guardados em pesos_v1_fase1.json).","acoes":{"valuation":0.452,"rentabilidade":0.377,"qualidade":0.2,"dividendos":0.203,"saude":0.203,"crescimento":0.16,"momento":0,"baixa_vol":0,"consistencia":0},"small":{"valuation":0.349,"rentabilidade":0.448,"qualidade":0.2,"dividendos":0.17,"saude":0.134,"crescimento":0.092,"liquidez":0.123,"momento":0,"baixa_vol":0.05,"consistencia":0},"financeiras":{"valuation":0.275,"rentabilidade":0.125,"dividendos":0.1,"momento":0,"baixa_vol":0,"consistencia":0},"fii_papel":{"dy":0.5,"pvp":0.4,"liq":0.261,"taxa":0.094,"vol":0.297,"pl":0.2,"momento":0},"fii_tijolo":{"dy":0.1,"pvp":0.3,"vac":0.197,"inad":0.05,"conc":0.05,"liq":0.075,"taxa":0.2,"pl":0.025,"momento":0}},"v1":{"_nota":"Pesos de cada critério na nota (0–100). Somas não precisam dar 1: a nota é a média ponderada. Momento e baixa volatilidade entram com peso 0 até a calibração (Fase 2).","acoes":{"valuation":0.25,"rentabilidade":0.25,"qualidade":0.1,"dividendos":0.15,"saude":0.15,"crescimento":0.1,"momento":0,"baixa_vol":0},"small":{"valuation":0.2,"rentabilidade":0.25,"qualidade":0.1,"dividendos":0.15,"saude":0.15,"crescimento":0.05,"liquidez":0.1,"momento":0,"baixa_vol":0},"financeiras":{"valuation":0.55,"rentabilidade":0.25,"dividendos":0.2,"momento":0,"baixa_vol":0},"fii_papel":{"dy":0.25,"pvp":0.2,"liq":0.15,"taxa":0.15,"vol":0.15,"pl":0.1,"momento":0},"fii_tijolo":{"dy":0.2,"pvp":0.15,"vac":0.15,"inad":0.1,"conc":0.1,"liq":0.15,"taxa":0.1,"pl":0.05,"momento":0}}};
@@ -16042,8 +16044,8 @@ async function abrirFicha(id) {
   if (!f) { corpo.innerHTML = `<h2 id="fichaTit">${id}</h2><p class="crit">Sem ficha para este ativo (as fichas cobrem a carteira e os 10 primeiros de cada ranking).</p>`; return; }
   const sub = f.atual?.sub ? Object.entries(f.atual.sub).filter(([, v]) => typeof v === "number") : [];
   corpo.innerHTML = `<h2 id="fichaTit">${f.id} ${f.na_carteira ? '<span class="chip">na carteira</span>' : ""}</h2>
-    <p class="crit">${f.nome || ""}${f.atual?.setor ? " · " + f.atual.setor : ""}${f.atual ? ` · nota atual <b>${fmt(f.atual.nota, 1)}</b>` : ""}</p>
-    ${f.atual?.alertas?.length ? `<p class="note">${f.atual.alertas.join(" · ")}</p>` : ""}
+    <p class="crit">${esc(f.nome || "")}${f.atual?.setor ? " · " + f.atual.setor : ""}${f.atual ? ` · nota atual <b>${fmt(f.atual.nota, 1)}</b>` : ""}</p>
+    ${f.atual?.alertas?.length ? `<p class="note">${esc(f.atual.alertas.join(" · "))}</p>` : ""}
     ${f.atual?.selos ? `<p class="crit">Critérios públicos (só informação): ${selosHtml(f.atual.selos)}${f.atual.teto_bazin ? ` · preço-teto Bazin R$ ${fmt(f.atual.teto_bazin, 2)} (preço atual ${f.atual.margem_bazin >= 0 ? "abaixo" : "acima"} do teto: margem ${fmt(f.atual.margem_bazin, 1)}%)` : " · sem proventos em 3 anos para o preço-teto Bazin"}</p>` : ""}
     <div class="fgrid">
       <div><h3>Preço (fim de cada mês, ajustado)</h3><div class="spark">${linhaSvg(f.precos)}</div></div>
@@ -16052,7 +16054,7 @@ async function abrirFicha(id) {
     ${sub.length ? `<h3>Subnotas atuais (0–100, comparando com os pares)</h3><div class="tbl"><table>${sub.map(([k, v]) => `<tr><td class="l">${k}</td><td class="n"><span class="bar" style="width:${Math.max(2, v)}px"></span>${fmt(v, 0)}</td></tr>`).join("")}</table></div>` : ""}
     ${f.anual?.length ? `<h3>Últimos exercícios (CVM, R$ milhões)</h3><div class="tbl"><table><tr><th class="l">Ano</th><th>Receita</th><th>Lucro</th><th>ROE</th><th>Margem líquida</th></tr>${f.anual.map((a) => `<tr><td class="l">${a.ano}</td><td>${mi(a.receita)}</td><td class="${cls(a.lucro)}">${mi(a.lucro)}</td><td>${a.roe == null ? "–" : fmt(a.roe, 1) + "%"}</td><td>${a.margem == null ? "–" : fmt(a.margem, 1) + "%"}</td></tr>`).join("")}</table></div>` : ""}
     ${f.fii ? `<h3>Informes da CVM</h3><p class="crit">Cotistas ${fmt(f.fii.cotistas, 0)} · taxa de adm. ${fmt(f.fii.tx_adm_12m, 2)}% a.a. · rendimento do último mês ${f.fii.dy_mes == null ? "–" : fmt(f.fii.dy_mes * 100, 2) + "%"}${f.fii.vacancia != null ? ` · vacância ${fmt(f.fii.vacancia * 100, 1)}% · inadimplência ${fmt(f.fii.inadimplencia * 100, 1)}%` : ""}</p>` : ""}
-    <h3>Na carteira modelo</h3>${f.eventos.length ? `<div class="tbl"><table><tr><th class="l">Mês</th><th class="l">Movimento</th><th class="l">Motivo</th><th class="l">Tipo</th></tr>${f.eventos.map((e) => `<tr><td class="l">${e.mes}</td><td class="l">${e.movimento}</td><td class="l">${e.motivo}</td><td class="l"><span class="chip">${e.tipo}</span></td></tr>`).join("")}</table></div>` : "<p class='crit'>Nunca entrou na carteira.</p>"}
+    <h3>Na carteira modelo</h3>${f.eventos.length ? `<div class="tbl"><table><tr><th class="l">Mês</th><th class="l">Movimento</th><th class="l">Motivo</th><th class="l">Tipo</th></tr>${f.eventos.map((e) => `<tr><td class="l">${e.mes}</td><td class="l">${e.movimento}</td><td class="l">${esc(e.motivo)}</td><td class="l"><span class="chip">${e.tipo}</span></td></tr>`).join("")}</table></div>` : "<p class='crit'>Nunca entrou na carteira.</p>"}
     ${f.documentos?.length ? `<h3>Documentos recentes na CVM</h3><ul>${f.documentos.map((d) => `<li>${d.data.split("-").reverse().join("/")} · ${d.tipo}: <a href="${d.link}" target="_blank" rel="noopener">${d.assunto || "abrir"}</a></li>`).join("")}</ul>` : ""}
     <p class="meta">Informação para estudo; não é recomendação. Notas anteriores a ${new Date().getFullYear()} vêm da simulação com dados da época.</p>`;
 }
@@ -16061,21 +16063,21 @@ document.getElementById("fclose").onclick = () => document.getElementById("ficha
 document.getElementById("ficha").addEventListener("click", (e) => { if (e.target.id === "ficha") e.target.close(); });
 
 // ---------------- variantes inspiradas em critérios públicos
-const VR = {"gerado_em":"2026-12-01","capital":100000,"aporte":2000,"periodos":["2012–2019","2020–2026"],"inicio":"2012-01","selecao":[{"id":"oficial","nome":"Sistema atual","r2025":1.703627986165337,"r2026":1.2014083343404787,"total":{"acumulado":4.951789181700536,"anualizado":0.12702014420718233,"volatilidade":0.0907530777957085,"maior_queda":-0.1621848082814178,"sharpe":0.32974675286370475},"referencia":3.3592364922856905,"com_custos_ir":{"acumulado":3.751712224762513,"final_liquido":1295766.9773877172,"aportado":456000,"giro_anual":5.926253227216144,"ir_pago":172755.84512482552,"custos":20829.963584853933},"n_ativos":32},{"id":"sardinha","nome":"Estilo Sardinha: sem estatais, lucro nos 5 anos, Dív.líq/EBITDA < 3","r2025":1.4580283233579419,"r2026":1.2295760838966268,"total":{"acumulado":4.48036116329939,"anualizado":0.12080254141825564,"volatilidade":0.08736514362637406,"maior_queda":-0.15751124091357394,"sharpe":0.2760218457529072},"referencia":3.23282335709409,"com_custos_ir":{"acumulado":3.235641958776543,"final_liquido":1253653.7688307653,"aportado":456000,"giro_anual":5.483882947349919,"ir_pago":162525.3294647834,"custos":18563.158009973977},"n_ativos":32},{"id":"bazin","nome":"Estilo Bazin: ações e bancos com dividendo ≥ 6%","r2025":2.0264331563328555,"r2026":1.1080069380258943,"total":{"acumulado":5.379742091021268,"anualizado":0.13227855485061468,"volatilidade":0.09026899640081817,"maior_queda":-0.154159081478901,"sharpe":0.38379963562798064},"referencia":3.368445034974398,"com_custos_ir":{"acumulado":3.8232055062239514,"final_liquido":1291589.2641861634,"aportado":456000,"giro_anual":6.277467958358099,"ir_pago":172622.0396388991,"custos":21544.479023049073},"n_ativos":32},{"id":"tres","nome":"Menos ativos: 3 por segmento","r2025":1.866554650818836,"r2026":1.2598986546902298,"total":{"acumulado":5.478122998981513,"anualizado":0.13344076515586445,"volatilidade":0.09162262256605375,"maior_queda":-0.1558295491405831,"sharpe":0.3906683673707056},"referencia":3.3592364922856905,"com_custos_ir":{"acumulado":4.202840410720006,"final_liquido":1367398.1715798983,"aportado":456000,"giro_anual":6.1910592434569365,"ir_pago":183505.96557790748,"custos":21528.044883004783},"n_ativos":20},{"id":"pesos1219","nome":"Pesos recalibrados só com 2012–2019 (regra da Fase 2)","r2025":1.9880903335532984,"r2026":1.0630768234524197,"total":{"acumulado":5.16465991353602,"anualizado":0.12967833917556382,"volatilidade":0.08772611381268294,"maior_queda":-0.15627089130011151,"sharpe":0.36506007630301496},"referencia":3.3592364922856905,"com_custos_ir":{"acumulado":3.808562664418168,"final_liquido":1275036.0840803294,"aportado":456000,"giro_anual":5.833089007584148,"ir_pago":173450.0917286282,"custos":20113.196631619423},"n_ativos":32}],"alocacao":[{"id":"moderado_rebal","nome":"Moderado · rebalanceia vendendo e comprando (atual)","r2025":1.6184655186461852,"r2026":0.8146934496274267,"acumulado":3.751712224762513,"volatilidade":0.09022180002767576,"maior_queda":-0.15945127798302372,"final_liquido":1295766.9773877172,"aportado":456000,"giro_anual":5.926253227216144,"ir_pago":172755.84512482552,"custos":20829.963584853933},{"id":"moderado_aportes","nome":"Moderado · estilo AUVP: rebalanceia só com aportes","r2025":1.6338667696990008,"r2026":1.011573571310195,"acumulado":4.29821678427867,"volatilidade":0.08989343847823428,"maior_queda":-0.1512068420979208,"final_liquido":1354351.8654530807,"aportado":456000,"giro_anual":3.606768597289051,"ir_pago":96552.23832918651,"custos":12394.09467548321},{"id":"arrojado","nome":"Arrojado (0% em renda fixa)","r2025":1.78536916158974,"r2026":0.8211077260718538,"acumulado":4.072457300133352,"volatilidade":0.10982916710470321,"maior_queda":-0.18408486793634082,"final_liquido":1354385.852627615,"aportado":456000,"giro_anual":5.96621588157588,"ir_pago":182286.4475174522,"custos":25821.223541165396},{"id":"arrojado_arca15","nome":"Arrojado com mínimo de 15% em caixa (regra ARCA)","r2025":1.75344348259401,"r2026":0.8202544843113435,"acumulado":4.011967846489587,"volatilidade":0.10623784831203974,"maior_queda":-0.1798292769384804,"final_liquido":1343760.501545716,"aportado":456000,"giro_anual":5.958300318413836,"ir_pago":180690.98848222685,"custos":24913.129748127034},{"id":"arca25","nome":"ARCA puro: 25% ações, 25% FIIs, 25% caixa, 25% exterior","r2025":1.7351371329660017,"r2026":0.8217507854534414,"acumulado":3.982738220303684,"volatilidade":0.08481992367281554,"maior_queda":-0.1286105721259827,"final_liquido":1349537.6696354307,"aportado":456000,"giro_anual":5.715929504414392,"ir_pago":182613.1999901799,"custos":16677.301565195517}]};
+const VR = {"gerado_em":"2026-12-01","capital":100000,"aporte":2000,"periodos":["2012–2019","2020–2026"],"inicio":"2012-01","selecao":[{"id":"oficial","nome":"Sistema atual","r2025":1.703627986165337,"r2026":1.2014083343404787,"total":{"acumulado":4.951789181700536,"anualizado":0.12702014420718233,"volatilidade":0.0907530777957085,"maior_queda":-0.1621848082814178,"sharpe":0.32974675286370475},"referencia":3.3592364922856905,"com_custos_ir":{"acumulado":3.751712224762513,"final_liquido":1295766.9773877172,"aportado":456000,"giro_anual":5.926253227216144,"ir_pago":172755.84512482552,"custos":20829.963584853933},"n_ativos":32},{"id":"sardinha","nome":"Estilo Sardinha: sem estatais, lucro nos 5 anos, Dív.líq/EBITDA \u003c 3","r2025":1.4580283233579419,"r2026":1.2295760838966268,"total":{"acumulado":4.48036116329939,"anualizado":0.12080254141825564,"volatilidade":0.08736514362637406,"maior_queda":-0.15751124091357394,"sharpe":0.2760218457529072},"referencia":3.23282335709409,"com_custos_ir":{"acumulado":3.235641958776543,"final_liquido":1253653.7688307653,"aportado":456000,"giro_anual":5.483882947349919,"ir_pago":162525.3294647834,"custos":18563.158009973977},"n_ativos":32},{"id":"bazin","nome":"Estilo Bazin: ações e bancos com dividendo ≥ 6%","r2025":2.0264331563328555,"r2026":1.1080069380258943,"total":{"acumulado":5.379742091021268,"anualizado":0.13227855485061468,"volatilidade":0.09026899640081817,"maior_queda":-0.154159081478901,"sharpe":0.38379963562798064},"referencia":3.368445034974398,"com_custos_ir":{"acumulado":3.8232055062239514,"final_liquido":1291589.2641861634,"aportado":456000,"giro_anual":6.277467958358099,"ir_pago":172622.0396388991,"custos":21544.479023049073},"n_ativos":32},{"id":"tres","nome":"Menos ativos: 3 por segmento","r2025":1.866554650818836,"r2026":1.2598986546902298,"total":{"acumulado":5.478122998981513,"anualizado":0.13344076515586445,"volatilidade":0.09162262256605375,"maior_queda":-0.1558295491405831,"sharpe":0.3906683673707056},"referencia":3.3592364922856905,"com_custos_ir":{"acumulado":4.202840410720006,"final_liquido":1367398.1715798983,"aportado":456000,"giro_anual":6.1910592434569365,"ir_pago":183505.96557790748,"custos":21528.044883004783},"n_ativos":20},{"id":"pesos1219","nome":"Pesos recalibrados só com 2012–2019 (regra da Fase 2)","r2025":1.9880903335532984,"r2026":1.0630768234524197,"total":{"acumulado":5.16465991353602,"anualizado":0.12967833917556382,"volatilidade":0.08772611381268294,"maior_queda":-0.15627089130011151,"sharpe":0.36506007630301496},"referencia":3.3592364922856905,"com_custos_ir":{"acumulado":3.808562664418168,"final_liquido":1275036.0840803294,"aportado":456000,"giro_anual":5.833089007584148,"ir_pago":173450.0917286282,"custos":20113.196631619423},"n_ativos":32}],"alocacao":[{"id":"moderado_rebal","nome":"Moderado · rebalanceia vendendo e comprando (atual)","r2025":1.6184655186461852,"r2026":0.8146934496274267,"acumulado":3.751712224762513,"volatilidade":0.09022180002767576,"maior_queda":-0.15945127798302372,"final_liquido":1295766.9773877172,"aportado":456000,"giro_anual":5.926253227216144,"ir_pago":172755.84512482552,"custos":20829.963584853933},{"id":"moderado_aportes","nome":"Moderado · estilo AUVP: rebalanceia só com aportes","r2025":1.6338667696990008,"r2026":1.011573571310195,"acumulado":4.29821678427867,"volatilidade":0.08989343847823428,"maior_queda":-0.1512068420979208,"final_liquido":1354351.8654530807,"aportado":456000,"giro_anual":3.606768597289051,"ir_pago":96552.23832918651,"custos":12394.09467548321},{"id":"arrojado","nome":"Arrojado (0% em renda fixa)","r2025":1.78536916158974,"r2026":0.8211077260718538,"acumulado":4.072457300133352,"volatilidade":0.10982916710470321,"maior_queda":-0.18408486793634082,"final_liquido":1354385.852627615,"aportado":456000,"giro_anual":5.96621588157588,"ir_pago":182286.4475174522,"custos":25821.223541165396},{"id":"arrojado_arca15","nome":"Arrojado com mínimo de 15% em caixa (regra ARCA)","r2025":1.75344348259401,"r2026":0.8202544843113435,"acumulado":4.011967846489587,"volatilidade":0.10623784831203974,"maior_queda":-0.1798292769384804,"final_liquido":1343760.501545716,"aportado":456000,"giro_anual":5.958300318413836,"ir_pago":180690.98848222685,"custos":24913.129748127034},{"id":"arca25","nome":"ARCA puro: 25% ações, 25% FIIs, 25% caixa, 25% exterior","r2025":1.7351371329660017,"r2026":0.8217507854534414,"acumulado":3.982738220303684,"volatilidade":0.08481992367281554,"maior_queda":-0.1286105721259827,"final_liquido":1349537.6696354307,"aportado":456000,"giro_anual":5.715929504414392,"ir_pago":182613.1999901799,"custos":16677.301565195517}]};
 if (VR) {
   const brl0 = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
   document.getElementById("vsel").innerHTML = `<tr><th class="l">Seleção de ativos</th><th>${(VR.periodos || ["2025", "2026"])[0]}</th><th>${(VR.periodos || ["2025", "2026"])[1]}</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>Com custos, IR e aportes</th><th>Ativos</th></tr>` +
-    VR.selecao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.total.acumulado)}">${pctf(v.total.acumulado, 1)}</td>
+    VR.selecao.map((v) => `<tr><td class="l">${esc(v.nome)}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.total.acumulado)}">${pctf(v.total.acumulado, 1)}</td>
       <td>${pctf(v.total.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.total.maior_queda, 1)}</td><td class="${cls(v.com_custos_ir.acumulado)}">${pctf(v.com_custos_ir.acumulado, 1)}</td><td>${v.n_ativos}</td></tr>`).join("");
   document.getElementById("valoc").innerHTML = `<tr><th class="l">Divisão e rebalanceamento (com custos, IR e aportes de ${brl0(VR.aporte)}/mês)</th><th>${(VR.periodos || ["2025", "2026"])[0]}</th><th>${(VR.periodos || ["2025", "2026"])[1]}</th><th>Total</th><th>Volatilidade</th><th>Maior queda</th><th>IR pago</th></tr>` +
-    VR.alocacao.map((v) => `<tr><td class="l">${v.nome}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.acumulado)}">${pctf(v.acumulado, 1)}</td>
+    VR.alocacao.map((v) => `<tr><td class="l">${esc(v.nome)}</td><td class="${cls(v.r2025)}">${pctf(v.r2025, 1)}</td><td class="${cls(v.r2026)}">${pctf(v.r2026, 1)}</td><td class="${cls(v.acumulado)}">${pctf(v.acumulado, 1)}</td>
       <td>${pctf(v.volatilidade, 1).replace("+", "")}</td><td class="neg">${pctf(v.maior_queda, 1)}</td><td>${brl0(v.ir_pago)}</td></tr>`).join("");
 }
 
 // ---------------- histórico de revisões
 const HIST = [{"mes":"2026-11","ativos":33,"entraram":["montagem inicial"],"sairam":[],"mudancas":[]}];
 document.getElementById("htab").innerHTML = `<tr><th class="l">Revisão</th><th>Ativos</th><th class="l">Entraram</th><th class="l">Saíram</th></tr>` +
-  [...HIST].reverse().map((h) => `<tr><td class="l">${h.mes.slice(5)}/${h.mes.slice(0, 4)}</td><td>${h.ativos}</td><td class="l al" style="color:var(--accent)">${h.entraram.join(", ") || "–"}</td><td class="al">${h.sairam.map((s) => `${s.ativo} <span class="meta">(${s.motivo})</span>`).join("; ") || "–"}</td></tr>`).join("");
+  [...HIST].reverse().map((h) => `<tr><td class="l">${h.mes.slice(5)}/${h.mes.slice(0, 4)}</td><td>${h.ativos}</td><td class="l al" style="color:var(--accent)">${h.entraram.join(", ") || "–"}</td><td class="al">${h.sairam.map((s) => `${esc(s.ativo)} <span class="meta">(${esc(s.motivo)})</span>`).join("; ") || "–"}</td></tr>`).join("");
 
 // ---------------- simulador de aporte e rebalanceamento
 var simPronto = false;
@@ -16104,8 +16106,8 @@ function renderSim() {
     else if (!l.a.preco) mov = "sem preço";
     else { const n = dif >= 0 ? Math.floor(dif / l.a.preco) : -Math.ceil(-dif / l.a.preco); sobra -= n * l.a.preco;
       mov = n > 0 ? `comprar ${n} cota${n > 1 ? "s" : ""}` : n < 0 ? `vender ${-n} cota${n < -1 ? "s" : ""}` : "manter"; }
-    h += `<tr><td class="l tk">${l.a.nome.length > 24 ? l.a.nome.slice(0, 24) + "…" : l.a.nome}</td><td>${fmt(l.w * 100, 1)}</td><td>${l.fundo ? "–" : fmt(l.a.preco)}</td>
-      <td><input type="number" min="0" step="${l.fundo ? 100 : 1}" id="pos-${l.a.id.replace(/\W/g, "")}" data-id="${l.a.id}" value="${l.q || ""}" placeholder="${l.fundo ? "R$" : "cotas"}" aria-label="Quanto tenho de ${l.a.nome}"></td>
+    h += `<tr><td class="l tk">${esc(l.a.nome.length > 24 ? l.a.nome.slice(0, 24) + "…" : l.a.nome)}</td><td>${fmt(l.w * 100, 1)}</td><td>${l.fundo ? "–" : fmt(l.a.preco)}</td>
+      <td><input type="number" min="0" step="${l.fundo ? 100 : 1}" id="pos-${l.a.id.replace(/\W/g, "")}" data-id="${l.a.id}" value="${l.q || ""}" placeholder="${l.fundo ? "R$" : "cotas"}" aria-label="Quanto tenho de ${esc(l.a.nome)}"></td>
       <td>${brl(l.atual)}</td><td>${brl(alvo)}</td><td class="l">${mov}</td></tr>`;
   }
   document.getElementById("stab").innerHTML = h;

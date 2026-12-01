@@ -4,7 +4,8 @@ import fs from "node:fs";
 import { metricas } from "./metricas.mjs";
 const [resF, etfF, cartF] = process.argv.slice(2);
 const ler = (f) => fs.readFileSync(f, "utf8");
-const seguro = (s) => s.replace(/<\//g, "<\\/");
+// JSON embutido no <script>: todo "<" vira < (nenhum texto de fonte externa consegue fechar a tag ou abrir comentário)
+const seguro = (s) => s.replace(/</g, "\\u003c");
 const R = JSON.parse(ler(resF));
 const st = fs.existsSync("dados/status.json") ? JSON.parse(ler("dados/status.json")) : {};
 const br = (iso) => (iso && /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso.split("-").reverse().join("/") : iso || "–");
