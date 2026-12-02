@@ -19,7 +19,7 @@ env:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -50,7 +50,9 @@ jobs:
           SEC_CONTATO: ${{ secrets.SEC_CONTATO }}
         run: node --max-old-space-size=8192 coleta/bdr.mjs
 
-      - name: Proventos (dividendos/JCP, API da B3)
+      - name: Proventos (dividendos/JCP, API da B3; últimos ~12 meses, somados ao histórico guardado)
+        env:
+          PROVENTOS_RAPIDO: "1"
         run: node --max-old-space-size=8192 coleta/proventos.mjs
 
       - name: Índices IFIX e BDRX oficiais (B3)

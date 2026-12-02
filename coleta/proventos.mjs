@@ -78,12 +78,15 @@ if (SO?.has("deslistadas")) for (const e of [...tickers].map((t) => t.slice(0, 4
 const SUF = { ON: ["3"], PN: ["4"], PNA: ["5"], PNB: ["6"], PNC: ["7"], UNT: ["11"] };
 const CLASSE = { ACNOR: "3", ACNPR: "4", ACNPA: "5", ACNPB: "6", ACNPC: "7", CDAM: "11" };
 // proventos de uma empresa: busca por nome (histórico longo) + complemento pelo código do emissor (~12 meses)
+// PROVENTOS_RAPIDO=1 (atualização mensal): só a página de cada empresa listada (~12 meses, 1 consulta por empresa), juntando com o
+// histórico já guardado em dados/proventos.csv. A busca completa por todos os nomes de pregão leva horas e fica para o workflow de backtest.
+const RAPIDO = process.env.PROVENTOS_RAPIDO === "1";
 async function coletar(e) {
   const out = []; let falhou = false;
   const nome = nomePregao[e];
   // nome atual (lista da B3) e nomes de pregão do COTAHIST (inclui empresas que saíram da bolsa)
   const nomes = [...new Set([nome, ...(nomesCot[e] || [])].filter(Boolean).map((n) => n.toUpperCase()))];
-  {
+  if (!RAPIDO) {
     for (const nm of nomes) {
       // a API não encontra nomes com "/" (ex.: "AMBEV S/A"): tenta o nome original, depois sem "S/A", "S.A." e símbolos
       const limpo = nm.replace(/\bS\s*[/.]?\s*A\.?$/i, "").replace(/[/.]/g, " ").replace(/\s+/g, " ").trim();
