@@ -1,23 +1,23 @@
 {
  "smll": {
   "ok": true,
-  "data": "2026-11-29",
+  "data": "2026-12-03",
   "ativos": 103,
-  "carteira": "30/11/26"
+  "carteira": "03/12/26"
  },
  "etf_liquidez": {
   "ok": true,
-  "data": "2026-11-29",
+  "data": "2026-12-03",
   "meses": 3,
   "etfs_com_negocios": 62
  },
  "acoes": {
   "ok": true,
-  "data": "2026-11-29"
+  "data": "2026-12-03"
  },
  "fiis": {
   "ok": true,
-  "data": "2026-11-29",
+  "data": "2026-12-03",
   "fonte": "Fundamentus (plano B)"
  },
  "fundos": {
@@ -33,32 +33,32 @@
  },
  "negociacao": {
   "ok": true,
-  "data": "2026-11-29",
-  "periodo": "8/2026 a 10/2026",
-  "pregoes": 63,
-  "ativos": 2143,
-  "mes_fechamento": "2026-10"
+  "data": "2026-12-03",
+  "periodo": "9/2026 a 11/2026",
+  "pregoes": 61,
+  "ativos": 2148,
+  "mes_fechamento": "2026-11"
  },
  "cvm_cia": {
   "ok": true,
-  "data": "2026-11-29",
+  "data": "2026-12-03",
   "exercicio": 2025,
   "tickers": 424
  },
  "proventos": {
   "ok": true,
-  "data": "2026-12-01",
-  "registros": 22981,
+  "data": "2026-12-03",
+  "registros": 22935,
   "empresas": 1068,
   "sem_resposta": 0
  },
  "motor_pit": {
   "ok": true,
-  "data": "2026-12-01",
-  "data_base": "2026-11-27",
+  "data": "2026-12-03",
+  "data_base": "2026-12-02",
   "acoes": 338,
-  "fiis": 347,
+  "fiis": 351,
   "smll": 283,
-  "bdrs": 328
+  "bdrs": 180
  }
 }

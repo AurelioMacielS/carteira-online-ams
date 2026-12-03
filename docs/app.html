@@ -306,7 +306,7 @@ function carregar() {
 }
 carregar();
 // ---------------- instalação (PWA)
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612012322").catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=202612031447").catch(() => {});
 let pedido = null;
 window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); pedido = e; $("#instalar").style.display = "block"; });
 $("#instalar").onclick = async () => { if (!pedido) return; pedido.prompt(); await pedido.userChoice; pedido = null; $("#instalar").style.display = "none"; };

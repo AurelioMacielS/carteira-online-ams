@@ -1,25 +1,25 @@
 {
- "data": "2026-12-01",
+ "data": "2026-12-03",
  "ok": true,
  "criticos": [],
  "avisos": [
-  "acoes: 1 valor(es) de pvp fora de [0.02, 60] (ex.: AZUL3=-0.767107)",
-  "acoes: 1 valor(es) de dy fora de [0, 60] (ex.: HBRE3=91.049112)",
+  "acoes: 1 valor(es) de pvp fora de [0.02, 60] (ex.: AZUL3=-0.698615)",
+  "acoes: 1 valor(es) de dy fora de [0, 60] (ex.: HBRE3=76.672936)",
   "acoes: 1 valor(es) de lcorr fora de [0, 50] (ex.: BRSR6=4130.037795)",
-  "fiis: 1 valor(es) de dy12 fora de [0, 40] (ex.: CRAA11=-4.8332)",
-  "conferência pl: 11 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: LWSA3 (112%), SEER3 (270%), TAEE3 (352%), TAEE11 (352%), TAEE4 (352%), TGMA3 (503%), TFCO4 (515%), AZUL3 (1698%))",
-  "conferência pvp: 3 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: HBRE3 (86%), VVEO3 (306%), TFCO4 (514%))"
+  "fiis: 1 valor(es) de dy12 fora de [0, 40] (ex.: CRAA11=-1.5333)",
+  "conferência pl: 11 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: LWSA3 (112%), SEER3 (270%), TAEE3 (352%), TAEE4 (352%), TAEE11 (352%), TGMA3 (504%), TFCO4 (514%), AZUL3 (1696%))",
+  "conferência pvp: 3 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: HBRE3 (91%), VVEO3 (312%), TFCO4 (513%))"
  ],
  "checks": {
   "acoes.linhas": 338,
-  "fiis.linhas": 347,
-  "negociacao.linhas": 1807,
+  "fiis.linhas": 351,
+  "negociacao.linhas": 1805,
   "fundamentos.linhas": 325,
   "acoes.pvp": {
    "avaliados": 161,
    "fora": 1,
    "exemplos": [
-    "AZUL3=-0.767107"
+    "AZUL3=-0.698615"
    ]
   },
   "acoes.pl": {
@@ -36,7 +36,7 @@
    "avaliados": 161,
    "fora": 1,
    "exemplos": [
-    "HBRE3=91.049112"
+    "HBRE3=76.672936"
    ]
   },
   "acoes.lcorr": {
@@ -47,15 +47,15 @@
    ]
   },
   "fiis.pvp": {
-   "avaliados": 108,
+   "avaliados": 109,
    "fora": 0,
    "exemplos": []
   },
   "fiis.dy12": {
-   "avaliados": 108,
+   "avaliados": 109,
    "fora": 1,
    "exemplos": [
-    "CRAA11=-4.8332"
+    "CRAA11=-1.5333"
    ]
   },
   "fundamentos.fscore": {
@@ -64,12 +64,12 @@
    "exemplos": []
   },
   "fii_cvm.vacancia": {
-   "avaliados": 184,
+   "avaliados": 180,
    "fora": 0,
    "exemplos": []
   },
   "fundos_categorias": 8,
-  "proventos_cobertura": 0.975,
+  "proventos_cobertura": 0.956,
   "cruzada_pl": {
    "comparados": 158,
    "mediana_dif_pct": 0.8,
@@ -78,11 +78,11 @@
     "LWSA3 (112%)",
     "SEER3 (270%)",
     "TAEE3 (352%)",
-    "TAEE11 (352%)",
     "TAEE4 (352%)",
-    "TGMA3 (503%)",
-    "TFCO4 (515%)",
-    "AZUL3 (1698%)"
+    "TAEE11 (352%)",
+    "TGMA3 (504%)",
+    "TFCO4 (514%)",
+    "AZUL3 (1696%)"
    ]
   },
   "cruzada_pvp": {
@@ -90,9 +90,9 @@
    "mediana_dif_pct": 0.6,
    "divergentes_50pct": 3,
    "exemplos": [
-    "HBRE3 (86%)",
-    "VVEO3 (306%)",
-    "TFCO4 (514%)"
+    "HBRE3 (91%)",
+    "VVEO3 (312%)",
+    "TFCO4 (513%)"
    ]
   }
  }

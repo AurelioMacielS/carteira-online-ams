@@ -1,11 +1,58 @@
 {
- "atualizado": "2026-12-01",
- "meses": [],
+ "atualizado": "2026-12-03",
+ "meses": [
+  {
+   "mes": "2026-11",
+   "carteira": 0.027141245505168568,
+   "referencia": 0.03881490920103088,
+   "cobertura": 0.9999999999999997,
+   "ibov_bova11": 0.06390568319226109,
+   "ifix_xfix11": 0.012197596678568123,
+   "cdi": 0.0097,
+   "segmentos": {
+    "acoes": {
+     "nome": "Ações",
+     "retorno": 0.09958984072646429,
+     "referencia": 0.06390568319226109
+    },
+    "bancos": {
+     "nome": "Bancos e seguros",
+     "retorno": 0.062128727529458166,
+     "referencia": 0.06390568319226109
+    },
+    "small": {
+     "nome": "Small caps",
+     "retorno": 0.18551196415257898,
+     "referencia": 0.20607704829083007
+    },
+    "fiis": {
+     "nome": "FIIs",
+     "retorno": 0.012851503212886263,
+     "referencia": 0.012197596678568123
+    },
+    "fundos": {
+     "nome": "Renda fixa (Tesouro e fundos)",
+     "retorno": 0.009635653135020352,
+     "referencia": 0.0097
+    },
+    "intl": {
+     "nome": "Internacionais (ETFs)",
+     "retorno": -0.028736247215537913,
+     "referencia": -0.01211146838156485
+    },
+    "bdrs": {
+     "nome": "Ações internacionais (BDRs)",
+     "retorno": -0.11042891192693025,
+     "referencia": -0.019351120384161646
+    }
+   }
+  }
+ ],
  "acumulado": {
-  "carteira": 0,
-  "ibov_bova11": 0,
-  "ifix_xfix11": 0,
-  "cdi": 0
+  "carteira": 0.0271412455051685,
+  "ibov_bova11": 0.06390568319226109,
+  "ifix_xfix11": 0.012197596678568123,
+  "cdi": 0.009700000000000042
  },
  "notas": [
   "Ações: preço + dividendos/JCP; ETFs: preço.",

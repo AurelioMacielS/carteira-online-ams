@@ -1,65 +1,65 @@
 ticker;indice;gestora;taxa_adm_total;PL_RS_mi;neg_diaria_media_RS_mi;ret_12m;obs;preco
-ACWI11;Bloomberg World Large & Mid Cap Net Return Index (WORLDN);XP ASSET;0,62%;358,15;R$ 4,29;11,66%;;17.62
-AGGX11;Bloomberg US Aggregate Index;XP ASSET;0,75%;5,58;R$ 0,14;;;53.83
-ARGE11;MarketVector US Listed Argentina Index;INVESTO;0,75%;26,54;R$ 0,17;-20,60%;;10.1
-BITC11;EBIT - Índice Teva Bitcoin;BTG PACTUAL ASSET MANAGEMENT;0,65%;36,12;R$ 0,23;-33,02%;;53.6
-BITH11;Nasdaq Bitcoin Reference Price Index;HASHDEX;0,70%;1.151,44;R$ 9,04;-32,72%;;75.2
-BITI11;Bloomberg Galaxy Bitcoin Index;ITAÚ ASSET;0,32%;359,36;R$ 0,65;-33,13%;;29.52
-BIZD11;MVIS US Business Development Companies Index;INVESTO;1,40%;9,28;R$ 0,12;-2,10%;;80.54
-BNDX11;Bloomberg Global Aggregate ex-USD Float Adjusted RIC Capped Hedged to USD Index;INVESTO;0,32%;64,64;R$ 0,24;2,41%;;106.51
-BRIA11;FTSE AI Global Leaders;BRADESCO ASSET;0,65%;24,13;R$ 0,13;;;96.26
-CHIP11;MVIS US Listed Semiconductor 25 Index;INVESTO;0,65%;102,61;R$ 6,54;28,82%;;29.8
-ETHE11;Nasdaq Ether Reference Price Index;HASHDEX;0,70%;224,14;R$ 5,99;-43,98%;;26.37
-EUAT11;Morningstar US Total Market Index;GALAPAGOS CAPITAL;0,18%;10,28;R$ 0,10;;;100.48
-EURP11;MSCI Europe IMI Index;XP ASSET;;;R$ 0,00;;;13.19
-EWBZ11;Índice Bovespa BR+ Equal Weight B3 (IBOV BR+ Equal Weight B3);BLACKROCK;0,30%;19,08;R$ 2,53;-2,03%;;128.69
-GDIV11;DEX NEOS International High Income Index (DEXGDIV);BUENA VISTA CAPITAL;1,58%;9,12;R$ 0,10;9,72%;;99.39
-GENB11;S&P/B3 Ingenius Index;BTG PACTUAL ASSET MANAGEMENT;0,25%;21,39;R$ 0,11;2,99%;;18.93
-GLDX11;Solactive Gold Spot Index;INVESTO;0,55%;36,68;R$ 1,05;-9,94%;;94.27
-GPUS11;S&P 500;INVESTO;0,25%;385,82;R$ 2,37;10,79%;;122.7
-GXUS11;FTSE Global All-Cap ex US Index;GALAPAGOS CAPITAL;0,35%;51,15;R$ 0,31;10,08%;;110.58
-HASH11;Nasdaq CME Crypto Index;HASHDEX;1,30%;2.132,67;R$ 14,19;-37,76%;;42.07
-HODL11;MarketVector Bitcoin Benchmark Rate;INVESTO;0,40%;228,21;R$ 2,64;-33,34%;;55.84
-HTEK11;Morningstar US Healthcare Innovation Index;ITAÚ ASSET;0,47%;14,73;R$ 0,13;44,37%;;85.84
-IVVB11;S&P 500;BLACKROCK;0,23%;8.372,54;R$ 104,23;11,60%;;458.01
-IVWO11;FTSE Emerging Markets All Cap China A Inclusion Index;INVESTO;0,36%;10,55;R$ 0,07;;;20.9
-IWMI11;NEOS Russell 2000 High Income Index (NEOSIWMI);BUENA VISTA CAPITAL;1,59%;21,19;R$ 0,20;14,87%;;80.2
-JOGO11;MVIS Global Video Gaming & eSports Index;INVESTO;0,85%;22,64;R$ 0,18;-1,74%;;141.5
-MILL11;Morningstar US Digital Lifestyle Index;ITAÚ ASSET;0,47%;8,75;R$ 0,11;3,43%;;85.85
-MUND11;FTSE Global All Cap Index;INVESTO;0,26%;66,33;R$ 2,04;;;101.47
-NASD11;Nasdaq-100 Index;XP ASSET;0,48%;1.014,48;R$ 27,37;9,44%;;20.64
-NBIT11;Nasdaq Brazil Bitcoin Futures TR Index (NQBTCBRT);NU ASSET;0,50%;5,37;R$ 0,05;-33,88%;;25.78
-NUCL11;MVIS Global Uranium & Nuclear Energy Index;INVESTO;1,12%;22,28;R$ 0,28;-33,94%;;54.5
-OLEO11;MVIS US Listed Oil Services 25 Index;INVESTO;0,70%;5,07;R$ 0,01;;;20.15
-PEVC11;BlueStar Top 10 US Listed Alternative Asset Managers Index;INVESTO;0,30%;13,88;R$ 0,06;-9,04%;;171.24
-PIPE11;DEX VettaFi NEOS MLP & Energy Infrastructure High Income Index (BDEXPIPE);BUENA VISTA CAPITAL;1,51%;8,83;R$ 0,11;;;96.1
-PKIN11;CSI 300 Index;BRADESCO ASSET;0,45%;50,12;R$ 0,12;-3,27%;;112.21
-QBTC11;CME CF Bitcoin Reference Rate;QR ASSET MANAGEMENT;0,70%;491,23;R$ 3,72;-31,26%;;20.52
-QQQI11;Nasdaq-100 NEOS High Income ETF Index (NDXHIEN);BUENA VISTA CAPITAL;1,62%;175,36;R$ 4,20;6,13%;;92
-QQQQ11;Nasdaq-100 High Beta Index (NDXHB);BUENA VISTA CAPITAL;0,55%;9,42;R$ 0,15;22,21%;;118.79
-RARA11;MVIS Global Rare Earth/Strategic Metals Index;INVESTO;1,03%;13,45;R$ 0,40;;;11.19
-REVE11;Russell 1000 Green Revenues 50 Index;ITAÚ ASSET;0,47%;7,85;R$ 0,04;17,65%;;76
-RICO11;Bloomberg US Billionaires Investment Select Price Return Index (BBISP);BUENA VISTA CAPITAL;0,55%;3,93;R$ 0,04;-2,37%;;32.17
-SILK11;MSCI China A 50 Connect Index;ITAÚ ASSET;0,37%;24,03;R$ 0,06;-1,24%;;59.55
-SLVR11;LBMA Silver Price;XP ASSET;0,90%;75,27;R$ 1,01;;;29.71
-SPBZ11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);BTG PACTUAL ASSET MANAGEMENT;0,20%;2.485,01;R$ 5,38;18,27%;;119.25
-SPXB11;S&P 500;BTG PACTUAL ASSET MANAGEMENT;0,23%;356,97;R$ 1,16;12,55%;;17.93
-SPXH11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);XP ASSET;0,20%;516,22;R$ 5,69;;;57.47
-SPXI11;S&P 500 TRN;ITAÚ ASSET;0,24%;1.995,02;R$ 17,01;10,96%;;55.3
-SPXR11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);ITAÚ ASSET;0,22%;5.759,42;R$ 37,23;17,27%;;73.32
-SPXU11;S&P500 Futures USD-BRL Currency Exposure Index;XP ASSET;0,16%;380,80;R$ 2,78;;;17.62
-SPYI11;NEOS U.S Equity High Income Index (NEOSSPYI);BUENA VISTA CAPITAL;1,62%;316,30;R$ 5,42;10,49%;;109.69
-SPYR11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);BRADESCO ASSET;0,20%;587,74;R$ 0,14;;;113.14
-SVAL11;S&P SmallCap 600 Value;INVESTO;0,40%;94,33;R$ 0,44;21,07%;;159.33
+ACWI11;Bloomberg World Large & Mid Cap Net Return Index (WORLDN);XP ASSET;0,62%;358,15;R$ 4,37;11,66%;;18
+AGGX11;Bloomberg US Aggregate Index;XP ASSET;0,75%;5,58;R$ 0,11;;;53.67
+ARGE11;MarketVector US Listed Argentina Index;INVESTO;0,75%;26,54;R$ 0,17;-20,60%;;10.26
+BITC11;EBIT - Índice Teva Bitcoin;BTG PACTUAL ASSET MANAGEMENT;0,65%;36,12;R$ 0,23;-33,02%;;53.58
+BITH11;Nasdaq Bitcoin Reference Price Index;HASHDEX;0,70%;1.151,44;R$ 9,07;-32,72%;;75.44
+BITI11;Bloomberg Galaxy Bitcoin Index;ITAÚ ASSET;0,32%;359,36;R$ 0,66;-33,13%;;29.81
+BIZD11;MVIS US Business Development Companies Index;INVESTO;1,40%;9,28;R$ 0,12;-2,10%;;79.86
+BNDX11;Bloomberg Global Aggregate ex-USD Float Adjusted RIC Capped Hedged to USD Index;INVESTO;0,32%;64,64;R$ 0,24;2,41%;;106.47
+BRIA11;FTSE AI Global Leaders;BRADESCO ASSET;0,65%;24,13;R$ 0,14;;;99.63
+CHIP11;MVIS US Listed Semiconductor 25 Index;INVESTO;0,65%;102,61;R$ 6,73;28,82%;;31.35
+ETHE11;Nasdaq Ether Reference Price Index;HASHDEX;0,70%;224,14;R$ 5,91;-43,98%;;26.85
+EUAT11;Morningstar US Total Market Index;GALAPAGOS CAPITAL;0,18%;10,28;R$ 0,10;;;103.25
+EURP11;MSCI Europe IMI Index;XP ASSET;;;R$ 0,00;;;
+EWBZ11;Índice Bovespa BR+ Equal Weight B3 (IBOV BR+ Equal Weight B3);BLACKROCK;0,30%;19,08;R$ 2,41;-2,03%;;125.54
+GDIV11;DEX NEOS International High Income Index (DEXGDIV);BUENA VISTA CAPITAL;1,58%;9,12;R$ 0,10;9,72%;;100.99
+GENB11;S&P/B3 Ingenius Index;BTG PACTUAL ASSET MANAGEMENT;0,25%;21,39;R$ 0,13;2,99%;;20.42
+GLDX11;Solactive Gold Spot Index;INVESTO;0,55%;36,68;R$ 1,00;-9,94%;;95.35
+GPUS11;S&P 500;INVESTO;0,25%;385,82;R$ 2,44;10,79%;;125.28
+GXUS11;FTSE Global All-Cap ex US Index;GALAPAGOS CAPITAL;0,35%;51,15;R$ 0,38;10,08%;;114.96
+HASH11;Nasdaq CME Crypto Index;HASHDEX;1,30%;2.132,67;R$ 14,25;-37,76%;;42.56
+HODL11;MarketVector Bitcoin Benchmark Rate;INVESTO;0,40%;228,21;R$ 2,63;-33,34%;;55.94
+HTEK11;Morningstar US Healthcare Innovation Index;ITAÚ ASSET;0,47%;14,73;R$ 0,15;44,37%;;91.49
+IVVB11;S&P 500;BLACKROCK;0,23%;8.372,54;R$ 109,29;11,60%;;467.5
+IVWO11;FTSE Emerging Markets All Cap China A Inclusion Index;INVESTO;0,36%;10,55;R$ 0,07;;;21.42
+IWMI11;NEOS Russell 2000 High Income Index (NEOSIWMI);BUENA VISTA CAPITAL;1,59%;21,19;R$ 0,20;14,87%;;82.22
+JOGO11;MVIS Global Video Gaming & eSports Index;INVESTO;0,85%;22,64;R$ 0,17;-1,74%;;142.54
+MILL11;Morningstar US Digital Lifestyle Index;ITAÚ ASSET;0,47%;8,75;R$ 0,13;3,43%;;90.07
+MUND11;FTSE Global All Cap Index;INVESTO;0,26%;66,33;R$ 2,21;;;103.86
+NASD11;Nasdaq-100 Index;XP ASSET;0,48%;1.014,48;R$ 28,01;9,44%;;21.34
+NBIT11;Nasdaq Brazil Bitcoin Futures TR Index (NQBTCBRT);NU ASSET;0,50%;5,37;R$ 0,05;-33,88%;;25.89
+NUCL11;MVIS Global Uranium & Nuclear Energy Index;INVESTO;1,12%;22,28;R$ 0,23;-33,94%;;57.84
+OLEO11;MVIS US Listed Oil Services 25 Index;INVESTO;0,70%;5,07;R$ 0,01;;;20.93
+PEVC11;BlueStar Top 10 US Listed Alternative Asset Managers Index;INVESTO;0,30%;13,88;R$ 0,06;-9,04%;;174
+PIPE11;DEX VettaFi NEOS MLP & Energy Infrastructure High Income Index (BDEXPIPE);BUENA VISTA CAPITAL;1,51%;8,83;R$ 0,11;;;100.04
+PKIN11;CSI 300 Index;BRADESCO ASSET;0,45%;50,12;R$ 0,12;-3,27%;;113.82
+QBTC11;CME CF Bitcoin Reference Rate;QR ASSET MANAGEMENT;0,70%;491,23;R$ 3,79;-31,26%;;20.3
+QQQI11;Nasdaq-100 NEOS High Income ETF Index (NDXHIEN);BUENA VISTA CAPITAL;1,62%;175,36;R$ 4,34;6,13%;;94.82
+QQQQ11;Nasdaq-100 High Beta Index (NDXHB);BUENA VISTA CAPITAL;0,55%;9,42;R$ 0,15;22,21%;;125.65
+RARA11;MVIS Global Rare Earth/Strategic Metals Index;INVESTO;1,03%;13,45;R$ 0,38;;;12.14
+REVE11;Russell 1000 Green Revenues 50 Index;ITAÚ ASSET;0,47%;7,85;R$ 0,04;17,65%;;80.99
+RICO11;Bloomberg US Billionaires Investment Select Price Return Index (BBISP);BUENA VISTA CAPITAL;0,55%;3,93;R$ 0,05;-2,37%;;33.14
+SILK11;MSCI China A 50 Connect Index;ITAÚ ASSET;0,37%;24,03;R$ 0,06;-1,24%;;59.23
+SLVR11;LBMA Silver Price;XP ASSET;0,90%;75,27;R$ 1,07;;;30.49
+SPBZ11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);BTG PACTUAL ASSET MANAGEMENT;0,20%;2.485,01;R$ 5,62;18,27%;;119.89
+SPXB11;S&P 500;BTG PACTUAL ASSET MANAGEMENT;0,23%;356,97;R$ 1,17;12,55%;;18.27
+SPXH11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);XP ASSET;0,20%;516,22;R$ 6,06;;;57.7
+SPXI11;S&P 500 TRN;ITAÚ ASSET;0,24%;1.995,02;R$ 17,91;10,96%;;56.91
+SPXR11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);ITAÚ ASSET;0,22%;5.759,42;R$ 38,93;17,27%;;74
+SPXU11;S&P500 Futures USD-BRL Currency Exposure Index;XP ASSET;0,16%;380,80;R$ 2,82;;;17.83
+SPYI11;NEOS U.S Equity High Income Index (NEOSSPYI);BUENA VISTA CAPITAL;1,62%;316,30;R$ 5,58;10,49%;;112.26
+SPYR11;S&P 500 Futures Quanto USD-BRL Currency Adjusted Index (BRL);BRADESCO ASSET;0,20%;587,74;R$ 0,15;;;115.06
+SVAL11;S&P SmallCap 600 Value;INVESTO;0,40%;94,33;R$ 0,45;21,07%;;159.31
 T10R11;S&P 10-Year U.S. Treasury Futures Quanto USD-BRL Currency Adjusted Index (BRL);ITAÚ ASSET;0,22%;79,11;R$ 0,00;9,05%;;
-TECK11;NYSE FANG+ Index;ITAÚ ASSET;0,22%;1.146,86;R$ 13,15;2,86%;;118.2
-TECX11;ChiNext Index;BRADESCO ASSET;0,40%;41,27;R$ 0,11;-14,04%;;127.05
-TOPY11;DEX VettaFi NEOS Multiestrategia Index (BDEXTOPY);BUENA VISTA CAPITAL;3,87%;6,79;R$ 0,06;;;107.42
-USDB11;Bloomberg US Aggregate Bond Float Adjusted Index;INVESTO;0,28%;196,96;R$ 1,83;1,70%;;106.01
-USTK11;MSCI US IMI Information Technology 25/50 Index;INVESTO;0,39%;46,99;R$ 0,28;16,66%;;20.87
-UTEC11;Bloomberg US 3000 Technology Index;XP ASSET;0,39%;314,08;R$ 3,40;16,39%;;27.62
-VWRA11;FTSE All-World Index;INVESTO;0,44%;189,71;R$ 2,30;12,74%;;115.32
-WRLD11;FTSE Global All Cap Index;INVESTO;0,36%;1.484,71;R$ 12,81;11,54%;;150.96
-XBIT11;Bloomberg Bitcoin Index;XP ASSET;0,75%;36,94;R$ 0,36;;;32.26
-XINA11;Bloomberg China Large & Mid Cap Net Return Index (CNN Index);XP ASSET;0,89%;146,93;R$ 1,46;-19,29%;;6.86
-XSPI11;DEX VettaFi NEOS Boosted S&P 500 High Income Index (BDEXXSPI);BUENA VISTA CAPITAL;1,96%;9,52;R$ 0,17;;;105
+TECK11;NYSE FANG+ Index;ITAÚ ASSET;0,22%;1.146,86;R$ 13,32;2,86%;;123.89
+TECX11;ChiNext Index;BRADESCO ASSET;0,40%;41,27;R$ 0,11;-14,04%;;130.62
+TOPY11;DEX VettaFi NEOS Multiestrategia Index (BDEXTOPY);BUENA VISTA CAPITAL;3,87%;6,79;R$ 0,06;;;119.35
+USDB11;Bloomberg US Aggregate Bond Float Adjusted Index;INVESTO;0,28%;196,96;R$ 1,93;1,70%;;105.92
+USTK11;MSCI US IMI Information Technology 25/50 Index;INVESTO;0,39%;46,99;R$ 0,29;16,66%;;21.46
+UTEC11;Bloomberg US 3000 Technology Index;XP ASSET;0,39%;314,08;R$ 3,33;16,39%;;28.43
+VWRA11;FTSE All-World Index;INVESTO;0,44%;189,71;R$ 2,22;12,74%;;117.99
+WRLD11;FTSE Global All Cap Index;INVESTO;0,36%;1.484,71;R$ 12,87;11,54%;;154.46
+XBIT11;Bloomberg Bitcoin Index;XP ASSET;0,75%;36,94;R$ 0,43;;;32.34
+XINA11;Bloomberg China Large & Mid Cap Net Return Index (CNN Index);XP ASSET;0,89%;146,93;R$ 1,63;-19,29%;;6.91
+XSPI11;DEX VettaFi NEOS Boosted S&P 500 High Income Index (BDEXXSPI);BUENA VISTA CAPITAL;1,96%;9,52;R$ 0,17;;;106.14
