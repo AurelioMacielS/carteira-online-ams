@@ -48,16 +48,16 @@
  "proventos": {
   "ok": true,
   "data": "2026-12-03",
-  "registros": 22935,
+  "registros": 23050,
   "empresas": 1068,
   "sem_resposta": 0
  },
  "motor_pit": {
   "ok": true,
   "data": "2026-12-03",
-  "data_base": "2026-12-02",
-  "acoes": 338,
-  "fiis": 351,
+  "data_base": "2026-11-30",
+  "acoes": 339,
+  "fiis": 350,
   "smll": 283,
   "bdrs": 180
  }

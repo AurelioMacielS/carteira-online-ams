@@ -86,6 +86,9 @@ const arq = path.join(HDIR, "desempenho.json");
 const hist = fs.existsSync(arq) ? JSON.parse(fs.readFileSync(arq, "utf8")) : { meses: [] };
 const feitos = new Map(hist.meses.map((m) => [m.mes, m]));
 for (const [mes, cart] of Object.entries(carteiras).sort()) {
+  // só conta como resultado real a carteira montada com dados até o fim do mês anterior (senão parte do "retorno do mês" já era conhecida)
+  const base = cart.data_base || cart.data_ranking;
+  if (!base || base >= mes + "-01") { feitos.delete(mes); continue; }
   const p0 = lerPrecos(mesAnterior(mes)), p1 = lerPrecos(mes);
   if (!p0 || !p1) continue;
   const segs = {}; let soma = 0, pesoOk = 0, pesoTot = 0;

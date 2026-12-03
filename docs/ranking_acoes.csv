@@ -1,122 +1,122 @@
 ﻿papel;setor;base;nota;cot;pl;pvp;dy;roe;roic;mliq;divliq_pl;cresc5a;liq_mi;mcap_bi;fscore;altman;dle;presenca;selos;teto_bazin;margem_bazin;alertas
-POMO4;Material de Transporte;macro: Bens industriais;75,95;3,45;4,02;1;6,23;24,98;10,03;11,97;0,42;20,33;103,85;4,27;6/9;6,95;0,98;100;[object Object];12,03;248,63;
-ISAE4;Energia Elétrica;Energia Elétrica;74,9;26,61;6,35;0,78;7,39;12,35;7,98;28,2;0,71;20,55;177,29;18,72;4/9;6,64;3,32;100;[object Object];26,55;-0,24;
-CMIG4;Energia Elétrica;Energia Elétrica;72,23;11,23;5,82;1,05;5,72;17,95;9,34;12,45;0,64;11,13;207,25;32,13;4/9;5,4;2,03;100;[object Object];14,1;25,56;
-VTRU3;Diversos;Diversos;71,37;14,77;2,02;0,54;3,78;26,53;7,11;45,86;0,31;37,55;24,52;2,21;8/9;5,89;1,98;100;[object Object];3,22;-78,19;P/L < 3: lucro possivelmente não recorrente
-LEVE3;Automóveis e Motocicletas;macro: Bens industriais;71,18;31,71;6,44;3,86;9,49;59,93;24,37;12,53;0,79;17,61;25,5;4,3;7/9;6,58;0,96;100;[object Object];44,75;41,13;
-RECV3;Petróleo e Gás;Petróleo e Gás;70,5;10,37;4,77;0,69;13,15;14,43;5,83;21,4;0,35;32;25,28;3,04;6/9;6,55;1,03;100;[object Object];30,9;197,94;
-LWSA3;Tecnologia;macro: Tecnologia e telecom;69,84;3,46;7,34;0,79;8,6;10,81;5,23;17,14;-0,15;24,98;22,31;1,89;6/9;5,47;;100;[object Object];2,34;-32,4;
-GMAT3;Comércio e Distribuição;Comércio e Distribuição;69,36;4,48;5,61;0,9;0;15,96;9,01;4,52;0,1;25,39;42,01;10,29;7/9;6,55;0,38;100;[object Object];2,46;-45,07;
-RDOR3;Saúde;macro: Saúde;69;38,82;18,24;3,95;10,84;21,67;10,58;7,89;0,33;31,77;384,46;84,34;6/9;6,27;0,48;100;[object Object];31,4;-19,12;
-PASS3;Gás;macro: Utilidade pública;67,98;24,66;13,14;2,67;5,12;20,32;10,67;8,88;2,07;12,8;58,27;17,53;6/9;4,97;2,48;100;[object Object];7,02;-71,53;Dív.líq/PL > 2
-PGMN3;Comércio e Distribuição;Comércio e Distribuição;66,86;2,83;5,86;0,58;9,11;9,9;12,53;2,18;0,42;16,8;56,6;2,03;6/9;5,94;1,12;100;[object Object];4,48;58,31;
-CPFE3;Energia Elétrica;Energia Elétrica;66,79;43,94;8,57;2,12;8,49;24,7;13,59;13,08;1,13;7,5;108,17;50,63;6/9;5,14;1,99;100;[object Object];51,55;17,33;
-BMOB3;Tecnologia;macro: Tecnologia e telecom;65,67;26,45;13,31;2,21;8,18;16,62;12,72;8,21;-0,29;58,14;26,05;2,15;5/9;7,14;-1,61;100;[object Object];24,32;-8,04;
-CEAB3;Comércio (varejo);Comércio (varejo);65,53;8,26;3,69;0,62;6,31;16,83;15,18;8,23;0,05;14,34;146,32;2,45;9/9;6,37;-0,06;100;[object Object];5,02;-39,19;
-ALOS3;Exploração de Imóveis;macro: Consumo cíclico;65,17;28,44;12,93;1,12;12,33;8,65;8,89;37,3;-0,22;29,09;280,13;14,22;9/9;5,63;-1,12;100;[object Object];32,03;12,63;
-INTB3;Computadores e Equipamentos;macro: Bens industriais;65,08;16,45;8,61;1,6;7,68;18,56;8,4;13,57;-0,2;15,88;32,31;5,38;6/9;8,57;-0,36;100;[object Object];13,32;-19,03;
-JHSF3;Construção Civil;Construção Civil;64,76;10,25;3,21;0,87;8,07;27,16;12,26;48,27;0,33;24,34;60,9;6,79;8/9;6,87;0,21;100;[object Object];8,73;-14,8;
-PETR4;Petróleo e Gás;Petróleo e Gás;64,21;41,81;3,84;1,07;7,16;27,82;15,34;23,8;0,59;12,83;2754,46;538,88;7/9;4,7;1,45;100;[object Object];63,72;52,39;liquidez corrente < 1
-USIM5;Siderurgia e Metalurgia;macro: Materiais básicos;63,59;4,84;4,11;0,28;0;6,88;3,49;5,94;-0,03;10,3;93,84;5,96;6/9;8,09;;100;[object Object];1,57;-67,51;
-RANI3;Madeira e Papel;macro: Materiais básicos;63,54;7,7;12,17;1,2;5,44;9,82;5,69;8,45;0,68;10,37;10,22;1,76;6/9;6,7;1,64;100;[object Object];9,33;21,13;
-LREN3;Comércio (varejo);Comércio (varejo);62,62;9,44;6,11;0,87;9,75;14,31;10,45;9,17;-0,11;16;357,35;8,93;8/9;6,85;-0,49;100;[object Object];13,04;38,19;
-MILS3;Diversos;Diversos;62,39;16,5;7,34;1,86;4;25,36;13,17;26,71;0,58;29,41;23,69;3,76;7/9;6,63;1,43;100;[object Object];10,1;-38,8;
-MDIA3;Alimentos Processados;macro: Consumo não cíclico;62,1;15,69;8,91;0,61;6,1;6,86;3,91;5,7;-0,12;7,55;23,86;5,27;6/9;8,95;-0,44;100;[object Object];13,09;-16,54;
-SBFG3;Comércio (varejo);Comércio (varejo);62;4,43;3,24;0,32;12,25;9,8;6,1;3,72;0,89;26,3;51,69;1,02;6/9;5,42;2,27;100;[object Object];7,03;58,61;
-VULC3;Tecidos e Vestuário;Tecidos e Vestuário;61,66;10,55;6,29;1,18;6,16;18,82;12,05;14,03;0,16;24,73;35,76;3,31;4/9;9,25;0,87;100;[object Object];47,8;353,1;
-FIQE3;Telecomunicações;macro: Tecnologia e telecom;61,28;6,9;11,87;2,14;5,84;18,06;10,39;16,68;0,28;32,89;13,95;2,69;7/9;5,21;0,47;100;[object Object];4,44;-35,65;
-GGPS3;Serviços Diversos;macro: Bens industriais;60,88;11,2;9,15;1,82;2,9;19,85;10,49;5,06;0,41;28,45;111,88;8,43;5/9;6,79;1,26;100;[object Object];5,37;-52,02;
-SUZB3;Madeira e Papel;macro: Materiais básicos;60,41;51,15;7,57;1,22;2,19;16,11;4,29;15,94;1,48;10,47;495,62;62,99;8/9;5,61;3,18;100;[object Object];23,9;-53,28;
-GOAU4;Siderurgia e Metalurgia;macro: Materiais básicos;59,95;11,23;15,34;0,76;8,1;4,92;12,02;1,38;0,39;9,78;165,83;14,85;4/9;7,29;1,05;100;[object Object];17,67;57,32;
-CBAV3;Mineração;macro: Materiais básicos;59,87;11,34;6,88;1,3;0,39;18,92;7,06;11,04;0,53;10,19;53,01;7,38;7/9;5;2,37;100;[object Object];0,25;-97,84;
-VLID3;Serviços Diversos;macro: Bens industriais;59,7;15,97;5,59;0,71;3,38;12,76;8,29;11,05;0,07;1,24;6,46;1,25;4/9;7,64;0,05;100;[object Object];18,86;18,09;
-RENT3;Diversos;Diversos;59;29,41;7,57;1,18;7,24;15,57;9,03;8,96;1,23;32,3;695,19;32,49;7/9;4,66;2,4;100;[object Object];30,98;5,33;
-MOTV3;Transporte;macro: Bens industriais;58,59;16,92;5,6;1,81;5,5;32,22;8,44;30,34;1,6;13,77;336,23;34,01;6/9;5,41;3,33;100;[object Object];7,05;-58,3;
-CURY3;Construção Civil;Construção Civil;57,38;27,45;7,31;4,75;14,94;65,06;28,94;17,64;-0,18;36,37;160,41;8,46;5/9;7,06;-0,24;100;[object Object];47,36;72,53;
-GRND3;Tecidos e Vestuário;Tecidos e Vestuário;56,46;3,77;6,04;1,03;33,31;17,1;4,96;22,21;-0,03;6,38;15,08;3,4;4/9;8,39;-2,42;100;[object Object];12,05;219,75;DY > 15%: provável dividendo extraordinário
-TEND3;Construção Civil;Construção Civil;55,83;16,05;3,75;1,29;9,11;34,37;22,7;10,68;0,22;12,83;125,29;1,97;7/9;6,24;0,45;100;[object Object];11,33;-29,39;
-VBBR3;Petróleo e Gás;Petróleo e Gás;54,58;32,2;5,42;1,52;3,77;28;16,2;3,35;0,58;18,33;476,73;38,53;5/9;6,07;3,32;100;[object Object];24,81;-22,94;
-GGBR4;Siderurgia e Metalurgia;macro: Materiais básicos;54,3;25,06;18,13;0,9;3,39;4,96;5,88;3,86;0,14;9,78;333,52;49,16;5/9;8,01;1,05;100;[object Object];12,61;-49,68;
-VIVA3;Tecidos e Vestuário;Tecidos e Vestuário;54,25;16,18;7,36;1,16;4,31;15,71;11,01;16,21;0,03;23,64;102,58;3,8;5/9;9,43;0,15;100;[object Object];9,61;-40,58;
-ANIM3;Diversos;Diversos;54,07;3,04;5,19;0,43;2,56;8,26;8,69;4,87;1,61;23,12;42,71;1,07;8/9;5,31;2,79;100;[object Object];3,35;10,12;
-MDNE3;Construção Civil;Construção Civil;53,7;19,09;3,32;0,81;6,3;24,29;11,09;21,37;0,14;35,64;51,53;1,97;4/9;6,14;0,7;100;[object Object];16,91;-11,4;
-SLCE3;Agropecuária;macro: Consumo não cíclico;53,64;16,95;14,09;1,51;5,34;10,7;9,72;5,91;1,24;20,3;50,12;8,41;6/9;5,65;2,32;100;[object Object];12,98;-23,41;
-IGTI11;Exploração de Imóveis;macro: Consumo cíclico;53,29;24,42;10,28;1,82;2,76;17,75;10,49;61,01;0,33;17,05;154,34;9,79;6/9;6,55;1,77;100;[object Object];7,49;-69,32;
-PLPL3;Construção Civil;Construção Civil;52,92;4,48;3,23;0,78;11;24,01;12,83;7,82;0,32;29,5;26,84;0,91;2/9;8,43;-0,04;100;[object Object];11,13;148,42;F-Score ≤ 2: fundamentos piorando
-ALLD3;Comércio (varejo);Comércio (varejo);52,34;8,34;5,96;0,5;12,54;8,35;5,92;2,39;-0,12;3,11;14,81;0,8;6/9;7,88;0,07;100;[object Object];36,29;335,08;
-MULT3;Exploração de Imóveis;macro: Consumo cíclico;52,24;29,19;9,22;2,05;3,98;22,23;12,74;45,25;0,64;20,42;266,5;14,28;5/9;6,32;2,33;100;[object Object];17,22;-41;
-SAPR11;Água e Saneamento;macro: Utilidade pública;52,07;35,3;20,86;0,86;1,56;4,12;7,3;6,66;0,2;8,47;84,65;10,67;6/9;5,81;0,6;100;[object Object];22,92;-35,06;
-SEER3;Diversos;Diversos;51,82;12,48;20,26;1,06;3,54;5,23;15,19;3,42;0,22;12,13;15,43;1,6;7/9;5,61;0,68;100;[object Object];3,31;-73,48;
-ABEV3;Bebidas;macro: Consumo não cíclico;51,76;15,9;15,57;2,7;5,32;17,32;16,49;17,69;-0,21;8,61;656,4;245,12;7/9;7,13;-0,57;100;[object Object];14,6;-8,17;
-CPLE3;Energia Elétrica;Energia Elétrica;51,73;15,74;13,6;1,88;8,61;13,84;7,97;12,22;0,82;6,99;450,9;46,75;6/9;4,98;2,59;100;[object Object];11,89;-24,46;
-CSMG3;Água e Saneamento;macro: Utilidade pública;51,6;64,58;19,31;2,69;3,09;13,95;7,32;14,13;0,89;9,29;358,34;24,49;4/9;5,91;2,29;100;[object Object];41,01;-36,5;
-EGIE3;Energia Elétrica;Energia Elétrica;50,6;25,79;9,28;1,71;4,34;18,46;8,55;28,1;1,19;0,96;101,34;36,53;5/9;4,82;3,3;100;[object Object];31,8;23,31;
-LAVV3;Construção Civil;Construção Civil;50,59;8,98;5,04;1,14;11,4;22,61;9,67;18,02;0,38;37,41;17,31;1,75;3/9;8,99;0,83;100;[object Object];22,67;152,42;
-AZZA3;Comércio (varejo);Comércio (varejo);49,98;15;9;0,37;10,56;4,1;4,77;2,99;0,25;49,34;99,67;3,03;8/9;6,54;1,17;100;[object Object];19,96;33,04;
-WEGE3;Máquinas e Equipamentos;macro: Bens industriais;48,84;48,63;32,55;10,22;2,42;31,41;21,95;15,4;-0,13;18,49;684,37;204,04;4/9;6,98;-0,3;100;[object Object];15,36;-68,42;
-RADL3;Comércio e Distribuição;Comércio e Distribuição;48,54;16,83;22,7;3,9;2,7;17,17;17,56;2,74;0,38;17,14;262,33;29,43;5/9;5,95;0,7;100;[object Object];6,55;-61,06;
-BRAP4;Mineração;macro: Materiais básicos;48,51;16,41;20,84;0,78;14,54;3,76;1,91;;-0,06;;103,22;6,45;;;;100;[object Object];35,62;117,07;
-FRAS3;Material de Transporte;macro: Bens industriais;48,21;19,75;18,85;2,16;3,14;11,47;8,94;5,31;0,51;26,87;10,81;5,42;4/9;6,65;1,43;100;[object Object];3,45;-82,54;
-TGMA3;Transporte;macro: Bens industriais;47,95;34,03;46,57;2,17;6,49;4,65;19,01;1,83;0;17,07;20,36;2,24;4/9;9,47;0,25;100;[object Object];51,94;52,64;
-FESA4;Siderurgia e Metalurgia;macro: Materiais básicos;47,62;4,75;9,59;0,48;0;5,01;0,7;7,5;-0,14;7,55;8,18;1,61;6/9;9,33;-1,92;100;[object Object];14,48;204,86;
-MOVI3;Diversos;Diversos;47,56;6,52;5,37;0,66;11,53;12,28;9,02;3,41;4,89;29,14;184,01;2,76;7/9;2,97;3,13;100;[object Object];5,16;-20,8;Dív.líq/PL > 2 | liquidez corrente < 1
-CYRE3;Construção Civil;Construção Civil;47,56;20,92;4,7;0,78;13,05;16,6;6,8;18,89;0,43;19,77;323,91;8,98;5/9;7,84;1,96;100;[object Object];26,27;25,59;
-DIRR3;Construção Civil;Construção Civil;47,38;9,6;6,02;1,98;16,15;32,92;13,9;17,13;0,25;23,68;149;4,98;5/9;6,31;0,61;100;[object Object];19,35;101,58;DY > 15%: provável dividendo extraordinário
-KEPL3;Máquinas e Equipamentos;macro: Bens industriais;47,38;7,34;8,14;1,57;1,97;19,25;3,53;11,49;-0,02;17,29;15,77;1,27;4/9;8,29;0,07;100;[object Object];9,34;27,21;
-ALUP11;Energia Elétrica;Energia Elétrica;47,13;34,68;11,09;1,18;2,85;10,66;7,87;19,73;1,01;-6,46;61,74;11,43;6/9;5,83;2,84;100;[object Object];18,67;-46,17;receita caiu em 5 anos
-SIMH3;Holdings Diversificadas;macro: Outros;47,09;6,75;39,77;0,67;2,54;1,68;9,14;0,22;7,65;34,72;90,31;3,94;6/9;4,32;3,5;100;[object Object];1,34;-80,12;Dív.líq/PL > 2
-HYPE3;Comércio e Distribuição;Comércio e Distribuição;46,35;23,78;9,24;1,13;4,55;12,27;7,49;20,07;0,38;13,49;115,45;16,74;6/9;5,52;3,68;100;[object Object];19,08;-19,76;Dív.líq/EBITDA > 3,5
-TOTS3;Tecnologia;macro: Tecnologia e telecom;46,19;35,03;13,88;3,71;1,94;26,73;8,89;19,99;0,62;17,33;230,63;19,72;6/9;7,57;0,03;100;[object Object];9,89;-71,77;
-UGPA3;Petróleo e Gás;Petróleo e Gás;46,18;31,04;6,28;1,74;9,66;27,74;16,95;3,34;0,7;11,87;419,1;33,72;5/9;5,94;2,26;100;[object Object];24,45;-21,25;
-SOJA3;Agropecuária;macro: Consumo não cíclico;45,76;4,85;42,99;0,5;6,13;1,16;3,76;0,61;0,79;34,83;6,73;0,68;3/9;8,61;2,45;100;[object Object];7,83;61,41;
-POSI3;Computadores e Equipamentos;macro: Bens industriais;45,59;3,33;24,03;0,3;5,39;1,23;6,36;0,52;0,49;8,88;6,42;0,46;6/9;5,9;2,1;100;[object Object];4,84;45,4;
-COGN3;Diversos;Diversos;45,44;1,8;7,63;0,26;7,17;3,45;4,33;6,1;0,36;5,9;144,45;3,61;6/9;5,52;2,7;100;[object Object];1,09;-39,58;
-VAMO3;Diversos;Diversos;45,14;3,03;8,89;1,07;4,64;12,06;9,43;6,65;3,4;30,63;128,7;3,7;5/9;4,99;3,28;100;[object Object];4,05;33,51;Dív.líq/PL > 2
-FLRY3;Saúde;macro: Saúde;45,07;23,55;16,34;2,34;1,7;14,32;7,86;8,63;0,62;22,78;152,38;12,8;5/9;5,69;1,47;100;[object Object];16,17;-31,35;
-ASAI3;Comércio e Distribuição;Comércio e Distribuição;44,99;10,93;12,16;2,18;0,95;17,93;14,18;1,54;1,7;16,49;244,13;14,56;7/9;4,31;1,94;100;[object Object];1,18;-89,25;
-SAUD3;Saúde;macro: Saúde;44,99;15,77;22,03;2,35;3,21;10,65;7,91;9,78;-0,73;6,51;113,45;46,1;9/9;8,34;-0,35;100;[object Object];2,81;-82,17;
-LOGG3;Exploração de Imóveis;macro: Consumo cíclico;43,94;21,03;4,76;0,51;35,98;10,62;6,7;150,73;0,59;11,94;28,57;1,83;4/9;5,54;3,69;100;[object Object];59,77;184,19;DY > 15%: provável dividendo extraordinário | Dív.líq/EBITDA > 3,5
-TFCO4;Tecidos e Vestuário;Tecidos e Vestuário;42,5;9,89;61,19;14,66;3,39;23,96;18,64;13,48;0,21;31,38;20,77;9,31;8/9;10,01;0,58;100;[object Object];4,47;-54,76;
-AXIA3;Energia Elétrica;Energia Elétrica;42,45;49,45;7,5;1,18;0;15,74;5,57;41,74;0,4;7,26;1003,21;139,55;4/9;4,75;5,49;100;[object Object];10,5;-78,77;Dív.líq/EBITDA > 3,5
-TIMS3;Telecomunicações;macro: Tecnologia e telecom;41,84;21,96;18,79;2,07;6,7;11;11,64;13,33;-0,13;;210,51;52,19;;;;100;[object Object];22,27;1,42;liquidez corrente < 1
-UNIP6;Químicos;macro: Materiais básicos;40,55;50,4;39,22;2,82;12,85;7,18;5,38;2,73;1,15;5,86;19,67;5,63;5/9;5,85;2,21;100;[object Object];101,45;101,29;
-TAEE11;Energia Elétrica;Energia Elétrica;40,21;40,33;38,16;1,69;7,75;4,43;9,07;9,04;1,62;5,36;119,77;13,89;5/9;5,57;3,66;100;[object Object];54,92;36,18;Dív.líq/EBITDA > 3,5
-PRNR3;Serviços Diversos;macro: Bens industriais;39,88;12,65;14,83;1,5;0;10,11;8;2,61;1,32;45,21;16,17;0,72;4/9;5,02;2,64;100;[object Object];0,69;-94,55;
-ECOR3;Transporte;macro: Bens industriais;38,48;7,49;9,95;1,15;4,04;11,58;7,34;4,17;5,45;23,56;159,81;5,21;5/9;4,69;3,83;100;[object Object];4,48;-40,25;Dív.líq/PL > 2 | Dív.líq/EBITDA > 3,5
-PRIO3;Petróleo e Gás;Petróleo e Gás;38,33;62,27;8,01;1,6;0;19,95;11,23;23,53;0,6;52,26;669,1;49,32;4/9;5,16;3,27;100;[object Object];0,4;-99,35;
-ARML3;Diversos;Diversos;37,83;5,11;27,54;1,19;7,92;4,34;7,03;3,05;1,67;76,15;8,34;1,77;4/9;5,86;2,75;100;[object Object];5,56;8,88;
-ALPA4;Tecidos e Vestuário;Tecidos e Vestuário;37,8;12,3;11,85;2,19;4,4;18,49;9,69;14,25;0,1;6,29;38,95;8,36;7/9;6,4;0,79;100;[object Object];10,56;-14,12;
-EZTC3;Construção Civil;Construção Civil;37,58;10,32;6,61;0,54;2,62;8,19;2,76;32,95;0,01;9,86;79,72;2,86;5/9;9,26;0,32;100;[object Object];16,14;56,35;
-EMBJ3;Material de Transporte;macro: Bens industriais;37,51;110,39;37,9;4,34;1,11;11,45;9,45;4,57;-0,08;16,35;751,33;78,58;8/9;5,3;-0,04;100;[object Object];6,8;-93,84;
-SMFT3;Viagens e Lazer;macro: Consumo cíclico;35,82;20,43;16,58;2,05;9,44;12,39;9,56;8,8;0,79;41,96;305,84;12,5;6/9;4,65;1,17;100;[object Object];15,31;-25,05;
-VALE3;Mineração;macro: Materiais básicos;35,77;57,25;106,56;1,2;9,8;1,12;5,76;1,01;0,35;0,48;1841,92;233,14;5/9;5,23;1,25;100;[object Object];83,35;45,59;
-ENGI11;Energia Elétrica;Energia Elétrica;34,92;54,5;15,14;1,37;0,92;9,07;7,28;4,9;1,62;11,76;304,04;27,42;4/9;4,97;3,84;100;[object Object];33,9;-37,81;Dív.líq/EBITDA > 3,5
-PNVL3;Comércio e Distribuição;Comércio e Distribuição;34,23;12,53;12,59;1,39;2,25;11,07;7,23;2,44;0,83;14,35;17;1,87;7/9;5,98;2,21;100;[object Object];4,8;-61,71;
-TTEN3;Agropecuária;macro: Consumo não cíclico;33,83;11,49;9,74;1,1;1,59;11,32;4,36;3,08;0,53;39,47;32,69;5,75;2/9;5,48;2,89;100;[object Object];2,73;-76,28;F-Score ≤ 2: fundamentos piorando
-YDUQ3;Diversos;Diversos;33,24;10,92;20,9;0,91;5,21;4,38;6,65;2,38;1,33;7,46;62,71;2,78;6/9;5,2;2,49;100;[object Object];7,85;-28,09;
-VIVT3;Telecomunicações;macro: Tecnologia e telecom;33,06;35,19;15,69;1,68;7;10,74;8,5;11,4;0,21;6,68;248,66;112,45;7/9;5,21;0,53;100;[object Object];31,53;-10,39;liquidez corrente < 1
-MYPK3;Automóveis e Motocicletas;macro: Bens industriais;32,96;10,59;39,35;0,39;0;1;6,54;0,26;0,92;11,89;14,47;1,59;7/9;5,66;2,7;100;[object Object];6,15;-41,96;
-DESK3;Telecomunicações;macro: Tecnologia e telecom;31,86;20,12;29,91;1,67;0,92;5,59;8,73;6,07;0,96;48,79;11,94;2,34;3/9;5,24;1,85;100;[object Object];1,47;-92,69;
-OPCT3;Petróleo e Gás;Petróleo e Gás;30,95;8,96;30,12;1,08;1,08;3,58;2,55;5,54;1,29;27,13;24,23;4,24;7/9;5,85;2,1;100;[object Object];0,54;-93,97;
-AUAU3;Comércio (varejo);Comércio (varejo);29,83;4,58;17,84;1,21;0,66;6,77;9,47;3,69;-0,13;;25,16;3,93;6/9;5,83;-0,96;100;[object Object];0,17;-96,33;
-EVEN3;Construção Civil;Construção Civil;29,25;3,33;5,15;0,34;4,54;6,6;2,31;10,21;0,38;2,82;7,5;0,66;6/9;8,24;2,01;100;[object Object];11,51;245,5;
-ORVR3;Água e Saneamento;macro: Utilidade pública;28,93;19,67;195,27;2,21;0;1,13;3,14;2,4;0,55;21,79;83,07;10,8;6/9;4,96;2,59;100;[object Object];;;
-RAIL3;Transporte;macro: Bens industriais;28,55;17,35;25,83;2,16;0,62;8,38;8,59;8,59;1,26;14,73;302,81;32,21;4/9;4,62;2,37;100;[object Object];5,62;-67,62;
-ENEV3;Energia Elétrica;Energia Elétrica;28,22;29,08;57,64;2,7;0;4,68;5,18;5,31;0,84;41,53;427,23;55,84;6/9;4,45;2,61;100;[object Object];;;
-KLBN11;Madeira e Papel;macro: Materiais básicos;27,62;16,01;43,41;1,98;1,42;4,57;3,9;2,17;2,58;11,61;129,75;19,59;5/9;5,12;2,73;100;[object Object];14,11;-11,88;Dív.líq/PL > 2
-EQTL3;Energia Elétrica;Energia Elétrica;18,48;37,65;37,84;1,75;0,35;4,64;6,23;2,29;2,03;23,82;749,25;47,19;5/9;4,7;4,04;100;[object Object];15,68;-58,35;Dív.líq/PL > 2 | Dív.líq/EBITDA > 3,5
-BRSR6;Bancos;Bancos;80,56;12,91;3,71;0,44;11,91;11,95;;;;24,08;33,83;5,28;;;;100;[object Object];18,49;43,25;
-PINE4;Bancos;Bancos;78,33;11,67;4,35;1,58;6,88;36,42;;;;31,37;18,61;2,98;;;;100;[object Object];11,4;-2,34;
-WIZC3;Previdência e Seguros;macro: Financeiro;76,25;6,8;5,52;1,37;9,25;24,79;;;;11,49;9,56;1,09;;;;100;[object Object];6,25;-8,06;
-BBSE3;Previdência e Seguros;macro: Financeiro;72,5;36,65;7,74;5,28;12,52;68,17;;;;;336,71;71,15;;;;100;[object Object];63,91;74,39;
-BMGB4;Bancos;Bancos;64,44;5,06;5,13;0,63;10,81;12,25;;;;16,75;12,67;3,24;;;;100;[object Object];8,63;70,47;
-BBDC4;Bancos;Bancos;63,33;14,92;6,03;0,8;10,82;13,3;;;;22,38;1295,02;157,72;;;;100;[object Object];24,82;66,35;
-ABCB4;Bancos;Bancos;62,22;24,78;6,17;0,85;10,9;13,79;;;;28,96;22,9;6,4;;;;100;[object Object];34,29;38,37;
-PSSA3;Previdência e Seguros;macro: Financeiro;46,25;43,9;7,54;1,67;6,83;22,09;;;;17,03;145,75;27,84;;;;100;[object Object];39,6;-9,79;
-ITSA4;Bancos;Bancos;42,78;13,63;8,08;1,56;8,4;19,3;;;;7,01;541,29;152,76;;;;100;[object Object];15,72;15,36;
-CXSE3;Previdência e Seguros;macro: Financeiro;42,5;19,51;12,83;4,18;7,08;32,56;;;;;201,67;58,53;;;;100;[object Object];20,69;6,05;
-BRBI11;Bancos;Bancos;38,33;10,58;7,89;1,34;4,54;16,95;;;;-23,54;13,29;1,11;;;;100;[object Object];23,83;125,27;receita caiu em 5 anos
-SANB11;Bancos;Bancos;30;27,7;7,96;0,8;7,84;10;;;;20,95;163,27;103,7;;;;100;[object Object];31,44;13,49;
-ITUB4;Bancos;Bancos;28,89;41,34;9,37;1,9;7,66;20,32;;;;17,38;1612,4;455,65;;;;100;[object Object];46,23;11,82;
-B3SA3;Serviços Financeiros;macro: Financeiro;12,5;16,31;14,21;4,3;4,16;30,24;;;;3,58;1201,98;81,16;;;;100;[object Object];7,55;-53,72;
-BBAS3;Bancos;Bancos;6,11;16,32;8,46;0,49;3,51;5,74;;;;26,49;1199,44;93,17;;;;100;[object Object];29,67;81,8;
+GMAT3;Comércio e Distribuição;Comércio e Distribuição;77;4,59;5,75;0,92;0;15,96;9,01;4,52;0,1;25,39;42,03;10,54;7/9;6,55;0,38;100;[object Object];2,46;-46,38;
+POMO4;Material de Transporte;macro: Bens industriais;76,79;3,74;4,35;1,09;5,75;24,98;10,03;11,97;0,42;20,33;103,99;4,63;6/9;6,95;0,98;100;[object Object];12,03;221,6;
+ISAE4;Energia Elétrica;Energia Elétrica;76,17;27,21;6,5;0,8;7,23;12,35;7,98;28,2;0,71;20,55;180,86;19,14;4/9;6,64;3,32;100;[object Object];26,55;-2,44;
+CMIG4;Energia Elétrica;Energia Elétrica;72,23;11,47;5,95;1,07;5,6;17,95;9,34;12,45;0,64;11,13;211,02;32,81;4/9;5,4;2,03;100;[object Object];14,1;22,93;
+RECV3;Petróleo e Gás;Petróleo e Gás;70,5;10,43;4,8;0,69;13,08;14,43;5,83;21,4;0,35;32;25,5;3,06;6/9;6,55;1,03;100;[object Object];30,9;196,23;
+LEVE3;Automóveis e Motocicletas;macro: Bens industriais;70,33;33;6,7;4,02;9,12;59,93;24,37;12,53;0,79;17,61;24,06;4,47;7/9;6,58;0,96;100;[object Object];44,75;35,62;
+MILS3;Diversos;Diversos;69,46;16,46;7,32;1,86;4,01;25,36;13,17;26,71;0,58;29,41;23,9;3,75;7/9;6,63;1,43;100;[object Object];10,1;-38,65;
+VTRU3;Diversos;Diversos;68,55;15,41;2,11;0,56;3,62;26,53;7,11;45,86;0,31;37,55;24,81;2,3;8/9;5,89;1,98;100;[object Object];3,22;-79,09;P/L < 3: lucro possivelmente não recorrente
+CPFE3;Energia Elétrica;Energia Elétrica;68,06;44,55;8,69;2,15;8,38;24,7;13,59;13,08;1,13;7,5;108,12;51,33;6/9;5,14;1,99;100;[object Object];51,55;15,72;
+PASS3;Gás;macro: Utilidade pública;67,98;24,53;13,07;2,66;5,15;20,32;10,67;8,88;2,07;12,8;55,86;17,44;6/9;4,97;2,48;100;[object Object];7,02;-71,38;Dív.líq/PL > 2
+BMOB3;Tecnologia;macro: Tecnologia e telecom;67,79;27,35;13,76;2,29;7,91;16,62;12,72;8,21;-0,29;58,14;25,94;2,22;5/9;7,14;-1,61;100;[object Object];24,32;-11,07;
+PGMN3;Comércio e Distribuição;Comércio e Distribuição;66,86;2,96;6,13;0,61;8,71;9,9;12,53;2,18;0,42;16,8;56,75;2,12;6/9;5,94;1,12;100;[object Object];4,48;51,36;
+PETR4;Petróleo e Gás;Petróleo e Gás;66,75;41,83;3,84;1,07;7,15;27,82;15,34;23,8;0,59;12,83;2763,7;539,14;7/9;4,7;1,45;100;[object Object];63,72;52,32;liquidez corrente < 1
+JHSF3;Construção Civil;Construção Civil;66,18;10,93;3,42;0,93;7,57;27,16;12,26;48,27;0,33;24,34;61,2;7,24;8/9;6,87;0,21;100;[object Object];8,73;-20,1;
+CEAB3;Comércio (varejo);Comércio (varejo);65,53;9,17;4,09;0,69;5,69;16,83;15,18;8,23;0,05;14,34;148,95;2,71;9/9;6,37;-0,06;100;[object Object];5,02;-45,23;
+FIQE3;Telecomunicações;macro: Tecnologia e telecom;65,52;6,89;11,85;2,14;5,84;18,06;10,39;16,68;0,28;32,89;13,89;2,68;7/9;5,21;0,47;100;[object Object];4,44;-35,55;
+LREN3;Comércio (varejo);Comércio (varejo);65,16;10,28;6,65;0,95;8,95;14,31;10,45;9,17;-0,11;16;362,67;9,72;8/9;6,85;-0,49;100;[object Object];13,04;26,9;
+VULC3;Tecidos e Vestuário;Tecidos e Vestuário;64,84;11,42;6,81;1,28;5,69;18,82;12,05;14,03;0,16;24,73;36,17;3,59;4/9;9,25;0,87;100;[object Object];47,8;318,58;
+USIM5;Siderurgia e Metalurgia;macro: Materiais básicos;63,59;5,21;4,43;0,3;0;6,88;3,49;5,94;-0,03;10,3;94,89;6,41;6/9;8,09;;100;[object Object];1,57;-69,82;
+RANI3;Madeira e Papel;macro: Materiais básicos;62,59;8,11;12,82;1,26;5,16;9,82;5,69;8,45;0,68;10,37;10,4;1,86;6/9;6,7;1,64;100;[object Object];9,33;15,01;
+LWSA3;Tecnologia;macro: Tecnologia e telecom;61,36;3,5;7,42;0,8;8,5;10,81;5,23;17,14;-0,15;24,98;22,69;1,91;6/9;5,47;;100;[object Object];2,34;-33,18;
+ABEV3;Bebidas;macro: Consumo não cíclico;61,3;16,02;15,68;2,72;5,28;17,32;16,49;17,69;-0,21;8,61;656,68;246,97;7/9;7,13;-0,57;100;[object Object];14,6;-8,86;
+ALOS3;Exploração de Imóveis;macro: Consumo cíclico;61,21;29,63;13,47;1,17;11,83;8,65;8,89;37,3;-0,22;29,09;282,47;14,82;9/9;5,63;-1,12;100;[object Object];32,03;8,1;
+GOAU4;Siderurgia e Metalurgia;macro: Materiais básicos;60,28;11,97;16,35;0,81;7,6;4,92;12,02;1,38;0,39;9,78;164,56;15,83;4/9;7,29;1,05;100;[object Object];17,67;47,59;
+INTB3;Computadores e Equipamentos;macro: Bens industriais;59,99;16,93;8,87;1,65;7,46;18,56;8,4;13,57;-0,2;15,88;30,75;5,54;6/9;8,57;-0,36;100;[object Object];13,32;-21,32;
+ANIM3;Diversos;Diversos;59,73;3,2;5,47;0,45;2,43;8,26;8,69;4,87;1,61;23,12;42,8;1,13;8/9;5,31;2,79;100;[object Object];3,35;4,62;
+GGPS3;Serviços Diversos;macro: Bens industriais;59,4;12,27;10,02;1,99;2,65;19,85;10,49;5,06;0,41;28,45;112,99;9,23;5/9;6,79;1,26;100;[object Object];5,37;-56,2;
+VLID3;Serviços Diversos;macro: Bens industriais;58,85;16,45;5,76;0,74;3,28;12,76;8,29;11,05;0,07;1,24;6,44;1,29;4/9;7,64;0,05;100;[object Object];18,86;14,65;
+CBAV3;Mineração;macro: Materiais básicos;57,96;11,4;6,91;1,31;0,39;18,92;7,06;11,04;0,53;10,19;52,9;7,42;7/9;5;2,37;100;[object Object];0,25;-97,85;
+SUZB3;Madeira e Papel;macro: Materiais básicos;57,87;53,06;7,85;1,27;2,11;16,11;4,29;15,94;1,48;10,47;501,92;65,35;8/9;5,61;3,18;100;[object Object];23,9;-54,96;
+MOTV3;Transporte;macro: Bens industriais;57,74;17,74;5,87;1,89;5,25;32,22;8,44;30,34;1,6;13,77;338,41;35,66;6/9;5,41;3,33;100;[object Object];7,05;-60,23;
+CURY3;Construção Civil;Construção Civil;57,38;28,86;7,68;5;14,21;65,06;28,94;17,64;-0,18;36,37;162,96;8,89;5/9;7,06;-0,24;100;[object Object];47,36;64,1;
+VBBR3;Petróleo e Gás;Petróleo e Gás;57,12;34,31;5,78;1,62;3,54;28;16,2;3,35;0,58;18,33;490,2;41,05;5/9;6,07;3,32;100;[object Object];24,81;-27,68;
+SAPR11;Água e Saneamento;macro: Utilidade pública;56,31;35,58;21,03;0,87;1,55;4,12;7,3;6,66;0,2;8,47;85,35;10,75;6/9;5,81;0,6;100;[object Object];22,92;-35,58;
+RDOR3;Saúde;macro: Saúde;56,27;39,93;18,76;4,06;10,54;21,67;10,58;7,89;0,33;31,77;387,92;86,75;6/9;6,27;0,48;100;[object Object];31,4;-21,37;
+SLCE3;Agropecuária;macro: Consumo não cíclico;56;16,78;13,95;1,49;5,4;10,7;9,72;5,91;1,24;20,3;49,97;8,32;6/9;5,65;2,32;100;[object Object];12,98;-22,64;
+LAVV3;Construção Civil;Construção Civil;55,88;9,06;5,08;1,15;11,3;22,61;9,67;18,02;0,38;37,41;17,28;1,77;3/9;8,99;0,83;100;[object Object];22,67;150,19;
+SBFG3;Comércio (varejo);Comércio (varejo);55,63;5,1;3,73;0,37;10,64;9,8;6,1;3,72;0,89;26,3;52,67;1,18;6/9;5,42;2,27;100;[object Object];7,03;37,77;
+RENT3;Diversos;Diversos;55,49;34,87;8,98;1,4;6,11;15,57;9,03;8,96;1,23;32,3;701,39;38,52;7/9;4,66;2,4;100;[object Object];30,98;-11,16;
+KEPL3;Máquinas e Equipamentos;macro: Bens industriais;54,17;7,64;8,47;1,63;1,89;19,25;3,53;11,49;-0,02;17,29;15,8;1,32;4/9;8,29;0,07;100;[object Object];9,34;22,21;
+MDNE3;Construção Civil;Construção Civil;53,7;20,33;3,54;0,86;5,92;24,29;11,09;21,37;0,14;35,64;52,51;2,1;4/9;6,14;0,7;100;[object Object];16,91;-16,81;
+ALLD3;Comércio (varejo);Comércio (varejo);53,62;7,61;5,44;0,45;13,75;8,35;5,92;2,39;-0,12;3,11;13,77;0,73;6/9;7,88;0,07;100;[object Object];36,29;376,82;
+MDIA3;Alimentos Processados;macro: Consumo não cíclico;53,38;16,22;9,21;0,63;5,9;6,86;3,91;5,7;-0,12;7,55;23,87;5,44;6/9;8,95;-0,44;100;[object Object];13,09;-19,27;
+FESA4;Siderurgia e Metalurgia;macro: Materiais básicos;53,35;5,13;10,35;0,52;0;5,01;0,7;7,5;-0,14;7,55;7,97;1,74;6/9;9,33;-1,92;100;[object Object];8,85;72,58;
+IGTI11;Exploração de Imóveis;macro: Consumo cíclico;53,29;25,13;10,58;1,88;2,69;17,75;10,49;61,01;0,33;17,05;156,37;10,08;6/9;6,55;1,77;100;[object Object];7,49;-70,19;
+GRND3;Tecidos e Vestuário;Tecidos e Vestuário;53,27;4,18;6,7;1,15;30,04;17,1;4,96;22,21;-0,03;6,38;14,75;3,77;4/9;8,39;-2,42;100;[object Object];12,05;188,39;DY > 15%: provável dividendo extraordinário
+SEER3;Diversos;Diversos;53,23;13;21,1;1,1;3,4;5,23;15,19;3,42;0,22;12,13;15,45;1,66;7/9;5,61;0,68;100;[object Object];3,31;-74,54;
+EGIE3;Energia Elétrica;Energia Elétrica;53,15;27,05;9,73;1,8;4,14;18,46;8,55;28,1;1,19;0,96;101,71;38,31;5/9;4,82;3,3;100;[object Object];31,8;17,56;
+FLRY3;Saúde;macro: Saúde;53,07;24,08;16,7;2,39;4,86;14,32;7,86;8,63;0,62;22,78;153,19;13,09;5/9;5,69;1,47;100;[object Object];16,17;-32,86;
+MULT3;Exploração de Imóveis;macro: Consumo cíclico;53,06;30,87;9,75;2,17;3,76;22,23;12,74;45,25;0,64;20,42;269,57;15,1;5/9;6,32;2,33;100;[object Object];17,22;-44,22;
+AZZA3;Comércio (varejo);Comércio (varejo);52,52;16,79;10,07;0,41;9,44;4,1;4,77;2,99;0,25;49,34;102,98;3,39;8/9;6,54;1,17;100;[object Object];19,96;18,86;
+GGBR4;Siderurgia e Metalurgia;macro: Materiais básicos;51,75;26,29;19,02;0,94;3,23;4,96;5,88;3,86;0,14;9,78;333,78;51,57;5/9;8,01;1,05;100;[object Object];12,61;-52,03;
+TGMA3;Transporte;macro: Bens industriais;51,54;34,17;46,76;2,17;10,92;4,65;19,01;1,83;0;17,07;21,09;2,25;4/9;9,47;0,25;100;[object Object];51,94;52,02;
+VIVA3;Tecidos e Vestuário;Tecidos e Vestuário;51,06;17,79;8,09;1,27;3,92;15,71;11,01;16,21;0,03;23,64;102,07;4,18;5/9;9,43;0,15;100;[object Object];9,61;-45,95;
+TEND3;Construção Civil;Construção Civil;50,18;18,21;4,26;1,46;8,03;34,37;22,7;10,68;0,22;12,83;127,64;2,23;7/9;6,24;0,45;100;[object Object];11,33;-37,76;
+PLPL3;Construção Civil;Construção Civil;50,1;4,88;3,52;0,84;10,1;24,01;12,83;7,82;0,32;29,5;27,58;0,99;2/9;8,43;-0,04;100;[object Object];11,13;128,06;F-Score ≤ 2: fundamentos piorando
+BRAP4;Mineração;macro: Materiais básicos;50,09;16,66;21,15;0,8;14,32;3,76;1,91;;-0,06;;104,39;6,55;;;;100;[object Object];35,62;113,81;
+SAUD3;Saúde;macro: Saúde;49,71;15,77;22,03;2,35;3,21;10,65;7,91;9,78;-0,73;6,51;114,55;46,1;9/9;8,34;-0,35;100;[object Object];2,81;-82,17;
+WEGE3;Máquinas e Equipamentos;macro: Bens industriais;47,99;50,43;33,75;10,6;2,34;31,41;21,95;15,4;-0,13;18,49;690,5;211,6;4/9;6,98;-0,3;100;[object Object];15,36;-69,55;
+LOGG3;Exploração de Imóveis;macro: Consumo cíclico;47,89;22,26;5,04;0,54;33,99;10,62;6,7;150,73;0,59;11,94;28,84;1,94;4/9;5,54;3,69;100;[object Object];59,77;168,49;DY > 15%: provável dividendo extraordinário | Dív.líq/EBITDA > 3,5
+CSMG3;Água e Saneamento;macro: Utilidade pública;47,35;64,29;19,23;2,68;3,1;13,95;7,32;14,13;0,89;9,29;359,95;24,38;4/9;5,91;2,29;100;[object Object];41,01;-36,22;
+SIMH3;Holdings Diversificadas;macro: Outros;47,09;8,12;47,85;0,8;2,11;1,68;9,14;0,22;7,65;34,72;92,5;4,74;6/9;4,32;3,5;100;[object Object];1,34;-83,47;Dív.líq/PL > 2
+ALUP11;Energia Elétrica;Energia Elétrica;46,8;34,89;11,16;1,19;2,84;10,66;7,87;19,73;1,01;-6,46;59,64;11,5;6/9;5,83;2,84;100;[object Object];18,67;-46,5;receita caiu em 5 anos
+POSI3;Computadores e Equipamentos;macro: Bens industriais;46,44;3,5;25,26;0,31;5,13;1,23;6,36;0,52;0,49;8,88;6,46;0,48;6/9;5,9;2,1;100;[object Object];4,84;38,34;
+HYPE3;Comércio e Distribuição;Comércio e Distribuição;46,35;25,13;9,76;1,2;4,3;12,27;7,49;20,07;0,38;13,49;116,87;17,69;6/9;5,52;3,68;100;[object Object];19,08;-24,07;Dív.líq/EBITDA > 3,5
+TOTS3;Tecnologia;macro: Tecnologia e telecom;46,19;37,55;14,88;3,98;1,81;26,73;8,89;19,99;0,62;17,33;237;21,14;6/9;7,57;0,03;100;[object Object];9,89;-73,66;
+TIMS3;Telecomunicações;macro: Tecnologia e telecom;46,08;22,61;19,35;2,13;6,51;11;11,64;13,33;-0,13;;209,18;53,74;;;;100;[object Object];22,27;-1,5;liquidez corrente < 1
+TFCO4;Tecidos e Vestuário;Tecidos e Vestuário;45,68;10,34;63,97;15,33;3,25;23,96;18,64;13,48;0,21;31,38;20,86;9,73;8/9;10,01;0,58;100;[object Object];4,47;-56,73;
+VAMO3;Diversos;Diversos;45,5;3,42;10,04;1,21;4,11;12,06;9,43;6,65;3,4;30,63;139,49;4,18;5/9;4,99;3,28;100;[object Object];4,05;18,29;Dív.líq/PL > 2
+EZTC3;Construção Civil;Construção Civil;44,65;11,3;7,24;0,59;2,39;8,19;2,76;32,95;0,01;9,86;78,31;3,13;5/9;9,26;0,32;100;[object Object];16,14;42,79;
+DIRR3;Construção Civil;Construção Civil;44,55;10,17;6,38;2,1;15,24;32,92;13,9;17,13;0,25;23,68;151,17;5,28;5/9;6,31;0,61;100;[object Object];19,35;90,28;DY > 15%: provável dividendo extraordinário
+CPLE3;Energia Elétrica;Energia Elétrica;44,1;16,52;14,28;1,98;8,21;13,84;7,97;12,22;0,82;6,99;443,03;49,07;6/9;4,98;2,59;100;[object Object];11,89;-28,02;
+RADL3;Comércio e Distribuição;Comércio e Distribuição;43,45;17,57;23,69;4,07;2,58;17,17;17,56;2,74;0,38;17,14;269,07;30,72;5/9;5,95;0,7;100;[object Object];6,55;-62,7;
+SOJA3;Agropecuária;macro: Consumo não cíclico;42,58;5,22;46,26;0,54;5,7;1,16;3,76;0,61;0,79;34,83;6,66;0,74;3/9;8,61;2,45;100;[object Object];7,83;49,97;
+COGN3;Diversos;Diversos;42,25;1,99;8,43;0,29;6,48;3,45;4,33;6,1;0,36;5,9;143,42;3,99;6/9;5,52;2,7;100;[object Object];1,09;-45,35;
+FRAS3;Material de Transporte;macro: Bens industriais;41,64;19,96;19,06;2,19;3,11;11,47;8,94;5,31;0,51;26,87;10,69;5,48;4/9;6,65;1,43;100;[object Object];3,45;-82,72;
+AXIA3;Energia Elétrica;Energia Elétrica;41,51;50,97;7,73;1,22;0;15,74;5,57;41,74;0,4;7,26;1047,68;143,84;4/9;4,75;5,49;100;[object Object];10,5;-79,4;Dív.líq/EBITDA > 3,5
+TAEE11;Energia Elétrica;Energia Elétrica;41,48;41,53;39,3;1,74;7,52;4,43;9,07;9,04;1,62;5,36;119,9;14,31;5/9;5,57;3,66;100;[object Object];54,92;32,25;Dív.líq/EBITDA > 3,5
+ARML3;Diversos;Diversos;41,35;5,11;27,54;1,19;7,92;4,34;7,03;3,05;1,67;76,15;8,35;1,77;4/9;5,86;2,75;100;[object Object];5,56;8,88;
+UGPA3;Petróleo e Gás;Petróleo e Gás;41,09;32,68;6,61;1,83;9,18;27,74;16,95;3,34;0,7;11,87;425,31;35,5;5/9;5,94;2,26;100;[object Object];24,45;-25,2;
+ASAI3;Comércio e Distribuição;Comércio e Distribuição;40,56;11,37;12,65;2,27;0,92;17,93;14,18;1,54;1,7;16,49;247,56;15,15;7/9;4,31;1,94;100;[object Object];1,18;-89,66;
+MYPK3;Automóveis e Motocicletas;macro: Bens industriais;40,17;10,97;40,76;0,41;0;1;6,54;0,26;0,92;11,89;13,88;1,64;7/9;5,66;2,7;100;[object Object];6,15;-43,97;
+UNIP6;Químicos;macro: Materiais básicos;39,91;51,5;40,08;2,88;12,58;7,18;5,38;2,73;1,15;5,86;19,31;5,75;5/9;5,85;2,21;100;[object Object];101,45;97;
+PRNR3;Serviços Diversos;macro: Bens industriais;39,68;13,26;15,55;1,57;0;10,11;8;2,61;1,32;45,21;16,46;0,76;4/9;5,02;2,64;100;[object Object];0,69;-94,8;
+PRIO3;Petróleo e Gás;Petróleo e Gás;39,61;63,05;8,11;1,62;0;19,95;11,23;23,53;0,6;52,26;667,09;49,94;4/9;5,16;3,27;100;[object Object];0,4;-99,36;
+ALPA4;Tecidos e Vestuário;Tecidos e Vestuário;37,8;13,48;12,98;2,4;4,01;18,49;9,69;14,25;0,1;6,29;39,85;9,16;7/9;6,4;0,79;100;[object Object];10,56;-21,64;
+EVEN3;Construção Civil;Construção Civil;37,74;3,57;5,52;0,36;4,23;6,6;2,31;10,21;0,38;2,82;7,6;0,71;6/9;8,24;2,01;100;[object Object];11,51;222,27;
+EMBJ3;Material de Transporte;macro: Bens industriais;37,51;107,02;36,75;4,21;1,14;11,45;9,45;4,57;-0,08;16,35;758,67;76,18;8/9;5,3;-0,04;100;[object Object];6,8;-93,65;
+ENGI11;Energia Elétrica;Energia Elétrica;37,46;56;15,56;1,41;0,89;9,07;7,28;4,9;1,62;11,76;307,53;28,17;4/9;4,97;3,84;100;[object Object];33,9;-39,47;Dív.líq/EBITDA > 3,5
+CYRE3;Construção Civil;Construção Civil;36,61;22,99;5,16;0,86;11,87;16,6;6,8;18,89;0,43;19,77;329,97;9,87;5/9;7,84;1,96;100;[object Object];26,27;14,28;
+ECOR3;Transporte;macro: Bens industriais;36,56;8,24;10,95;1,27;3,67;11,58;7,34;4,17;5,45;23,56;162,48;5,73;5/9;4,69;3,83;100;[object Object];4,48;-45,69;Dív.líq/PL > 2 | Dív.líq/EBITDA > 3,5
+MOVI3;Diversos;Diversos;36,25;8,06;6,64;0,82;9,33;12,28;9,02;3,41;4,89;29,14;197,58;3,42;7/9;2,97;3,13;100;[object Object];5,16;-35,93;Dív.líq/PL > 2 | liquidez corrente < 1
+PNVL3;Comércio e Distribuição;Comércio e Distribuição;36,11;12,47;12,53;1,39;2,26;11,07;7,23;2,44;0,83;14,35;16,97;1,86;7/9;5,98;2,21;100;[object Object];4,8;-61,53;
+YDUQ3;Diversos;Diversos;36,06;11,41;21,84;0,96;4,99;4,38;6,65;2,38;1,33;7,46;63,19;2,9;6/9;5,2;2,49;100;[object Object];7,85;-31,18;
+VALE3;Mineração;macro: Materiais básicos;35,44;57,6;107,21;1,2;9,74;1,12;5,76;1,01;0,35;0,48;1897,09;234,57;5/9;5,23;1,25;100;[object Object];83,35;44,7;
+SMFT3;Viagens e Lazer;macro: Consumo cíclico;34,99;21,36;17,33;2,15;4,86;12,39;9,56;8,8;0,79;41,96;303,79;13,07;6/9;4,65;1,17;100;[object Object];10,37;-51,47;
+TTEN3;Agropecuária;macro: Consumo não cíclico;33,83;11,78;9,99;1,13;1,55;11,32;4,36;3,08;0,53;39,47;32,94;5,89;2/9;5,48;2,89;100;[object Object];2,73;-76,87;F-Score ≤ 2: fundamentos piorando
+DESK3;Telecomunicações;macro: Tecnologia e telecom;31,86;20,13;29,93;1,67;0,92;5,59;8,73;6,07;0,96;48,79;12,58;2,34;3/9;5,24;1,85;100;[object Object];1,47;-92,69;
+VIVT3;Telecomunicações;macro: Tecnologia e telecom;30,94;35,39;15,78;1,69;6,96;10,74;8,5;11,4;0,21;6,68;246,9;113,09;7/9;5,21;0,53;100;[object Object];31,53;-10,9;liquidez corrente < 1
+AUAU3;Comércio (varejo);Comércio (varejo);29,83;4,67;18,19;1,23;0,65;6,77;9,47;3,69;-0,13;;25,43;4,01;6/9;5,83;-0,96;100;[object Object];0,17;-96,4;
+OPCT3;Petróleo e Gás;Petróleo e Gás;29,68;8,89;29,88;1,07;1,09;3,58;2,55;5,54;1,29;27,13;23,52;4,21;7/9;5,85;2,1;100;[object Object];0,54;-93,93;
+ORVR3;Água e Saneamento;macro: Utilidade pública;28,93;19,63;194,88;2,21;0;1,13;3,14;2,4;0,55;21,79;83,97;10,78;6/9;4,96;2,59;100;[object Object];;;
+KLBN11;Madeira e Papel;macro: Materiais básicos;28,89;16,76;45,44;2,07;1,36;4,57;3,9;2,17;2,58;11,61;130,73;20,5;5/9;5,12;2,73;100;[object Object];14,11;-15,82;Dív.líq/PL > 2
+ENEV3;Energia Elétrica;Energia Elétrica;28,22;29,92;59,31;2,77;0;4,68;5,18;5,31;0,84;41,53;428,53;57,46;6/9;4,45;2,61;100;[object Object];;;
+RAIL3;Transporte;macro: Bens industriais;27,92;17,97;26,75;2,24;0,6;8,38;8,59;8,59;1,26;14,73;302,9;33,36;4/9;4,62;2,37;100;[object Object];5,62;-68,74;
+EQTL3;Energia Elétrica;Energia Elétrica;18,48;38,85;39,05;1,81;0,34;4,64;6,23;2,29;2,03;23,82;758,32;48,69;5/9;4,7;4,04;100;[object Object];15,68;-59,64;Dív.líq/PL > 2 | Dív.líq/EBITDA > 3,5
+PINE4;Bancos;Bancos;78,33;11,72;4,37;1,59;6,85;36,42;;;;31,37;18,8;2,99;;;;100;[object Object];11,4;-2,76;
+BBSE3;Previdência e Seguros;macro: Financeiro;72,5;38,16;8,06;5,5;12,03;68,17;;;;;329,63;74,08;;;;100;[object Object];63,91;67,49;
+BMGB4;Bancos;Bancos;71,11;5,23;5,31;0,65;10,46;12,25;;;;16,75;13,22;3,35;;;;100;[object Object];8,63;64,92;
+BRSR6;Bancos;Bancos;69,44;13,63;3,92;0,47;11,28;11,95;;;;24,08;34,55;5,57;;;;100;[object Object];18,49;35,69;
+WIZC3;Previdência e Seguros;macro: Financeiro;66,25;6,27;5,09;1,26;10,03;24,79;;;;11,49;7,81;1;;;;100;[object Object];6,25;-0,29;
+ABCB4;Bancos;Bancos;66,11;25,62;6,38;0,88;10,54;13,79;;;;28,96;22,58;6,62;;;;100;[object Object];34,29;33,84;
+BBDC4;Bancos;Bancos;59,44;16,05;6,49;0,86;10,06;13,3;;;;22,38;1350,36;169,66;;;;100;[object Object];24,82;54,64;
+PSSA3;Previdência e Seguros;macro: Financeiro;51,25;45,5;7,82;1,73;6,59;22,09;;;;17,03;144,14;28,86;;;;100;[object Object];39,6;-12,96;
+ITSA4;Bancos;Bancos;51,11;14,45;8,56;1,65;7,92;19,3;;;;7,01;552,29;161,95;;;;100;[object Object];15,72;8,81;
+CXSE3;Previdência e Seguros;macro: Financeiro;47,5;20,58;13,53;4,41;6,72;32,56;;;;;198,92;61,74;;;;100;[object Object];20,69;0,54;
+SANB11;Bancos;Bancos;29,44;27,5;7,9;0,79;7,9;10;;;;20,95;164,99;102,96;;;;100;[object Object];31,44;14,32;
+ITUB4;Bancos;Bancos;28,89;43,82;9,94;2,02;7,23;20,32;;;;17,38;1677,76;482,99;;;;100;[object Object];46,23;5,5;
+BRBI11;Bancos;Bancos;28,89;11,65;8,68;1,47;4,12;16,95;;;;-23,54;13,26;1,22;;;;100;[object Object];23,83;104,58;receita caiu em 5 anos
+B3SA3;Serviços Financeiros;macro: Financeiro;12,5;17,25;15,03;4,55;3,94;30,24;;;;3,58;1199,71;85,84;;;;100;[object Object];7,55;-56,24;
+BBAS3;Bancos;Bancos;12,22;16,68;8,64;0,5;4,14;5,74;;;;26,49;1208,47;95,23;;;;100;[object Object];25,22;51,2;

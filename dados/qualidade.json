@@ -3,23 +3,23 @@
  "ok": true,
  "criticos": [],
  "avisos": [
-  "acoes: 1 valor(es) de pvp fora de [0.02, 60] (ex.: AZUL3=-0.698615)",
-  "acoes: 1 valor(es) de dy fora de [0, 60] (ex.: HBRE3=76.672936)",
+  "acoes: 1 valor(es) de pvp fora de [0.02, 60] (ex.: AZUL3=-0.755365)",
+  "acoes: 1 valor(es) de dy fora de [0, 60] (ex.: HBRE3=81.498506)",
   "acoes: 1 valor(es) de lcorr fora de [0, 50] (ex.: BRSR6=4130.037795)",
-  "fiis: 1 valor(es) de dy12 fora de [0, 40] (ex.: CRAA11=-1.5333)",
-  "conferência pl: 11 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: LWSA3 (112%), SEER3 (270%), TAEE3 (352%), TAEE4 (352%), TAEE11 (352%), TGMA3 (504%), TFCO4 (514%), AZUL3 (1696%))",
-  "conferência pvp: 3 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: HBRE3 (91%), VVEO3 (312%), TFCO4 (513%))"
+  "fiis: 1 valor(es) de dy12 fora de [0, 40] (ex.: CRAA11=-4.8332)",
+  "conferência pl: 11 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: LWSA3 (110%), SEER3 (285%), TAEE11 (366%), TAEE3 (367%), TAEE4 (372%), TGMA3 (506%), TFCO4 (542%), AZUL3 (1842%))",
+  "conferência pvp: 3 ação(ões) com diferença > 50% entre CVM e Fundamentus (ex.: HBRE3 (103%), VVEO3 (271%), TFCO4 (541%))"
  ],
  "checks": {
-  "acoes.linhas": 338,
-  "fiis.linhas": 351,
-  "negociacao.linhas": 1805,
-  "fundamentos.linhas": 325,
+  "acoes.linhas": 339,
+  "fiis.linhas": 350,
+  "negociacao.linhas": 1810,
+  "fundamentos.linhas": 326,
   "acoes.pvp": {
    "avaliados": 161,
    "fora": 1,
    "exemplos": [
-    "AZUL3=-0.698615"
+    "AZUL3=-0.755365"
    ]
   },
   "acoes.pl": {
@@ -36,7 +36,7 @@
    "avaliados": 161,
    "fora": 1,
    "exemplos": [
-    "HBRE3=76.672936"
+    "HBRE3=81.498506"
    ]
   },
   "acoes.lcorr": {
@@ -47,52 +47,52 @@
    ]
   },
   "fiis.pvp": {
-   "avaliados": 109,
+   "avaliados": 110,
    "fora": 0,
    "exemplos": []
   },
   "fiis.dy12": {
-   "avaliados": 109,
+   "avaliados": 110,
    "fora": 1,
    "exemplos": [
-    "CRAA11=-1.5333"
+    "CRAA11=-4.8332"
    ]
   },
   "fundamentos.fscore": {
-   "avaliados": 325,
+   "avaliados": 326,
    "fora": 0,
    "exemplos": []
   },
   "fii_cvm.vacancia": {
-   "avaliados": 180,
+   "avaliados": 187,
    "fora": 0,
    "exemplos": []
   },
   "fundos_categorias": 8,
-  "proventos_cobertura": 0.956,
+  "proventos_cobertura": 0.975,
   "cruzada_pl": {
    "comparados": 158,
-   "mediana_dif_pct": 0.8,
+   "mediana_dif_pct": 4.3,
    "divergentes_50pct": 11,
    "exemplos": [
-    "LWSA3 (112%)",
-    "SEER3 (270%)",
-    "TAEE3 (352%)",
-    "TAEE4 (352%)",
-    "TAEE11 (352%)",
-    "TGMA3 (504%)",
-    "TFCO4 (514%)",
-    "AZUL3 (1696%)"
+    "LWSA3 (110%)",
+    "SEER3 (285%)",
+    "TAEE11 (366%)",
+    "TAEE3 (367%)",
+    "TAEE4 (372%)",
+    "TGMA3 (506%)",
+    "TFCO4 (542%)",
+    "AZUL3 (1842%)"
    ]
   },
   "cruzada_pvp": {
    "comparados": 160,
-   "mediana_dif_pct": 0.6,
+   "mediana_dif_pct": 3.7,
    "divergentes_50pct": 3,
    "exemplos": [
-    "HBRE3 (91%)",
-    "VVEO3 (312%)",
-    "TFCO4 (513%)"
+    "HBRE3 (103%)",
+    "VVEO3 (271%)",
+    "TFCO4 (541%)"
    ]
   }
  }

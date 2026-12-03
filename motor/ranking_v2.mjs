@@ -252,6 +252,9 @@ for (const [cat, v] of Object.entries(fj.cats)) {
 
 fs.writeFileSync(outFile, JSON.stringify({
   gerado_em: process.env.DATA_REF || new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), cotas_fundos: fj.data,
+  // data-base dos preços e balanços (último pregão usado): no backtest é a pasta do mês; na atualização mensal, dados/status.json
+  data_base: process.env.DATA_BASE || (/\d{4}-\d{2}-\d{2}$/.test(path.basename(path.resolve(dir))) ? path.basename(path.resolve(dir))
+    : (() => { try { return JSON.parse(fs.readFileSync(path.join(dir, "status.json"), "utf8")).motor_pit?.data_base ?? null; } catch { return null; } })()),
   cdi12: fj.cdi12, tesouro: fs.existsSync(path.join(dir, "tesouro.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "tesouro.json"), "utf8")).titulos : null, acoes: { universo: acoes.length, excluidas: excl, top: topAcoes, financeiras: topFin, lista: listaAcoes, lista_fin: listaFin },
   small: { criterio: smll ? `carteira SMLL B3 (${smll.size} tickers)` : "valor de mercado < R$ 10 bi (proxy)", universo: sc.length, top: topSmall, lista: listaSmall },
   fiis: { universo: f.length, excluidos: fExcl, top: topFiis, lista: [...f].sort((a, b) => b.nota - a.nota).map(linhaFii), segmentos: fiisPorSeg }, fundos,

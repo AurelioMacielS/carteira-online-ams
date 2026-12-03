@@ -9,7 +9,11 @@ import path from "node:path";
 import { contexto, gravarDados } from "../backtest/dados_em.mjs";
 
 const ctx = await contexto();
-const D = ctx.painel.BOVA11.at(-1)[0].replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3");   // último pregão no COTAHIST
+// data-base = último pregão do MÊS ANTERIOR: a carteira do mês M usa só fechamentos até o fim de M-1, e o retorno de M é medido a partir
+// desse fechamento (sem olhar os primeiros dias de M). DATA_BASE=AAAA-MM-DD força outra data.
+const mesAtual = new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }).slice(0, 7).replace("-", "");
+const serie = ctx.painel.BOVA11, ultAnterior = [...serie].reverse().find((x) => x[0].slice(0, 6) < mesAtual) || serie.at(-1);
+const D = process.env.DATA_BASE || ultAnterior[0].replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3");
 const tmp = path.join("saida", "pit_" + D);
 const info = gravarDados(ctx, D, tmp);
 for (const f of ["acoes.csv", "fundamentos.csv", "negociacao.csv", "fiis.csv", "fii_cvm.csv", "fundos_top.json", "etfs.csv", "tesouro.json", "bdrs.csv"])

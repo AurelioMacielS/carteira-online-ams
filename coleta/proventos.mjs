@@ -177,8 +177,10 @@ if (falhas.length) {
 const arq = path.join("dados", "proventos.csv");
 const anteriores = fs.existsSync(arq) ? fs.readFileSync(arq, "utf8").trim().split(/\r?\n/).slice(1) : [];
 const vistos = new Map();
-// registros antigos de um ticker fora do período em que ele negociou (ex.: histórico da TRPL4 gravado como ISAE4) saem
-for (const l of [...todas, ...anteriores]) { const [t, d, v] = l.split(";"); if (!t || !d || (periodo[t] && !negociava(t, d))) continue; const k = `${t};${d};${(+v).toFixed(6)}`; if (!vistos.has(k)) vistos.set(k, l); }
+// o filtro de período vale só para o que veio nesta coleta: o histórico guardado nunca é apagado (na atualização mensal o painel de
+// preços tem só 2 anos, e um ticker que voltou a negociar, como NATU3 em 2025, perderia os proventos antigos)
+const nNovos = todas.length;
+for (const [j, l] of [...todas, ...anteriores].entries()) { const [t, d, v] = l.split(";"); if (!t || !d || (j < nNovos && periodo[t] && !negociava(t, d))) continue; const k = `${t};${d};${(+v).toFixed(6)}`; if (!vistos.has(k)) vistos.set(k, l); }
 const linhas = ["ticker;data_com;valor;tipo", ...[...vistos.values()].sort()];
 fs.writeFileSync(arq, linhas.join("\n") + "\n");
 const comDados = new Set(linhas.slice(1).map((l) => l.slice(0, 4)));

@@ -1,5 +1,6 @@
 {
  "data_ranking": "2026-12-03",
+ "data_base": "2026-11-30",
  "revisao_completa": false,
  "regras": {
   "max_por_segmento": 5,
@@ -36,58 +37,58 @@
      "id": "ISAE4",
      "nome": "ISAE4",
      "grupo": "Energia Elétrica",
-     "nota": 74.9,
+     "nota": 76.17,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 26.61
+     "preco": 27.21
     },
     {
      "id": "BMOB3",
      "nome": "BMOB3",
      "grupo": "Tecnologia",
-     "nota": 65.67,
-     "posicao": 4,
+     "nota": 67.79,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 26.45
+     "preco": 27.35
     },
     {
      "id": "JHSF3",
      "nome": "JHSF3",
      "grupo": "Construção Civil",
-     "nota": 64.76,
-     "posicao": 6,
+     "nota": 66.18,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 10.25
+     "preco": 10.93
     },
     {
      "id": "LREN3",
      "nome": "LREN3",
      "grupo": "Comércio (varejo)",
-     "nota": 62.62,
-     "posicao": 9,
+     "nota": 65.16,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 9.44
+     "preco": 10.28
     },
     {
      "id": "PETR4",
      "nome": "PETR4",
      "grupo": "Petróleo e Gás",
-     "nota": 64.21,
-     "posicao": 7,
+     "nota": 66.75,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [
       "liquidez corrente < 1"
      ],
-     "preco": 41.81
+     "preco": 41.83
     }
    ]
   },
@@ -100,55 +101,55 @@
      "nome": "PINE4",
      "grupo": "Bancos",
      "nota": 78.33,
-     "posicao": 2,
+     "posicao": 1,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 11.67
+     "preco": 11.72
     },
     {
      "id": "BRSR6",
      "nome": "BRSR6",
      "grupo": "Bancos",
-     "nota": 80.56,
-     "posicao": 1,
+     "nota": 69.44,
+     "posicao": 3,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 12.91
+     "preco": 13.63
     },
     {
      "id": "BMGB4",
      "nome": "BMGB4",
      "grupo": "Bancos",
-     "nota": 64.44,
-     "posicao": 3,
+     "nota": 71.11,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 5.06
+     "preco": 5.23
     },
     {
      "id": "PSSA3",
      "nome": "PSSA3",
      "grupo": "Previdência e Seguros",
-     "nota": 46.25,
+     "nota": 51.25,
      "posicao": 5,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 43.9
+     "preco": 45.5
     },
     {
      "id": "CXSE3",
      "nome": "CXSE3",
      "grupo": "Previdência e Seguros",
-     "nota": 42.5,
+     "nota": 47.5,
      "posicao": 7,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 19.51
+     "preco": 20.58
     }
    ]
   },
@@ -161,55 +162,55 @@
      "nome": "CURY3",
      "grupo": "Construção Civil",
      "nota": 63.16,
-     "posicao": 3,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 27.45
+     "preco": 28.86
     },
     {
      "id": "ALOS3",
      "nome": "ALOS3",
      "grupo": "Exploração de Imóveis",
-     "nota": 61.43,
-     "posicao": 5,
+     "nota": 57.14,
+     "posicao": 6,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 28.44
+     "preco": 29.63
     },
     {
      "id": "RANI3",
      "nome": "RANI3",
      "grupo": "Madeira e Papel",
      "nota": 59.14,
-     "posicao": 7,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 7.7
+     "preco": 8.11
     },
     {
      "id": "MDIA3",
      "nome": "MDIA3",
      "grupo": "Alimentos Processados",
-     "nota": 60.87,
-     "posicao": 6,
+     "nota": 54.77,
+     "posicao": 7,
      "situacao": "mantido",
      "peso": 1,
      "alertas": [],
-     "preco": 15.69
+     "preco": 16.22
     },
     {
      "id": "GOAU4",
      "nome": "GOAU4",
      "grupo": "Siderurgia e Metalurgia",
-     "nota": 54.66,
+     "nota": 53.42,
      "posicao": 8,
      "situacao": "vaga",
      "peso": 1,
      "alertas": [],
-     "preco": 11.23
+     "preco": 11.97
     }
    ]
   },
@@ -221,58 +222,58 @@
      "id": "GGRC11",
      "nome": "GGRC11",
      "grupo": "Logística",
-     "nota": 79.26,
+     "nota": 84.26,
      "posicao": 1,
      "situacao": "mantido",
      "peso": 8,
-     "alertas": [
-      "DY 12m > 15%: checar recorrência"
-     ],
-     "preco": 8.22
+     "alertas": [],
+     "preco": 8.58
     },
     {
      "id": "HGBS11",
      "nome": "HGBS11",
      "grupo": "Shoppings",
      "nota": 64.99,
-     "posicao": 5,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 8,
      "alertas": [],
-     "preco": 17.75
+     "preco": 17.88
     },
     {
      "id": "XPML11",
      "nome": "XPML11",
      "grupo": "Shoppings",
-     "nota": 64.89,
-     "posicao": 6,
+     "nota": 79.94,
+     "posicao": 2,
      "situacao": "mantido",
      "peso": 8,
      "alertas": [],
-     "preco": 89.9
+     "preco": 90.16
     },
     {
      "id": "GTWR11",
      "nome": "GTWR11",
      "grupo": "Lajes corporativas",
-     "nota": 69.91,
-     "posicao": 4,
+     "nota": 64.89,
+     "posicao": 5,
      "situacao": "mantido",
      "peso": 8,
      "alertas": [],
-     "preco": 76.28
+     "preco": 78.5
     },
     {
      "id": "HSLG11",
      "nome": "HSLG11",
      "grupo": "Logística",
-     "nota": 70.97,
+     "nota": 66.98,
      "posicao": 3,
      "situacao": "mantido",
      "peso": 8,
-     "alertas": [],
-     "preco": 77.65
+     "alertas": [
+      "desconto > 30%: investigar motivo"
+     ],
+     "preco": 77
     }
    ]
   },
@@ -328,18 +329,18 @@
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 68.48
+     "preco": 67.73
     },
     {
      "id": "MUTC34",
      "nome": "MUTC34",
      "grupo": "Tecnologia",
-     "nota": 77.35,
+     "nota": 77.78,
      "posicao": 2,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 672.85
+     "preco": 640
     },
     {
      "id": "FCXO34",
@@ -350,29 +351,29 @@
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 99.23
+     "preco": 94.11
     },
     {
      "id": "GSGI34",
      "nome": "GSGI34",
      "grupo": "Serviços Financeiros",
-     "nota": 66.67,
-     "posicao": 5,
+     "nota": 60,
+     "posicao": 9,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 157.84
+     "preco": 153.68
     },
     {
      "id": "ORCL34",
      "nome": "ORCL34",
      "grupo": "Tecnologia",
      "nota": 65.37,
-     "posicao": 6,
+     "posicao": 4,
      "situacao": "mantido",
      "peso": 2,
      "alertas": [],
-     "preco": 100.38
+     "preco": 103
     }
    ]
   }

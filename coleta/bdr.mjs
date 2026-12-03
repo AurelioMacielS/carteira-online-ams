@@ -165,7 +165,12 @@ if (process.argv[1]?.endsWith("bdr.mjs")) {
   }
   const linhas = ["bdr;emissor;nome;cik;ticker_us;sic;setor", ...mapa.filter((m) => info[m.cik]?.dezk && fs.existsSync(path.join(DIR, `eua_${m.ticker_us}.json`)))
     .map((m) => [m.bdr, m.emissor, m.nome.replace(/;/g, ","), m.cik, m.ticker_us, info[m.cik].sic || "", setorPorSic(info[m.cik].sic)].join(";"))];
-  fs.writeFileSync("dados/bdr_mapa.csv", linhas.join("\n") + "\n");
+  // BDRs já ligados em coletas anteriores e que não vieram agora continuam no mapa (a atualização mensal só enxerga 2 anos de preços;
+  // sem isso o mapa histórico usado pelo backtest encolheria). Sem os arquivos em cache/bdr, o motor simplesmente os ignora.
+  const novos = new Set(linhas.slice(1).map((l) => l.split(";")[0]));
+  if (fs.existsSync("dados/bdr_mapa.csv")) for (const l of fs.readFileSync("dados/bdr_mapa.csv", "utf8").trim().split(/\r?\n/).slice(1))
+    if (l && !novos.has(l.split(";")[0])) linhas.push(l);
+  fs.writeFileSync("dados/bdr_mapa.csv", [linhas[0], ...linhas.slice(1).sort()].join("\n") + "\n");
   const so20f = ciks.filter((c) => info[c] && !info[c].dezk).length;
   console.log(`BDRs no estudo: ${linhas.length - 1} (${nSec} empresas com 10-K; ${so20f} só com 20-F ficaram de fora; ${nUs} com preço em dólar); erros de requisição: ${erros}`);
 }
